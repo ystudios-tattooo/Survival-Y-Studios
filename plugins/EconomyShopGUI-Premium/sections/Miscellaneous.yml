@@ -1,0 +1,23 @@
+enable: true
+slot: 35
+title: ''
+hidden: false
+sub-section: false
+display-item: false
+fill-item:
+  material: AIR
+nav-bar:
+  mode: INHERIT
+item:
+  material: CAMPFIRE
+  displayname: '&8▸ &fTienda de #3bd684&lÚTILES'
+  lore:
+  - '&8Tienda'
+  - ''
+  - ' &7Encuentra una gran variedad '
+  - ' &7de ítems de diversa #3bd684&nutilidad'  
+  - ''
+  - '&8► &fItems #3bd68427'
+  - ''
+  - '&e🖱 Clickea para ver'  
+  name: '&0Tienda de &x&4&0&9&c&4&4&lÚTILES &6&l⚡ &0(%page%/1)'

@@ -1,0 +1,10 @@
+name: BicSonic
+kits:
+  Usuario:
+    cooldown: 1769088827767
+    one_time: false
+    bought: false
+  Centinela:
+    cooldown: 1769692815564
+    one_time: false
+    bought: false

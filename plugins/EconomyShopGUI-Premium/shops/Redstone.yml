@@ -1,0 +1,129 @@
+pages:
+  page1:
+    items:
+      '1':
+        material: black_stained_glass_pane
+      '2':
+        material: black_stained_glass_pane
+      '3':
+        material: black_stained_glass_pane
+      '4':
+        material: black_stained_glass_pane
+      '5':
+        material: black_stained_glass_pane
+      '6':
+        material: black_stained_glass_pane
+      '7':
+        material: black_stained_glass_pane
+      '8':
+        material: black_stained_glass_pane
+      '9':
+        material: black_stained_glass_pane
+      '10':
+        material: black_stained_glass_pane
+      '11':
+        material: LEVER
+        buy: 25
+        sell: 1
+      '12':
+        material: REDSTONE_TORCH
+        buy: 60
+        sell: 2
+      '13':
+        material: TRIPWIRE_HOOK
+        buy: 80
+        sell: 3
+      '14':
+        material: REDSTONE_LAMP
+        buy: 125
+        sell: 4
+      '15':
+        material: DAYLIGHT_DETECTOR
+        buy: 100
+        sell: 3
+      '16':
+        material: REPEATER
+        buy: 150
+        sell: 5
+      '17':
+        material: COMPARATOR
+        buy: 175
+        sell: 5
+      '18':
+        material: black_stained_glass_pane
+      '19':
+        material: black_stained_glass_pane
+      '20':
+        material: PISTON
+        buy: 200
+        sell: 6
+      '21':
+        material: STICKY_PISTON
+        buy: 250
+        sell: 8
+      '22':
+        material: DISPENSER
+        buy: 300
+        sell: 9
+      '23':
+        material: DROPPER
+        buy: 250
+        sell: 8
+      '24':
+        material: RAIL
+        buy: 75
+        sell: 2
+      '25':
+        material: DETECTOR_RAIL
+        buy: 100
+        sell: 3
+      '26':
+        material: POWERED_RAIL
+        buy: 125
+        sell: 4
+      '27':
+        material: black_stained_glass_pane
+      '28':
+        material: black_stained_glass_pane
+      '29':
+        material: ACTIVATOR_RAIL
+        buy: 125
+        sell: 4
+      '30':
+        material: OBSERVER
+        buy: 200
+        sell: 6
+      '31':
+        material: LIGHT_WEIGHTED_PRESSURE_PLATE
+        buy: 250
+        sell: 8
+      '32':
+        material: HEAVY_WEIGHTED_PRESSURE_PLATE
+        buy: 300
+        sell: 9
+      '33':
+        material: black_stained_glass_pane
+      '34':
+        material: black_stained_glass_pane
+      '35':
+        material: black_stained_glass_pane
+      '36':
+        material: black_stained_glass_pane
+      '37':
+        material: black_stained_glass_pane
+      '38':
+        material: black_stained_glass_pane
+      '39':
+        material: black_stained_glass_pane
+      '40':
+        material: black_stained_glass_pane
+      '41':
+        material: black_stained_glass_pane
+      '42':
+        material: black_stained_glass_pane
+      '43':
+        material: black_stained_glass_pane
+      '44':
+        material: black_stained_glass_pane
+      '45':
+        material: black_stained_glass_pane

@@ -1,0 +1,66 @@
+# Duel Plugin Configuration File
+
+# Language Settings
+# Available languages: en (English), tr (Turkish)
+language: en
+
+# Storage Settings
+# storage-type: file or mysql
+storage-type: file
+
+# MySQL Configuration (only used if storage-type is mysql)
+mysql:
+  host: localhost
+  port: 3306
+  database: duel_plugin
+  username: root
+  password: password
+  table-prefix: dp_
+
+# Duel Settings
+duel:
+  # Time in seconds that winner can collect items after duel
+  item-collection-time: 10
+  # Cooldown between duels in seconds
+  cooldown: 30
+  # Maximum duel duration in minutes (0 for no timeout)
+  max-duration: 0
+  # Commands allowed during duels (empty list allows all)
+  allowed-commands:
+  - msg
+  - tell
+  - w
+  - whisper
+  - draw
+  # Music settings
+  music:
+    # Sound to play during countdown
+    countdown-sound: block.note_block.harp
+    # Sound to play when duel starts
+    start-sound: entity.player.levelup
+    # Sound to play when a player wins
+    win-sound: entity.player.levelup
+    # Sound to play when duel ends in a tie
+    tie-sound: block.note_block.pling
+  # Rewards for winning players
+  rewards:
+    # Commands to execute when a player wins (use %player% as placeholder)
+    win-commands:
+    - crate giveKey vote %player% 1
+    - points give %player% 250
+  # Replay settings
+  replay:
+    # Enable or disable replay recording
+    enabled: true
+
+# Arena Settings
+arena:
+  # Spawn point for players after duel (set via admin command)
+  # Use /duel admin setspawn to set the spawn point
+  enabled: true
+  default-spawn-world: hub
+  default-spawn-x: 0.5
+  default-spawn-y: 100.0
+  default-spawn-z: 0.5
+  default-spawn-yaw: 2.1586916
+  default-spawn-pitch: -1.3446501

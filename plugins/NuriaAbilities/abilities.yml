@@ -1,0 +1,112 @@
+trapper:
+  name: "#ff6c6c&lTRAPPER &7(Click derecho)"
+  material: IRON_BARS
+  lore:
+    - "&8Item Especial"
+    - ""
+    - "&r &fUsa este item y"
+    - "&r &fencierra  a tus oponentes."
+    - ""
+    - "#ff98a1⇝ Click derecho para usar"
+  glowing: true
+  sphere-material: GLASS
+  sphere-duration: 300  # Duration in seconds
+  sphere-radius: 5
+  reduce-amount: 1
+  cooldown: -1  # Cooldown in seconds -1 = disabled
+  effects:
+    start:
+      sound:
+        name: BLOCK_NOTE_BLOCK_PLING
+        pitch: 1.0
+        volume: 1.0
+      particle: SPELL_WITCH
+    end:
+      sound:
+        name: ENTITY_GENERIC_EXPLODE
+        pitch: 1.0
+        volume: 1.0
+      particle: EXPLOSION_NORMAL
+
+webtrap:
+  name: "#ffb482&lWEBTRAP &7(Ataca a un Jugador)"
+  material: FIRE_CHARGE
+  lore:
+    - "&8Item Especial"
+    - ""
+    - "&r &fUsa este item y"
+    - "&r &fataca a tus enemigos."
+    - ""
+    - "#ffb482⇝ Ataca a un jugador para Usar"
+  glowing: true
+  hits: 1
+  cooldown: -1  # Cooldown in seconds -1 = disabled
+  reduce-amount: 1
+  duration: -1  # Duration in seconds -1 = disabled
+  height: 1
+  width: 3
+  effects:
+    start:
+      sound:
+        name: BLOCK_NOTE_BLOCK_PLING
+        pitch: 1.0
+        volume: 1.0
+      particle: SPELL_WITCH
+    end:
+      sound:
+        name: ENTITY_GENERIC_EXPLODE
+        pitch: 1.0
+        volume: 1.0
+      particle: EXPLOSION_NORMAL
+
+webdel:
+  name: "#ff98a1&lWEBDEL &7(Click derecho)"
+  material: BONE
+  lore:
+    - "&8Item Especial"
+    - ""
+    - "&r &fUsa este item y"
+    - "&r &felimina telarañas."
+    - ""
+    - "#ff98a1⇝ Click derecho para usar"
+  glowing: true
+  cooldown: -1  # Cooldown in seconds -1 = disabled
+  reduce-amount: 1
+  height: 3
+  width: 3
+  effects:
+    start:
+      sound:
+        name: BLOCK_NOTE_BLOCK_PLING
+        pitch: 1.0
+        volume: 1.0
+      particle: SPELL_WITCH
+
+revolver:
+  name: "#d395ff&lREVOLVER &7(Ataca a un Jugador)"
+  material: BLAZE_ROD
+  lore:
+    - "&8Item Especial"
+    - ""
+    - "&r &fUsa este item y"
+    - "&r &fataca a tus enemigos."
+    - ""
+    - "#d395ff⇝ Ataca a un jugador para Usar"
+  glowing: true
+  hits: 1
+  reduce-amount: 1
+  cooldown: -1  # Cooldown in seconds (-1 disabled)
+  mode: hotbar+offhand  # Possible modes: hotbar, inventory, hotbar+offhand, inventory+offhand, full
+  effects:
+    start:
+      sound:
+        name: BLOCK_NOTE_BLOCK_PLING
+        pitch: 1.0
+        volume: 1.0
+      particle: SPELL_WITCH
+    end:
+      sound:
+        name: ENTITY_GENERIC_EXPLODE
+        pitch: 1.0
+        volume: 1.0
+      particle: EXPLOSION_NORMAL

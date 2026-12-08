@@ -1,0 +1,15 @@
+location: spawn:3.326:104.000:50.342
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&f[#EC6AC4🔥&f] #FF8BDB&lI#F980D3&lN#F275CC&lT#EC6AC4&lE#EC6AC4&lR#EC6AC4&lC#EC6AC4&lA#FF8BDB&lM#FF8BDB&lB#FF8BDB&lI#FF8BDB&lO#FF8BDB&lS'
+  - content: ''
+  - content: 'Intercambia objetos con un'
+  - content: 'aldeano y mejora tu equipamiento.'
+    height: 0.3
+  actions: {}

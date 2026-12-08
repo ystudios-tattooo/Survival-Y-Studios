@@ -1,0 +1,93 @@
+Mine:
+  ==: de.c4t4lysm.catamines.utils.mine.mines.CuboidCataMine
+  name: minapvp
+  region:
+    type: CUBOID
+    world: pvp
+    p1:
+      ==: org.bukkit.Location
+      world: pvp
+      x: -20.0
+      y: 85.0
+      z: -47.0
+      pitch: 0.0
+      yaw: 0.0
+    p2:
+      ==: org.bukkit.Location
+      world: pvp
+      x: 10.0
+      y: 99.0
+      z: -2.0
+      pitch: 0.0
+      yaw: 0.0
+  composition:
+  - block: minecraft:coal_ore
+    chance: 26.0
+    addLootTable: false
+    lootTable: []
+  - block: minecraft:copper_ore
+    chance: 20.5
+    addLootTable: false
+    lootTable: []
+  - block: minecraft:iron_ore
+    chance: 10.5
+    addLootTable: false
+    lootTable: []
+  - block: minecraft:gold_ore
+    chance: 4.0
+    addLootTable: false
+    lootTable: []
+  - block: minecraft:diamond_ore
+    chance: 2.5
+    addLootTable: false
+    lootTable: []
+  - block: minecraft:stone
+    chance: 36.5
+    addLootTable: true
+    lootTable:
+    - item:
+        v: 3953
+        type: BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"","extra":[{"text":"Libro ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"»","italic":false,"color":"dark_gray"},{"text":"
+            ","italic":false},{"text":"C","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E1FF54","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B6CA59","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B6CA59","bold":true},{"text":"N","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E1FF54","bold":true},{"text":"S","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E1FF54","bold":true}]}'
+          lore:
+          - '{"text":"","extra":[{"text":"(Reclamar Coins)","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false}]}'
+          - '""'
+          - '{"text":"","extra":[" ",{"text":"Da clic a este","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false}]}'
+          - '{"text":"","extra":[" ",{"text":"item para reclamar","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false}]}'
+          - '{"text":"","extra":[{"text":" ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"bold":false},{"text":"las
+            coins.","italic":false,"color":"white"}]}'
+          PublicBukkitValues: |-
+            {
+                "itemtag:actions": "commandasop%%:%%-pineb375f5ba759e1b3898dac92595f374ed830901a929d382f1da6193be16a96ee p give %player% 1"
+            }
+      chance: 40.0
+      fortune: false
+  resetMode: TIME
+  resetDelay: 560
+  countdown: 504
+  resetPercentage: 0.0
+  replaceMode: false
+  teleportPlayers: false
+  teleportPlayersToResetLocation: false
+  isStopped: false
+  warn:
+    warnHotbar: false
+    warnHotbarMessage: default
+    enableWarn: false
+    warnGlobal: false
+    warnMessage: default
+    resetMessage: default
+    warnSeconds:
+    - 600
+    - 300
+    - 60
+    - 20
+    - 5
+    warnDistance: 5
+  minEfficiencyLvl: 0
+  teleportLocation: null
+  teleportResetLocation: null

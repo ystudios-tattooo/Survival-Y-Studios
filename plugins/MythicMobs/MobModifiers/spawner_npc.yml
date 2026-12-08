@@ -1,0 +1,6 @@
+SpawnerNPC:
+  Conditions:
+  - spawnedbyspawner true
+  Modifiers:
+  - setAI false
+  - setmovement 0

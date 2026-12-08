@@ -1,0 +1,23 @@
+enable: true
+slot: 20
+title: ''
+hidden: false
+sub-section: false
+display-item: false
+fill-item:
+  material: AIR
+nav-bar:
+  mode: INHERIT
+item:
+  material: LODESTONE
+  displayname: '&8▸ &fTienda de #adc3d7&lBLOQUES 1.16.+'
+  lore:
+  - '&8Tienda'
+  - ''
+  - ' &7Encuentra una gran variedad '
+  - ' &7de #adc3d7&nbloques&r &7de la version #adc3d7&n1.16'  
+  - ''
+  - '&8► &fItems #adc3d767'
+  - ''
+  - '&e🖱 Clickea para ver'  
+  name: '&0Tienda de &8&lBLOQUES 1.16 &6⚡&0(%page%/3)'

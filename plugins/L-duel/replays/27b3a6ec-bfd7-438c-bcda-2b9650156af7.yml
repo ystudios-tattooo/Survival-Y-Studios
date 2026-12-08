@@ -1,0 +1,19 @@
+replayId: 27b3a6ec-bfd7-438c-bcda-2b9650156af7
+player1Name: Piero364
+player2Name: eladrix_011
+player1UUID: fa3b6d27-d8a5-39aa-8070-c1e78488f7ac
+player2UUID: c6f75528-a126-32b7-bf9a-55d7e52d16ce
+startTime: 1768788688060
+endTime: 1768788711249
+winnerName: Piero364
+arenaPos1:
+  world: Duelos
+  x: 183.0
+  y: -59.0
+  z: 159.0
+arenaPos2:
+  world: Duelos
+  x: 141.0
+  y: 259.0
+  z: 93.0
+events: []

@@ -1,0 +1,571 @@
+pages:
+  page1:
+    items:
+      '1':
+        material: black_stained_glass_pane
+      '2':
+        material: black_stained_glass_pane
+      '3':
+        material: black_stained_glass_pane
+      '4':
+        material: black_stained_glass_pane
+      '5':
+        material: black_stained_glass_pane
+      '6':
+        material: black_stained_glass_pane
+      '7':
+        material: black_stained_glass_pane
+      '8':
+        material: black_stained_glass_pane
+      '9':
+        material: black_stained_glass_pane
+      '10':
+        material: black_stained_glass_pane
+      '11':
+        material: GRANITE
+        buy: 450.0
+        sell: 0.25
+      '12':
+        material: STONE
+        buy: 9
+        sell: 0.25
+      '13':
+        material: MOSSY_COBBLESTONE
+        buy: 11
+        sell: 0.3
+      '14':
+        material: MYCELIUM
+        buy: 15
+        sell: 2
+      '15':
+        material: END_STONE
+        buy: 12.5
+        sell: 2.5
+      '16':
+        material: COBBLESTONE
+        buy: 6.25
+        sell: 0.1
+      '17':
+        material: DIORITE
+        buy: 9
+        sell: 0.25
+      '18':
+        material: black_stained_glass_pane
+      '19':
+        material: black_stained_glass_pane
+      '20':
+        material: STONE_BRICKS
+        buy: 9
+        sell: 0.3
+      '21':
+        material: MOSSY_STONE_BRICKS
+        buy: 37.5
+        sell: 1.25
+      '22':
+        material: CRACKED_STONE_BRICKS
+        buy: 37.5
+        sell: 1.25
+      '23':
+        material: CHISELED_STONE_BRICKS
+        buy: 37.5
+        sell: 1.25
+      '24':
+        material: DIRT
+        buy: 3
+        sell: 0.3
+      '25':
+        material: GRASS_BLOCK
+        buy: 6.25
+        sell: 0.3
+      '26':
+        material: COARSE_DIRT
+        buy: 6.25
+        sell: 0.4
+      '27':
+        material: black_stained_glass_pane
+      '28':
+        material: black_stained_glass_pane
+      '29':
+        material: CLAY
+        buy: 8.5
+        sell: 1
+      '30':
+        material: GRAVEL
+        buy: 6.25
+        sell: 0.5
+      '31':
+        material: SAND
+        buy: 4
+        sell: 0.3
+      '32':
+        material: RED_SAND
+        buy: 4
+        sell: 0.3
+      '33':
+        material: CUT_SANDSTONE
+        buy: 18.75
+        sell: 1.25
+      '34':
+        material: GLASS
+        buy: 6.25
+        sell: 0.3
+      '35':
+        material: TERRACOTTA
+        buy: 15
+        sell: 0.6
+      '36':
+        material: black_stained_glass_pane
+      '37':
+        material: black_stained_glass_pane
+      '38':
+        material: OBSIDIAN
+        buy: 25
+        sell: 4
+      '39':
+        material: BRICKS
+        buy: 7
+        sell: 1.5
+      '40':
+        material: ICE
+        buy: 12.5
+        sell: 1.5
+      '41':
+        material: PACKED_ICE
+        buy: 15
+        sell: 3
+      '42':
+        material: SNOW_BLOCK
+        buy: 12.5
+        sell: 1
+      '43':
+        material: NETHERRACK
+        buy: 7
+        sell: 0.25
+      '44':
+        material: SOUL_SAND
+        buy: 9
+        sell: 1
+      '45':
+        material: black_stained_glass_pane
+  page2:
+    items:
+      '1':
+        material: black_stained_glass_pane
+      '2':
+        material: black_stained_glass_pane
+      '3':
+        material: black_stained_glass_pane
+      '4':
+        material: black_stained_glass_pane
+      '5':
+        material: black_stained_glass_pane
+      '6':
+        material: black_stained_glass_pane
+      '7':
+        material: black_stained_glass_pane
+      '8':
+        material: black_stained_glass_pane
+      '9':
+        material: black_stained_glass_pane
+      '10':
+        material: black_stained_glass_pane
+      '11':
+        material: SEA_LANTERN
+        buy: 450
+        sell: 14
+      '12':
+        material: NETHER_BRICKS
+        buy: 475
+        sell: 15
+      '13':
+        material: PRISMARINE_BRICKS
+        buy: 500
+        sell: 15
+      '14':
+        material: CALCITE
+        buy: 300
+        sell: 9
+      '15':
+        material: BLACK_STAINED_GLASS
+        buy: 310
+        sell: 9
+      '16':
+        material: PRISMARINE
+        buy: 315
+        sell: 9
+      '17':
+        material: SPONGE
+        buy: 320
+        sell: 10
+      '18':
+        material: black_stained_glass_pane
+      '19':
+        material: black_stained_glass_pane
+      '20':
+        material: DARK_PRISMARINE
+        buy: 335
+        sell: 10
+      '21':
+        material: GLOWSTONE
+        buy: 340
+        sell: 10
+      '22':
+        material: REDSTONE_LAMP
+        buy: 345
+        sell: 10
+      '23':
+        material: SLIME_BLOCK
+        buy: 350
+        sell: 10
+      '24':
+        material: SMOOTH_SANDSTONE
+        buy: 355
+        sell: 11
+      '25':
+        material: SMOOTH_STONE
+        buy: 360
+        sell: 11
+      '26':
+        material: SMOOTH_RED_SANDSTONE
+        buy: 365
+        sell: 11
+      '27':
+        material: black_stained_glass_pane
+      '28':
+        material: black_stained_glass_pane
+      '29':
+        material: WARPED_NYLIUM
+        buy: 380
+        sell: 12
+      '30':
+        material: CRIMSON_NYLIUM
+        buy: 125
+        sell: 4
+      '31':
+        material: SOUL_SOIL
+        buy: 125
+        sell: 4
+      '32':
+        material: SHROOMLIGHT
+        buy: 125
+        sell: 4
+      '33':
+        material: BLACKSTONE
+        buy: 125
+        sell: 4
+      '34':
+        material: BASALT
+        buy: 175
+        sell: 5
+      '35':
+        material: SMOOTH_QUARTZ
+        buy: 200
+        sell: 6
+      '36':
+        material: black_stained_glass_pane
+      '37':
+        material: black_stained_glass_pane
+      '38':
+        material: BONE_BLOCK
+        buy: 240
+        sell: 7
+      '39':
+        material: QUARTZ_PILLAR
+        buy: 200
+        sell: 6
+      '40':
+        material: PURPUR_BLOCK
+        buy: 225
+        sell: 7
+      '41':
+        material: BONE_BLOCK
+        buy: 240
+        sell: 7
+      '42':
+        material: MUD
+        buy: 200
+        sell: 6
+      '43':
+        material: PURPUR_BLOCK
+        buy: 225
+        sell: 7
+      '44':
+        material: PURPUR_PILLAR
+        buy: 225
+        sell: 7
+      '48':
+        material: black_stained_glass_pane
+  page3:
+    items:
+      '1':
+        material: black_stained_glass_pane
+      '2':
+        material: black_stained_glass_pane
+      '3':
+        material: black_stained_glass_pane
+      '4':
+        material: black_stained_glass_pane
+      '5':
+        material: black_stained_glass_pane
+      '6':
+        material: black_stained_glass_pane
+      '7':
+        material: black_stained_glass_pane
+      '8':
+        material: black_stained_glass_pane
+      '9':
+        material: black_stained_glass_pane
+      '10':
+        material: black_stained_glass_pane
+      '11':
+        material: POLISHED_BLACKSTONE
+        buy: 170
+        sell: 5
+      '12':
+        material: RED_NETHER_BRICKS
+        buy: 175
+        sell: 5
+      '13':
+        material: DEEPSLATE
+        buy: 180
+        sell: 5
+      '14':
+        material: MUD
+        buy: 185
+        sell: 6
+      '15':
+        material: DIRT_PATH
+        buy: 190
+        sell: 6
+      '16':
+        material: COBBLED_DEEPSLATE
+        buy: 195
+        sell: 6
+      '17':
+        material: POLISHED_BLACKSTONE_BRICKS
+        buy: 200
+        sell: 6
+      '18':
+        material: black_stained_glass_pane
+      '19':
+        material: black_stained_glass_pane
+      '20':
+        material: POLISHED_DEEPSLATE
+        buy: 215
+        sell: 7
+      '21':
+        material: DEEPSLATE_BRICKS
+        buy: 220
+        sell: 7
+      '22':
+        material: DEEPSLATE_TILES
+        buy: 225
+        sell: 7
+      '23':
+        material: CHISELED_DEEPSLATE
+        buy: 225
+        sell: 7
+      '24':
+        material: DIORITE
+        buy: 250
+        sell: 8
+      '25':
+        material: MOSS_BLOCK
+        buy: 255
+        sell: 8
+      '26':
+        material: ROOTED_DIRT
+        buy: 260
+        sell: 8
+      '27':
+        material: black_stained_glass_pane
+      '28':
+        material: black_stained_glass_pane
+      '29':
+        material: OCHRE_FROGLIGHT
+        buy: 265
+        sell: 8
+      '30':
+        material: VERDANT_FROGLIGHT
+        buy: 280
+        sell: 9
+      '31':
+        material: PEARLESCENT_FROGLIGHT
+        buy: 285
+        sell: 9
+      '32':
+        material: PACKED_MUD
+        buy: 290
+        sell: 9
+      '33':
+        material: MUD_BRICKS
+        buy: 295
+        sell: 9
+      '34':
+        material: MUD_BRICK_SLAB
+        buy: 300
+        sell: 9
+      '35':
+        material: MUD_BRICK_STAIRS
+        buy: 305
+        sell: 9
+      '36':
+        material: black_stained_glass_pane
+      '37':
+        material: black_stained_glass_pane
+      '38':
+        material: CHISELED_QUARTZ_BLOCK
+        buy: 310
+        sell: 9
+      '39':
+        material: QUARTZ_BRICKS
+        buy: 315
+        sell: 9
+      '40':
+        material: REINFORCED_DEEPSLATE
+        buy: 145.0
+        sell: 0.0
+      '41':
+        material: PALE_MOSS_BLOCK
+        buy: 205
+        sell: 6
+      '42':
+        material: CHISELED_SANDSTONE
+        buy: 210
+        sell: 6
+      '43':
+        material: CRYING_OBSIDIAN
+        buy: 35.0
+        sell: 4.0
+      '44':
+        material: MAGMA
+        buy: 220
+        sell: 7
+      '45':
+        material: black_stained_glass_pane
+  page4:
+    items:
+      '1':
+        material: black_stained_glass_pane
+      '2':
+        material: black_stained_glass_pane
+      '3':
+        material: black_stained_glass_pane
+      '4':
+        material: black_stained_glass_pane
+      '5':
+        material: black_stained_glass_pane
+      '6':
+        material: black_stained_glass_pane
+      '7':
+        material: black_stained_glass_pane
+      '8':
+        material: black_stained_glass_pane
+      '9':
+        material: black_stained_glass_pane
+      '10':
+        material: black_stained_glass_pane
+      '11':
+        material: COPPER_BLOCK
+        buy: 750
+        sell: 23
+      '12':
+        material: EXPOSED_COPPER
+        buy: 1500
+        sell: 45
+      '13':
+        material: WEATHERED_COPPER
+        buy: 1600
+        sell: 48
+      '14':
+        material: OXIDIZED_COPPER
+        buy: 1250
+        sell: 38
+      '15':
+        material: WAXED_COPPER_BLOCK
+        buy: 900
+        sell: 27
+      '16':
+        material: WAXED_EXPOSED_COPPER
+        buy: 1000
+        sell: 30
+      '17':
+        material: WAXED_WEATHERED_COPPER
+        buy: 400
+        sell: 12
+      '18':
+        material: black_stained_glass_pane
+      '19':
+        material: black_stained_glass_pane
+      '20':
+        material: WAXED_OXIDIZED_COPPER
+        buy: 250
+        sell: 8
+      '21':
+        material: TUFF
+        buy: 275
+        sell: 8
+      '22':
+        material: CHISELED_TUFF
+        buy: 300
+        sell: 9
+      '23':
+        material: POLISHED_TUFF
+        buy: 425
+        sell: 13
+      '24':
+        material: TUFF_BRICKS
+        buy: 400
+        sell: 12
+      '25':
+        material: CHISELED_TUFF_BRICKS
+        buy: 450
+        sell: 14
+      '26':
+        material: SCULK
+        buy: 500
+        sell: 15
+      '27':
+        material: black_stained_glass_pane
+      '28':
+        material: black_stained_glass_pane
+      '29':
+        material: SCULK_CATALYST
+        buy: 1500
+        sell: 45
+      '30':
+        material: AMETHYST_BLOCK
+        buy: 1500
+        sell: 45
+      '31':
+        material: DRIPSTONE_BLOCK
+        buy: 1500
+        sell: 45
+      '32':
+        material: black_stained_glass_pane
+      '33':
+        material: black_stained_glass_pane
+      '34':
+        material: black_stained_glass_pane
+      '35':
+        material: black_stained_glass_pane
+      '36':
+        material: black_stained_glass_pane
+      '37':
+        material: black_stained_glass_pane
+      '38':
+        material: black_stained_glass_pane
+      '39':
+        material: black_stained_glass_pane
+      '40':
+        material: black_stained_glass_pane
+      '41':
+        material: black_stained_glass_pane
+      '42':
+        material: black_stained_glass_pane
+      '43':
+        material: black_stained_glass_pane
+      '44':
+        material: black_stained_glass_pane
+      '45':
+        material: black_stained_glass_pane

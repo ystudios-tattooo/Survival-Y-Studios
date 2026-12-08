@@ -1,0 +1,3 @@
+11:02:28 | _ImRoo -> INTEREST - 10.51 [bank] Bank before-after: [350.59 -> 361.10] Vault before-after: [21.3ᴋ -> 21.3ᴋ]
+21:18:04 | _ImRoo -> INTEREST - 10.83 [bank] Bank before-after: [361.10 -> 371.93] Vault before-after: [70.3ᴋ -> 70.3ᴋ]
+21:30:06 | _ImRoo -> INTEREST - 11.15 [bank] Bank before-after: [371.93 -> 383.08] Vault before-after: [70.3ᴋ -> 70.3ᴋ]

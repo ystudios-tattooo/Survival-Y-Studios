@@ -1,0 +1,6 @@
+name: tuglo
+kits:
+  Usuario:
+    cooldown: 1767486286253
+    one_time: false
+    bought: false

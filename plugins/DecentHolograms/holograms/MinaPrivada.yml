@@ -1,0 +1,20 @@
+location: minavip:-1.520:-47.000:66.443
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&f[#C12D2D⛏&f] #FD1E1E&lM#EE2222&lI#DF2626&lN#D02929&lA #C12D2D&lP#C12D2D&lR#C12D2D&lI#D02929&lV#DF2626&lA#EE2222&lD#FD1E1E&lA'
+    height: 0.3
+  - content: ''
+    height: 0.3
+  - content: Consigue mejores minerales en esta
+    height: 0.3
+  - content: mina privada pero con el
+    height: 0.3
+  - content: riesgo de perder las cosas.
+    height: 0.3
+  actions: {}

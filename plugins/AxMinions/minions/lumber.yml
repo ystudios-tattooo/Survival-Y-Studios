@@ -1,0 +1,138 @@
+name: <#00AAFF>ʟᴇñᴀᴅᴏʀ <white>[ᴍɪɴɪᴏɴ]
+
+entity:
+  name: <level_color>[<level>] <#00AAFF>ʟᴇñᴀᴅᴏʀ <white>[ᴍɪɴɪᴏɴ] <gray>[<owner>]
+
+tool:
+  material:
+  - WOODEN_AXE
+  - STONE_AXE
+  - GOLDEN_AXE
+  - IRON_AXE
+  - DIAMOND_AXE
+  - NETHERITE_AXE
+
+item:
+  type: player_head
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmNjMGE5MTk5MGU3NmM2ZDY1ODA1MGI3YWM3ZTQ4MmJjNTgyYjI0NTg5YmI3ZjE0NmJkMWMwM2I5Yzg0Y2RkOSJ9fX0=
+  name: <#00AAFF>ʟᴇñᴀᴅᴏʀ <white>[ᴍɪɴɪᴏɴ]
+  lore:
+  - ''
+  - ' <gray>- <white>Tala troncos y vuelve a plantar el retoño.'
+  - ''
+  - <#00AAFF>• ᴇsᴛᴀᴅɪsᴛɪᴄᴀs
+  - ' <#00AAFF>❙ <white>ɴɪᴠᴇʟ: <#FFEEAA><level>'
+  - ' <#00AAFF>❙ <white>ʙʟᴏǫᴜᴇs ʀᴏᴛᴏs: <#FFEEAA><actions>'
+  - ''
+  - <#00AAFF><b>[!]</b> ¡Coloca el minion y dale un hacha!
+
+gui:
+  upgrade:
+    type: chest_minecart
+    name: <#00CCFF>→ <b>ᴍᴇᴊᴏʀᴀʀ ᴍɪɴɪᴏɴ
+    lore:
+    - ''
+    - ' <#00CCFF>❙ <white>ɴɪᴠᴇʟ: <green><level> » <yellow><next_level>'
+    - ' <#00CCFF>❙ <white>ʀᴀɴɢᴏ: <green><range> » <yellow><next_range>'
+    - ' <#00CCFF>❙ <white>ᴠᴇʟᴏᴄɪᴅᴀᴅ: <green><speed> » <yellow><next_speed>'
+    - ''
+    - '<#00CCFF>• ʀᴇǫᴜɪsɪᴛᴏs:'
+    - ' <#00CCFF>❙ <white>ᴅɪɴᴇʀᴏ: <#33FF33><price> ⛁'
+    - ' <#00CCFF>❙ <white>ʙʟᴏǫᴜᴇs ʀᴏᴛᴏs: <#33FF33><required_actions>'
+    - ''
+    - <#00CCFF><b>[!]</b> ¡Haz clic aquí para mejorar tu minion!
+  statistics:
+    type: lectern
+    name: <#00AAFF>→ <b>ᴇsᴛᴀᴅɪsᴛɪᴄᴀs
+    lore:
+    - ''
+    - ' <#00AAFF>❙ <white>ʙʟᴏǫᴜᴇs ʀᴏᴛᴏs: <#00AAFF><actions>'
+    - ''
+
+upgrades:
+  '1':
+    range: 3
+    speed: 200
+    items:
+      helmet:
+        type: player_head
+        texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmNjMGE5MTk5MGU3NmM2ZDY1ODA1MGI3YWM3ZTQ4MmJjNTgyYjI0NTg5YmI3ZjE0NmJkMWMwM2I5Yzg0Y2RkOSJ9fX0=
+      chestplate:
+        type: leather_chestplate
+        color: 0, 200, 255
+        glow: false
+      leggings:
+        type: leather_leggings
+        color: 0, 200, 255
+        glow: false
+      boots:
+        type: leather_boots
+        color: 0, 200, 255
+        glow: false
+  '2':
+    range: 4
+    speed: 190
+    requirements:
+      money: 10000
+      actions: 100
+  '3':
+    range: 4
+    speed: 175
+    requirements:
+      money: 30000
+      actions: 300
+  '4':
+    range: 5
+    speed: 160
+    requirements:
+      money: 50000
+      actions: 400
+  '5':
+    range: 5
+    speed: 150
+    requirements:
+      money: 90000
+      actions: 600
+  '6':
+    range: 6
+    speed: 130
+    requirements:
+      money: 100000
+      actions: 800
+  '7':
+    range: 6
+    speed: 115
+    requirements:
+      money: 140000
+      actions: 1000
+  '8':
+    range: 7
+    speed: 100
+    requirements:
+      money: 180000
+      actions: 1500
+  '9':
+    range: 8
+    speed: 85
+    requirements:
+      money: 200000
+      actions: 2000
+  '10':
+    range: 9
+    speed: 60
+    requirements:
+      money: 250000
+      actions: 5000
+    items:
+      chestplate:
+        type: LEATHER_CHESTPLATE
+        color: 0, 150, 200
+        glow: true
+      leggings:
+        type: LEATHER_LEGGINGS
+        color: 0, 150, 200
+        glow: true
+      boots:
+        type: LEATHER_BOOTS
+        color: 0, 150, 200
+        glow: true

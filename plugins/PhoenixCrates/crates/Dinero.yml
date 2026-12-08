@@ -1,0 +1,641 @@
+#  ____  _                      _         ____           _            
+# |  _ \| |__   ___   ___ _ __ (_)_  __  / ___|_ __ __ _| |_ ___  ___ 
+# | |_) | '_ \ / _ \ / _ \ '_ \| \ \/ / | |   | '__/ _` | __/ _ \/ __|
+# |  __/| | | | (_) |  __/ | | | |>  <  | |___| | | (_| | ||  __/\__ \
+# |_|   |_| |_|\___/ \___|_| |_|_/_/\_\  \____|_|  \__,_|\__\___||___/
+#                                                                     
+# This is a configuration file that allows you to configure a specific crate type
+# Website: https://www.myphoenixstore.com
+# Discord: https://www.myphoenixstore.com/media/discord
+#
+
+enabled: true
+identifier: Dinero
+display-name: Dinero
+block-material: YELLOW_STAINED_GLASS
+engine: VANILLA_BLOCK
+open-money-cost: 0.0
+open-cooldown: 0
+simultaneous-openings: true
+preview-item: false
+permission:
+  required: false
+  permission: phoenixcrates.crate.Dinero
+animation:
+  idle-effects: []
+  opening-animations:
+    '0':
+    - DEFAULT;{}
+    - NONE;{}
+    - DEFAULT;{#ffffff}
+hologram:
+  lines:
+  - '&e&lCRATE DINERO'
+  - ''
+  - '&f¡Haga clic &eder &fpara abrir!'
+  - '&f¡Haga clic &eizq &fpara obtener una vista previa!'
+  - ''
+  - '&#C4B5FDhttps://discord.gg/6mB5MqmEz4'
+  offset: 0.0
+menus:
+  preview: default_rewards_preview
+  selective-reward: default_select_reward
+key:
+  enabled: true
+  virtual: false
+  glow: true
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: TRIPWIRE_HOOK
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '&fLlave &8»&r &e&lDINERO'
+broadcast:
+  message: '&ePlayer &a%player% &ejust got &6"%reward%" &ereward from the crate &6%crate%&e!'
+max-win-rewards: 0
+rewards-mode: RANDOM
+rewards:
+  '0':
+    identifier: reward_1766809775950
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: GOLD_BLOCK
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"⛃","italic":false,"color":"yellow"},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Dinero ","italic":false,"color":"white"},{"text":"$5,000","italic":false,"color":"yellow"},{"text":".","italic":false,"color":"white"}]}'
+        enchants:
+          minecraft:unbreaking: 10
+    win-items: []
+    win-commands:
+    - eco give %player% 5000
+    win-limits: -1
+    percentage: 98.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+  '1':
+    identifier: reward_1766809775952
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: GOLD_BLOCK
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"⛃","italic":false,"color":"yellow"},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Dinero ","italic":false,"color":"white"},{"text":"$8,000","italic":false,"color":"yellow"},{"text":".","italic":false,"color":"white"}]}'
+        enchants:
+          minecraft:unbreaking: 10
+    win-items: []
+    win-commands:
+    - eco give %player% 8000
+    win-limits: -1
+    percentage: 98.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+  '2':
+    identifier: reward_1766809775954
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: GOLD_BLOCK
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"⛃","italic":false,"color":"yellow"},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Dinero ","italic":false,"color":"white"},{"text":"$10,000","italic":false,"color":"yellow"},{"text":".","italic":false,"color":"white"}]}'
+        enchants:
+          minecraft:unbreaking: 10
+    win-items: []
+    win-commands:
+    - eco give %player% 10000
+    win-limits: -1
+    percentage: 98.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+  '3':
+    identifier: reward_1766809775956
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: GOLD_BLOCK
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"⛃","italic":false,"color":"yellow"},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Dinero ","italic":false,"color":"white"},{"text":"$12,000","italic":false,"color":"yellow"},{"text":".","italic":false,"color":"white"}]}'
+        enchants:
+          minecraft:unbreaking: 10
+    win-items: []
+    win-commands:
+    - eco give %player% 12000
+    win-limits: -1
+    percentage: 97.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+  '4':
+    identifier: reward_1766809775958
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: GOLD_BLOCK
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"⛃","italic":false,"color":"yellow"},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Dinero ","italic":false,"color":"white"},{"text":"$15,000","italic":false,"color":"yellow"},{"text":".","italic":false,"color":"white"}]}'
+        enchants:
+          minecraft:unbreaking: 10
+    win-items: []
+    win-commands:
+    - eco give %player% 15000
+    win-limits: -1
+    percentage: 96.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+  '5':
+    identifier: reward_1766809775960
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: GOLD_BLOCK
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"⛃","italic":false,"color":"yellow"},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Dinero ","italic":false,"color":"white"},{"text":"$25,000","italic":false,"color":"yellow"},{"text":".","italic":false,"color":"white"}]}'
+        enchants:
+          minecraft:unbreaking: 10
+    win-items: []
+    win-commands:
+    - eco give %player% 25000
+    win-limits: -1
+    percentage: 95.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+  '6':
+    identifier: reward_1766809775962
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: GOLD_BLOCK
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"⛃","italic":false,"color":"yellow"},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Dinero ","italic":false,"color":"white"},{"text":"$50,000","italic":false,"color":"yellow"},{"text":".","italic":false,"color":"white"}]}'
+        enchants:
+          minecraft:unbreaking: 10
+    win-items: []
+    win-commands:
+    - eco give %player% 50000
+    win-limits: -1
+    percentage: 90.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+  '7':
+    identifier: reward_1766809775964
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: GOLD_BLOCK
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"⛃","italic":false,"color":"yellow"},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Dinero ","italic":false,"color":"white"},{"text":"$80,000","italic":false,"color":"yellow"},{"text":".","italic":false,"color":"white"}]}'
+        enchants:
+          minecraft:unbreaking: 10
+    win-items: []
+    win-commands:
+    - eco give %player% 80000
+    win-limits: -1
+    percentage: 85.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+  '8':
+    identifier: reward_1766809775966
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: GOLD_BLOCK
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"⛃","italic":false,"color":"yellow"},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Dinero ","italic":false,"color":"white"},{"text":"$120,000","italic":false,"color":"yellow"},{"text":".","italic":false,"color":"white"}]}'
+        enchants:
+          minecraft:unbreaking: 10
+    win-items: []
+    win-commands:
+    - eco give %player% 120000
+    win-limits: -1
+    percentage: 80.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+  '9':
+    identifier: reward_1766809775968
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: GOLD_BLOCK
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"⛃","italic":false,"color":"yellow"},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Dinero ","italic":false,"color":"white"},{"text":"$150,000","italic":false,"color":"yellow"},{"text":".","italic":false,"color":"white"}]}'
+        enchants:
+          minecraft:unbreaking: 10
+    win-items: []
+    win-commands:
+    - eco give %player% 150000
+    win-limits: -1
+    percentage: 67.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+  '10':
+    identifier: reward_1766809775970
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: GOLD_BLOCK
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"⛃","italic":false,"color":"yellow"},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Dinero ","italic":false,"color":"white"},{"text":"$180,000","italic":false,"color":"yellow"},{"text":".","italic":false,"color":"white"}]}'
+        enchants:
+          minecraft:unbreaking: 10
+    win-items: []
+    win-commands:
+    - eco give %player% 180000
+    win-limits: -1
+    percentage: 52.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+  '11':
+    identifier: reward_1766809775972
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: GOLD_BLOCK
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"⛃","italic":false,"color":"yellow"},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Dinero ","italic":false,"color":"white"},{"text":"$250,000","italic":false,"color":"yellow"},{"text":".","italic":false,"color":"white"}]}'
+        enchants:
+          minecraft:unbreaking: 10
+    win-items: []
+    win-commands:
+    - eco give %player% 250000
+    win-limits: -1
+    percentage: 44.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+  '12':
+    identifier: reward_1766809775974
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: GOLD_BLOCK
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"⛃","italic":false,"color":"yellow"},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Dinero ","italic":false,"color":"white"},{"text":"$300,000","italic":false,"color":"yellow"},{"text":".","italic":false,"color":"white"}]}'
+        enchants:
+          minecraft:unbreaking: 10
+    win-items: []
+    win-commands:
+    - eco give %player% 300000
+    win-limits: -1
+    percentage: 35.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+  '13':
+    identifier: reward_1766809775976
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: GOLD_BLOCK
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"⛃","italic":false,"color":"yellow"},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Dinero ","italic":false,"color":"white"},{"text":"$480,000","italic":false,"color":"yellow"},{"text":".","italic":false,"color":"white"}]}'
+        enchants:
+          minecraft:unbreaking: 10
+    win-items: []
+    win-commands:
+    - eco give %player% 480000
+    win-limits: -1
+    percentage: 20.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+  '14':
+    identifier: reward_1766809775978
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: GOLD_BLOCK
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"⛃","italic":false,"color":"yellow"},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Dinero ","italic":false,"color":"white"},{"text":"$550,000","italic":false,"color":"yellow"},{"text":".","italic":false,"color":"white"}]}'
+        enchants:
+          minecraft:unbreaking: 10
+    win-items: []
+    win-commands:
+    - eco give %player% 550000
+    win-limits: -1
+    percentage: 8.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+  '15':
+    identifier: reward_1766809775982
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: GOLD_BLOCK
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"⛃","italic":false,"color":"yellow"},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Dinero ","italic":false,"color":"white"},{"text":"$850,000","italic":false,"color":"yellow"},{"text":".","italic":false,"color":"white"}]}'
+        enchants:
+          minecraft:unbreaking: 10
+    win-items: []
+    win-commands:
+    - eco give %player% 850000
+    win-limits: -1
+    percentage: 3.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+  '16':
+    identifier: reward_1766809775984
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: GOLD_BLOCK
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"⛃","italic":false,"color":"yellow"},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Dinero ","italic":false,"color":"white"},{"text":"$1,000,000","italic":false,"color":"yellow"},{"text":".","italic":false,"color":"white"}]}'
+        enchants:
+          minecraft:unbreaking: 10
+    win-items: []
+    win-commands:
+    - eco give %player% 1000000
+    win-limits: -1
+    percentage: 1.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+current-milestone: NOTSET
+milestones: {}
+reroll:
+  enabled: false
+  free-rolls: 0
+  groups:
+    '0':
+      namespace: common
+      rerolls: 3
+    '1':
+      namespace: rare
+      rerolls: 5
+    '2':
+      namespace: legendary
+      rerolls: 10
+extra-settings:
+  animation:
+    display-item-position:
+      x: 0.0
+      y: 2.0
+      z: 0.0

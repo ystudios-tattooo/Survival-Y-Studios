@@ -1,0 +1,20 @@
+location: hub:8.529:102.700:60.554
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&f[#257FB3⚡&f] #25A2EA&lC#2599DC&lA#2591CF&lS#2588C1&lA #257FB3&lD#257FB3&lE #257FB3&lS#2591CF&lU#25A2EA&lB#25A2EA&lA#25A2EA&lS#25A2EA&lT#25A2EA&lA#25A2EA&lS'
+    height: 0.3
+  - content: '&7'
+    height: 0.3
+  - content: '&fCompra items de otras personas o'
+    height: 0.3
+  - content: '&fvende tus items para los demas.'
+    height: 0.3
+  - content: '&7'
+    height: 0.3
+  actions: {}

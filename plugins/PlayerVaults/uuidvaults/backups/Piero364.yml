@@ -1,0 +1,38 @@
+vault1:
+  '1': '{"==":"org.bukkit.inventory.ItemStack","type":"IRON_LEGGINGS","v":3953,"meta":{"==":"ItemMeta","meta-type":"ARMOR","enchants":{"minecraft:mending":1,"minecraft:protection":5,"minecraft:unbreaking":4},"display-name":"{\"text\":\"\",\"extra\":[{\"text\":\"[\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"white\",\"bold\":false},{\"text\":\"⛏\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#37A980\",\"bold\":false},{\"text\":\"]
+    Pantalón \",\"italic\":false,\"color\":\"white\"},{\"text\":\"M\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#33FFB5\",\"bold\":true},{\"text\":\"I\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#37A980\",\"bold\":true},{\"text\":\"N\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#37A980\",\"bold\":true},{\"text\":\"E\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#37A980\",\"bold\":true},{\"text\":\"R\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#33FFB5\",\"bold\":true},{\"text\":\"O\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#33FFB5\",\"bold\":true}]}"}}'
+  '2': '{"==":"org.bukkit.inventory.ItemStack","amount":64,"type":"ACACIA_PLANKS","v":3953}'
+  '4': '{"==":"org.bukkit.inventory.ItemStack","amount":2,"type":"FIREWORK_ROCKET","v":3953}'
+  '10': '{"==":"org.bukkit.inventory.ItemStack","amount":8,"type":"OBSIDIAN","v":3953}'
+  '11': '{"==":"org.bukkit.inventory.ItemStack","amount":11,"type":"DECORATED_POT","v":3953}'
+  '12': '{"==":"org.bukkit.inventory.ItemStack","amount":3,"type":"STRIPPED_SPRUCE_WOOD","v":3953}'
+  '13': '{"==":"org.bukkit.inventory.ItemStack","amount":4,"type":"GLASS_BOTTLE","v":3953}'
+  '14': '{"type":"PURPUR_SLAB","==":"org.bukkit.inventory.ItemStack","v":3953}'
+  '15': '{"==":"org.bukkit.inventory.ItemStack","amount":2,"type":"GOLD_INGOT","v":3953}'
+  '18': '{"==":"org.bukkit.inventory.ItemStack","type":"WAXED_EXPOSED_COPPER_BULB","v":3953,"meta":{"==":"ItemMeta","meta-type":"UNSPECIFIC","PublicBukkitValues":"{\n    \"protectionstones:ispsblock\":
+    1b\n}","lore":["{\"text\":\"\",\"extra\":[\" \"]}","{\"text\":\"\",\"extra\":[\"
+    \",{\"text\":\"Coloca esta protección en un terreno\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"white\",\"bold\":false}]}","{\"text\":\"\",\"extra\":[\"
+    \",{\"text\":\"libre o disponible.\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"white\",\"bold\":false}]}","{\"text\":\"\",\"extra\":[\"
+    \"]}","{\"text\":\"\",\"extra\":[{\"text\":\"🏢 \",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"yellow\",\"bold\":false},{\"text\":\"Tamaño:
+    \",\"italic\":false,\"color\":\"white\"},{\"text\":\"10X10\",\"italic\":false,\"color\":\"yellow\"},{\"text\":\".\",\"italic\":false,\"color\":\"white\"}]}","{\"text\":\"\",\"extra\":[{\"text\":\"💲
+    \",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"green\",\"bold\":false},{\"text\":\"Precio:
+    \",\"italic\":false,\"color\":\"white\"},{\"text\":\"$8,500\",\"italic\":false,\"color\":\"green\"},{\"text\":\".\",\"italic\":false,\"color\":\"white\"}]}","{\"text\":\"\",\"extra\":[\"
+    \"]}"],"display-name":"{\"text\":\"\",\"extra\":[{\"text\":\"Proteción \",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"white\",\"bold\":false},{\"text\":\"»
+    \",\"italic\":false,\"color\":\"dark_gray\"},{\"text\":\"[\",\"italic\":false,\"color\":\"white\"},{\"text\":\"10X10\",\"italic\":false,\"color\":\"red\"},{\"text\":\"]\",\"italic\":false,\"color\":\"white\"}]}"}}'
+  '20': '{"==":"org.bukkit.inventory.ItemStack","amount":5,"type":"SPIDER_EYE","v":3953}'
+  '24': '{"==":"org.bukkit.inventory.ItemStack","amount":2,"type":"RAW_IRON","v":3953}'
+  '26': '{"==":"org.bukkit.inventory.ItemStack","amount":17,"type":"STONE_BRICK_SLAB","v":3953}'
+  '29': '{"type":"BUCKET","==":"org.bukkit.inventory.ItemStack","v":3953}'
+  '30': '{"==":"org.bukkit.inventory.ItemStack","amount":14,"type":"OAK_PLANKS","v":3953}'
+  '31': '{"==":"org.bukkit.inventory.ItemStack","amount":64,"type":"STICK","v":3953}'
+  '32': '{"==":"org.bukkit.inventory.ItemStack","amount":63,"type":"SPRUCE_LOG","v":3953}'
+  '37': '{"==":"org.bukkit.inventory.ItemStack","amount":64,"type":"STRIPPED_SPRUCE_WOOD","v":3953}'
+  '39': '{"==":"org.bukkit.inventory.ItemStack","type":"IRON_AXE","v":3953,"meta":{"==":"ItemMeta","meta-type":"UNSPECIFIC","enchants":{"minecraft:efficiency":1},"display-name":"{\"text\":\"\",\"extra\":[{\"text\":\"[\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"white\",\"bold\":false},{\"text\":\"🔥\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#B0B0B0\",\"bold\":false},{\"text\":\"]
+    \",\"italic\":false,\"color\":\"white\"},{\"text\":\"Hacha \",\"italic\":false,\"color\":\"white\"},{\"text\":\"V\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#B0B0B0\",\"bold\":true},{\"text\":\"O\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#A8A8A8\",\"bold\":true},{\"text\":\"T\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#A1A1A1\",\"bold\":true},{\"text\":\"E\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#999999\",\"bold\":true}]}"}}'
+  '40': '{"==":"org.bukkit.inventory.ItemStack","amount":64,"type":"STONE_BRICKS","v":3953}'
+  '41': '{"==":"org.bukkit.inventory.ItemStack","amount":14,"type":"COAL","v":3953}'
+  '46': '{"==":"org.bukkit.inventory.ItemStack","amount":48,"type":"GLASS","v":3953}'
+  '48': '{"type":"SADDLE","==":"org.bukkit.inventory.ItemStack","v":3953}'
+  '49': '{"type":"CHEST","==":"org.bukkit.inventory.ItemStack","v":3953}'
+  '52': '{"==":"org.bukkit.inventory.ItemStack","amount":44,"type":"ACACIA_PLANKS","v":3953}'
+  '53': '{"==":"org.bukkit.inventory.ItemStack","amount":5,"type":"STRIPPED_SPRUCE_LOG","v":3953}'

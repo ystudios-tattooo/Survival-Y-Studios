@@ -1,0 +1,10 @@
+last-fill-material: WATER
+point-one: hub,13.0,98.0,52.0,0.0,0.0
+point-two: hub,9.0,98.0,49.0,0.0,0.0
+teleport-location: hub,7.313705872580773,99.0,50.804704672283584,-90.09132,5.4053483
+commands-only: false
+commands:
+- betterrtp player {player} world
+disabled: false
+cooldown: 0
+delay: 0

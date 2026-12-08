@@ -1,0 +1,14 @@
+spawn:
+  world: hub
+  x: 0.5
+  y: 100.0
+  z: 0.5
+  yaw: 2.1586916
+  pitch: -1.3446501
+firstspawn:
+  world: hub
+  x: 0.5
+  y: 100.0
+  z: 0.5
+  yaw: -0.15106189
+  pitch: -7.3500195

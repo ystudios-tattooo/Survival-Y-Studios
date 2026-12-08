@@ -1,0 +1,13 @@
+locations:
+  vote:
+  - hub;23;100;130;SOUTH_WEST
+  Raro:
+  - hub;23;100;137;WEST
+  Deluxe:
+  - hub;17;100;144;WEST
+  Dinero:
+  - hub;10;100;144;NORTH
+  Spawner:
+  - hub;3;100;144;NORTH_WEST
+  Pots:
+  - hub;23;100;124;NORTH

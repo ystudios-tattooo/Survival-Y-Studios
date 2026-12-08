@@ -1,0 +1,23 @@
+enable: true
+slot: 17
+title: ''
+hidden: false
+sub-section: false
+display-item: false
+fill-item:
+  material: AIR
+nav-bar:
+  mode: INHERIT
+item:
+  material: GLOW_BERRIES
+  displayname: '&8▸ &fTienda de #9b00ff&lGRANJA Y COMIDA'
+  lore:
+  - '&8Tienda'
+  - ''
+  - ' &7Encuentra una gran variedad '
+  - ' &7de items #9b00ff&ncomestibles y de granja '  
+  - ''
+  - '&8► &fItems #9b00ff76'
+  - ''
+  - '&e🖱 Clickea para ver'  
+  name: '&0Tienda de #9b00ff&lGRANJA Y COMIDA &0(%page%'

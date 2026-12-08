@@ -1,0 +1,13 @@
+lobby:
+ command: /lobby
+ register: true
+ permission-required: false
+ type: RUN_AS_OPERATOR
+ runcmd:
+ - /queue:queue lobby
+hub:
+ command: /hub
+ permission-required: false
+ type: RUN_AS_OPERATOR
+ runcmd:
+ - /queue:queue lobby

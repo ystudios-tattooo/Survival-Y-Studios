@@ -1,0 +1,300 @@
+pages:
+  page1:
+    items:
+      '1':
+        material: black_stained_glass_pane
+      '2':
+        material: black_stained_glass_pane
+      '3':
+        material: black_stained_glass_pane
+      '4':
+        material: black_stained_glass_pane
+      '5':
+        material: black_stained_glass_pane
+      '6':
+        material: black_stained_glass_pane
+      '7':
+        material: black_stained_glass_pane
+      '8':
+        material: black_stained_glass_pane
+      '9':
+        material: black_stained_glass_pane
+      '10':
+        material: black_stained_glass_pane
+      '11':
+        material: PURPUR_BLOCK
+        buy: 16
+        sell: 3
+      '12':
+        material: PURPUR_PILLAR
+        buy: 62.5
+        sell: 1
+      '13':
+        material: PURPUR_STAIRS
+        buy: 62.5
+        sell: 1
+      '14':
+        material: PURPUR_SLAB
+        buy: 850
+        sell: 1
+      '15':
+        material: END_STONE_BRICKS
+        buy: 1550
+        sell: 1
+      '16':
+        material: RED_NETHER_BRICKS
+        buy: 40
+        sell: 1
+      '17':
+        material: NETHER_BRICKS
+        buy: 195
+        sell: 1
+      '18':
+        material: black_stained_glass_pane
+      '19':
+        material: black_stained_glass_pane
+      '20':
+        material: WHITE_GLAZED_TERRACOTTA
+        buy: 550
+        sell: 1
+      '21':
+        material: ORANGE_GLAZED_TERRACOTTA
+        buy: 550
+        sell: 1
+      '22':
+        material: MAGENTA_GLAZED_TERRACOTTA
+        buy: 550
+        sell: 1
+      '23':
+        material: BLACK_GLAZED_TERRACOTTA
+        buy: 550
+        sell: 1
+      '24':
+        material: LIGHT_BLUE_GLAZED_TERRACOTTA
+        buy: 550
+        sell: 1
+      '25':
+        material: LIME_GLAZED_TERRACOTTA
+        buy: 550
+        sell: 1
+      '26':
+        material: PINK_GLAZED_TERRACOTTA
+        buy: 550
+        sell: 1
+      '27':
+        material: black_stained_glass_pane
+      '28':
+        material: black_stained_glass_pane
+      '29':
+        material: GRAY_GLAZED_TERRACOTTA
+        buy: 550
+        sell: 1
+      '30':
+        material: LIGHT_GRAY_GLAZED_TERRACOTTA
+        buy: 550
+        sell: 1
+      '31':
+        material: YELLOW_GLAZED_TERRACOTTA
+        buy: 550
+        sell: 1
+      '32':
+        material: CYAN_GLAZED_TERRACOTTA
+        buy: 550
+        sell: 1
+      '33':
+        material: PURPLE_GLAZED_TERRACOTTA
+        buy: 550
+        sell: 1
+      '34':
+        material: BLUE_GLAZED_TERRACOTTA
+        buy: 550
+        sell: 1
+      '35':
+        material: BROWN_GLAZED_TERRACOTTA
+        buy: 550
+        sell: 1
+      '36':
+        material: black_stained_glass_pane
+      '37':
+        material: black_stained_glass_pane
+      '38':
+        material: LIME_GLAZED_TERRACOTTA
+        buy: 550
+        sell: 1
+      '39':
+        material: RED_GLAZED_TERRACOTTA
+        buy: 550
+        sell: 1
+      '40':
+        material: BLACK_GLAZED_TERRACOTTA
+        buy: 550
+        sell: 1
+      '41':
+        material: WHITE_CONCRETE
+        buy: 6.0
+        sell: 1
+      '42':
+        material: ORANGE_CONCRETE
+        buy: 6.0
+        sell: 1
+      '43':
+        material: MAGENTA_CONCRETE
+        buy: 6.0
+        sell: 1
+      '44':
+        material: LIGHT_BLUE_CONCRETE
+        buy: 6.0
+        sell: 1
+      '45':
+        material: black_stained_glass_pane
+  
+  page2:
+    items:
+      '1':
+        material: black_stained_glass_pane
+      '2':
+        material: black_stained_glass_pane
+      '3':
+        material: black_stained_glass_pane
+      '4':
+        material: black_stained_glass_pane
+      '5':
+        material: black_stained_glass_pane
+      '6':
+        material: black_stained_glass_pane
+      '7':
+        material: black_stained_glass_pane
+      '8':
+        material: black_stained_glass_pane
+      '9':
+        material: black_stained_glass_pane
+      '10':
+        material: black_stained_glass_pane
+      '11':
+        material: YELLOW_CONCRETE
+        buy: 6.0
+        sell: 1.0
+      '12':
+        material: LIME_CONCRETE
+        buy: 6.0
+        sell: 1
+      '13':
+        material: PINK_CONCRETE
+        buy: 6.0
+        sell: 1
+      '14':
+        material: LIGHT_GRAY_CONCRETE
+        buy: 6.0
+        sell: 1
+      '15':
+        material: GRAY_CONCRETE
+        buy: 6.0
+        sell: 1
+      '16':
+        material: CYAN_CONCRETE
+        buy: 6.0
+        sell: 1
+      '17':
+        material: PURPLE_CONCRETE
+        buy: 6.0
+        sell: 1
+      '18':
+        material: black_stained_glass_pane
+        buy: 6.0
+      '19':
+        material: black_stained_glass_pane
+        buy: 6.0
+      '20':
+        material: BLUE_CONCRETE
+        buy: 6.0
+        sell: 1
+      '21':
+        material: BROWN_CONCRETE
+        buy: 6.0
+        sell: 1
+      '22':
+        material: GREEN_CONCRETE
+        buy: 6.0
+        sell: 1
+      '23':
+        material: RED_CONCRETE
+        buy: 6.0
+        sell: 1
+      '24':
+        material: BLACK_CONCRETE
+        buy: 6.0
+        sell: 1
+      '25':
+        material: WHITE_CONCRETE_POWDER
+        buy: 550
+        sell: 1
+      '26':
+        material: LIGHT_GRAY_CONCRETE_POWDER
+        buy: 550
+        sell: 1
+      '27':
+        material: black_stained_glass_pane
+      '28':
+        material: black_stained_glass_pane
+      '29':
+        material: GRAY_CONCRETE_POWDER
+        buy: 550
+        sell: 1
+      '30':
+        material: BLACK_CONCRETE_POWDER
+        buy: 550
+        sell: 1
+      '31':
+        material: BROWN_CONCRETE_POWDER
+        buy: 550
+        sell: 1
+      '32':
+        material: RED_CONCRETE_POWDER
+        buy: 550
+        sell: 1
+      '33':
+        material: ORANGE_CONCRETE_POWDER
+        buy: 550
+        sell: 1
+      '34':
+        material: YELLOW_CONCRETE_POWDER
+        buy: 550
+        sell: 1
+      '35':
+        material: LIME_CONCRETE_POWDER
+        buy: 550
+        sell: 1
+      '36':
+        material: black_stained_glass_pane
+      '37':
+        material: black_stained_glass_pane
+      '38':
+        material: GREEN_CONCRETE_POWDER
+        buy: 550
+        sell: 1
+      '39':
+        material: CYAN_CONCRETE_POWDER
+        buy: 550
+        sell: 1
+      '40':
+        material: LIGHT_BLUE_CONCRETE_POWDER
+        buy: 550
+        sell: 1
+      '41':
+        material: BLUE_CONCRETE_POWDER
+        buy: 550
+        sell: 1
+      '42':
+        material: PURPLE_CONCRETE_POWDER
+        buy: 550
+        sell: 1
+      '43':
+        material: MAGENTA_CONCRETE_POWDER
+        buy: 550
+        sell: 1
+      '44':
+        material: PINK_CONCRETE_POWDER
+        buy: 550
+        sell: 1
+      '45':
+        material: black_stained_glass_pane

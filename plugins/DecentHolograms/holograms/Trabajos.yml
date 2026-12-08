@@ -1,0 +1,15 @@
+location: hub:32.399:101.700:104.702
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '#91C4EE&lS#7DAFD9&lE#699BC3&lL#5586AE&lE#5586AE&lC#5586AE&lC#5586AE&lI#699BC3&lO#7DAFD9&lN#91C4EE&lA #91C4EE&lT#91C4EE&lU #91C4EE&lT#91C4EE&lR#91C4EE&lA#91C4EE&lB#91C4EE&lA#91C4EE&lJ#91C4EE&lO'
+  - content: ''
+  - content: 'Selecciona un trabajo para'
+  - content: 'ganar dinero y progreso.'
+    height: 0.3
+  actions: {}

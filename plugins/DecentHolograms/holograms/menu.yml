@@ -1,0 +1,22 @@
+location: hub:9.500:104.000:35.500
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&f[#B4BE59🌊&f] &#EAFA52&lM&#DDEB54&lE&#CFDC56&lN&#C2CD57&lÚ #B4BE59&lP#B4BE59&lR#B4BE59&lI#B4BE59&lN#B4BE59&lC#C2CD57&lI#CFDC56&lP#DDEB54&lA#EAFA52&lL'
+    height: 0.3
+  - content: '&7'
+    height: 0.3
+  - content: Visita el menu principal del servidor,
+    height: 0.3
+  - content: donde vas a poder explorar todas las cosas
+    height: 0.3
+  - content: que la modalidad te ofrece.
+    height: 0.3
+  - content: '&7'
+    height: 0.3
+  actions: {}

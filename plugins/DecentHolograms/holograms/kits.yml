@@ -1,0 +1,20 @@
+location: hub:14.548:104.000:30.473
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: ''
+    height: 0.3
+  - content: '&f[#C1449B🗡&f] #E95FBF&lE#DF58B6&lQ#D552AD&lU#CB4BA4&lI#C1449B&lP#C1449B&lA#C1449B&lM#C1449B&lI#C0499C&lE#C04F9D&lN#BF549E&lT#BE599F&lO'
+    height: 0.3
+  - content: ''
+    height: 0.3
+  - content: '&fEn este menú podrás reclamar'
+    height: 0.3
+  - content: tus equipamientos por rango.
+    height: 0.3
+  actions: {}

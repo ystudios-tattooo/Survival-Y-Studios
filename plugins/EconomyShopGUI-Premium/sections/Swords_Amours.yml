@@ -1,0 +1,23 @@
+enable: true
+slot: 22
+title: ''
+hidden: false
+sub-section: false
+display-item: false
+fill-item:
+  material: AIR
+nav-bar:
+  mode: INHERIT
+item:
+  material: NETHERITE_CHESTPLATE
+  displayname: '&8▸ &fTienda de &4&lCOMBATE'
+  lore:
+  - '&8Tienda'
+  - ''
+  - ' &7Encuentra una gran variedad '
+  - ' &7de equipamiento para &4&ncombate'  
+  - ''
+  - '&8► &fItems &434'
+  - ''
+  - '&e🖱 Clickea para ver'  
+  name: '&0Tienda de &4&LCOMBATE &6⚡ &0(%page%/1)'

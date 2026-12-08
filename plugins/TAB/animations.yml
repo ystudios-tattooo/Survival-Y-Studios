@@ -1,0 +1,33 @@
+tabuladorl1:
+  change-interval: 200
+  texts:
+  - "&#C4B5FD&lY&#A78BFA&lS&#8B5CF6&lT&#7C3AED&lU&#6D28D9&lD&#7C3AED&lI&#A78BFA&lO&#C4B5FD&lS &#DDD6FE&l✦"
+  - "&#DDD6FE&lY&#C4B5FD&lS&#A78BFA&lT&#8B5CF6&lU&#7C3AED&lD&#6D28D9&lI&#7C3AED&lO&#A78BFA&lS &#C4B5FD&l✦"
+  - "&#A78BFA&lY&#8B5CF6&lS&#7C3AED&lT&#6D28D9&lU&#7C3AED&lD&#A78BFA&lI&#C4B5FD&lO&#DDD6FE&lS &#8B5CF6&l✦"
+  - "&#8B5CF6&lY&#7C3AED&lS&#6D28D9&lT&#7C3AED&lU&#A78BFA&lD&#C4B5FD&lI&#DDD6FE&lO&#C4B5FD&lS &#A78BFA&l✦"
+
+redesocialesl1:
+  change-interval: 5000
+  texts:
+  - "&#C4B5FD&nDiscord ☄&r          &7YSTUDIOS&r            &7IP&r"
+  - "&7Discord ☄&r          &#A78BFA&nYSTUDIOS&r            &7IP&r"
+  - "&7Discord ☄&r          &7YSTUDIOS&r            #7C3AED&nIP ☄&r"
+redesocialesl2:
+  change-interval: 5000
+  texts:
+  - "&#C4B5FD🎣 &fAccede a nuestro Discord para enterarte de"
+  - "&#A78BFA✦ &fConoce a la comunidad y comparte ideas"
+  - "&#8B5CF6✉ &fEntra al Discord oficial de YSTUDIOS"
+redesocialesl3:
+  change-interval: 5000
+  texts:
+  - "&f sorteos/anuncios y actualizaciones del servidor"
+  - "&f y conversa con otros jugadores del servidor"
+  - "&f para participar en la comunidad y sus novedades"
+redesocialesl4:
+  change-interval: 5000
+  texts:
+  - "&#C4B5FDhttps://discord.gg/6mB5MqmEz4"
+  - "&#A78BFAhttps://discord.gg/6mB5MqmEz4"
+  - "&#8B5CF6https://discord.gg/6mB5MqmEz4"
+  

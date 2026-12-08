@@ -1,0 +1,969 @@
+size: 44
+menu_title: "Ultimate Rankup Menú (2/2)"
+update_interval: 1
+  
+items:
+  'siguiente':
+    material: ARROW
+    slot: 8
+    display_name: "%rp_rp-verde%▶ &7Siguiente"
+    click_commands:
+      - '[sound] BLOCK_NOTE_BLOCK_BASS'
+      
+  'anterior':
+    material: ARROW
+    slot: 0
+    display_name: "%rp_rp-rojo%◀ &7Anterior"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] rankup-menu'
+      
+  'cerrar':
+    material: SPRUCE_DOOR
+    slot: 40
+    display_name: "%rp_rp-rojo%▼ &7Cerrar"
+    click_commands:
+      - '[sound] BLOCK_WOODEN_DOOR_CLOSE'
+      - '[close]'
+      
+  ###LIST RANKS
+      
+  ##BlazeII
+  'BlazeII_progreso': ###----------###
+    material: PURPLE_DYE
+    slot: 9
+    priority: 0
+    view_requirement:
+      requirements:
+        progress:
+          type: 'string equals'
+          input: "%rankup_current_rank%"
+          output: 'BlazeI'
+    display_name: "%rp_rp-blaze%&nBlaze II&r &7(%rp_rp-amarillo%•••&7)"
+    lore:
+      - ""
+      - "%rp_rp-blaze%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %progress_bar_{rankup_requirement_money_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_BlazeI_money_left%&8/&7%rankup_rank_money_BlazeI%&8)"
+      - "&8| &7Exp: %progress_bar_{rankup_requirement_xp-level_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_BlazeI_xp-level_left%&8/&7%rankup_rank_requirement_BlazeI_xp-level%&8)"
+      - "&8| &7Tiempo jugado: %progress_bar_{rankup_requirement_playtime-minutes_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_BlazeI_playtime-minutes_left%&8/&7%rankup_rank_requirement_BlazeI_playtime-minutes%&8)"
+      - "%rp_rp-blaze%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-BlazeII%"
+      - ""
+      - "%rp_rp-amarillo%◀ ʜᴀɢᴀ ᴄʟɪᴄ ᴘᴀʀᴀ sᴜʙɪʀ ᴅᴇ ʀᴀɴɢᴏ"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] rankup'
+      - '[close]'
+      
+  'BlazeII_hecho': ###----------###
+    material: LIME_DYE
+    slot: 9
+    priority: 1
+    view_requirement:
+      requirements:
+        done:
+          type: 'has permission'
+          permission: "rankup.rank.BlazeII"
+    display_name: "%rp_rp-blaze%&nBlaze II&r &7(%rp_rp-verde%✔&7)"
+    lore:
+      - ""
+      - "%rp_rp-blaze%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-BlazeII%"
+      
+  'BlazeII': ###----------###
+    material: GRAY_DYE
+    slot: 9
+    priority: 2
+    display_name: "%rp_rp-blaze%&nBlaze II&r &7(%rp_rp-rojo%✘&7)"
+    lore:
+      - ""
+      - "%rp_rp-blaze%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %rp_rp-verde%$%rankup_rank_money_BlazeI%"
+      - "&8| &7Exp: %rp_rp-amarillo%⚡%rankup_rank_requirement_BlazeI_xp-level%"
+      - "&8| &7Tiempo jugado: %rp_rp-verde%⌚%rankup_rank_requirement_BlazeI_playtime-minutes%"
+      - "%rp_rp-blaze%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-BlazeII%"
+      
+  ##BlazeIII
+  'BlazeIII_progreso': ###----------###
+    material: PURPLE_DYE
+    slot: 10
+    priority: 0
+    view_requirement:
+      requirements:
+        progress:
+          type: 'string equals'
+          input: "%rankup_current_rank%"
+          output: 'BlazeII'
+    display_name: "%rp_rp-blaze%&nBlaze III&r &7(%rp_rp-amarillo%•••&7)"
+    lore:
+      - ""
+      - "%rp_rp-blaze%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %progress_bar_{rankup_requirement_money_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_BlazeII_money_left%&8/&7%rankup_rank_money_BlazeII%&8)"
+      - "&8| &7Exp: %progress_bar_{rankup_requirement_xp-level_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_BlazeII_xp-level_left%&8/&7%rankup_rank_requirement_BlazeII_xp-level%&8)"
+      - "&8| &7Tiempo jugado: %progress_bar_{rankup_requirement_playtime-minutes_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_BlazeII_playtime-minutes_left%&8/&7%rankup_rank_requirement_BlazeII_playtime-minutes%&8)"
+      - "%rp_rp-blaze%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-BlazeIII%"
+      - ""
+      - "%rp_rp-amarillo%◀ ʜᴀɢᴀ ᴄʟɪᴄ ᴘᴀʀᴀ sᴜʙɪʀ ᴅᴇ ʀᴀɴɢᴏ"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] rankup'
+      - '[close]'
+      
+  'BlazeIII_hecho': ###----------###
+    material: LIME_DYE
+    slot: 10
+    priority: 1
+    view_requirement:
+      requirements:
+        done:
+          type: 'has permission'
+          permission: "rankup.rank.BlazeIII"
+    display_name: "%rp_rp-blaze%&nBlaze III&r &7(%rp_rp-verde%✔&7)"
+    lore:
+      - ""
+      - "%rp_rp-blaze%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-BlazeIII%"
+      
+  'BlazeIII': ###----------###
+    material: GRAY_DYE
+    slot: 10
+    priority: 2
+    display_name: "%rp_rp-blaze%&nBlaze III&r &7(%rp_rp-rojo%✘&7)"
+    lore:
+      - ""
+      - "%rp_rp-blaze%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %rp_rp-verde%$%rankup_rank_money_BlazeII%"
+      - "&8| &7Exp: %rp_rp-amarillo%⚡%rankup_rank_requirement_BlazeII_xp-level%"
+      - "&8| &7Tiempo jugado: %rp_rp-verde%⌚%rankup_rank_requirement_BlazeII_playtime-minutes%"
+      - "%rp_rp-blaze%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-BlazeIII%"
+  
+  ##BlazeIV
+  'BlazeIV_progreso': ###----------###
+    material: PURPLE_DYE
+    slot: 19
+    priority: 0
+    view_requirement:
+      requirements:
+        progress:
+          type: 'string equals'
+          input: "%rankup_current_rank%"
+          output: 'BlazeIII'
+    display_name: "%rp_rp-blaze%&nBlaze IV&r &7(%rp_rp-amarillo%•••&7)"
+    lore:
+      - ""
+      - "%rp_rp-blaze%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %progress_bar_{rankup_requirement_money_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_BlazeIII_money_left%&8/&7%rankup_rank_money_BlazeIII%&8)"
+      - "&8| &7Exp: %progress_bar_{rankup_requirement_xp-level_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_BlazeIII_xp-level_left%&8/&7%rankup_rank_requirement_BlazeIII_xp-level%&8)"
+      - "&8| &7Tiempo jugado: %progress_bar_{rankup_requirement_playtime-minutes_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_BlazeIII_playtime-minutes_left%&8/&7%rankup_rank_requirement_BlazeIII_playtime-minutes%&8)"
+      - "%rp_rp-blaze%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-BlazeIV%"
+      - ""
+      - "%rp_rp-amarillo%◀ ʜᴀɢᴀ ᴄʟɪᴄ ᴘᴀʀᴀ sᴜʙɪʀ ᴅᴇ ʀᴀɴɢᴏ"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] rankup'
+      - '[close]'
+      
+  'BlazeIV_hecho': ###----------###
+    material: LIME_DYE
+    slot: 19
+    priority: 1
+    view_requirement:
+      requirements:
+        done:
+          type: 'has permission'
+          permission: "rankup.rank.BlazeIV"
+    display_name: "%rp_rp-blaze%&nBlaze IV&r &7(%rp_rp-verde%✔&7)"
+    lore:
+      - ""
+      - "%rp_rp-blaze%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-BlazeIV%"
+      
+  'BlazeIV': ###----------###
+    material: GRAY_DYE
+    slot: 19
+    priority: 2
+    display_name: "%rp_rp-blaze%&nBlaze IV&r &7(%rp_rp-rojo%✘&7)"
+    lore:
+      - ""
+      - "%rp_rp-blaze%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %rp_rp-verde%$%rankup_rank_money_BlazeIII%"
+      - "&8| &7Exp: %rp_rp-amarillo%⚡%rankup_rank_requirement_BlazeIII_xp-level%"
+      - "&8| &7Tiempo jugado: %rp_rp-verde%⌚%rankup_rank_requirement_BlazeIII_playtime-minutes%"
+      - "%rp_rp-blaze%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-BlazeIV%"
+  
+  ##VoyagerI
+  'VoyagerI_progreso': ###----------###
+    material: PURPLE_DYE
+    slot: 28
+    priority: 0
+    view_requirement:
+      requirements:
+        progress:
+          type: 'string equals'
+          input: "%rankup_current_rank%"
+          output: 'BlazeIV'
+    display_name: "%rp_rp-voyager%&nVoyager I&r &7(%rp_rp-amarillo%•••&7)"
+    lore:
+      - ""
+      - "%rp_rp-voyager%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %progress_bar_{rankup_requirement_money_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_BlazeIV_money_left%&8/&7%rankup_rank_money_BlazeIV%&8)"
+      - "&8| &7Exp: %progress_bar_{rankup_requirement_xp-level_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_BlazeIV_xp-level_left%&8/&7%rankup_rank_requirement_BlazeIV_xp-level%&8)"
+      - "&8| &7Tiempo jugado: %progress_bar_{rankup_requirement_playtime-minutes_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_VoyagerI_playtime-minutes_left%&8/&7%rankup_rank_requirement_BlazeIV_playtime-minutes%&8)"
+      - "%rp_rp-voyager%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-VoyagerI%"
+      - ""
+      - "%rp_rp-amarillo%◀ ʜᴀɢᴀ ᴄʟɪᴄ ᴘᴀʀᴀ sᴜʙɪʀ ᴅᴇ ʀᴀɴɢᴏ"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] rankup'
+      - '[close]'
+      
+  'VoyagerI_hecho': ###----------###
+    material: LIME_DYE
+    slot: 28
+    priority: 1
+    view_requirement:
+      requirements:
+        done:
+          type: 'has permission'
+          permission: "rankup.rank.VoyagerI"
+    display_name: "%rp_rp-voyager%&nVoyager I&r &7(%rp_rp-verde%✔&7)"
+    lore:
+      - ""
+      - "%rp_rp-voyager%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-VoyagerI%"
+      
+  'VoyagerI': ###----------###
+    material: GRAY_DYE
+    slot: 28
+    priority: 2
+    display_name: "%rp_rp-voyager%&nVoyager I&r &7(%rp_rp-rojo%✘&7)"
+    lore:
+      - ""
+      - "%rp_rp-voyager%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %rp_rp-verde%$%rankup_rank_money_BlazeIV%"
+      - "&8| &7Exp: %rp_rp-amarillo%⚡%rankup_rank_requirement_BlazeIV_xp-level%"
+      - "&8| &7Tiempo jugado: %rp_rp-verde%⌚%rankup_rank_requirement_BlazeIV_playtime-minutes%"
+      - "%rp_rp-voyager%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-VoyagerI%"
+  
+  ##VoyagerII
+  'VoyagerII_progreso': ###----------###
+    material: PURPLE_DYE
+    slot: 29
+    priority: 0
+    view_requirement:
+      requirements:
+        progress:
+          type: 'string equals'
+          input: "%rankup_current_rank%"
+          output: 'VoyagerI'
+    display_name: "%rp_rp-voyager%&nVoyager II&r &7(%rp_rp-amarillo%•••&7)"
+    lore:
+      - ""
+      - "%rp_rp-voyager%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %progress_bar_{rankup_requirement_money_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_VoyagerI_money_left%&8/&7%rankup_rank_money_VoyagerI%&8)"
+      - "&8| &7Exp: %progress_bar_{rankup_requirement_xp-level_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_VoyagerI_xp-level_left%&8/&7%rankup_rank_requirement_VoyagerI_xp-level%&8)"
+      - "&8| &7Tiempo jugado: %progress_bar_{rankup_requirement_playtime-minutes_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_VoyagerI_playtime-minutes_left%&8/&7%rankup_rank_requirement_VoyagerI_playtime-minutes%&8)"
+      - "%rp_rp-voyager%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-VoyagerII%"
+      - ""
+      - "%rp_rp-amarillo%◀ ʜᴀɢᴀ ᴄʟɪᴄ ᴘᴀʀᴀ sᴜʙɪʀ ᴅᴇ ʀᴀɴɢᴏ"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] rankup'
+      - '[close]'
+      
+  'VoyagerII_hecho': ###----------###
+    material: LIME_DYE
+    slot: 29
+    priority: 1
+    view_requirement:
+      requirements:
+        done:
+          type: 'has permission'
+          permission: "rankup.rank.VoyagerII"
+    display_name: "%rp_rp-voyager%&nVoyager II&r &7(%rp_rp-verde%✔&7)"
+    lore:
+      - ""
+      - "%rp_rp-voyager%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-VoyagerII%"
+      
+  'VoyagerII': ###----------###
+    material: GRAY_DYE
+    slot: 29
+    priority: 2
+    display_name: "%rp_rp-voyager%&nVoyager II&r &7(%rp_rp-rojo%✘&7)"
+    lore:
+      - ""
+      - "%rp_rp-voyager%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %rp_rp-verde%$%rankup_rank_money_VoyagerI%"
+      - "&8| &7Exp: %rp_rp-amarillo%⚡%rankup_rank_requirement_VoyagerI_xp-level%"
+      - "&8| &7Tiempo jugado: %rp_rp-verde%⌚%rankup_rank_requirement_VoyagerI_playtime-minutes%"
+      - "%rp_rp-voyager%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-VoyagerII%"
+  
+  ##VoyagerIII
+  'VoyagerIII_progreso': ###----------###
+    material: PURPLE_DYE
+    slot: 30
+    priority: 0
+    view_requirement:
+      requirements:
+        progress:
+          type: 'string equals'
+          input: "%rankup_current_rank%"
+          output: 'VoyagerII'
+    display_name: "%rp_rp-voyager%&nVoyager III&r &7(%rp_rp-amarillo%•••&7)"
+    lore:
+      - ""
+      - "%rp_rp-voyager%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %progress_bar_{rankup_requirement_money_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_VoyagerII_money_left%&8/&7%rankup_rank_money_VoyagerII%&8)"
+      - "&8| &7Exp: %progress_bar_{rankup_requirement_xp-level_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_VoyagerII_xp-level_left%&8/&7%rankup_rank_requirement_VoyagerII_xp-level%&8)"
+      - "&8| &7Tiempo jugado: %progress_bar_{rankup_requirement_playtime-minutes_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_VoyagerII_playtime-minutes_left%&8/&7%rankup_rank_requirement_VoyagerII_playtime-minutes%&8)"
+      - "%rp_rp-voyager%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-VoyagerIII%"
+      - ""
+      - "%rp_rp-amarillo%◀ ʜᴀɢᴀ ᴄʟɪᴄ ᴘᴀʀᴀ sᴜʙɪʀ ᴅᴇ ʀᴀɴɢᴏ"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] rankup'
+      - '[close]'
+      
+  'VoyagerIII_hecho': ###----------###
+    material: LIME_DYE
+    slot: 30
+    priority: 1
+    view_requirement:
+      requirements:
+        done:
+          type: 'has permission'
+          permission: "rankup.rank.VoyagerIII"
+    display_name: "%rp_rp-voyager%&nVoyager III&r &7(%rp_rp-verde%✔&7)"
+    lore:
+      - ""
+      - "%rp_rp-voyager%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-VoyagerIII%"
+      
+  'VoyagerIII': ###----------###
+    material: GRAY_DYE
+    slot: 30
+    priority: 2
+    display_name: "%rp_rp-voyager%&nVoyager III&r &7(%rp_rp-rojo%✘&7)"
+    lore:
+      - ""
+      - "%rp_rp-voyager%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %rp_rp-verde%$%rankup_rank_money_VoyagerII%"
+      - "&8| &7Exp: %rp_rp-amarillo%⚡%rankup_rank_requirement_VoyagerII_xp-level%"
+      - "&8| &7Tiempo jugado: %rp_rp-verde%⌚%rankup_rank_requirement_VoyagerII_playtime-minutes%"
+      - "%rp_rp-voyager%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-VoyagerIII%"
+  
+  ##VoyagerIV
+  'VoyagerIV_progreso': ###----------###
+    material: PURPLE_DYE
+    slot: 21
+    priority: 0
+    view_requirement:
+      requirements:
+        progress:
+          type: 'string equals'
+          input: "%rankup_current_rank%"
+          output: 'VoyagerIII'
+    display_name: "%rp_rp-voyager%&nVoyager IV&r &7(%rp_rp-amarillo%•••&7)"
+    lore:
+      - ""
+      - "%rp_rp-voyager%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %progress_bar_{rankup_requirement_money_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_VoyagerIII_money_left%&8/&7%rankup_rank_money_VoyagerIII%&8)"
+      - "&8| &7Exp: %progress_bar_{rankup_requirement_xp-level_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_VoyagerIII_xp-level_left%&8/&7%rankup_rank_requirement_VoyagerIII_xp-level%&8)"
+      - "&8| &7Tiempo jugado: %progress_bar_{rankup_requirement_playtime-minutes_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_VoyagerIII_playtime-minutes_left%&8/&7%rankup_rank_requirement_VoyagerIII_playtime-minutes%&8)"
+      - "%rp_rp-voyager%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-VoyagerIV%"
+      - ""
+      - "%rp_rp-amarillo%◀ ʜᴀɢᴀ ᴄʟɪᴄ ᴘᴀʀᴀ sᴜʙɪʀ ᴅᴇ ʀᴀɴɢᴏ"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] rankup'
+      - '[close]'
+      
+  'VoyagerIV_hecho': ###----------###
+    material: LIME_DYE
+    slot: 21
+    priority: 1
+    view_requirement:
+      requirements:
+        done:
+          type: 'has permission'
+          permission: "rankup.rank.VoyagerIV"
+    display_name: "%rp_rp-voyager%&nVoyager IV&r &7(%rp_rp-verde%✔&7)"
+    lore:
+      - ""
+      - "%rp_rp-voyager%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-VoyagerIV%"
+      
+  'VoyagerIV': ###----------###
+    material: GRAY_DYE
+    slot: 21
+    priority: 2
+    display_name: "%rp_rp-voyager%&nVoyager IV&r &7(%rp_rp-rojo%✘&7)"
+    lore:
+      - ""
+      - "%rp_rp-voyager%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %rp_rp-verde%$%rankup_rank_money_VoyagerIII%"
+      - "&8| &7Exp: %rp_rp-amarillo%⚡%rankup_rank_requirement_VoyagerIII_xp-level%"
+      - "&8| &7Tiempo jugado: %rp_rp-verde%⌚%rankup_rank_requirement_VoyagerIII_playtime-minutes%"
+      - "%rp_rp-voyager%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-VoyagerIV%"
+  
+  ##EnderI
+  'EnderI_progreso': ###----------###
+    material: PURPLE_DYE
+    slot: 12
+    priority: 0
+    view_requirement:
+      requirements:
+        progress:
+          type: 'string equals'
+          input: "%rankup_current_rank%"
+          output: 'VoyagerIV'
+    display_name: "%rp_rp-ender%&nEnder I&r &7(%rp_rp-amarillo%•••&7)"
+    lore:
+      - ""
+      - "%rp_rp-ender%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %progress_bar_{rankup_requirement_money_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_VoyagerIV_money_left%&8/&7%rankup_rank_money_VoyagerIV%&8)"
+      - "&8| &7Exp: %progress_bar_{rankup_requirement_xp-level_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_VoyagerIV_xp-level_left%&8/&7%rankup_rank_requirement_VoyagerIV_xp-level%&8)"
+      - "&8| &7Tiempo jugado: %progress_bar_{rankup_requirement_playtime-minutes_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_VoyagerIV_playtime-minutes_left%&8/&7%rankup_rank_requirement_VoyagerIV_playtime-minutes%&8)"
+      - "&8| &7Mobkill: %progress_bar_{rankup_requirement_total-mob-kills_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_VoyagerIV_total-mob-kills_left%&8/&7%rankup_rank_requirement_VoyagerIV_total-mob-kills%&8)"
+      - "%rp_rp-ender%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-EnderI%"
+      - ""
+      - "%rp_rp-amarillo%◀ ʜᴀɢᴀ ᴄʟɪᴄ ᴘᴀʀᴀ sᴜʙɪʀ ᴅᴇ ʀᴀɴɢᴏ"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] rankup'
+      - '[close]'
+      
+  'EnderI_hecho': ###----------###
+    material: LIME_DYE
+    slot: 12
+    priority: 1
+    view_requirement:
+      requirements:
+        done:
+          type: 'has permission'
+          permission: "rankup.rank.EnderI"
+    display_name: "%rp_rp-ender%&nEnder I&r &7(%rp_rp-verde%✔&7)"
+    lore:
+      - ""
+      - "%rp_rp-ender%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-EnderI%"
+      
+  'EnderI': ###----------###
+    material: GRAY_DYE
+    slot: 12
+    priority: 2
+    display_name: "%rp_rp-ender%&nEnder I&r &7(%rp_rp-rojo%✘&7)"
+    lore:
+      - ""
+      - "%rp_rp-ender%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %rp_rp-verde%$%rankup_rank_money_VoyagerIV%"
+      - "&8| &7Exp: %rp_rp-amarillo%⚡%rankup_rank_requirement_VoyagerIV_xp-level%"
+      - "&8| &7Tiempo jugado: %rp_rp-verde%⌚%rankup_rank_requirement_VoyagerIV_playtime-minutes%"
+      - "&8| &7Mobkill: %rp_rp-rojo%🗡%rankup_rank_requirement_VoyagerIV_total-mob-kills%"
+      - "%rp_rp-ender%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-EnderI%"
+  
+  ##EnderII
+  'EnderII_progreso': ###----------###
+    material: PURPLE_DYE
+    slot: 13
+    priority: 0
+    view_requirement:
+      requirements:
+        progress:
+          type: 'string equals'
+          input: "%rankup_current_rank%"
+          output: 'EnderI'
+    display_name: "%rp_rp-ender%&nEnder II&r &7(%rp_rp-amarillo%•••&7)"
+    lore:
+      - ""
+      - "%rp_rp-ender%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %progress_bar_{rankup_requirement_money_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_EnderI_money_left%&8/&7%rankup_rank_money_EnderI%&8)"
+      - "&8| &7Exp: %progress_bar_{rankup_requirement_xp-level_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_EnderI_xp-level_left%&8/&7%rankup_rank_requirement_EnderI_xp-level%&8)"
+      - "&8| &7Tiempo jugado: %progress_bar_{rankup_requirement_playtime-minutes_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_EnderI_playtime-minutes_left%&8/&7%rankup_rank_requirement_EnderI_playtime-minutes%&8)"
+      - "&8| &7Mobkill: %progress_bar_{rankup_requirement_total-mob-kills_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_EnderI_total-mob-kills_left%&8/&7%rankup_rank_requirement_EnderI_total-mob-kills%&8)"
+      - "%rp_rp-ender%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-EnderII%"
+      - ""
+      - "%rp_rp-amarillo%◀ ʜᴀɢᴀ ᴄʟɪᴄ ᴘᴀʀᴀ sᴜʙɪʀ ᴅᴇ ʀᴀɴɢᴏ"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] rankup'
+      - '[close]'
+      
+  'EnderII_hecho': ###----------###
+    material: LIME_DYE
+    slot: 13
+    priority: 1
+    view_requirement:
+      requirements:
+        done:
+          type: 'has permission'
+          permission: "rankup.rank.EnderII"
+    display_name: "%rp_rp-ender%&nEnder II&r &7(%rp_rp-verde%✔&7)"
+    lore:
+      - ""
+      - "%rp_rp-ender%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-EnderII%"
+      
+  'EnderII': ###----------###
+    material: GRAY_DYE
+    slot: 13
+    priority: 2
+    display_name: "%rp_rp-ender%&nEnder II&r &7(%rp_rp-rojo%✘&7)"
+    lore:
+      - ""
+      - "%rp_rp-ender%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %rp_rp-verde%$%rankup_rank_money_EnderI%"
+      - "&8| &7Exp: %rp_rp-amarillo%⚡%rankup_rank_requirement_EnderI_xp-level%"
+      - "&8| &7Tiempo jugado: %rp_rp-verde%⌚%rankup_rank_requirement_EnderI_playtime-minutes%"
+      - "&8| &7Mobkill: %rp_rp-rojo%🗡%rankup_rank_requirement_EnderI_total-mob-kills%"
+      - "%rp_rp-ender%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-EnderII%"
+  
+  ##EnderIII
+  'EnderIII_progreso': ###----------###
+    material: PURPLE_DYE
+    slot: 14
+    priority: 0
+    view_requirement:
+      requirements:
+        progress:
+          type: 'string equals'
+          input: "%rankup_current_rank%"
+          output: 'EnderII'
+    display_name: "%rp_rp-ender%&nEnder III&r &7(%rp_rp-amarillo%•••&7)"
+    lore:
+      - ""
+      - "%rp_rp-ender%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %progress_bar_{rankup_requirement_money_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_EnderII_money_left%&8/&7%rankup_rank_money_EnderII%&8)"
+      - "&8| &7Exp: %progress_bar_{rankup_requirement_xp-level_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_EnderII_xp-level_left%&8/&7%rankup_rank_requirement_EnderII_xp-level%&8)"
+      - "&8| &7Tiempo jugado: %progress_bar_{rankup_requirement_playtime-minutes_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_EnderII_playtime-minutes_left%&8/&7%rankup_rank_requirement_EnderII_playtime-minutes%&8)"
+      - "&8| &7Mobkill: %progress_bar_{rankup_requirement_total-mob-kills_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_EnderII_total-mob-kills_left%&8/&7%rankup_rank_requirement_EnderII_total-mob-kills%&8)"
+      - "%rp_rp-ender%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-EnderIII%"
+      - ""
+      - "%rp_rp-amarillo%◀ ʜᴀɢᴀ ᴄʟɪᴄ ᴘᴀʀᴀ sᴜʙɪʀ ᴅᴇ ʀᴀɴɢᴏ"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] rankup'
+      - '[close]'
+      
+  'EnderIII_hecho': ###----------###
+    material: LIME_DYE
+    slot: 14
+    priority: 1
+    view_requirement:
+      requirements:
+        done:
+          type: 'has permission'
+          permission: "rankup.rank.EnderIII"
+    display_name: "%rp_rp-ender%&nEnder III&r &7(%rp_rp-verde%✔&7)"
+    lore:
+      - ""
+      - "%rp_rp-ender%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-EnderIII%"
+      
+  'EnderIII': ###----------###
+    material: GRAY_DYE
+    slot: 14
+    priority: 2
+    display_name: "%rp_rp-ender%&nEnder III&r &7(%rp_rp-rojo%✘&7)"
+    lore:
+      - ""
+      - "%rp_rp-ender%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %rp_rp-verde%$%rankup_rank_money_EnderII%"
+      - "&8| &7Exp: %rp_rp-amarillo%⚡%rankup_rank_requirement_EnderII_xp-level%"
+      - "&8| &7Tiempo jugado: %rp_rp-verde%⌚%rankup_rank_requirement_EnderII_playtime-minutes%"
+      - "&8| &7Mobkill: %rp_rp-rojo%🗡%rankup_rank_requirement_EnderII_total-mob-kills%"
+      - "%rp_rp-ender%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-EnderIII%"
+  
+  ##EnderIV
+  'EnderIV_progreso': ###----------###
+    material: PURPLE_DYE
+    slot: 23
+    priority: 0
+    view_requirement:
+      requirements:
+        progress:
+          type: 'string equals'
+          input: "%rankup_current_rank%"
+          output: 'EnderIII'
+    display_name: "%rp_rp-ender%&nEnder IV&r &7(%rp_rp-amarillo%•••&7)"
+    lore:
+      - ""
+      - "%rp_rp-ender%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %progress_bar_{rankup_requirement_money_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_EnderIII_money_left%&8/&7%rankup_rank_money_EnderIII%&8)"
+      - "&8| &7Exp: %progress_bar_{rankup_requirement_xp-level_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_EnderIII_xp-level_left%&8/&7%rankup_rank_requirement_EnderIII_xp-level%&8)"
+      - "&8| &7Tiempo jugado: %progress_bar_{rankup_requirement_playtime-minutes_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_EnderIII_playtime-minutes_left%&8/&7%rankup_rank_requirement_EnderIII_playtime-minutes%&8)"
+      - "&8| &7Mobkill: %progress_bar_{rankup_requirement_total-mob-kills_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_EnderIII_total-mob-kills_left%&8/&7%rankup_rank_requirement_EnderIII_total-mob-kills%&8)"
+      - "%rp_rp-ender%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-EnderIV%"
+      - ""
+      - "%rp_rp-amarillo%◀ ʜᴀɢᴀ ᴄʟɪᴄ ᴘᴀʀᴀ sᴜʙɪʀ ᴅᴇ ʀᴀɴɢᴏ"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] rankup'
+      - '[close]'
+      
+  'EnderIV_hecho': ###----------###
+    material: LIME_DYE
+    slot: 23
+    priority: 1
+    view_requirement:
+      requirements:
+        done:
+          type: 'has permission'
+          permission: "rankup.rank.EnderIV"
+    display_name: "%rp_rp-ender%&nEnder IV&r &7(%rp_rp-verde%✔&7)"
+    lore:
+      - ""
+      - "%rp_rp-ender%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-EnderIV%"
+      
+  'EnderIV': ###----------###
+    material: GRAY_DYE
+    slot: 23
+    priority: 2
+    display_name: "%rp_rp-ender%&nEnder IV&r &7(%rp_rp-rojo%✘&7)"
+    lore:
+      - ""
+      - "%rp_rp-ender%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %rp_rp-verde%$%rankup_rank_money_EnderIII%"
+      - "&8| &7Exp: %rp_rp-amarillo%⚡%rankup_rank_requirement_EnderIII_xp-level%"
+      - "&8| &7Tiempo jugado: %rp_rp-verde%⌚%rankup_rank_requirement_EnderIII_playtime-minutes%"
+      - "&8| &7Mobkill: %rp_rp-rojo%🗡%rankup_rank_requirement_EnderIII_total-mob-kills%"
+      - "%rp_rp-ender%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-EnderIV%"
+  
+  ##OverlordI
+  'OverlordI_progreso': ###----------###
+    material: PURPLE_DYE
+    slot: 32
+    priority: 0
+    view_requirement:
+      requirements:
+        progress:
+          type: 'string equals'
+          input: "%rankup_current_rank%"
+          output: 'EnderIV'
+    display_name: "%rp_rp-overlord%&nOverlord I&r &7(%rp_rp-amarillo%•••&7)"
+    lore:
+      - ""
+      - "%rp_rp-overlord%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %progress_bar_{rankup_requirement_money_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_EnderIV_money_left%&8/&7%rankup_rank_money_EnderIV%&8)"
+      - "&8| &7Exp: %progress_bar_{rankup_requirement_xp-level_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_EnderIV_xp-level_left%&8/&7%rankup_rank_requirement_EnderIV_xp-level%&8)"
+      - "&8| &7Tiempo jugado: %progress_bar_{rankup_requirement_playtime-minutes_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_EnderIV_playtime-minutes_left%&8/&7%rankup_rank_requirement_EnderIV_playtime-minutes%&8)"
+      - "&8| &7Mobkill: %progress_bar_{rankup_requirement_total-mob-kills_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_EnderIV_total-mob-kills_left%&8/&7%rankup_rank_requirement_EnderIV_total-mob-kills%&8)"
+      - "&8| &7Playerkill: %progress_bar_{rankup_requirement_player-kills_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_EnderIV_player-kills_left%&8/&7%rankup_rank_requirement_EnderIV_player-kills%&8)"
+      - "%rp_rp-overlord%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-OverlordI%"
+      - ""
+      - "%rp_rp-amarillo%◀ ʜᴀɢᴀ ᴄʟɪᴄ ᴘᴀʀᴀ sᴜʙɪʀ ᴅᴇ ʀᴀɴɢᴏ"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] rankup'
+      - '[close]'
+      
+  'OverlordI_hecho': ###----------###
+    material: LIME_DYE
+    slot: 32
+    priority: 1
+    view_requirement:
+      requirements:
+        done:
+          type: 'has permission'
+          permission: "rankup.rank.OverlordI"
+    display_name: "%rp_rp-overlord%&nOverlord I&r &7(%rp_rp-verde%✔&7)"
+    lore:
+      - ""
+      - "%rp_rp-overlord%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-OverlordI%"
+      
+  'OverlordI': ###----------###
+    material: GRAY_DYE
+    slot: 32
+    priority: 2
+    display_name: "%rp_rp-overlord%&nOverlord I&r &7(%rp_rp-rojo%✘&7)"
+    lore:
+      - ""
+      - "%rp_rp-overlord%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %rp_rp-verde%$%rankup_rank_money_EnderIV%"
+      - "&8| &7Exp: %rp_rp-amarillo%⚡%rankup_rank_requirement_EnderIV_xp-level%"
+      - "&8| &7Tiempo jugado: %rp_rp-verde%⌚%rankup_rank_requirement_EnderIV_playtime-minutes%"
+      - "&8| &7Mobkill: %rp_rp-rojo%🗡%rankup_rank_requirement_EnderIV_total-mob-kills%"
+      - "&8| &7Playerkill: %rp_rp-rojo%☠%rankup_rank_requirement_EnderIV_player-kills%"
+      - "%rp_rp-overlord%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-OverlordI%"
+  
+  ##OverlordII
+  'OverlordII_progreso': ###----------###
+    material: PURPLE_DYE
+    slot: 33
+    priority: 0
+    view_requirement:
+      requirements:
+        progress:
+          type: 'string equals'
+          input: "%rankup_current_rank%"
+          output: 'OverlordI'
+    display_name: "%rp_rp-overlord%&nOverlord II&r &7(%rp_rp-amarillo%•••&7)"
+    lore:
+      - ""
+      - "%rp_rp-overlord%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %progress_bar_{rankup_requirement_money_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_OverlordI_money_left%&8/&7%rankup_rank_money_OverlordI%&8)"
+      - "&8| &7Exp: %progress_bar_{rankup_requirement_xp-level_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_OverlordI_xp-level_left%&8/&7%rankup_rank_requirement_OverlordI_xp-level%&8)"
+      - "&8| &7Tiempo jugado: %progress_bar_{rankup_requirement_playtime-minutes_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_OverlordI_playtime-minutes_left%&8/&7%rankup_rank_requirement_OverlordI_playtime-minutes%&8)"
+      - "&8| &7Mobkill: %progress_bar_{rankup_requirement_total-mob-kills_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_OverlordI_total-mob-kills_left%&8/&7%rankup_rank_requirement_OverlordI_total-mob-kills%&8)"
+      - "&8| &7Playerkill: %progress_bar_{rankup_requirement_player-kills_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_OverlordI_player-kills_left%&8/&7%rankup_rank_requirement_OverlordI_player-kills%&8)"
+      - "%rp_rp-overlord%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-OverlordII%"
+      - ""
+      - "%rp_rp-amarillo%◀ ʜᴀɢᴀ ᴄʟɪᴄ ᴘᴀʀᴀ sᴜʙɪʀ ᴅᴇ ʀᴀɴɢᴏ"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] rankup'
+      - '[close]'
+      
+  'OverlordII_hecho': ###----------###
+    material: LIME_DYE
+    slot: 33
+    priority: 1
+    view_requirement:
+      requirements:
+        done:
+          type: 'has permission'
+          permission: "rankup.rank.OverlordII"
+    display_name: "%rp_rp-overlord%&nOverlord II&r &7(%rp_rp-verde%✔&7)"
+    lore:
+      - ""
+      - "%rp_rp-overlord%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-OverlordII%"
+      
+  'OverlordII': ###----------###
+    material: GRAY_DYE
+    slot: 33
+    priority: 2
+    display_name: "%rp_rp-overlord%&nOverlord II&r &7(%rp_rp-rojo%✘&7)"
+    lore:
+      - ""
+      - "%rp_rp-overlord%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %rp_rp-verde%$%rankup_rank_money_OverlordI%"
+      - "&8| &7Exp: %rp_rp-amarillo%⚡%rankup_rank_requirement_OverlordI_xp-level%"
+      - "&8| &7Tiempo jugado: %rp_rp-verde%⌚%rankup_rank_requirement_OverlordI_playtime-minutes%"
+      - "&8| &7Mobkill: %rp_rp-rojo%🗡%rankup_rank_requirement_OverlordI_total-mob-kills%"
+      - "&8| &7Playerkill: %rp_rp-rojo%☠%rankup_rank_requirement_OverlordI_player-kills%"
+      - "%rp_rp-overlord%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-OverlordII%"
+  
+  ##OverlordIII
+  'OverlordIII_progreso': ###----------###
+    material: PURPLE_DYE
+    slot: 34
+    priority: 0
+    view_requirement:
+      requirements:
+        progress:
+          type: 'string equals'
+          input: "%rankup_current_rank%"
+          output: 'OverlordII'
+    display_name: "%rp_rp-overlord%&nOverlord III&r &7(%rp_rp-amarillo%•••&7)"
+    lore:
+      - ""
+      - "%rp_rp-overlord%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %progress_bar_{rankup_requirement_money_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_OverlordII_money_left%&8/&7%rankup_rank_money_OverlordII%&8)"
+      - "&8| &7Exp: %progress_bar_{rankup_requirement_xp-level_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_OverlordII_xp-level_left%&8/&7%rankup_rank_requirement_OverlordII_xp-level%&8)"
+      - "&8| &7Tiempo jugado: %progress_bar_{rankup_requirement_playtime-minutes_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_OverlordII_playtime-minutes_left%&8/&7%rankup_rank_requirement_OverlordII_playtime-minutes%&8)"
+      - "&8| &7Mobkill: %progress_bar_{rankup_requirement_total-mob-kills_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_OverlordII_total-mob-kills_left%&8/&7%rankup_rank_requirement_OverlordII_total-mob-kills%&8)"
+      - "&8| &7Playerkill: %progress_bar_{rankup_requirement_player-kills_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_OverlordII_player-kills_left%&8/&7%rankup_rank_requirement_OverlordII_player-kills%&8)"
+      - "%rp_rp-overlord%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-OverlordIII%"
+      - ""
+      - "%rp_rp-amarillo%◀ ʜᴀɢᴀ ᴄʟɪᴄ ᴘᴀʀᴀ sᴜʙɪʀ ᴅᴇ ʀᴀɴɢᴏ"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] rankup'
+      - '[close]'
+      
+  'OverlordIII_hecho': ###----------###
+    material: LIME_DYE
+    slot: 34
+    priority: 1
+    view_requirement:
+      requirements:
+        done:
+          type: 'has permission'
+          permission: "rankup.rank.OverlordIII"
+    display_name: "%rp_rp-overlord%&nOverlord III&r &7(%rp_rp-verde%✔&7)"
+    lore:
+      - ""
+      - "%rp_rp-overlord%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-OverlordIII%"
+      
+  'OverlordIII': ###----------###
+    material: GRAY_DYE
+    slot: 34
+    priority: 2
+    display_name: "%rp_rp-overlord%&nOverlord III&r &7(%rp_rp-rojo%✘&7)"
+    lore:
+      - ""
+      - "%rp_rp-overlord%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %rp_rp-verde%$%rankup_rank_money_OverlordII%"
+      - "&8| &7Exp: %rp_rp-amarillo%⚡%rankup_rank_requirement_OverlordII_xp-level%"
+      - "&8| &7Tiempo jugado: %rp_rp-verde%⌚%rankup_rank_requirement_OverlordII_playtime-minutes%"
+      - "&8| &7Mobkill: %rp_rp-rojo%🗡%rankup_rank_requirement_OverlordII_total-mob-kills%"
+      - "&8| &7Playerkill: %rp_rp-rojo%☠%rankup_rank_requirement_OverlordII_player-kills%"
+      - "%rp_rp-overlord%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-OverlordIII%"
+  
+  ##OverlordIV
+  'OverlordIV_progreso': ###----------###
+    material: PURPLE_DYE
+    slot: 25
+    priority: 0
+    view_requirement:
+      requirements:
+        progress:
+          type: 'string equals'
+          input: "%rankup_current_rank%"
+          output: 'OverlordIII'
+    display_name: "%rp_rp-overlord%&nOverlord IV&r &7(%rp_rp-amarillo%•••&7)"
+    lore:
+      - ""
+      - "%rp_rp-overlord%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %progress_bar_{rankup_requirement_money_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_OverlordIII_money_left%&8/&7%rankup_rank_money_OverlordIII%&8)"
+      - "&8| &7Exp: %progress_bar_{rankup_requirement_xp-level_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_OverlordIII_xp-level_left%&8/&7%rankup_rank_requirement_OverlordIII_xp-level%&8)"
+      - "&8| &7Tiempo jugado: %progress_bar_{rankup_requirement_playtime-minutes_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_OverlordIII_playtime-minutes_left%&8/&7%rankup_rank_requirement_OverlordIII_playtime-minutes%&8)"
+      - "&8| &7Mobkill: %progress_bar_{rankup_requirement_total-mob-kills_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_OverlordIII_total-mob-kills_left%&8/&7%rankup_rank_requirement_OverlordIII_total-mob-kills%&8)"
+      - "&8| &7Playerkill: %progress_bar_{rankup_requirement_player-kills_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_OverlordIII_player-kills_left%&8/&7%rankup_rank_requirement_OverlordIII_player-kills%&8)"
+      - "%rp_rp-overlord%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-OverlordIV%"
+      - ""
+      - "%rp_rp-amarillo%◀ ʜᴀɢᴀ ᴄʟɪᴄ ᴘᴀʀᴀ sᴜʙɪʀ ᴅᴇ ʀᴀɴɢᴏ"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] rankup'
+      - '[close]'
+      
+  'OverlordIV_hecho': ###----------###
+    material: LIME_DYE
+    slot: 25
+    priority: 1
+    view_requirement:
+      requirements:
+        done:
+          type: 'has permission'
+          permission: "rankup.rank.OverlordIV"
+    display_name: "%rp_rp-overlord%&nOverlord IV&r &7(%rp_rp-verde%✔&7)"
+    lore:
+      - ""
+      - "%rp_rp-overlord%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-OverlordIV%"
+      
+  'OverlordIV': ###----------###
+    material: GRAY_DYE
+    slot: 25
+    priority: 2
+    display_name: "%rp_rp-overlord%&nOverlord IV&r &7(%rp_rp-rojo%✘&7)"
+    lore:
+      - ""
+      - "%rp_rp-overlord%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %rp_rp-verde%$%rankup_rank_money_OverlordIII%"
+      - "&8| &7Exp: %rp_rp-amarillo%⚡%rankup_rank_requirement_OverlordIII_xp-level%"
+      - "&8| &7Tiempo jugado: %rp_rp-verde%⌚%rankup_rank_requirement_OverlordIII_playtime-minutes%"
+      - "&8| &7Mobkill: %rp_rp-rojo%🗡%rankup_rank_requirement_OverlordIII_total-mob-kills%"
+      - "&8| &7Playerkill: %rp_rp-rojo%☠%rankup_rank_requirement_OverlordIII_player-kills%"
+      - "%rp_rp-overlord%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-OverlordIV%"
+  
+  ##Ultimate
+  'Ultimate_progreso': ###----------###
+    material: PURPLE_DYE
+    slot: 16
+    priority: 0
+    view_requirement:
+      requirements:
+        progress:
+          type: 'string equals'
+          input: "%rankup_current_rank%"
+          output: 'OverlordIV'
+    display_name: "%rp_rp-ultimate%&nUltimate&r &7(%rp_rp-amarillo%•••&7)"
+    lore:
+      - ""
+      - "%rp_rp-ultimate%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %progress_bar_{rankup_requirement_money_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_OverlordIV_money_left%&8/&7%rankup_rank_money_OverlordIV%&8)"
+      - "&8| &7Exp: %progress_bar_{rankup_requirement_xp-level_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_OverlordIV_xp-level_left%&8/&7%rankup_rank_requirement_OverlordIV_xp-level%&8)"
+      - "&8| &7Tiempo jugado: %progress_bar_{rankup_requirement_playtime-minutes_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_OverlordIV_playtime-minutes_left%&8/&7%rankup_rank_requirement_OverlordIV_playtime-minutes%&8)"
+      - "&8| &7Mobkill: %progress_bar_{rankup_requirement_total-mob-kills_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_OverlordIV_total-mob-kills_left%&8/&7%rankup_rank_requirement_OverlordIV_total-mob-kills%&8)"
+      - "&8| &7Playerkill: %progress_bar_{rankup_requirement_player-kills_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_OverlordIV_player-kills_left%&8/&7%rankup_rank_requirement_OverlordIV_player-kills%&8)"
+      - "&8| &7Avance: %rp_rp-rojo%Matar a Ender Dragon"
+      - "%rp_rp-ultimate%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-Ultimate%"
+      - ""
+      - "%rp_rp-amarillo%◀ ʜᴀɢᴀ ᴄʟɪᴄ ᴘᴀʀᴀ sᴜʙɪʀ ᴅᴇ ʀᴀɴɢᴏ"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] rankup'
+      - '[close]'
+      
+  'Ultimate_hecho': ###----------###
+    material: LIME_DYE
+    slot: 16
+    priority: 1
+    view_requirement:
+      requirements:
+        done:
+          type: 'has permission'
+          permission: "rankup.rank.Ultimate"
+    display_name: "%rp_rp-ultimate%&nUltimate&r &7(%rp_rp-verde%✔&7)"
+    lore:
+      - ""
+      - "%rp_rp-ultimate%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-Ultimate%"
+      
+  'Ultimate': ###----------###
+    material: GRAY_DYE
+    slot: 16
+    priority: 2
+    display_name: "%rp_rp-ultimate%&nUltimate&r &7(%rp_rp-rojo%✘&7)"
+    lore:
+      - ""
+      - "%rp_rp-ultimate%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %rp_rp-verde%$%rankup_rank_money_OverlordIV%"
+      - "&8| &7Exp: %rp_rp-amarillo%⚡%rankup_rank_requirement_OverlordIV_xp-level%"
+      - "&8| &7Tiempo jugado: %rp_rp-verde%⌚%rankup_rank_requirement_OverlordIV_playtime-minutes%"
+      - "&8| &7Mobkill: %rp_rp-rojo%🗡%rankup_rank_requirement_OverlordIV_total-mob-kills%"
+      - "&8| &7Playerkill: %rp_rp-rojo%☠%rankup_rank_requirement_OverlordIV_player-kills%"
+      - "&8| &7Avance: %rp_rp-rojo%🗡Matar a Ender Dragon"
+      - "%rp_rp-ultimate%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-Ultimate%"
+      
+  ##???
+  '???': ###----------###
+    material: GRAY_DYE
+    slot: 17
+    display_name: "%rp_rp-rojo%&k&l????????"
+  
+      ###FILLER
+      
+  '1':
+    material: GRAY_STAINED_GLASS_PANE
+    priority: 1000
+    slots: [1-44]
+    display_name: "&r"

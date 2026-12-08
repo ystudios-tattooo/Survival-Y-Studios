@@ -1,0 +1,18 @@
+name: Bradt_cast
+kits:
+  Usuario:
+    cooldown: 1767289040147
+    one_time: false
+    bought: false
+  Inferno:
+    cooldown: 1768667311044
+    one_time: false
+    bought: false
+  Titán:
+    cooldown: 1768667806482
+    one_time: false
+    bought: false
+  Centinela:
+    cooldown: 1767917448087
+    one_time: false
+    bought: false

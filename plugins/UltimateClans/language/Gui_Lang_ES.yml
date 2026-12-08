@@ -1,0 +1,1761 @@
+ 
+# TRANSLATIONS OF GUI MENU FILES
+ 
+GUI:
+  General disband_confirm title: '       <dark_gray>¿Estás seguro?</dark_gray> '
+  General disband_confirm items fill name: ' '
+  General disband_confirm items fill lore: [
+    ]
+  General disband_confirm items confirm name: '  <#D1FF97>Confirmar  '
+  General disband_confirm items confirm lore: [
+    ]
+  General disband_confirm items cancel name: '  <#C84141>Cancelar  '
+  General disband_confirm items cancel lore: [
+    ]
+  General changeleader_confirm title: '        <dark_gray>¿Estás seguro?</dark_gray> '
+  General changeleader_confirm items fill name: ' '
+  General changeleader_confirm items fill lore: [
+    ]
+  General changeleader_confirm items confirm name: '  <#D1FF97>Confirmar  '
+  General changeleader_confirm items confirm lore: [
+    ]
+  General changeleader_confirm items cancel name: '  <#C84141>Cancelar  '
+  General changeleader_confirm items cancel lore: [
+    ]
+  General clan_homes title: '        <dark_gray>Bases del clan</dark_gray> '
+  General clan_homes items fill name: ' '
+  General clan_homes items fill lore: [
+    ]
+  General clan_homes items ally_homes name: <#9F88FB>Bases de aliados
+  General clan_homes items ally_homes lore:
+  - ''
+  - ' &7Revisa las bases de tus  '
+  - ' &7clanes aliados.  '
+  - ''
+  - '<#62FF54> ¡Click para revisar! '
+  - ''
+  General clan_homes items create name: '  <#6864FF>Crear una nueva base  '
+  General clan_homes items create lore: [
+    ]
+  General clan_homes items back name: '  <#e6e4dd>(⟳) Volver  '
+  General clan_homes items back lore: [
+    ]
+  General clan_homes items next name: '  <#e6e4dd>(→) Siguiente Página  '
+  General clan_homes items next lore: [
+    ]
+  General clan_homes items previous name: '  <#e6e4dd>(←) Página Anterior  '
+  General clan_homes items previous lore: [
+    ]
+  General clan_homes items current name: <#9F88FB>%uclans_home:{name}:name%
+  General clan_homes items current lore:
+  - ''
+  - ' &7Esta es una base del clan.  '
+  - ''
+  - ' <#B7B7B7>Información'
+  - '  <#BEBEBE>✉ &fNombre: <#D0FFD7>%uclans_home:{name}:name%  '
+  - '  <#FBC94A>⚡ &fLocalización: <#FFD88D>%uclans_home:{name}:location%  '
+  - ''
+  - '<#62FF54> ¡Click izq. para viajar!  '
+  - '<#62FF54> ¡Click der. para eliminar!  '
+  - ''
+  General clan_homes items current visit name: <#9F88FB>%uclans_home:{name}:name%
+  General clan_homes items current visit lore:
+  - ''
+  - ' &7Esta es una base del clan.  '
+  - ''
+  - ' <#B7B7B7>Información'
+  - '  <#BEBEBE>✉ &fNombre: <#D0FFD7>%uclans_home:{name}:name%  '
+  - ''
+  - '<#62FF54> ¡Click izq. para viajar!  '
+  - '<#62FF54> ¡Click der. para eliminar!  '
+  - ''
+  General clan_delhome_confirm title: '        <dark_gray>¿Estás seguro?</dark_gray> '
+  General clan_delhome_confirm items fill name: ' '
+  General clan_delhome_confirm items fill lore: [
+    ]
+  General clan_delhome_confirm items confirm name: '  <#D1FF97>Confirmar  '
+  General clan_delhome_confirm items confirm lore: [
+    ]
+  General clan_delhome_confirm items cancel name: '  <#C84141>Cancelar  '
+  General clan_delhome_confirm items cancel lore: [
+    ]
+  General noclan_home title: <#9514FB><bold>CLANES <gray>| <reset><white>Menu
+  General noclan_home items fill name: ' '
+  General noclan_home items fill lore: [
+    ]
+  General noclan_home items fill2 name: ' '
+  General noclan_home items fill2 lore: [
+    ]
+  General noclan_home items commands name: <#9F88FB>Comandos de ayuda
+  General noclan_home items commands lore:
+  - ''
+  - ' &7Revisa los comandos básicos  '
+  - ' &7acerca de los clanes.  '
+  - ''
+  - '<#62FF54> ¡Click para revisar!  '
+  - ''
+  General noclan_home items clans name: <#9F88FB>Lista de clanes
+  General noclan_home items clans lore:
+  - ''
+  - ' <gray>Revisa cuáles son todos  '
+  - ' <gray>los clanes creados.  '
+  - ''
+  - '<#62FF54> ¡Click para revisar!  '
+  - ''
+  General noclan_home items create name: <#9F88FB>Crear clan
+  General noclan_home items create lore:
+  - ''
+  - ' &7No tienes un clan, créalo  '
+  - ' &7rápidamente con un click.  '
+  - ''
+  - '<#62FF54> ¡Click para crear un clan!  '
+  - ''
+  General noclan_home items profile name: <#9F88FB>Perfil
+  General noclan_home items profile lore:
+  - ''
+  - ' <gray>Revisa tu perfil rápidamente.  '
+  - ''
+  - '<#62FF54> ¡Click para revisar!  '
+  - ''
+  General clan_home title: '         <dark_gray>Menú del clan</dark_gray> '
+  General clan_home items fill name: ' '
+  General clan_home items fill lore: [
+    ]
+  General clan_home items fill2 name: ' '
+  General clan_home items fill2 lore: [
+    ]
+  General clan_home items info name: <#9F88FB>%uclans_tag_nocolor%
+  General clan_home items info lore:
+  - ''
+  - ' &7Estos son los datos básicos  '
+  - ' &7de tu clan actual.  '
+  - ''
+  - ' <#B7B7B7>Información'
+  - '  <#9D95FF>🛡 &fLider: <#C0E5FF>%uclans_leader%  '
+  - '  <#FBBB18>⭐ &fClasificación: <#FFFCA9>%uclans_patent_formated%'
+  - '  <#C63E3E>🗡 &fGuerras ganadas: <#FF9292>%uclans_clan_war_win%  '
+  - ''
+  - ' <#B7B7B7>Poder'
+  - '  <#29A046><bold>$</bold> &fSaldo total: <#DAFFB9>%uclans_money_currency%%uclans_bank_balance%  '
+  - '  <#FFF23E>☆ &fNivel: <#FFF5B1>%uclans_level%  '
+  - '  <#E0A7FF>🧪 &fPuntos del clan: <#FDDFFF>%uclans_points% &7(Próx. %uclans_points_to_nextlevel%)  '
+  - ''
+  - ' <#B7B7B7>Extras'
+  - '  <#FF79B1>❣ &fTag: %uclans_tag_color%<reset>  '
+  - '  <#A0A0A0>✉ &fDescripción: %uclans_desc_color%  '
+  - ''
+  - '<#62FF54> ¡Click para ver más información!  '
+  - ''
+  General clan_home items banner name: <#9F88FB>Banner del clan
+  General clan_home items banner lore:
+  - ''
+  - ' &7Modifica el banner de tu clan.  '
+  - ''
+  - ' <#B7B7B7>Información'
+  - '  <#FBBB18>⭐ &fBanner: %uclans_hasbanner_formated%  '
+  - '  <#97F9FF>🔱 &fComposición: <#CDF0FF>%uclans_banner_material%  '
+  - ' '
+  - '&8El banner es el logo del clan.  '
+  - ''
+  - '<#62FF54> ¡Click para revisar!  '
+  - ''
+  General clan_home items clans name: <#9F88FB>Lista de clanes
+  General clan_home items clans lore:
+  - ''
+  - ' <gray>Revisa cuáles son todos  '
+  - ' <gray>los clanes creados.  '
+  - ''
+  - '<#62FF54> ¡Click para revisar!  '
+  - ''
+  General clan_home items commands name: <#9F88FB>Comandos de ayuda
+  General clan_home items commands lore:
+  - '&8Información  '
+  - ''
+  - ' &7Revisa los comandos básicos  '
+  - ' &7acerca de los clanes.  '
+  - ''
+  - '<#62FF54> ¡Click para revisar!  '
+  - ''
+  General clan_home items settings name: <#9F88FB>Ajustes del clan
+  General clan_home items settings lore:
+  - ''
+  - ' &7Revisa los ajustes generales '
+  - ' &7de tu clan y configúralos.  '
+  - ''
+  - '<#62FF54> ¡Click para revisar!  '
+  - ''
+  General clan_home items home name: <#9F88FB>Bases del clan
+  General clan_home items home lore:
+  - ''
+  - ' &7Revisa cuáles son las bases  '
+  - ' &7o homes de todo el clan.  '
+  - ''
+  - '<#62FF54> ¡Click para revisar!  '
+  - ''
+  General clan_home items ally name: <#9F88FB>Aliados del clan
+  General clan_home items ally lore:
+  - ''
+  - ' &7Revisa la lista de todos los  '
+  - ' &7clanes con una alianza formada.  '
+  - ''
+  - ' <#B7B7B7>Información'
+  - '  <#8CECFD>✉ &fNúmero de aliados: <#C4FBFD>%uclans_clan_count_ally%  '
+  - ''
+  - '<#62FF54> ¡Click para revisar!  '
+  - ''
+  General clan_home items rival name: <#9F88FB>Enemigos del clan
+  General clan_home items rival lore:
+  - ''
+  - ' &7Revisa la lista de todos los  '
+  - ' &7clanes declarados como enemigos.  '
+  - ''
+  - ' <#B7B7B7>Información'
+  - '  <#C64C4C>⚔ &fNúmero de rivales: <#FF9D9D>%uclans_clan_count_rival%  '
+  - ''
+  - '<#62FF54> ¡Click para revisar!  '
+  - ''
+  General clan_home items members name: <#9F88FB>Miembros del clan
+  General clan_home items members lore:
+  - ''
+  - ' &7Esta es la lista de todos  '
+  - ' &7los miembros del clan.  '
+  - ''
+  - ' <#B7B7B7>Información'
+  - '  <#FBBB18>⭐ &fMiembros: <#FFEDBE>%uclans_count_members%  '
+  - ''
+  - '<#62FF54> ¡Click para revisar!  '
+  - ''
+  General player_profile title: '          <dark_gray>Viendo perfil '
+  General player_profile items head name: <#9F88FB>Perfil de %uclans_player%
+  General player_profile items head lore:
+  - '&8Información  '
+  - ''
+  - ' &7Este es el perfil de este jugador.  '
+  - ''
+  - ' <#B7B7B7>Información del gremio:'
+  - '  <#FFBC10><bold>⚡</bold> &fClan: <#FFED8D>%uclans_hasclan_formated%  '
+  - '  <#53BE38>☘ &fRol: <#CAFFC5>%uclans_player_role_formated%  '
+  - '  <#C58BFF>🛡 &fLider de su clan: <#DDC3FF>%uclans_leader_formated%  '
+  - ''
+  - ' <#B7B7B7>Información personal:'
+  - '  <#929DFF>✉ &fNombre: <#B6B9FF>%uclans_player%  '
+  - '  <#FF5353>🗡 &fKDR: <#FFB4B4>%uclans_player_kills%/%uclans_player_deaths% (%uclans_player_kdr%)  '
+  - '  <#57B455>✔ &fUltima vez visto: <#B0FFA9>%uclans_player_lastsee_formated%  '
+  - ''
+  General player_profile items invites name: <#9F88FB>Invitaciones
+  General player_profile items invites lore:
+  - ''
+  - ' &7Administra los ajustes sobre  '
+  - ' &7las invitaciones.'
+  - ''
+  - '<#62FF54> ¡Click para revisar!  '
+  - ''
+  General player_profile items settings name: <#9F88FB>Ajustes de perfil
+  General player_profile items settings lore:
+  - ''
+  - ' &7Modifica algunos ajustes  '
+  - ' &7básicos de tu perfil.  '
+  - ''
+  - '<#62FF54> ¡Click para revisar!  '
+  - ''
+  General player_profile items back name: '  <#e6e4dd>(⟳) Volver  '
+  General player_profile items back lore: [
+    ]
+  General player_profile items fill name: ' '
+  General player_profile items fill lore: [
+    ]
+  General player_settings title: '             &8Ajustes '
+  General player_settings items fill name: ' '
+  General player_settings items fill lore: [
+    ]
+  General player_settings items fill2 name: ' '
+  General player_settings items fill2 lore: [
+    ]
+  General player_settings items nickname name: <#9F88FB>Cambiar apodo de clan
+  General player_settings items nickname lore:
+  - '&8ᴏᴘᴄɪᴏɴᴇs  '
+  - ''
+  - ' &7Modifica tu apodo rápidamente.  '
+  - ''
+  - ' <#B7B7B7>Información  '
+  - '  <#8DFFF8>❄ &fNombre real: <#BEFFE8>%uclans_player_realname%  '
+  - '  <#FFCE20>⭐ &fApodo: <#FFCD9F>%uclans_player_nickname%  '
+  - ''
+  - '<#62FF54> ¡Click izq. para modificar!  '
+  - '<#62FF54> ¡Click der. para resetear!  '
+  - ''
+  General player_settings items skin name: <#9F88FB>Actualizar skin
+  General player_settings items skin lore:
+  - '&8ᴏᴘᴄɪᴏɴᴇs  '
+  - ''
+  - ' &7Refresca tu skin en las cabezas  '
+  - ' &7de todos los menús de clanes.  '
+  - ''
+  - '<#62FF54> ¡Click izq. para modificar!  '
+  - ''
+  General player_settings items skin_cooldown name: <#9F88FB>Actualizar skin
+  General player_settings items skin_cooldown lore:
+  - '&8ᴏᴘᴄɪᴏɴᴇs  '
+  - ''
+  - ' &7Refresca tu skin en las cabezas  '
+  - ' &7de todos los menús de clanes.  '
+  - ''
+  - '<#9F88FB>¡Debes esperar %time%s! ❌  '
+  - ''
+  General player_settings items invite name: <#9F88FB>Invitaciones entrantes
+  General player_settings items invite lore:
+  - '&8ᴏᴘᴄɪᴏɴᴇs  '
+  - ''
+  - ' &7Decide si quieres recibir invitaciones '
+  - ' &7para unirte a otros clanes.  '
+  - ''
+  - ' <#B7B7B7>Información  '
+  - '  <#AB9EFD>🛡 &fEstado: %uclans_player_settings_state:INVITATIONS%  '
+  - ''
+  - '<#62FF54> ¡Click para alternar!  '
+  - ''
+  General player_settings items back name: '  <#e6e4dd>(⟳) Volver  '
+  General player_settings items back lore: [
+    ]
+  General clan_stats title: <dark_gray>Estadísticas de %uclans_tag_nocolor%
+  General clan_stats items fill name: ' '
+  General clan_stats items fill lore: [
+    ]
+  General clan_stats items back name: '  <#e6e4dd>(⟳) Volver  '
+  General clan_stats items back lore: [
+    ]
+  General clan_stats items limits name: <#9F88FB>Limitaciones del clan
+  General clan_stats items limits lore:
+  - '&8Información  '
+  - ''
+  - ' &7Estos son los actuales límites  '
+  - ' &7de ciertos aspectos de este clan.  '
+  - ''
+  - ' <#B7B7B7>ʟíᴍɪᴛᴇs ᴀᴄᴛᴜᴀʟᴇs  '
+  - '  <#809FFD>☂ &fHomes: <#B2B3FD>x%uclans_limit_home%  '
+  - '  <#8CECFD>✉ &fAlianzas: <#C4FBFD>%uclans_limit_ally%  '
+  - '  <#C64C4C>⚔ &fRivales: <#FF9D9D>%uclans_limit_rival%  '
+  - '  <#FFE46F>✏ &fSlots totales: <#FFF2BB>%uclans_slots_total%  '
+  - ' '
+  - '&8Los límites aumentan a medida que  '
+  - '&8el clan vaya subiendo de nivel.  '
+  - ''
+  General clan_stats items member_rival_ally name: <#9F88FB>Relaciones del clan
+  General clan_stats items member_rival_ally lore:
+  - '&8Información  '
+  - ''
+  - ' &7Estas son las relaciones  '
+  - ' &7diplomáticas del clan.  '
+  - ''
+  - ' <#B7B7B7>ʀᴇʟᴀᴄɪᴏɴᴇs ᴀᴄᴛᴜᴀʟᴇs  '
+  - '  <#FFE118>⭐ &fMiembros: <#FFE0AC>%uclans_count_members%  '
+  - '  <#61B74F>✔ &fMiembros conectados: <#BBFFA7>%uclans_count_onlinemembers%  '
+  - '  <#8CECFD>✉ &fNúmero de aliados: <#C4FBFD>%uclans_clan_count_ally%  '
+  - '  <#C64C4C>⚔ &fNúmero de rivales: <#FF9D9D>%uclans_clan_count_rival%  '
+  - ''
+  General clan_stats items others name: <#9F88FB>Estadísticas históricas
+  General clan_stats items others lore:
+  - '&8Información  '
+  - ''
+  - ' &7Estas son algunos datos e info  '
+  - ' &7adicionales e histórticos del clan.  '
+  - ''
+  - ' <#B7B7B7>ᴇsᴛᴀᴅísᴛɪᴄᴀs  '
+  - '  <#79CE5F>↑ &fMiembros totales que se unieron: <#B9FF9D>%uclans_clan_member_joined%  '
+  - '  <#9A9BFF>↓ &fMiembros totales que abandonaron: <#C8D2FF>%uclans_clan_member_leave%  '
+  - '  <#952626>❌ &fExpulsados en total: <#FF8888>%uclans_clan_member_kicked%  '
+  - '  <#A7A7A7>✉ &fCambios de tag en total: <#CECECE>%uclans_clan_tag_changed%  '
+  - ''
+  General clan_stats items status name: <#9F88FB>Poderío del clan
+  General clan_stats items status lore:
+  - '&8Información  '
+  - ''
+  - ' &7Estas son algunos datos económicos, '
+  - ' &7de nivel y de desempeño del clan.  '
+  - ''
+  - ' <#B7B7B7>ᴇᴄᴏɴᴏᴍíᴀ  '
+  - '  <#29A046><bold>$</bold> &fSaldo total: <#DAFFB9>%uclans_money_currency%%uclans_bank_balance%  '
+  - '  <#938DFF>🔥 &fAlmas: <#C8CCFF>%uclans_money_currency%%uclans_clan_souls%  '
+  - ''
+  - ' <#B7B7B7>ᴘᴏᴅᴇʀ ʏ ɴɪᴠᴇʟ  '
+  - '  <#FFF23E>⭐ &fNivel: <#FFF5B1>%uclans_level%  '
+  - '  <#FF9974>☀ &fMáx. nivel alcanzado: <#FFD2BB>%uclans_max_level_reached%  '
+  - '  <#E0A7FF>🧪 &fPuntos del clan: <#FDDFFF>%uclans_points%  '
+  - '  <#CB8558>⚖ &fMisiones completadas: <#CB9B83>%uclans_quest_finished%  '
+  - ''
+  General clan_stats items war name: <#9F88FB>Estadísticas de guerra
+  General clan_stats items war lore:
+  - '&8Información  '
+  - ''
+  - ' &7Estas son algunos datos acerca de  '
+  - ' &7las guerras que involucran al clan.  '
+  - ''
+  - ' <#B7B7B7>Información  '
+  - '  <#FFF23E>⭐ &fGanadas: <#FFF5B1>%uclans_clan_war_win%  '
+  - '  <#929292>☠ &fPerdidas: <#C0BFBF>%uclans_clan_war_lose%  '
+  - '  <#C78EFF>✉ &fTotales: <#E6C6FF>%uclans_clan_war_total%  '
+  - ''
+  General clan_stats items kdr name: <#9F88FB>KDR del clan
+  General clan_stats items kdr lore:
+  - '&8Información  '
+  - ''
+  - ' &7Estos son los datos de batalla  '
+  - ' &7de este clan.  '
+  - ''
+  - ' <#B7B7B7>ᴇsᴛᴀᴅísᴛɪᴄᴀs  '
+  - '  <#A73535>🗡 &fAsesinatos del clan: <#FF8383>%uclans_clan_kills% '
+  - '  <#A2A2A2>☠ &fMuertes del clan: <#C1C1C1>%uclans_clan_deaths% '
+  - '  <#FFC122><bold>⚡</bold> &fKDR: <#FFC38B>%uclans_clan_kdr%  '
+  - ''
+  General clan_stats items banner name: <#9F88FB>Banner del clan
+  General clan_stats items banner lore:
+  - '&8Información  '
+  - ''
+  - ' &7Este es el banner del clan.  '
+  - ''
+  - ' <#B7B7B7>Información  '
+  - '  <#FBBB18>⭐ &fBanner: %uclans_hasbanner_formated%  '
+  - ''
+  General clan_stats items foundation name: <#9F88FB>Datos generales
+  General clan_stats items foundation lore:
+  - '&8Información  '
+  - ''
+  - ' &7Estos son algunos datos generales  '
+  - ' &7de este clan junto al líder.  '
+  - ''
+  - ' <#B7B7B7>Líderato:  '
+  - '  <#9D95FF>🛡 &fLider: <#C0E5FF>%uclans_leader%  '
+  - '  <#FBBB18>⭐ &fClasificación: <#FBEB98>%uclans_patent_formated%'
+  - ''
+  - ' <#B7B7B7>Información general:  '
+  - '  <#B6D8FF>⌚ &fFecha de creación: <#CAE6FF>%uclans_creation_date_formated%  '
+  - '  <#FFE46F>✏ &fSlots: <#FFF2BB>%uclans_slots% &7(+%uclans_slots_extra% extras)  '
+  - '  <#FBCD2C>🔓 &fClan público: %uclans_isopen_formated%  '
+  - ''
+  - ' <#B7B7B7>Composición:  '
+  - '  <#FBBB18>⭐ &fMiembros: <#FFEDBE>%uclans_count_members%  '
+  - '  <#8BFBFB>⚓ &fModeradores &7(x%uclans_count_moderators%)&f:  '
+  - '      <gray>%uclans_moderators%'
+  - ''
+  General clan_stats items members name: <#9F88FB>Miembros
+  General clan_stats items members lore:
+  - ''
+  - ' &7Estos son los miembros del clan.  '
+  - ''
+  - ' <#B7B7B7>Información  '
+  - '  <#FBBB18>⭐ &fMiembros: <#FFEDBE>%uclans_count_members%  '
+  - ''
+  - '<#62FF54> ¡Click para revisar!  '
+  - ''
+  General clan_stats items homes name: <#9F88FB>Bases
+  General clan_stats items homes lore:
+  - ''
+  - ' &7Estas son las bases del clan.  '
+  - ''
+  - ' <#B7B7B7>Información  '
+  - '  <#A36AFF>🔥 &fCasas: <#CDA5FF>%uclans_home%'
+  - ''
+  - '<#62FF54> ¡Click para revisar!  '
+  - ''
+  General clan_settings title: '         <dark_gray>Gestionar clan '
+  General clan_settings items fill name: ' '
+  General clan_settings items fill lore: [
+    ]
+  General clan_settings items fill2 name: ' '
+  General clan_settings items fill2 lore: [
+    ]
+  General clan_settings items clan_roles name: <#9F88FB>Configurar roles
+  General clan_settings items clan_roles lore:
+  - ''
+  - ' &7Administra rápidamente los roles  '
+  - ' &7generales de tu clan.  '
+  - ''
+  - '<#62FF54> ¡Click para revisar!  '
+  - ''
+  General clan_settings items member_ban name: <#9F88FB>Gestionar baneados
+  General clan_settings items member_ban lore:
+  - ''
+  - ' &7Revisa quiénes son los jugadores  '
+  - ' &7que no pueden entrar a tu clan.  '
+  - ''
+  - ' <#B7B7B7>Información  '
+  - '  <#FD7070>🛡 &fBaneados: <#FDB2B2>%uclans_count_banned%  '
+  - ''
+  - '<#62FF54> ¡Click para revisar!  '
+  - ''
+  General clan_settings items clan_edit name: <#9F88FB>Configuraciones generales
+  General clan_settings items clan_edit lore:
+  - ''
+  - ' &7Administra las opciones y  '
+  - ' &7parámetros más esenciales.  '
+  - ''
+  - '<#62FF54> ¡Click para revisar!  '
+  - ''
+  General clan_settings items back name: '  <#e6e4dd>(⟳) Volver  '
+  General clan_settings items back lore: [
+    ]
+  General clan_roles title: '        <dark_gray>Configurar roles '
+  General clan_roles items fill name: ' '
+  General clan_roles items fill lore: [
+    ]
+  General clan_roles items fill2 name: ' '
+  General clan_roles items fill2 lore: [
+    ]
+  General clan_roles items back name: '  <#e6e4dd>(⟳) Volver  '
+  General clan_roles items back lore: [
+    ]
+  General clan_roles items update name: <#9F88FB>Sincronizar roles
+  General clan_roles items update lore:
+  - ''
+  - ' &7Sincroniza todos los permisos  '
+  - ' &7de tu clan con los por defecto.  '
+  - ''
+  - '<#62FF54> ¡Click para sincronizar!  '
+  - ''
+  General clan_roles items blocked name: <#F13434>%name%
+  General clan_roles items blocked lore:
+  - ''
+  - ' &7Este es un rol del clan.  '
+  - ''
+  - '<#F13434>¡No puedes editar este rol! ❌  '
+  General clan_roles_editor title: <dark_gray>Editando rol '%name%<dark_gray>'
+  General clan_roles_editor items fill name: ' '
+  General clan_roles_editor items fill lore: [
+    ]
+  General clan_roles_editor items next name: '  <#e6e4dd>(→) Siguiente Página  '
+  General clan_roles_editor items next lore: [
+    ]
+  General clan_roles_editor items previous name: '  <#e6e4dd>(←) Página Anterior  '
+  General clan_roles_editor items previous lore: [
+    ]
+  General clan_roles_editor items back name: '  <#e6e4dd>(⟳) Volver  '
+  General clan_roles_editor items back lore: [
+    ]
+  General clan_roles_editor items current name: <#9F88FB>%key%
+  General clan_roles_editor items current lore:
+  - ''
+  - ' &7Este es un permiso del clan.  '
+  - ''
+  - ' <#B7B7B7>Información  '
+  - '  <#C08FF1>🛡 &fEstado: %value%  '
+  - ''
+  - '<#62FF54> ¡Click para alternar!  '
+  - ''
+  General banned_members title: '     <dark_gray>Jugadores baneados '
+  General banned_members items fill name: ' '
+  General banned_members items fill lore: [
+    ]
+  General banned_members items next name: '  <#e6e4dd>(→) Siguiente Página  '
+  General banned_members items next lore: [
+    ]
+  General banned_members items previous name: '  <#e6e4dd>(←) Página Anterior  '
+  General banned_members items previous lore: [
+    ]
+  General banned_members items current name: <#9F88FB>%uclans_player%
+  General banned_members items current lore:
+  - '&8ᴊᴜɢᴀᴅᴏʀ ʙᴀɴᴇᴀᴅᴏ  '
+  - ''
+  - ' &7Este es un jugador baneado  '
+  - ' &7del clan.  '
+  - ''
+  - '<#62FF54> ¡Click para desbanear!  '
+  - ''
+  General banned_members items add name: '  <#F15D77>ʙᴀɴᴇᴀʀ ᴀ ᴜɴ ᴊᴜɢᴀᴅᴏʀ  '
+  General banned_members items add lore: [
+    ]
+  General banned_members items back name: '  <#e6e4dd>(⟳) Volver  '
+  General banned_members items back lore: [
+    ]
+  General clan_actions title: '        <dark_gray>Ajustes del clan '
+  General clan_actions items fill name: ' '
+  General clan_actions items fill lore: [
+    ]
+  General clan_actions items fill2 name: ' '
+  General clan_actions items fill2 lore: [
+    ]
+  General clan_actions items desc name: <#9F88FB>Cambiar descripción
+  General clan_actions items desc lore:
+  - ''
+  - ' &7Modifica la descripción de tu clan.  '
+  - ''
+  - ' <#B7B7B7>Información  '
+  - '  <#FDCF2C>⭐ &fActual:  '
+  - '     %uclans_desc_color%<reset>  '
+  - ''
+  - '&8Puedes usar códigos de color.  '
+  - ''
+  - '<#62FF54> ¡Click para modificar!  '
+  - ''
+  General clan_actions items modtag name: <#9F88FB>Cambiar tag
+  General clan_actions items modtag lore:
+  - ''
+  - ' &7Modifica el tag de tu clan.  '
+  - ''
+  - ' <#B7B7B7>Información  '
+  - '  <#FDCF2C>⭐ &fActual: %uclans_tag_color%<reset>  '
+  - ''
+  - '&8Puedes usar códigos de color.  '
+  - ''
+  - '<#62FF54> ¡Click para modificar!  '
+  - ''
+  General clan_actions items join_leave name: <#9F88FB>Notificaciones de ingreso
+  General clan_actions items join_leave lore:
+  - ''
+  - ' &7Elige si se podrán ver las  '
+  - ' &7notificaciones de entradas  '
+  - ' &7o salidas del clan.  '
+  - ''
+  - ' <#B7B7B7>Información  '
+  - '  <#C08FF1>🛡 &fEstado: %uclans_actions_state:JOINLEAVE%  '
+  - ''
+  - '<#62FF54> ¡Click para alternar!  '
+  - ''
+  General clan_actions items opened name: <#9F88FB>Clan público
+  General clan_actions items opened lore:
+  - ''
+  - ' &7Elige si tu clan será abierto o  '
+  - ' &7cerrado para el resto de jugadores.  '
+  - ''
+  - ' <#B7B7B7>Información  '
+  - '  <#C08FF1>🛡 &fEstado: %uclans_actions_state:OPENED%  '
+  - ''
+  - '<#62FF54> ¡Click para alternar!  '
+  - ''
+  General clan_actions items publichomes name: <#9F88FB>Bases públicas
+  General clan_actions items publichomes lore:
+  - ''
+  - ' &7Elige si las bases de tu clan  '
+  - ' &7serán visibles para otros clanes.  '
+  - ''
+  - ' <#B7B7B7>Información  '
+  - '  <#C08FF1>🛡 &fEstado: %uclans_actions_state:PUBLICHOMES%  '
+  - ''
+  - '<#62FF54> ¡Click para alternar!  '
+  - ''
+  General clan_actions items ff name: <#9F88FB>Fuego amigo
+  General clan_actions items ff lore:
+  - ''
+  - ' &7Elige si los miembros del clan  '
+  - ' &7podrán pegarse entre sí.  '
+  - ''
+  - ' <#B7B7B7>Información  '
+  - '  <#C08FF1>🛡 &fEstado: %uclans_actions_state:CLANFF%  '
+  - ''
+  - '<#62FF54> ¡Click para alternar!  '
+  - ''
+  General clan_actions items allysharedhome name: <#9F88FB>Compartir bases con aliados
+  General clan_actions items allysharedhome lore:
+  - ''
+  - ' &7Elige si tus bases aparecerán  '
+  - ' &7en el menú de bases aliadas.  '
+  - ''
+  - ' <#B7B7B7>Información:'
+  - '  <#C08FF1>🛡 &fEstado: %uclans_actions_state:ALLYSHAREDHOME%  '
+  - ''
+  - '<#62FF54> ¡Click para alternar!  '
+  - ''
+  General clan_actions items allysharedchat name: <#9F88FB>Chat de aliados
+  General clan_actions items allysharedchat lore:
+  - ''
+  - ' &7Elige si tu clan podrá recibir y  '
+  - ' &7enviar mensajes al chat de aliados.  '
+  - ''
+  - ' <#B7B7B7>Información:'
+  - '  <#C08FF1>🛡 &fEstado: %uclans_actions_state:ALLYSHAREDCHAT%  '
+  - ''
+  - '<#62FF54> ¡Click para alternar!  '
+  - ''
+  General clan_actions items warinvite name: <#9F88FB>Declaraciones de guerra
+  General clan_actions items warinvite lore:
+  - ''
+  - ' &7Elige si tu clan podrá recibir  '
+  - ' &7propuestas de guerra.  '
+  - ''
+  - ' <#B7B7B7>Información:'
+  - '  <#C08FF1>🛡 &fEstado: %uclans_actions_state:WARINVITE%  '
+  - ''
+  - '<#62FF54> ¡Click para alternar!  '
+  - ''
+  General clan_actions items delete name: <#9F88FB>Eliminar clan
+  General clan_actions items delete lore:
+  - ''
+  - ' &7Elimina tu clan de forma permanente.  '
+  - ''
+  - '&8Sólo el líder puede hacer esto.  '
+  - '<#D02020>¡Esto no puede deshacerse! ❌  '
+  - ''
+  - '<#62FF54> ¡Click para alternar!  '
+  - ''
+  General clan_actions items back name: '  <#e6e4dd>(⟳) Volver  '
+  General clan_actions items back lore: [
+    ]
+  General clan_top title: '         <dark_gray>Lista de clanes '
+  General clan_top items fill name: ' '
+  General clan_top items fill lore: [
+    ]
+  General clan_top items fill2 name: ' '
+  General clan_top items fill2 lore: [
+    ]
+  General clan_top items fill3 name: ' '
+  General clan_top items fill3 lore: [
+    ]
+  General clan_top items active name: '  <#C8C8C8>Seleccionado  '
+  General clan_top items active lore: [
+    ]
+  General clan_top items all name: '  <#6864FF>Ver todos los gremios  '
+  General clan_top items all lore: [
+    ]
+  General clan_top items kdr name: '  <#A6FB7F>Ver por KDR '
+  General clan_top items kdr lore: [
+    ]
+  General clan_top items kill name: '  <#C14242>Ver por asesinatos  '
+  General clan_top items kill lore: [
+    ]
+  General clan_top items death name: '  <#909090>Ver por muertes  '
+  General clan_top items death lore: [
+    ]
+  General clan_top items bank name: '  <#D6FF34>Ver por economía  '
+  General clan_top items bank lore: [
+    ]
+  General clan_top items member name: '  <#9988FF>Ver por número miembros  '
+  General clan_top items member lore: [
+    ]
+  General clan_top items level name: '  <#8BF8FF>Ver por nivel  '
+  General clan_top items level lore: [
+    ]
+  General clan_top items war name: '  <#FF9292>Ver por guerras  '
+  General clan_top items war lore: [
+    ]
+  General clan_top items point name: '  <#FFDDB6>Ver por puntos  '
+  General clan_top items point lore: [
+    ]
+  General clan_top items patent name: '  <#FFBE15>Ver por clasificación  '
+  General clan_top items patent lore: [
+    ]
+  General clan_top items current_war name: <#9F88FB>%uclans_tag_nocolor%
+  General clan_top items current_war lore:
+  - ''
+  - ' &7Este es un clan del servidor.  '
+  - ''
+  - ' <#FFD43C>☆ &fGuerras ganadas: <#C5FF8B>%uclans_clan_war_win%  '
+  - ''
+  - ' <#B7B7B7>Información:'
+  - '  <#9D95FF>🛡 &fLíder: <#C0E5FF>%uclans_leader%  '
+  - '  <#8CF1FF>✉ &fTag: %uclans_tag_color%<reset>  '
+  - '  <#FFDC62>🔔 &fMiembros: <#FFF6A7>%uclans_count_members%  '
+  - ''
+  - '<#62FF54> ¡Click para alternar!  '
+  - ''
+  General clan_top items current_bank name: <#9F88FB>%uclans_tag_nocolor%
+  General clan_top items current_bank lore:
+  - ''
+  - ' &7Este es un clan del servidor.  '
+  - ''
+  - ' <#389341><bold>$</bold> &fSaldo total: <#A8FF9A>%uclans_money_currency%%uclans_bank_balance% '
+  - ''
+  - ' <#B7B7B7>Información:'
+  - '  <#9D95FF>🛡 &fLíder: <#C0E5FF>%uclans_leader%  '
+  - '  <#8CF1FF>✉ &fTag: %uclans_tag_color%<reset>  '
+  - '  <#FFDC62>🔔 &fMiembros: <#FFF6A7>%uclans_count_members%  '
+  - ''
+  - '<#62FF54> ¡Click para alternar!  '
+  - ''
+  General clan_top items current_member name: <#9F88FB>%uclans_tag_nocolor%
+  General clan_top items current_member lore:
+  - ''
+  - ' &7Este es un clan del servidor.  '
+  - ''
+  - ' <#FFC979>✏ &fTotal de miembros: <#FFE8AC>%uclans_count_members% '
+  - ''
+  - ' <#B7B7B7>Información:'
+  - '  <#9D95FF>🛡 &fLíder: <#C0E5FF>%uclans_leader%  '
+  - '  <#8CF1FF>✉ &fTag: %uclans_tag_color%<reset>  '
+  - '  <#FFDC62>🔔 &fMiembros: <#FFF6A7>%uclans_count_members%  '
+  - ''
+  - '<#62FF54> ¡Click para alternar!  '
+  - ''
+  General clan_top items current_death name: <#9F88FB>%uclans_tag_nocolor%
+  General clan_top items current_death lore:
+  - ''
+  - ' &7Este es un clan del servidor.  '
+  - ''
+  - ' <#A2A2A2>☠ &fMuertes del clan: <#C1C1C1>%uclans_clan_deaths% '
+  - ''
+  - ' <#B7B7B7>Información general:'
+  - '  <#9D95FF>🛡 &fLíder: <#C0E5FF>%uclans_leader%  '
+  - '  <#8CF1FF>✉ &fTag: %uclans_tag_color%<reset>  '
+  - '  <#FFDC62>🔔 &fMiembros: <#FFF6A7>%uclans_count_members%  '
+  - ''
+  - '<#62FF54> ¡Click para alternar!  '
+  - ''
+  General clan_top items current_kill name: <#9F88FB>%uclans_tag_nocolor%
+  General clan_top items current_kill lore:
+  - ''
+  - ' &7Este es un clan del servidor.  '
+  - ''
+  - ' <#A73535>🗡 &fAsesinatos del clan: <#FF8383>%uclans_clan_kills% '
+  - ''
+  - ' <#B7B7B7>Información general:'
+  - '  <#9D95FF>🛡 &fLíder: <#C0E5FF>%uclans_leader%  '
+  - '  <#8CF1FF>✉ &fTag: %uclans_tag_color%<reset>  '
+  - '  <#FFDC62>🔔 &fMiembros: <#FFF6A7>%uclans_count_members%  '
+  - ''
+  - '<#62FF54> ¡Click para alternar!  '
+  - ''
+  General clan_top items current_kdr name: <#9F88FB>%uclans_tag_nocolor%
+  General clan_top items current_kdr lore:
+  - ''
+  - ' &7Este es un clan del servidor.  '
+  - ''
+  - ' <#FFC122><bold>⚡</bold> &fKDR: <#FFC38B>%uclans_clan_kdr%  '
+  - ''
+  - ' <#B7B7B7>Información general:'
+  - '  <#9D95FF>🛡 &fLíder: <#C0E5FF>%uclans_leader%  '
+  - '  <#8CF1FF>✉ &fTag: %uclans_tag_color%<reset>  '
+  - '  <#FFDC62>🔔 &fMiembros: <#FFF6A7>%uclans_count_members%  '
+  - ''
+  - '<#62FF54> ¡Click para alternar!  '
+  - ''
+  General clan_top items current_level name: <#9F88FB>%uclans_tag_nocolor%
+  General clan_top items current_level lore:
+  - ''
+  - ' &7Este es un clan del servidor.  '
+  - ''
+  - ' <#AEFFB6>🧪 &fNivel: <#D2FFDC>%uclans_level%  '
+  - ''
+  - ' <#B7B7B7>Información general:'
+  - '  <#9D95FF>🛡 &fLíder: <#C0E5FF>%uclans_leader%  '
+  - '  <#8CF1FF>✉ &fTag: %uclans_tag_color%<reset>  '
+  - '  <#FFDC62>🔔 &fMiembros: <#FFF6A7>%uclans_count_members%  '
+  - ''
+  - '<#62FF54> ¡Click para alternar!  '
+  - ''
+  General clan_top items current_point name: <#9F88FB>%uclans_tag_nocolor%
+  General clan_top items current_point lore:
+  - ''
+  - ' &7Este es un clan del servidor.  '
+  - ''
+  - ' <#FF67B9>❣ &fPuntos: <#FFB6DD>%uclans_points%  '
+  - ''
+  - ' <#B7B7B7>Información general:'
+  - '  <#9D95FF>🛡 &fLíder: <#C0E5FF>%uclans_leader%  '
+  - '  <#8CF1FF>✉ &fTag: %uclans_tag_color%<reset>  '
+  - '  <#FFDC62>🔔 &fMiembros: <#FFF6A7>%uclans_count_members%  '
+  - ''
+  - '<#62FF54> ¡Click para alternar!  '
+  - ''
+  General clan_top items current_all name: <#9F88FB>%uclans_tag_nocolor%
+  General clan_top items current_all lore:
+  - ''
+  - ' &7Este es un clan del servidor.  '
+  - ''
+  - ' <#B6D8FF>⌚ &fFecha de creación: <#CAE6FF>%uclans_creation_date_formated%  '
+  - ''
+  - ' <#B7B7B7>Información general:'
+  - '  <#9D95FF>🛡 &fLíder: <#C0E5FF>%uclans_leader%  '
+  - '  <#8CF1FF>✉ &fTag: %uclans_tag_color%<reset>  '
+  - '  <#FFDC62>🔔 &fMiembros: <#FFF6A7>%uclans_count_members%  '
+  - ''
+  - '<#62FF54> ¡Click para alternar!  '
+  - ''
+  General clan_top items current_patent name: <#9F88FB>%uclans_tag_nocolor%
+  General clan_top items current_patent lore:
+  - ''
+  - ' &7Este es un clan del servidor.  '
+  - ''
+  - ' <#FFDD2A>⭐ &fClasificación: <#FFD481>%uclans_patent_formated%  '
+  - ''
+  - ' <#B7B7B7>Información general:'
+  - '  <#9D95FF>🛡 &fLíder: <#C0E5FF>%uclans_leader%  '
+  - '  <#8CF1FF>✉ &fTag: %uclans_tag_color%<reset>  '
+  - '  <#FFDC62>🔔 &fMiembros: <#FFF6A7>%uclans_count_members%  '
+  - ''
+  - '<#62FF54> ¡Click para alternar!  '
+  - ''
+  General clan_top items current name: <#9F88FB>%uclans_tag_nocolor%
+  General clan_top items current lore:
+  - ''
+  - ' &7Este es un clan del servidor.  '
+  - ''
+  - ' <#AEFFB6>🧪 &fNivel: <#D2FFDC>%uclans_level%  '
+  - ''
+  - ' <#B7B7B7>Información general:'
+  - '  <#9D95FF>🛡 &fLíder: <#C0E5FF>%uclans_leader%  '
+  - '  <#8CF1FF>✉ &fTag: %uclans_tag_color%<reset>  '
+  - '  <#FFDC62>🔔 &fMiembros: <#FFF6A7>%uclans_count_members%  '
+  - ''
+  - '<#62FF54> ¡Click para alternar!  '
+  - ''
+  General clan_top items next name: '  <#e6e4dd>(→) Siguiente Página  '
+  General clan_top items next lore: [
+    ]
+  General clan_top items previous name: '  <#e6e4dd>(←) Página Anterior  '
+  General clan_top items previous lore: [
+    ]
+  General clan_top items back name: '  <#e6e4dd>(⟳) Volver  '
+  General clan_top items back lore: [
+    ]
+  General clan_members_invite title: '       <dark_gray>Invitar jugadores '
+  General clan_members_invite items fill name: ' '
+  General clan_members_invite items fill lore: [
+    ]
+  General clan_members_invite items back name: '  <#e6e4dd>(⟳) Volver  '
+  General clan_members_invite items back lore: [
+    ]
+  General clan_members_invite items current name: <#9F88FB>%uclans_player%
+  General clan_members_invite items current lore:
+  - '&8ᴊᴜɢᴀᴅᴏʀ ɴᴏ-ᴍɪᴇᴍʙʀᴏ  '
+  - ''
+  - ' &7Puedes invitar a este jugador.  '
+  - ''
+  - ' <#B7B7B7>Información  '
+  - '  <#BC3232>🗡 &fKDR: <#FF9595>%uclans_player_kills%/%uclans_player_deaths% (%uclans_player_kdr%)  '
+  - '  <#FBBD45><bold>⚡</bold> &fÚltima vez visto: <#C6FF9A>%uclans_player_lastsee_formated%  '
+  - ''
+  - '<#62FF54> ¡Click para invitar!  '
+  - ''
+  General clan_members_invite items search name: '  <#908DFF>ʙúsǫᴜᴇᴅᴀ ᴘᴏʀ ɴᴏᴍʙʀᴇ  '
+  General clan_members_invite items search lore: [
+    ]
+  General clan_search_members_invite title: <dark_gray>%amount% resultado(s)
+  General clan_search_members_invite items fill name: ' '
+  General clan_search_members_invite items fill lore: [
+    ]
+  General clan_search_members_invite items back name: '  <#e6e4dd>(⟳) Volver  '
+  General clan_search_members_invite items back lore: [
+    ]
+  General clan_search_members_invite items current name: <#C6FB90>%uclans_player%
+  General clan_search_members_invite items current lore:
+  - '&8ᴊᴜɢᴀᴅᴏʀ ɴᴏ-ᴍɪᴇᴍʙʀᴏ  '
+  - ''
+  - ' &7Este jugador coincidió con tu búsqueda.  '
+  - ''
+  - ' <#BC3232>🗡 &fKDR: <#FF9595>%uclans_player_kills%/%uclans_player_deaths% (%uclans_player_kdr%)  '
+  - ' <#FBBD45><bold>⚡</bold> &fÚltima vez visto: <#C6FF9A>%uclans_player_lastsee_formated%  '
+  - ''
+  - '<#62FF54> ¡Click para invitar!  '
+  - ''
+  General rival title: <dark_gray>Enemigos de %uclans_tag_nocolor%
+  General rival items fill name: ' '
+  General rival items fill lore: [
+    ]
+  General rival items back name: '  <#e6e4dd>(⟳) Volver  '
+  General rival items back lore: [
+    ]
+  General rival items next name: '  <#e6e4dd>(→) Siguiente Página  '
+  General rival items next lore: [
+    ]
+  General rival items previous name: '  <#e6e4dd>(←) Página Anterior  '
+  General rival items previous lore: [
+    ]
+  General rival items current name: <#9F88FB>%uclans_tag_nocolor%
+  General rival items current lore:
+  - ''
+  - ' &7Este es un gremio enemigo.  '
+  - ''
+  - ' <#B7B7B7>ᴘᴏᴅᴇʀ ʏ ɴɪᴠᴇʟ  '
+  - '  <#FFD43C>☆ &fNivel: <#C5FF8B>%uclans_level%  '
+  - ''
+  - ' <#B7B7B7>Información general:  '
+  - '  <#9D95FF>🛡 &fLíder: <#C0E5FF>%uclans_leader%  '
+  - '  <#8CF1FF>✉ &fTag: %uclans_tag_color%<reset>  '
+  - '  <#FFDC62>🔔 &fMiembros: <#FFF6A7>%uclans_count_members%  '
+  - ''
+  - '<#62FF54> ¡Click para revisar!  '
+  - ''
+  General ally title: <dark_gray>Aliados de %uclans_tag_nocolor%
+  General ally items fill name: ' '
+  General ally items fill lore: [
+    ]
+  General ally items back name: '  <#e6e4dd>(⟳) Volver  '
+  General ally items back lore: [
+    ]
+  General ally items next name: '  <#e6e4dd>(→) Siguiente Página  '
+  General ally items next lore: [
+    ]
+  General ally items previous name: '  <#e6e4dd>(←) Página Anterior  '
+  General ally items previous lore: [
+    ]
+  General ally items current name: <#B7FB8E>%uclans_tag_nocolor%
+  General ally items current lore:
+  - ''
+  - ' &7Este es un gremio aliado.  '
+  - ''
+  - ' <#B7B7B7>Poder y Nivel '
+  - '  <#FFD43C>☆ &fNivel: <#C5FF8B>%uclans_level%  '
+  - ''
+  - ' <#B7B7B7>Información general:  '
+  - '  <#9D95FF>🛡 &fLíder: <#C0E5FF>%uclans_leader%  '
+  - '  <#8CF1FF>✉ &fTag: %uclans_tag_color%<reset>  '
+  - '  <#FFDC62>🔔 &fMiembros: <#FFF6A7>%uclans_count_members%  '
+  - ''
+  - '<#62FF54> ¡Click para revisar!  '
+  - ''
+  General members title: <dark_gray>Miembros de %uclans_tag_nocolor%
+  General members items fill name: ' '
+  General members items fill lore: [
+    ]
+  General members items back name: '  <#e6e4dd>(⟳) Volver  '
+  General members items back lore: [
+    ]
+  General members items next name: '  <#e6e4dd>(→) Siguiente Página  '
+  General members items next lore: [
+    ]
+  General members items previous name: '  <#e6e4dd>(←) Página Anterior  '
+  General members items previous lore: [
+    ]
+  General members items invite name: <#9F88FB>Invitar jugadores
+  General members items invite lore:
+  - ''
+  - ' &7Trae más personas y llena  '
+  - ' &7tu clan para tener más poder.  '
+  - ''
+  - '<#62FF54> ¡Click para invitar!  '
+  - ''
+  General members items current name: <#9F88FB>%uclans_player%
+  General members items current lore:
+  - ''
+  - ' &7Este es un miembro del clan.  '
+  - ''
+  - ' <#FFDF37>⭐ &fRol: %uclans_player_role_formated%  '
+  - ''
+  - ' <#B7B7B7>Información general:  '
+  - '  <#AF3939>🗡 &fKDR: <#FF7E7E>%uclans_player_kills%/%uclans_player_deaths% (%uclans_player_kdr%)  '
+  - '  <#AFAFAF>⌚ &fMiembro desde: <#C1C1C1>%uclans_player_joindate_formated%  '
+  - '  <#887AC1>🛡 &fÚltima conexión: <#D1D0FF>%uclans_player_lastsee_formated%  '
+  - ''
+  - '<#62FF54> ¡Click para revisar su perfil!  '
+  - ''
+  General listhomes title: <blue>Lista de Bases <gray>| %uclans_tag_color%
+  General listhomes items fill name: ' '
+  General listhomes items fill lore: [
+    ]
+  General listhomes items back name: '  <#e6e4dd>(⟳) Volver  '
+  General listhomes items back lore: [
+    ]
+  General listhomes items next name: '  <#e6e4dd>(→) Siguiente Página  '
+  General listhomes items next lore: [
+    ]
+  General listhomes items previous name: '  <#e6e4dd>(←) Página Anterior  '
+  General listhomes items previous lore: [
+    ]
+  General listhomes items current name: <green>Base %uclans_home:{name}:name%
+  General listhomes items current lore:
+  - ''
+  - ' <yellow>Información de la Base'
+  - ' <gray>'
+  - ' <gray>Server: <green>%uclans_home:{name}:server%'
+  - ' <gray>Nombre: %uclans_home:{name}:name%'
+  - ' <gray>Localización: %uclans_home:<num>:location%'
+  General clan_allyhome title: '        <dark_gray>Bases de aliados '
+  General clan_allyhome items back name: '  <#e6e4dd>(⟳) Volver  '
+  General clan_allyhome items back lore: [
+    ]
+  General clan_allyhome items next name: '  <#e6e4dd>(→) Siguiente Página  '
+  General clan_allyhome items next lore: [
+    ]
+  General clan_allyhome items previous name: '  <#e6e4dd>(←) Página Anterior  '
+  General clan_allyhome items previous lore: [
+    ]
+  General clan_allyhome items current name: <#9F88FB>%uclans_home:{name}:name% &7(Clan %uclans_tag_nocolor%)
+  General clan_allyhome items current lore:
+  - ''
+  - ' &7Esta es una base del clan  '
+  - ' &7aliado %uclans_tag_nocolor%.  '
+  - ''
+  - ' <#B7B7B7>Información  '
+  - '  <#BEBEBE>✉ &fNombre: <#D0FFD7>%uclans_home:{name}:name%  '
+  - ''
+  - '<#62FF54> ¡Click para teletransportarse!  '
+  - ''
+  General clan_allyhome items fill name: ' '
+  General clan_allyhome items fill lore: [
+    ]
+  General invites title: '          <dark_gray>Invitaciones '
+  General invites items fill name: ' '
+  General invites items fill lore: [
+    ]
+  General invites items back name: '  <#e6e4dd>(⟳) Volver  '
+  General invites items back lore: [
+    ]
+  General invites items next name: '  <#e6e4dd>(→) Siguiente Página  '
+  General invites items next lore: [
+    ]
+  General invites items previous name: '  <#e6e4dd>(←) Página Anterior  '
+  General invites items previous lore: [
+    ]
+  General invites items current name: <#9F88FB>Invitación a %uclans_tag_nocolor%
+  General invites items current lore:
+  - ''
+  - ' &7Esta es una invitación a un clan.  '
+  - ''
+  - ' <#B7B7B7>Invitación del gremio:  '
+  - '  <#9074FF>🛡 Clan: <#ABA9FF>%uclans_tag_color%<reset>  '
+  - '  <#FFDC22>⭐ &fClasificación: <#FFC08>%uclans_patent_formated%  '
+  - '  <#FF79C1>❤ &fNivel: <#FFB4D8>%uclans_level%  '
+  - '  <#AAAAAA>✉ &fMiembros: <#CBCBCB>%uclans_count_members%  '
+  - ''
+  - '<#62FF54> ¡Click izq. para aceptar!  '
+  - '<#62FF54> ¡Click der. para rechazar!  '
+  - ''
+  General banner_home title: '       <dark_gray>Gestionar banner '
+  General banner_home items fill name: ' '
+  General banner_home items fill lore: [
+    ]
+  General banner_home items fill2 name: ' '
+  General banner_home items fill2 lore: [
+    ]
+  General banner_home items current name: <#9F88FB>Banner actual
+  General banner_home items current lore:
+  - '&8Información   '
+  - ''
+  - ' &7Este es el banner actual   '
+  - ' &7de tu clan.  '
+  - ''
+  - '&8El banner es el logo del clan.  '
+  - ''
+  General banner_home items upload name: <#9F88FB>Subir banner
+  General banner_home items upload lore:
+  - '&8ᴏᴘᴄɪᴏɴᴇs  '
+  - ''
+  - ' &7Edita el banner de tu clan   '
+  - ' &7usando un estandarte ya hecho.  '
+  - ''
+  - '<#62FF54> ¡Click para editar!  '
+  - ''
+  General banner_home items delete name: <#9F88FB>Eliminar banner
+  General banner_home items delete lore:
+  - '&8ᴏᴘᴄɪᴏɴᴇs  '
+  - ''
+  - ' &7Elimina el diseño actual   '
+  - ' &7del banner de tu clan.  '
+  - ''
+  - '<#62FF54> ¡Click para eliminar!  '
+  - ''
+  General banner_home items pre name: <#9F88FB>Plantillas
+  General banner_home items pre lore:
+  - '&8ᴏᴘᴄɪᴏɴᴇs  '
+  - ''
+  - ' &7Crea tu banner a partir   '
+  - ' &7de una plantilla.  '
+  - ''
+  - '<#62FF54> ¡Click para revisar!  '
+  - ''
+  General banner_home items back name: '  <#e6e4dd>(⟳) Volver  '
+  General banner_home items back lore: [
+    ]
+  General banner_delete title: '        <dark_gray>¿Estás seguro?</dark_gray> '
+  General banner_delete items fill name: ' '
+  General banner_delete items fill lore: [
+    ]
+  General banner_delete items confirm name: '  <#D1FF97>Confirmar  '
+  General banner_delete items confirm lore: [
+    ]
+  General banner_delete items cancel name: '  <#C84141>Cancelar  '
+  General banner_delete items cancel lore: [
+    ]
+  General banner_upload title: '          <dark_gray>Subir banner '
+  General banner_upload items fill name: ' '
+  General banner_upload items fill lore: [
+    ]
+  General banner_upload items fill2 name: '  <#9A98FB>ᴄᴏʟᴏᴄᴀ ᴇʟ ᴇsᴛᴀɴᴅᴀʀᴛᴇ ᴀǫᴜí  '
+  General banner_upload items fill2 lore: [
+    ]
+  General banner_upload items upload_slot name: ''
+  General banner_upload items upload_slot lore: [
+    ]
+  General banner_upload items back name: '  <#FB7070>Cancelar sᴜʙɪᴅᴀ  '
+  General banner_upload items back lore: [
+    ]
+  General banner_upload items confirm name: '  <#A2FB6B>ɢᴜᴀʀᴅᴀʀ ʙᴀɴɴᴇʀ  '
+  General banner_upload items confirm lore: [
+    ]
+  General clan_home items logger name: <#9F88FB>Logs del clan
+  General clan_home items logger lore:
+  - ''
+  - ' &7Revisa cuáles son todos los  '
+  - ' &7movimientos realizados en el clan.  '
+  - ''
+  - ' <#B7B7B7>Información  '
+  - '  <#BC9DFF>✉ &fLogs en total: <#BAB9FF>%uclans_logger_amount%  '
+  - ''
+  - '<#62FF54> ¡Click para revisar!  '
+  - ''
+  General clan_stats items join name: <#9F88FB>Unirse al clan
+  General clan_stats items join lore:
+  - '&8ᴏᴘᴄɪᴏɴᴇs  '
+  - ''
+  - ' &7Únete al clan rápidamente.  '
+  - ''
+  - '&8Si ya estás en un clan, te sacaremos  '
+  - '&8automáticamente para unirte a este.  '
+  - ''
+  General clan_settings items webhook name: <#9F88FB>Enlace a discord
+  General clan_settings items webhook lore:
+  - '&8ᴏᴘᴄɪᴏɴᴇs  '
+  - ''
+  - ' &7Gestiona un enlace a discord para  '
+  - ' &7las notificaciones de tu clan.  '
+  - ''
+  - ' <#B7B7B7>Información  '
+  - '  <#5FA148>✔ &fConectado: <#D2FFA5>%uclans_haswebhook_formated%  '
+  - '  <#DA9DFF>🛡 &fURL: <#F1C9FF>%uclans_webhook_urlshort%  '
+  - ''
+  - '&8Para hacer esto debes crear un webhook  '
+  - '&8en un canal de discord y copiar la URL.  '
+  - ''
+  - '<#62FF54> ¡Click izq. para cambiar!  '
+  - '<#62FF54> ¡Click der. para resetear!  '
+  - ''
+  General clan_top items only_open name: <#9F88FB>Privacidad de clanes
+  General clan_top items only_open lore:
+  - '&8ᴏᴘᴄɪᴏɴᴇs  '
+  - ''
+  - ' &7Elige si quieres ver sólo  '
+  - ' &7los clanes públicos.  '
+  - ''
+  - ' <#B7B7B7>Información  '
+  - '  <#AB9EFD>🛡 &fEstado: {state}  '
+  - ''
+  - '<#62FF54> ¡Click para alternar!  '
+  - ''
+  General banner_home_pre title: '             &8Plantillas '
+  General banner_home_pre items back name: '  <#e6e4dd>(⟳) Volver  '
+  General banner_home_pre items back lore: [
+    ]
+  General banner_home_pre items next name: '  <#e6e4dd>(→) Siguiente Página  '
+  General banner_home_pre items next lore: [
+    ]
+  General banner_home_pre items previous name: '  <#e6e4dd>(←) Página Anterior  '
+  General banner_home_pre items previous lore: [
+    ]
+  General banner_home_pre items current name: <#9F88FB>%name%
+  General banner_home_pre items current lore:
+  - '&8ᴘʟᴀɴᴛɪʟʟᴀs  '
+  - ''
+  - ' &7Esta es una plantilla  '
+  - ' &7de banner. '
+  - ''
+  - '<#62FF54> ¡Click para seleccionar!  '
+  - ''
+  General banner_home_pre items fill name: ' '
+  General banner_home_pre items fill lore: [
+    ]
+  General banner_home_pre items fill2 name: ' '
+  General banner_home_pre items fill2 lore: [
+    ]
+  General banner_home_pre items fill3 name: ' '
+  General banner_home_pre items fill3 lore: [
+    ]
+  General banner_home_pre items common name: '  <#9DFB7C>Ver más comunes  '
+  General banner_home_pre items common lore: [
+    ]
+  General banner_home_pre items common_current name: '  <#9DFB7C>↓ Ver más comunes ↓  '
+  General banner_home_pre items common_current lore: [
+    ]
+  General banner_home_pre items head name: '  <#FB8989>Ver cabezas  '
+  General banner_home_pre items head lore: [
+    ]
+  General banner_home_pre items head_current name: '  <#FB8989>↓ Ver cabezas ↓  '
+  General banner_home_pre items head_current lore: [
+    ]
+  General banner_home_pre items banner name: '  <#93EFFB>Ver banners  '
+  General banner_home_pre items banner lore: [
+    ]
+  General banner_home_pre items banner_current name: '  <#93EFFB>↓ Ver banners ↓  '
+  General banner_home_pre items banner_current lore: [
+    ]
+  General clan_logger title: ({timer})
+  General clan_logger items fill name: ' '
+  General clan_logger items fill lore: [
+    ]
+  General clan_logger items fill2 name: ' '
+  General clan_logger items fill2 lore: [
+    ]
+  General clan_logger items current name: '<#9F88FB>Ejecutor: %uclans_logger:{id}:plugin%'
+  General clan_logger items current lore:
+  - ''
+  - ' <#B7B7B7>Información  '
+  - '  <#ACACAC>⌚ &fFecha <#79AFFF>%uclans_logger:{id}:date%  '
+  - '  <#AF3737>❌ &fExpira en: <#FFA4BA>%uclans_logger:{id}:expires%  '
+  - ' '
+  - ' <#DCFF79>✉ &fDetalles:  '
+  - '   <gray>%uclans_logger:{id}:text%  '
+  - ''
+  General clan_logger items clear name: <#9F88FB>Limpiar logs
+  General clan_logger items clear lore:
+  - ''
+  - ' &7Elimina todos los registros  '
+  - ' &7disponibles hasta el momento.  '
+  - ''
+  - '<#C13939>¡Esto no puede deshacerse! ❌  '
+  - ''
+  - '<#62FF54> ¡Click para limpiar!  '
+  - ''
+  General clan_logger items next name: '  <#e6e4dd>(→) Siguiente Página  '
+  General clan_logger items next lore: [
+    ]
+  General clan_logger items previous name: '  <#e6e4dd>(←) Página Anterior  '
+  General clan_logger items previous lore: [
+    ]
+  General clan_logger items back name: '  <#e6e4dd>(⟳) Volver  '
+  General clan_logger items back lore: [
+    ]
+  General clan_logger items filter_all name: '  <#C183FF>ᴠᴇʀ ᴛᴏᴅᴏs ʟᴏs ʟᴏɢs  '
+  General clan_logger items filter_all lore: [
+    ]
+  General clan_logger items filter_all_current name: '  <#C183FF>↓ ᴠᴇʀ ᴛᴏᴅᴏs ʟᴏs ʟᴏɢs ↓  '
+  General clan_logger items filter_all_current lore: [
+    ]
+  General clan_logger items filter_daily name: '  <#A2ABFF>ᴠᴇʀ ᴘᴏʀ ᴅíᴀ  '
+  General clan_logger items filter_daily lore: [
+    ]
+  General clan_logger items filter_daily_current name: '  <#A2ABFF>↓ ᴠᴇʀ ᴘᴏʀ ᴅíᴀ ↓  '
+  General clan_logger items filter_daily_current lore: [
+    ]
+  General clan_logger items filter_weekly name: '  <#FFED90>ᴠᴇʀ ᴘᴏʀ sᴇᴍᴀɴᴀ  '
+  General clan_logger items filter_weekly lore: [
+    ]
+  General clan_logger items filter_weekly_current name: '  <#FFED90>↓ ᴠᴇʀ ᴘᴏʀ sᴇᴍᴀɴᴀ ↓  '
+  General clan_logger items filter_weekly_current lore: [
+    ]
+  General clan_logger items filter_monthly name: '  <#8CF1FF>ᴠᴇʀ ᴘᴏʀ ᴍᴇs  '
+  General clan_logger items filter_monthly lore: [
+    ]
+  General clan_logger items filter_monthly_current name: '  <#8CF1FF>↓ ᴠᴇʀ ᴘᴏʀ ᴍᴇs ↓  '
+  General clan_logger items filter_monthly_current lore: [
+    ]
+  General clan_logger items filter_yearly name: '  <#FDB1FF>ᴠᴇʀ ᴘᴏʀ ᴀñᴏ  '
+  General clan_logger items filter_yearly lore: [
+    ]
+  General clan_logger items filter_yearly_current name: '  <#FDB1FF>↓ ᴠᴇʀ ᴘᴏʀ ᴀñᴏ ↓  '
+  General clan_logger items filter_yearly_current lore: [
+    ]
+  General clear_logger_confirm title: '        <dark_gray>¿Estás seguro?</dark_gray> '
+  General clear_logger_confirm items fill name: ' '
+  General clear_logger_confirm items fill lore: [
+    ]
+  General clear_logger_confirm items confirm name: '  <#D1FF97>Confirmar  '
+  General clear_logger_confirm items confirm lore: [
+    ]
+  General clear_logger_confirm items cancel name: '  <#C84141>Cancelar  '
+  General clear_logger_confirm items cancel lore: [
+    ]
+  Common: ''
+  Common back name: <red>Come back
+  Common back lore:
+  - ''
+  - ' <yellow>Click to Come back.'
+  Common next name: <green>Next page
+  Common next lore:
+  - ''
+  - ' <yellow>Click to proceed.'
+  Common previous name: <green>Previous page
+  Common previous lore:
+  - ''
+  - ' <yellow>Click to Come back.'
+  Common fill name: ' '
+  Common fill lore: [
+    ]
+  General: ''
+  General clan_home items mail name: <green>Clan mailbox
+  General clan_home items mail lore:
+  - ' <yellow>Mail received'
+  - ' <gray>'
+  - ' <gray>Total: <green>%uclans_mail_amount%'
+  - ' <gray>Unread: <green>%uclans_mail_amount_unread%'
+  - ' '
+  - ' <yellow>Click to open.'
+  General clan_home items levelup name: <green>Clan Levelup
+  General clan_home items levelup lore:
+  - ' '
+  - ' <gray>Current: <aqua>%uclans_level%<gray>/<aqua>%uclans_max_level%'
+  - ' <gray>Requirements for the next: <aqua>%uclans_has_next_requeriments_level_formated%'
+  - ' '
+  - ' <yellow>Click to open.'
+  General clan_home items rewards name: <green>Rewards Center
+  General clan_home items rewards lore:
+  - ' '
+  - ' <gray>To claim: <aqua>%uclans_player_rewards_amount%'
+  - ' '
+  - ' <yellow>Click to open.'
+  General clan_actions items receivemailallies name: <green>Mail from allies
+  General clan_actions items receivemailallies lore:
+  - ' '
+  - ' <white>State: %uclans_actions_state:RECEIVEMAILALLIES%'
+  - ''
+  - ' <yellow>Click to toggle '
+  - ' '
+  - ' <red>When disabled, your clan'
+  - <red>will not receive mail from allies.
+  General clan_actions items receivemailall name: <green>Mail from All
+  General clan_actions items receivemailall lore:
+  - ' '
+  - ' <white>State: %uclans_actions_state:RECEIVEMAILALL%'
+  - ''
+  - ' <yellow>Click to toggle '
+  - ' '
+  - ' <red>When disabled, your clan'
+  - <red>will not receive mail from All clans.
+  General rival items add name: <green>Find new rivals.
+  General rival items add lore:
+  - ''
+  - ' <yellow>Click to open.'
+  General ally items add name: <green>Find new allies
+  General ally items add lore:
+  - ''
+  - ' <yellow>Click to open.'
+  General members items onlines name: <green>Online players?
+  General members items onlines lore:
+  - ''
+  - ' <white>State: <red>{state}'
+  - ' <yellow>Click to filter.'
+  General clan_mail title: <blue>Clan Mailbox <gray>| <green>{timer}
+  General clan_mail items current name: '<white>Origin:  <green>%uclans_mail:{id}:from%'
+  General clan_mail items current lore:
+  - ' '
+  - ' <white>Date: <aqua>%uclans_mail:{id}:date% <dark_gray>(Expires: %uclans_mail:{id}:expires%)'
+  - ' '
+  - ' <gray>- <yellow>%uclans_mail:{id}:text%'
+  General clan_mail items clear name: <green>Clear all mailbox
+  General clan_mail items clear lore:
+  - ''
+  - ' <yellow>Click to clear.'
+  - ''
+  - <red>! This cannot be undone
+  General clan_mail items filter_all name: '<green>Filter: <aqua>All'
+  General clan_mail items filter_all lore:
+  - ''
+  - ' <yellow>Click to apply filter.'
+  General clan_mail items filter_all_current name: '<green>Filter: <aqua>All'
+  General clan_mail items filter_all_current lore:
+  - ''
+  - ' <green>Current filter'
+  General clan_mail items filter_unread name: '<green>Filter: <aqua>Unread'
+  General clan_mail items filter_unread lore:
+  - ''
+  - ' <yellow>Click to apply filter.'
+  General clan_mail items filter_unread_current name: '<green>Filter: <aqua>Unread'
+  General clan_mail items filter_unread_current lore:
+  - ''
+  - ' <green>Current filter'
+  General clan_mail items filter_read name: '<green>Filter: <aqua>Read'
+  General clan_mail items filter_read lore:
+  - ''
+  - ' <yellow>Click to apply filter.'
+  General clan_mail items filter_read_current name: '<green>Filter: <aqua>Read'
+  General clan_mail items filter_read_current lore:
+  - ''
+  - ' <green>Current filter'
+  General clear_mail_confirm title: <red>Confirm clear mailbox?
+  General clear_mail_confirm items confirm name: <green>Confirm
+  General clear_mail_confirm items confirm lore:
+  - ''
+  - ' <red>Click to confirm.'
+  General clear_mail_confirm items cancel name: <green>Cancel
+  General clear_mail_confirm items cancel lore:
+  - ''
+  - ' <yellow>Click to cancel.'
+  General levelup_confirm title: <red>Confirm Levelup?
+  General levelup_confirm items confirm name: <green>Confirm
+  General levelup_confirm items confirm lore:
+  - ''
+  - ' <red>Click to confirm.'
+  General levelup_confirm items cancel name: <green>Cancel
+  General levelup_confirm items cancel lore:
+  - ''
+  - ' <yellow>Click to cancel.'
+  General levelup_home title: <blue>Clan Levelup <gray>| <aqua>%uclans_level%<gray>/<aqua>%uclans_max_level%
+  General levelup_home items current name: '<green>Level: <aqua>{level}'
+  General levelup_home items current lore:
+  - ' '
+  - ' <white>Contains rewards: <aqua>{has_rewards}'
+  - '{REWARDS}'
+  - ' <Yellow>Levelup Requeriments:'
+  - '{REQUERIMENTS}'
+  - ''
+  - '{ACTION}'
+  General levelup_home items levelup name: '<green>Level: <aqua>{level}'
+  General levelup_home items levelup lore:
+  - ' '
+  - ' <green>Level passed successfully!'
+  - ' <yellow>Rewards have been sent to'
+  - <yellow>the collection box.
+  General levelup_home items surprise name: '<green><bold>Surprise</bold></green> <gray>(<green>Level: <aqua>{level}<gray>)'
+  General levelup_home items surprise lore:
+  - ' '
+  - ' <green>Level passed successfully!'
+  - ' <yellow>Your clan will receive a surprise reward!'
+  - ''
+  - ' <green><bold>Click to collect!'
+  General levelup_home items surprise_collected name: '<red><bold>Surprise</bold></red> <gray>(<green>Level: <aqua>{level}<gray>)'
+  General levelup_home items surprise_collected lore:
+  - ' '
+  - ' <green>Level passed successfully!'
+  - ' <yellow>Surprise reward!'
+  - ''
+  - ' <red>Already collected!'
+  General levelup_home items finallist name: '<red><bold>End Level</bold></red> <gray>(<green>Level: <aqua>{level}<gray>)'
+  General levelup_home items finallist lore:
+  - ' '
+  - ' <yellow>This is the end. Your clan has '
+  - <yellow>reached the maximum level, collect
+  - <yellow>all the rewards.
+  - ''
+  - ' <green><bold>Congratulations!'
+  General levelup_home items rewards name: <green>Rewards Center
+  General levelup_home items rewards lore:
+  - ' '
+  - ' <white>To claim: <aqua>%uclans_player_rewards_amount%'
+  - ''
+  - ' <yellow>Click to open.'
+  General levelup_rewards title: <blue>Rewards Center <gray>| <aqua>%uclans_player_rewards_amount%
+  General levelup_rewards items current name: <green>{description}
+  General levelup_rewards items current lore:
+  - ' '
+  - ' <white>Sender: <aqua>{sender}'
+  - ' <white>Date: <aqua>{date}'
+  - ' <white>Rewards:'
+  - '{REWARDS}'
+  - ' <green><bold>Click to collect!'
+  General clan_rival_search title: <blue>Find for rivalries <gray>| <aqua>{page}<gray>/<aqua>{pages}
+  General clan_rival_search items current name: <green>Clan %uclans_tag_color%
+  General clan_rival_search items current lore:
+  - ''
+  - ' <yellow>Clan Information'
+  - ' <gray>'
+  - ' <gray>Level: <green>%uclans_level%'
+  - ' <gray>'
+  - ' <gray>Tag: <aqua>%uclans_tag_color%'
+  - ' <gray>Leader: <aqua>%uclans_leader%'
+  - ' <gray>Members: <aqua>%uclans_count_members%'
+  - ''
+  - ' <red>Click to add.'
+  General clan_ally_search title: <blue>Find for alliances <gray>| <aqua>{page}<gray>/<aqua>{pages}
+  General clan_ally_search items current name: <green>Clan %uclans_tag_color%
+  General clan_ally_search items current lore:
+  - ''
+  - ' <yellow>Clan Information'
+  - ' <gray>'
+  - ' <gray>Level: <green>%uclans_level%'
+  - ' <gray>'
+  - ' <gray>Tag: <aqua>%uclans_tag_color%'
+  - ' <gray>Leader: <aqua>%uclans_leader%'
+  - ' <gray>Members: <aqua>%uclans_count_members%'
+  - ''
+  - ' <red>Click to add.'
+  General anvil_clancreate title: <blue>Create a new clan!
+  General anvil_clancreate items left name: <white>Write your text above
+  General anvil_clancreate items left lore:
+  - ' <white>Write your text above'
+  General anvil_clancreate items right name: <red>Go back
+  General anvil_clancreate items right lore:
+  - ''
+  - ' <yellow>Click to Come back.'
+  General anvil_clancreate items output name: ' '
+  General anvil_clancreate items output lore:
+  - ''
+  - ' <yellow>Click to create.'
+  General anvil_clanhomecreate title: <blue>Create a clan home!
+  General anvil_clanhomecreate items left name: <white>Write your text above
+  General anvil_clanhomecreate items left lore:
+  - ' <white>Write your text above'
+  General anvil_clanhomecreate items right name: <red>Go back
+  General anvil_clanhomecreate items right lore:
+  - ''
+  - ' <yellow>Click to Come back.'
+  General anvil_clanhomecreate items output name: ' '
+  General anvil_clanhomecreate items output lore:
+  - ''
+  - ' <yellow>Create a new home.'
+  General anvil_changenickname title: <blue>Change nickname!
+  General anvil_changenickname items left name: <white>Write your text above
+  General anvil_changenickname items left lore:
+  - ' <white>Write your text above'
+  General anvil_changenickname items right name: <red>Go back
+  General anvil_changenickname items right lore:
+  - ''
+  - ' <yellow>Click to Come back.'
+  General anvil_changenickname items output name: ' '
+  General anvil_changenickname items output lore:
+  - ''
+  - ' <yellow>Click to change.'
+  General anvil_clandiscordcreatewebhook title: <blue>New webhook!
+  General anvil_clandiscordcreatewebhook items left name: <white>Write your text above
+  General anvil_clandiscordcreatewebhook items left lore:
+  - ' <white>Write your text above'
+  General anvil_clandiscordcreatewebhook items right name: <red>Go back
+  General anvil_clandiscordcreatewebhook items right lore:
+  - ''
+  - ' <yellow>Click to Come back.'
+  General anvil_clandiscordcreatewebhook items output name: ' '
+  General anvil_clandiscordcreatewebhook items output lore:
+  - ''
+  - ' <yellow>Click to create.'
+  General anvil_clanmodtag title: <blue>Change clan tag!
+  General anvil_clanmodtag items left name: <white>Write your text above
+  General anvil_clanmodtag items left lore:
+  - ' <white>Write your text above'
+  General anvil_clanmodtag items right name: <red>Go back
+  General anvil_clanmodtag items right lore:
+  - ''
+  - ' <yellow>Click to Come back.'
+  General anvil_clanmodtag items output name: ' '
+  General anvil_clanmodtag items output lore:
+  - ''
+  - ' <yellow>Click to change clan tag.'
+  General anvil_clandesc title: <blue>Create clan desc!
+  General anvil_clandesc items left name: <white>Write your text above
+  General anvil_clandesc items left lore:
+  - ' <white>Write your text above'
+  General anvil_clandesc items right name: <red>Go back
+  General anvil_clandesc items right lore:
+  - ''
+  - ' <yellow>Click to Come back.'
+  General anvil_clandesc items output name: ' '
+  General anvil_clandesc items output lore:
+  - ''
+  - ' <yellow>Click to change clan desc.'
+  General admin_home title: <blue>Clans Admin Home
+  General admin_home items extensions name: <green>Extensions
+  General admin_home items extensions lore:
+  - ' '
+  - ' <white>Instaled: <aqua>%uclans_extensions_all_instaled%<gray>/<aqua>%uclans_extensions_all_oficial%'
+  - ' <yellow>Click to open.'
+  General admin_home items addons name: <green>Addons
+  General admin_home items addons lore:
+  - ' '
+  - ' <white>Instaled: <aqua>%uclans_addons_all_instaled%<gray>/<aqua>%uclans_addons_all_oficial%'
+  - ' <yellow>Click to open.'
+  General admin_home items languages name: <green>Language
+  General admin_home items languages lore:
+  - ' '
+  - ' <white>Current: <aqua>%uclans_current_lang%'
+  - ' <yellow>Click to open.'
+  General admin_home items reload name: <red>Reload the plugin.
+  General admin_home items reload lore:
+  - ' '
+  - <yellow>Click to close and reload.
+  General admin_home items clans name: <red>All Clans.
+  General admin_home items clans lore:
+  - ' '
+  - <yellow>Click to view and edit.
+  General admin_home items players name: <red>All Players.
+  General admin_home items players lore:
+  - ' '
+  - <yellow>Click to view and edit.
+  General admin_home items help name: <green>UClans help
+  General admin_home items help lore:
+  - ' '
+  - <yellow>Click to see command list.
+  General admin_extension title: <Blue>Extensions Settings
+  General admin_extension items all name: <green>All extensions
+  General admin_extension items all lore:
+  - ' '
+  - <yellow>Click to open
+  General admin_extension items instaled name: <green>Instaled extensions
+  General admin_extension items instaled lore:
+  - ' '
+  - <yellow>Click to open.
+  General admin_extension items reload name: <green>Reload extensions
+  General admin_extension items reload lore:
+  - ' '
+  - <yellow>Click to reload.
+  General admin_extension_list title: <Blue>Extensions <gray>| <aqua>{type}
+  General admin_extension_list items current_all name: <green>{name}
+  General admin_extension_list items current_all lore:
+  - ' '
+  - ' <white>Name: <aqua>{name}'
+  - ' <white>State: <aqua>{state}'
+  - ' <white>Downloaded: <aqua>{downloaded}'
+  - ''
+  - <yellow>LEFT-CLICK to download.
+  General admin_extension_list items current_instaled name: <green>{name}
+  General admin_extension_list items current_instaled lore:
+  - ' '
+  - ' <white>Name: <aqua>{name}'
+  - ' <white>Status: <aqua>{status}'
+  - ' <white>Author: <aqua>{author}'
+  - ' <white>Version: <aqua>{version}'
+  - ' <white>Description: <aqua>{description}'
+  - ' <white>Category: <aqua>{category}'
+  - ''
+  - <yellow>LEFT-CLICK to update.
+  General admin_languages title: <blue>Languages <gray>| <aqua>%uclans_current_lang%
+  General admin_languages items current name: <green>Language {id}
+  General admin_languages items current lore:
+  - ' '
+  - ' <yellow>Click to change.'
+  General admin_languages items language name: <green>Language %uclans_current_lang%
+  General admin_languages items language lore:
+  - ' '
+  - ' <white>Current: <aqua>%uclans_current_lang%'
+  General admin_clans_home title: <blue>All Clans <gray>| <aqua>{page}<gray>/<aqua>{pages}
+  General admin_clans_home items current name: <green>Clan %uclans_tag_color%
+  General admin_clans_home items current lore:
+  - ''
+  - ' <yellow>Clan Information'
+  - ' <gray>'
+  - ' <gray>Level: <green>%uclans_level%'
+  - ' <gray>'
+  - ' <gray>Tag: <aqua>%uclans_tag_color%'
+  - ' <gray>Leader: <aqua>%uclans_leader%'
+  - ' <gray>Members: <aqua>%uclans_count_members%'
+  - ''
+  - ' <yellow>Click to edit.'
+  General admin_clan_edit title: <blue>Clan Edit <gray>| <aqua>%uclans_tag_color%
+  General admin_players_home title: <blue>All Players <gray>| <aqua>{page}<gray>/<aqua>{pages}
+  General admin_players_home items current name: <green>%uclans_player%
+  General admin_players_home items current lore:
+  - ''
+  - ' <gray>Clan: <aqua>%uclans_hasclan_formated%'
+  - ' <gray>Role: <aqua>%uclans_player_role_formated%'
+  - ' <gray>Leader: <aqua>%uclans_leader_formated%'
+  - ' '
+  - ' <gray>Nickname: <aqua>%uclans_player%'
+  - ' <gray>Kdr: <aqua>%uclans_player_kills%<dark_gray>/<aqua>%uclans_player_deaths% <dark_gray>(%uclans_player_kdr%)'
+  - ' <gray>Entry into: <aqua>%uclans_player_joindate_formated%'
+  - ' <gray>Last Seen: <aqua>%uclans_player_lastsee_formated%'
+  - ''
+  - ' <yellow>Click to edit.'
+  General admin_player_edit title: <blue>Player Edit <gray>| <aqua>%uclans_player_name%
+  General admin_addons_home title: <blue>Addons <gray>| <aqua>%uclans_addons_all_instaled%<gray>/<aqua>%uclans_addons_all_oficial%
+  General admin_addons_home items current name: '<green>Addon: <aqua>{name}'
+  General admin_addons_home items current lore:
+  - ' '
+  - '<white>Instaled: <aqua>{instaled}'
+  - ''
+  - '<white>Name: <aqua>{name}'
+  - '<white>Version: <aqua>{version}'
+  - '<white>Description: <aqua>{description}'
+  - ''
+  - '<white>Buy Url: <green>{download_url}'
+  - '<white>Price: <green>${price} <gray>(USD)'
+  - ''
+  - ' <yellow>Click to BUY.'
+  General admin_addons_home items current_instaled name: '<green>Addon: <aqua>{name}'
+  General admin_addons_home items current_instaled lore:
+  - ' '
+  - '<white>Instaled: <aqua>{instaled}'
+  - '<white>Enabled: <aqua>{enabled}'
+  - ''
+  - '<white>Name: <aqua>{name}'
+  - '<white>Version: <aqua>{version}'
+  - '<white>Description: <aqua>{description}'
+  - ''
+  - '<white>Download Url: <green>{download_url}'
+  - ''
+  - ' <yellow>LEFT-CLICK to reload.'
+  - ' <red>RIGHT-CLICK to toggle.'
+  General admin_addons_home items more name: <green>More Addons?
+  General admin_addons_home items more lore:
+  - ' '
+  - ' <yellow>Visit the official store: '
+  - ''
+  - ' <green>https://polymart.org/team/ulrichcraft.99'
+  - ''
+  - ' <yellow>There you will find other compatible '
+  - <yellow>addons as well as incredible plugins to enhance
+  - <yellow>your server!
+  - ''
+  - ' <aqua>CLICK!'

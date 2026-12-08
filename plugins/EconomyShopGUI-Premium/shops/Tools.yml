@@ -1,0 +1,141 @@
+pages:
+  page1:
+    items:
+      '1':
+        material: black_stained_glass_pane
+      '2':
+        material: black_stained_glass_pane
+      '3':
+        material: black_stained_glass_pane
+      '4':
+        material: black_stained_glass_pane
+      '5':
+        material: black_stained_glass_pane
+      '6':
+        material: black_stained_glass_pane
+      '7':
+        material: black_stained_glass_pane
+      '8':
+        material: black_stained_glass_pane
+      '9':
+        material: black_stained_glass_pane
+      '10':
+        material: black_stained_glass_pane
+      '11':
+        material: STONE_PICKAXE
+        buy: 333
+        sell: 10
+      '12':
+        material: IRON_PICKAXE
+        buy: 1667
+        sell: 50
+      '13':
+        material: GOLDEN_PICKAXE
+        buy: 2667
+        sell: 80
+      '14':
+        material: DIAMOND_PICKAXE
+        buy: 5000
+        sell: 150
+      '15':
+        material: NETHERITE_PICKAXE
+        buy: 16667
+        sell: 500
+      '16':
+        material: black_stained_glass_pane
+      '17':
+        material: LEAD
+        buy: 1000
+        sell: 30
+      '18':
+        material: black_stained_glass_pane
+      '19':
+        material: black_stained_glass_pane
+      '20':
+        material: STONE_AXE
+        buy: 333
+        sell: 10
+      '21':
+        material: IRON_AXE
+        buy: 1667
+        sell: 50
+      '22':
+        material: GOLDEN_AXE
+        buy: 2667
+        sell: 80
+      '23':
+        material: DIAMOND_AXE
+        buy: 5000
+        sell: 150
+      '24':
+        material: NETHERITE_AXE
+        buy: 16667
+        sell: 500
+      '25':
+        material: black_stained_glass_pane
+      '26':
+        material: FLINT_AND_STEEL
+        buy: 1250
+        sell: 38
+      '27':
+        material: black_stained_glass_pane
+      '28':
+        material: black_stained_glass_pane
+      '29':
+        material: STONE_SHOVEL
+        buy: 333
+        sell: 10
+      '30':
+        material: IRON_SHOVEL
+        buy: 1667
+        sell: 50
+      '31':
+        material: GOLDEN_SHOVEL
+        buy: 2667
+        sell: 80
+      '32':
+        material: DIAMOND_SHOVEL
+        buy: 5000
+        sell: 150
+      '33':
+        material: NETHERITE_SHOVEL
+        buy: 16667
+        sell: 500
+      '34':
+        material: black_stained_glass_pane
+      '35':
+        material: FISHING_ROD
+        buy: 1250
+        sell: 38
+      '36':
+        material: black_stained_glass_pane
+      '37':
+        material: black_stained_glass_pane
+      '38':
+        material: STONE_HOE
+        buy: 333
+        sell: 10
+      '39':
+        material: IRON_HOE
+        buy: 1667
+        sell: 50
+      '40':
+        material: GOLDEN_HOE
+        buy: 2667
+        sell: 80
+      '41':
+        material: DIAMOND_HOE
+        buy: 5000
+        sell: 150
+      '42':
+        material: NETHERITE_HOE
+        buy: 16667
+        sell: 500
+      '43':
+        material: black_stained_glass_pane
+      '44':
+        material: SHEARS
+        buy: 1000
+        sell: 30
+      '45':
+        material: black_stained_glass_pane

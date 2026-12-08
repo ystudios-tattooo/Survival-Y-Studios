@@ -1,0 +1,6 @@
+name: celesteMint
+kits:
+  Usuario:
+    cooldown: 1767942231019
+    one_time: false
+    bought: false

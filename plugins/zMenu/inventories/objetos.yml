@@ -1,0 +1,362 @@
+name: '  &8☠ &8Intercambio de &lObjetos &r&8☠'
+size: 45
+items:
+  '0':
+    item:
+      material: BLACK_STAINED_GLASS_PANE
+      name: '&f'
+    slots:
+    - 0-8
+    - 9-10
+    - 16-19
+    - 19-20
+    - 25-26
+    - 27-35
+    - 36-39
+    - 22-22
+    - 24-24
+    - 40-45
+  'cristal':
+    slot: 11
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "85"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 85"
+    - "give %player% end_crystal 2"
+    item:
+      material: END_CRYSTAL
+      name: "&fCRISTAL DEL &e&lEND (X2)"
+      lore: 
+      - "&8(Item Intercambio)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      - " &fen el inventario."
+      -  ""
+      -  " &e&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e85 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: END_CRYSTAL
+        name: "&fCRISTAL DEL &e&lEND (X2)"
+        lore: 
+        - "&8(Item Intercambio)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        - " &fen el inventario."
+        -  ""
+        -  " &e&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e85 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'obsidiana':
+    slot: 12
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "35"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 35"
+    - "give %player% obsidian 8"
+    item:
+      material: OBSIDIAN
+      name: "&e&lOBSIDIANA (X8)"
+      lore: 
+      - "&8(Item Intercambio)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      - " &fen el inventario."
+      -  ""
+      -  " &e&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e35 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: OBSIDIAN
+        name: "&e&lOBSIDIANA (X8)"
+        lore: 
+        - "&8(Item Intercambio)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        - " &fen el inventario."
+        -  ""
+        -  " &e&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e35 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'totem':
+    slot: 13
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "950"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 950"
+    - "give %player% totem 1"
+    item:
+      material: TOTEM_OF_UNDYING
+      name: "&e&lTOTEM"
+      lore: 
+      - "&8(Item Intercambio)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      - " &fen el inventario."
+      -  ""
+      -  " &e&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e950 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: TOTEM_OF_UNDYING
+        name: "&e&lTOTEM"
+        lore: 
+        - "&8(Item Intercambio)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        - " &fen el inventario."
+        -  ""
+        -  " &e&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e950 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'nucleo':
+    slot: 14
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "65"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 65"
+    - "give %player% heavy_core 1"
+    item:
+      material: HEAVY_CORE
+      name: "&fNÚCLEO &e&lPESADO"
+      lore: 
+      - "&8(Item Intercambio)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      - " &fen el inventario."
+      -  ""
+      -  " &e&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e65 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: HEAVY_CORE
+        name: "&fNÚCLEO &e&lPESADO"
+        lore: 
+        - "&8(Item Intercambio)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        - " &fen el inventario."
+        -  ""
+        -  " &e&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e65 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'viento':
+    slot: 15
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "150"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 150"
+    - "give %player% wind_charge 1"
+    item:
+      material: WIND_CHARGE
+      name: "&fCARGA DE VIENTO &e&l(X16)"
+      lore: 
+      - "&8(Item Intercambio)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      - " &fen el inventario."
+      -  ""
+      -  " &e&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e150 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: WIND_CHARGE
+        name: "&fCARGA DE VIENTO &e&l(X16)"
+        lore: 
+        - "&8(Item Intercambio)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        - " &fen el inventario."
+        -  ""
+        -  " &e&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e150 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'cohetes':
+    slot: 21
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "75"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 75"
+    - "give %player% FIREWORK_ROCKET 12"
+    item:
+      material: FIREWORK_ROCKET
+      name: "&fCOHETES DE VUELO &e&l(X12)"
+      lore: 
+      - "&8(Item Intercambio)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      - " &fen el inventario."
+      -  ""
+      -  " &e&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e75 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: FIREWORK_ROCKET
+        name: "&fCOHETES DE VUELO &e&l(X12)"
+        lore: 
+        - "&8(Item Intercambio)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        - " &fen el inventario."
+        -  ""
+        -  " &e&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e75 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'xp':
+    slot: 23
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "85"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 85"
+    - "give %player% EXPERIENCE_BOTTLE 2"
+    item:
+      material: EXPERIENCE_BOTTLE
+      name: "&fFRASCOS DE XP &e&l(X2)"
+      lore: 
+      - "&8(Item Intercambio)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      - " &fen el inventario."
+      -  ""
+      -  " &e&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e85 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: EXPERIENCE_BOTTLE
+        name: "&fFRASCOS DE XP &e&l(X2)"
+        lore: 
+        - "&8(Item Intercambio)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        - " &fen el inventario."
+        -  ""
+        -  " &e&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e85 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'volver':
+      slot: 36
+      consoleCommands:
+      - "zmenu open zmenu:tiendacoins %player%"
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWMxNDYwMGFjZTUwNjk1YzdjOWJjZjA5ZTQyYWZkOWY1M2M5ZTIwZGFhMTUyNGM5NWRiNDE5N2RkMzExNjQxMiJ9fX0='
+        name: '&fRegresar &8» #EA3131&lV#AC2929&lO#AC2929&lL#AC2929&lV#EA3131&lE#EA3131&lR'
+        lore:
+          - '&8Acceso directo'
+          - ''
+          - ' &fAl interactuar con este icono'
+          - ' &fse abrirá el menú'
+          - ' &fde teletransportes.'
+          - ' '
+          - '#AC2929¡Clic para abrir!'

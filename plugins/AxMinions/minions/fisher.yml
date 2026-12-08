@@ -1,0 +1,133 @@
+name: <#00EEFF>ᴘᴇsᴄᴀᴅᴏʀ <white>[ᴍɪɴɪᴏɴ]
+
+entity:
+  name: <level_color>[<level>] <#00EEFF>ᴘᴇsᴄᴀᴅᴏʀ <white>[ᴍɪɴɪᴏɴ] <gray>[<owner>]
+
+tool:
+  material:
+  - FISHING_ROD
+
+item:
+  type: player_head
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWMxNWU1ZmI1NmZhMTZiMDc0N2IxYmNiMDUzMzVmNTVkMWZhMzE1NjFjMDgyYjVlMzY0M2RiNTU2NTQxMDg1MiJ9fX0=
+  name: <#00EEFF>ᴘᴇsᴄᴀᴅᴏʀ <white>[ᴍɪɴɪᴏɴ]
+  lore:
+  - ''
+  - ' <gray>- <white>Pesca peces.'
+  - ''
+  - '<#00EEFF>• ᴇsᴛᴀᴅɪsᴛɪᴄᴀs'
+  - ' <#00EEFF>❙ <white>ɴɪᴠᴇʟ: <#FFEEAA><level>'
+  - ' <#00EEFF>❙ <white>ᴘᴇᴄᴇs ᴘᴇsᴄᴀᴅᴏs: <#FFEEAA><actions>'
+  - ''
+  - <#00EEFF><b>[!]</b> ¡Coloca el minion y dale una caña de pescar!
+
+gui:
+  upgrade:
+    type: chest_minecart
+    name: <#00CCFF>→ <b>ᴍᴇᴊᴏʀᴀʀ ᴍɪɴɪᴏɴ
+    lore:
+    - ''
+    - ' <#00EEFF>❙ <white>ɴɪᴠᴇʟ: <green><level> » <yellow><next_level>'
+    - ' <#00EEFF>❙ <white>ʀᴀɴɢᴏ: <green><range> » <yellow><next_range>'
+    - ' <#00EEFF>❙ <white>ᴠᴇʟᴏᴄɪᴅᴀᴅ: <green><speed> » <yellow><next_speed>'
+    - ''
+    - '<#00CCFF>• ʀᴇǫᴜɪsɪᴛᴏs:'
+    - ' <#00EEFF>❙ <white>ᴅɪɴᴇʀᴏ: <#33FF33><price> ⛁'
+    - ' <#00EEFF>❙ <white>ᴘᴇᴄᴇs ᴘᴇsᴄᴀᴅᴏs: <#33FF33><required_actions>'
+    - ''
+    - <#00CCFF><b>[!]</b> ¡Haz clic aquí para mejorar tu minion!
+  statistics:
+    type: lectern
+    name: <#00EEFF>→ <b>ᴇsᴛᴀᴅɪsᴛɪᴄᴀs
+    lore:
+    - ''
+    - ' <gray>- <white>ᴘᴇᴄᴇs ᴘᴇsᴄᴀᴅᴏs: <#00EEFF><actions>'
+    - ''
+
+upgrades:
+  '1':
+    range: 3
+    speed: 200
+    items:
+      helmet:
+        type: player_head
+        texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWMxNWU1ZmI1NmZhMTZiMDc0N2IxYmNiMDUzMzVmNTVkMWZhMzE1NjFjMDgyYjVlMzY0M2RiNTU2NTQxMDg1MiJ9fX0=
+      chestplate:
+        type: leather_chestplate
+        color: 0, 255, 255
+        glow: false
+      leggings:
+        type: leather_leggings
+        color: 0, 255, 255
+        glow: false
+      boots:
+        type: leather_boots
+        color: 0, 255, 255
+        glow: false
+  '2':
+    range: 4
+    speed: 190
+    requirements:
+      money: 10000
+      actions: 100
+  '3':
+    range: 4
+    speed: 175
+    requirements:
+      money: 20000
+      actions: 400
+  '4':
+    range: 5
+    speed: 160
+    requirements:
+      money: 30000
+      actions: 800
+  '5':
+    range: 5
+    speed: 150
+    requirements:
+      money: 50000
+      actions: 1000
+  '6':
+    range: 6
+    speed: 130
+    requirements:
+      money: 70000
+      actions: 2000
+  '7':
+    range: 6
+    speed: 115
+    requirements:
+      money: 90000
+      actions: 3000
+  '8':
+    range: 7
+    speed: 90
+    requirements:
+      money: 100000
+      actions: 4500
+  '9':
+    range: 8
+    speed: 85
+    requirements:
+      money: 150000
+      actions: 6000
+  '10':
+    range: 9
+    speed: 60
+    requirements:
+      money: 200000
+      actions: 10000
+    items:
+      chestplate:
+        type: LEATHER_CHESTPLATE
+        color: 0, 200, 200
+        glow: true
+      leggings:
+        type: LEATHER_LEGGINGS
+        color: 0, 200, 200
+        glow: true
+      boots:
+        type: LEATHER_BOOTS
+        color: 0, 200, 200
+        glow: true

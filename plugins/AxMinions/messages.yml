@@ -1,0 +1,85 @@
+prefix: '&#840AFF&lS&#8319EE&lO&#8228DC&lU&#8137CB&lL&#8137CB&lC&#8137CB&lR&#8228DC&lA&#8319EE&lF&#840AFF&lT &8»&r '
+
+reload: <green>¡El plugin se recargó correctamente en <white><time></white>ms!
+
+place:
+  success: <green>¡Has colocado exitosamente un nuevo minion de tipo <type>! <gray>(<placed>/<max>) # También existen island-placed e island-max para límites de isla
+  limit-reached: <red>¡No se pudo colocar el minion! ¡Has alcanzado el límite! <gray>(<placed>/<max>)
+  minion-at-location: <red>¡No se pudo colocar el minion! ¡Ya existe un minion en esa ubicación!
+  missing-permission: <red>¡No tienes los permisos necesarios para colocar este minion!
+  island-limit-reached: <red>¡Has alcanzado el límite de minions en la isla! <gray>(<placed>/<max>)
+
+pickup:
+  success: <green>¡Has recogido exitosamente un minion! <gray>(<placed>/<max>)
+
+errors:
+  inventory-full: <red>¡No tienes suficiente espacio en tu inventario para hacer esto! ¡Libera espacio!
+
+convert:
+  start: '<green>Iniciando conversión de datos... '
+  finish: <green>¡Conversión de datos finalizada exitosamente!
+
+warnings:
+  no-container: <#FF3333>⚠ <#FFAAAA>Debes vincular el minion a un contenedor </#FFAAAA>⚠
+  no-tool: <#FF3333>⚠ <#FFAAAA>El minion necesita una herramienta </#FFAAAA>⚠
+  no-water-nearby: <#FF3333>⚠ <#FFAAAA>El minion necesita agua cerca </#FFAAAA>⚠
+  container-full: <#FF3333>⚠ <#FFAAAA>El contenedor de este minion está lleno </#FFAAAA>⚠
+  no-charge: <#FF3333>⚠ <#FFAAAA>¡El minion se quedó sin carga! ¡Recárgalo!</#FFAAAA>⚠
+
+time:
+  day: d
+  hour: h
+  minute: m
+  second: s
+
+statistics: |
+  <white>Minions activos: <gradient:#00aaff:#00ccff><ticking></gradient>
+  <white>Minions inactivos: <gradient:#00aaff:#00ccff><not-ticking></gradient>
+  <white>Total: <gradient:#00aaff:#00ccff><total></gradient>
+
+upgrades:
+  upgraded: '<green>¡Has mejorado el minion al nivel: <white><level></white>!'
+  limit-reached: <red>¡Este minion ya está al máximo nivel!
+  fail: <red>Tu minion no tiene suficientes acciones, o no tienes suficiente dinero para comprar esta mejora!
+
+link:
+  success: <green>¡Has vinculado el minion a un contenedor!
+  unlink: <green>Has desvinculado el minion.
+  fail: <red>¡No puedes vincular a ese bloque! Está demasiado lejos o no es un contenedor válido.
+  start: <green>¡Has iniciado el vínculo! Haz clic en un contenedor.
+
+levels:
+  '1': <#33FF33>
+  '2': <#66FF00>
+  '3': <#AAFF00>
+  '4': <#FFFF00>
+  '5': <#FFCC00>
+  '6': <#FFAA00>
+  '7': <#FF8800>
+  '8': <#FF5500>
+  '9': <#FF3333>
+  '10': <#FF0000>
+
+directions:
+  north: Norte
+  east: Este
+  south: Sur
+  west: Oeste
+
+charge:
+  charge: <green>¡Has añadido <white>10 minutos</white> de carga a tu minion!
+  not-enough-money: <red>¡No tienes lingotes de oro para cargar este minion!
+  not-enough-time-passed: <red>¡Tu minion está casi completamente cargado! Espera un poco antes de volver a cargarlo.
+
+tools:
+  wrong-tool: <red>¡No puedes colocar este objeto como herramienta para este minion!
+
+reset: <green>¡Has reiniciado el conteo de minions de <player>!
+not-on-island: <#FF0000>¡Actualmente no estás en una isla!
+slot-give: <green>¡Has dado a <player> <amount> espacios de minion en la isla!
+slot-receive: <green>¡Has recibido <amount> nuevos espacios de minion en la isla! (<from> -> <to>)
+
+location-format: <world>;<x>;<y>;<z>
+
+# ¡No cambiar!
+config-version: 9

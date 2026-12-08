@@ -1,0 +1,23 @@
+enable: true
+slot: 29
+title: ''
+hidden: false
+sub-section: false
+display-item: false
+fill-item:
+  material: AIR
+nav-bar:
+  mode: INHERIT
+item:
+  material: END_STONE_BRICKS
+  displayname: '&8▸ &fTienda de #f1ff5d&lBLOQUES 1.12.+'
+  lore:
+  - '&8Tienda'
+  - ''
+  - ' &7Encuentra una gran variedad '
+  - ' &7de #f1ff5d&nbloques&r &7de la version #f1ff5d&n1.12'  
+  - ''
+  - '&8► &fItems #f1ff5d56'
+  - ''
+  - '&e🖱 Clickea para ver'  
+  name: '&0Tienda de #f1ff5d&lBLOQUES 1.12&6&l ⚡&0(%page%/2)'

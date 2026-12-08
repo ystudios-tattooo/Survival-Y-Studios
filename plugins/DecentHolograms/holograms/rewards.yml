@@ -1,0 +1,19 @@
+location: hub:23.490:102.700:75.297
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&f[#BA2EAB🔥&f] #FF31E9&lR#F130DD&lE#E330D0&lC#D62FC4&lO#C82FB7&lM#BA2EAB&lP#BA2EAB&lE#BA2EAB&lN#BA2EAB&lS#BA2EAB&lA#D12FC0&lS
+      #FF31E9&lD#FF31E9&lI#FF31E9&lA#FF31E9&lR#FF31E9&lI#FF31E9&lA#FF31E9&lS'
+    height: 0.3
+  - content: '&f'
+    height: 0.3
+  - content: '&fEn este menú podrás reclamar'
+    height: 0.3
+  - content: '&flas recompensas diarias'
+    height: 0.3
+  actions: {}

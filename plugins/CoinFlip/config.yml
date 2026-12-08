@@ -1,0 +1,80 @@
+# CoinFlip Configuration
+# Supports all color formats: &, §, and #HEX colors
+
+# Economy Settings
+economy:
+  min-bet: 100.0
+  max-bet: 1000000000
+  win-tax: 0.05 # 5% tax on winnings
+
+# Game Settings
+game:
+  global-announcements: true
+  max-games-per-player: 1
+  game-expiry-minutes: 5
+
+# GUI Settings
+gui:
+  title: '&6&lCASINO'
+  size: 54
+  update-interval: 20 # ticks (1 second)
+  
+  # GUI Items Configuration
+  items:
+    create-game:
+      material: GOLD_INGOT
+      name: '&6&lCREA UNA APUESTA'
+      lore:
+      - '&7Click para crear una apuesta!'
+      - ''
+      - '&eMinimo: &a{min-bet}'
+      - '&eMaximo: &a{max-bet}'
+      slot: 22
+    
+    stats:
+      material: BOOK
+      name: '&b&lTUS ESTADISTICAS'
+      lore:
+      - '&7Mira tus estats apostando'
+      - ''
+      - '&eVictorias: &a{wins}'
+      - '&ePerdidas: &c{losses}'
+      - '&eWin Rate: &6{win-rate}%'
+      - '&eNet Profit: &2{net-profit}'
+      slot: 40
+    
+    history:
+      material: WRITABLE_BOOK
+      name: '&d&lHISTORIAL DE APUESTAS'
+      lore:
+      - '&7Ver tus juegos recientes'
+      slot: 42
+    
+    leaderboard:
+      material: GOLDEN_HELMET
+      name: '&e&lTABLA DE CLASIFICACION'
+      lore:
+      - '&7Top jugadores apostando'
+      slot: 38
+    
+    waiting-game:
+      material: PAPER
+      name: '&fApuesta de &a{creator}'
+      lore:
+      - '&7Dinero: &6{amount}'
+      - '&7Eleccion: &e{choice}'
+      - '&7Creado: &f{time-ago}'
+      - ''
+      - '&a¡Click para jugar!'
+    
+    filler:
+      material: GRAY_STAINED_GLASS_PANE
+      name: ' '
+
+# Sound Settings
+sounds:
+  gui-click: UI_BUTTON_CLICK
+  game-start: BLOCK_NOTE_BLOCK_PLING
+  coin-flip: UI_BUTTON_CLICK
+  game-win: ENTITY_PLAYER_LEVELUP
+  game-lose: ENTITY_VILLAGER_NO

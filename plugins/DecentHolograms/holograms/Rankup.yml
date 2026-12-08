@@ -1,0 +1,15 @@
+location: hub:0.487:102.700:42.555
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&f[#E03232🠉&f] #FC1A1A&lS#F52020&lI#EE2626&lS#E72C2C&lT#E03232&lE#E03232&lM#E03232&lA #E03232&lD#E92A2A&lE #FC1A1A&lR#FC1A1A&lA#FC1A1A&lN#FC1A1A&lK#FC1A1A&lU#FC1A1A&lP'
+  - content: ''
+  - content: 'Avanza de nivel poco a poco'
+  - content: 'y obtén beneficios.'
+    height: 0.3
+  actions: {}

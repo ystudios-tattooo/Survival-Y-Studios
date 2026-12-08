@@ -1,0 +1,24 @@
+location: hub:-31.548:102.593:53.494
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&e&lTIENDA DEL SERVIDOR'
+    height: 0.3
+  - content: '&f'
+    height: 0.3
+  - content: '&f¡Visita nuestra tienda oficial!'
+    height: 0.3
+  - content: '&fRango, kits,llaves y más'
+    height: 0.3
+  - content: ''
+    height: 0.3
+  - content: '&fPodras verte así:'
+    height: 0.3
+  - content: '&d&lSOUL &d%essentials_nickname%'
+    height: 0.3
+  actions: {}

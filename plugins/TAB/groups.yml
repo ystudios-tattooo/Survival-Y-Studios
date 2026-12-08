@@ -1,0 +1,58 @@
+owner:
+  tabprefix: "&8[&#6D28D9&lOWNER&8] &#C4B5FD"
+  tagprefix: "&8[&#6D28D9&lOWNER&8] &#C4B5FD"
+default:
+  tabprefix: "&8[&7&lUSUARIO&8] &7"
+  tagprefix: "&8[&7&lUSUARIO&8] &7"
+titan:
+  tabprefix: "&8[&#38BDF8&lTITÁN&8] &#7DD3FC"
+  tagprefix: "&8[&#38BDF8&lTITÁN&8] &#7DD3FC"
+obrero:
+  tabprefix: "&8[&#FACC15&lOBRERO&8] &#FDE047"
+  tagprefix: "&8[&#FACC15&lOBRERO&8] &#FDE047"
+granjero:
+  tabprefix: "&8[&#22C55E&lGRANJERO&8] &#86EFAC"
+  tagprefix: "&8[&#22C55E&lGRANJERO&8] &#86EFAC"
+centinela:
+  tabprefix: "&8[&#F97316&lCENTINELA&8] &#FDBA74"
+  tagprefix: "&8[&#F97316&lCENTINELA&8] &#FDBA74"
+nexus:
+  tabprefix: "&8[&#EF4444&lNEXUS&8] &#FCA5A5"
+  tagprefix: "&8[&#EF4444&lNEXUS&8] &#FCA5A5"
+soul:
+  tabprefix: "&8[&#A855F7&lSOUL&8] &#D8B4FE"
+  tagprefix: "&8[&#A855F7&lSOUL&8] &#D8B4FE"
+soul+:
+  tabprefix: "&8[&#7E22CE&lSOUL+&8] &#C084FC"
+  tagprefix: "&8[&#7E22CE&lSOUL+&8] &#C084FC"
+minero:
+  tabprefix: "&8[&#06B6D4&lMINERO&8] &#67E8F9"
+  tagprefix: "&8[&#06B6D4&lMINERO&8] &#67E8F9"
+inferno:
+  tabprefix: "&8[&#DC2626&lINFERNO&8] &#FCA5A5"
+  tagprefix: "&8[&#DC2626&lINFERNO&8] &#FCA5A5"
+Player:
+  tabprefix: "&0&l[&7&lPlayer&0&l] &3"
+  tagprefix: "&2&lPlayer &3"
+example_group:
+  header:
+    - "This is an example of per-group header/footer"
+  footer:
+    - "applied to a group"
+
+ # default settings for all groups, all groups will take properties from this section unless player's primary group overrides a specific setting
+_DEFAULT_:
+  tabprefix: "%alonsotags_tag% %luckperms_suffix%  %luckperms-prefix%"
+  tagprefix: "%alonsotags_tag% %luckperms-prefix% "
+  customtabname: "%player%"
+  customtagname: "%player%" # don't forget to enable unlimited nametag mode to make this one work
+  tabsuffix: " "
+  tagsuffix: " "
+  abovename: "%alonsotags_tag%"
+  belowname: "&#ffc940%vault_eco_balance_formatted% ⛃ &7| &#fb9b77%health% &#FF5757❤ &7| &#6ce9ff%statistic_hours_played% &#6ce9ff⌚ &7| &x&F&F&4&5&4&5%statistic_player_kills% &#6ce9ff🗡"
+
+per-world:
+  world1:
+    owner:
+      tabprefix: "&8[&#6D28D9&lOWNER&8] &#C4B5FD"
+      tagprefix: "&8[&#6D28D9&lOWNER&8] &#C4B5FD"

@@ -1,0 +1,213 @@
+header-footer:
+  enabled: true
+  header:
+  - ""
+  - "%animation:tabuladorl1% &8[&71.21&8]"
+  - ""
+  - "    &fTe encuentras en &#A78BFA&lYSTUDIOS &7| &fTu conexión &#C4B5FD&n%ping%ms&r    "
+  - ""
+  footer:
+  - ""
+  - "%animation:redesocialesl1%"
+  - ""
+  - "%animation:redesocialesl2%"
+  - "%animation:redesocialesl3%"
+  - "%animation:redesocialesl4%"
+  per-world:
+    world1:
+      header:
+      - an example of world with custom
+      footer:
+      - header/footer and prefix/suffix
+    world2;world3:
+      header:
+      - This is a shared header for
+      - world2 and world3
+  disable-condition: '%world%=disabledworld'
+tablist-name-formatting:
+  enabled: true
+  disable-condition: '%world%=disabledworld'
+scoreboard-teams:
+  enabled: true
+  enable-collision: true
+  invisible-nametags: false
+  sorting-types:
+  - GROUPS:founder,owner,co-owner,hmanager,manager,admin,dev,sradmin,jradmin,srmod,mod,t.mod,tmod,helper,partner,famoso,youtuber,streamer,tiktoker,silent,king+,king,nova+,nova,vip+,patos,vip,inferno,nexus,soul+,soul,titan,centinela,minero,obrero,granjero,default
+  - PLACEHOLDER_A_TO_Z:%displayname%
+  case-sensitive-sorting: true
+  can-see-friendly-invisibles: false
+  disable-condition: '%world%=disabledworld'
+belowname-objective:
+  enabled: false
+  disable-condition: '%world%=disabledworld'
+  fancy-value-default: NPC
+  fancy-value: '&c%health%'
+  value: '%health%'
+  title: '&cHealth'
+prevent-spectator-effect:
+  enabled: false
+bossbar:
+  toggle-command: /infosv
+  remember-toggle-choice: false
+  hidden-by-default: true
+  bars:
+    ServerInfo1:
+      style: PROGRESS
+      color: WHITE
+      progress: '100'
+      text: '&c&l(!) &f¡Esta bossbar es privada! &7&o( @HeadCraftNET - %vault_prefix%%player%.
+        &7&o)'
+    ServerInfo2:
+      style: PROGRESS
+      color: RED
+      progress: '100'
+      text: '&7• &fTPS: %spark_tps% &7| &fMSPT: %spark_tickduration% &7| &fCPU: %spark_cpu_system%
+        &7•'
+  enabled: false
+  allow-bypass-permission: false
+  ignore-effect-in-worlds:
+  - ignoredworld
+  - build
+  shared-playerlist-world-groups:
+    lobby:
+    - lobby1
+    - lobby2
+    minigames:
+    - paintball
+    - bedwars
+scoreboard:
+  enabled: true
+  toggle-command: /sb
+  remember-toggle-choice: false
+  hidden-by-default: false
+  use-numbers: true
+  static-number: 0
+  delay-on-join-milliseconds: 0
+  scoreboards:
+    scoreboard1:
+      title: '&#C4B5FD&lY&#A78BFA&lS&#8B5CF6&lT&#7C3AED&lU&#6D28D9&lD&#7C3AED&lI&#A78BFA&lO&#C4B5FD&lS'
+      lines:
+      - '       &7⌚ %localtime_timezone_America/Mexico_City,MMM d, yyyy%'
+      - ''
+      - ' &#1BB5FF✎ &fNombre: &e%essentials_nickname%'
+      - ' &#FCFF00☄ &fRango: %changeoutput_equals_input:miembro_matcher:{vault_rank}_ifmatch:&c¡Adquiérelo!_else:{luckperms_prefix}%'
+      - ' #7925DB🔰 &fTag: %changeoutput_equals_input:_matcher:{alonsotags_tag}_ifmatch:&4¡Sin Tag!_else:{alonsotags_tag}%'
+      - ''
+      - ' &#30C476⛃ &fDinero: #30C476%vault_eco_balance_formatted%'
+      - ' &a⛃ &fCoins: #30C476%playerpoints_points_formatted%'
+      - ' &#FC1BFF⌚ &fH.Jugadas: #FC1BFF%statistic_hours_played% '
+      - ' &#114FAF★ &fClan: %changeoutput_equals_input:_matcher:{uclans_tag_formated}_ifmatch:&4¡Sin Clan!_else:{uclans_tag_formated}%'
+      - ''
+      - ' &#FB0000🗡 &fKills: #FB0000%statistic_player_kills%'
+      - ' &#E9D000☠ &fMuertes: #E9D000%statistic_deaths%'
+      - ''
+      - '    &#C4B5FDdiscord.gg/6mB5MqmEz4'
+placeholders:
+  date-format: dd.MM.yyyy
+  time-format: '[HH:mm:ss / h:mm a]'
+  time-offset: 0
+placeholder-output-replacements:
+  '%essentials_vanished%':
+    'yes': '&7| Vanished'
+    'no': ''
+  '%afk%':
+    true: ' &#FB0000✘'
+    false: ''
+  '%essentials_nickname%':
+    '%essentials_nickname%': '%player%'
+conditions:
+  nick:
+    conditions:
+    - '%player%=%essentials_nickname%'
+    true: '%player%'
+    false: ~%essentials_nickname%
+assign-groups-by-permissions: false
+primary-group-finding-list:
+- founder
+- owner
+- co-owner
+- manager
+- dev
+- sradmin
+- admin
+- jradmin
+- srmod
+- mod
+- helper
+- partner
+- famoso
+- youtuber
+- streamer
+- tiktoker
+- silent
+- king+
+- king
+- nova+
+- nova
+- vip+
+- patos
+- vip
+- titan
+- obrero
+- granjero
+- centinela
+- nexus
+- soul+
+- soul
+- minero
+- inferno
+- default
+debug: false
+mysql:
+  enabled: false
+  host: 127.0.0.1
+  port: 3306
+  database: tab
+  username: user
+  password: password
+global-playerlist:
+  enabled: false
+  update-latency: false
+use-online-uuid-in-tablist: true
+layout:
+  enabled: false
+  direction: COLUMNS
+  default-skin: mineskin:1753261242
+  enable-remaining-players-text: true
+  remaining-players-text: y %s más
+  empty-slot-ping-value: 60
+  layouts:
+    default:
+      fixed-slots:
+      - '80|&7                           '
+      groups:
+        players:
+          slots:
+          - 1-79
+playerlist-objective:
+  enabled: false
+  value: '%ping%'
+  disable-condition: '%world%=disabledworld'
+  fancy-value: '&7Ping: %ping%'
+  title: TAB
+  render-type: INTEGER
+ping-spoof:
+  enabled: false
+permission-refresh-interval: 1000
+per-world-playerlist:
+  enabled: false
+proxy-support:
+  enabled: true
+  type: PLUGIN
+  plugin:
+    name: RedisBungee
+compensate-for-packetevents-bug: false
+placeholder-refresh-intervals:
+  default-refresh-interval: 500
+  '%server_uptime%': 1000
+  '%server_tps_1_colored%': 1000
+  '%server_unique_joins%': 5000
+  '%player_health%': 200
+  '%player_ping%': 1000
+  '%vault_prefix%': 1000
+  '%rel_factionsuuid_relation_color%': 1000

@@ -1,0 +1,144 @@
+ConfigVersion: '2.0'
+Exploits:
+  Looting:
+    PreventLootingExploit: true
+  Nether:
+    NetherYLevel: 128
+    ExcludeNetherWorldFromHeightCheck: []
+    BlockBuildingAboveNether: false
+    BlockPlayersAboveNether: false
+    KillPlayersBelowNether: false
+    EnsureSafeTeleportLocationIfAboveCeiling: false
+  Other:
+    PreventBedrockDestruction: true
+    PreventRailDupe: true
+    PreventNestedShulkers: true
+    PreventCommandsInBed: true
+    PreventItemSwapLagExploit: true
+    PreventHoppersToUnloadedChunks: true
+    PreventMinecartsInBoats: true
+    PreventEndPortalDestruction: true
+    PreventBedExplosions: true
+  OverStack:
+    StackWhiteListMode: true
+    FixOverstackedItemInstead: false
+    RemoveOverstackedItems: true
+    PreventOverStackedItemInHoppers: true
+    AllowStack:
+    - POTION
+    RemoveItemsOfType: []
+    GroupStack: []
+  Enchants:
+    EnchantedItemWhitelist: []
+    OnlyFunctionInWorlds: []
+    DestroyIllegallyEnchantedItemsInstead: false
+    RemoveCustomAttributes: false
+    RemoveUnbreakableFlag: false
+    AllowBypass: false
+    FixIllegalEnchants: false
+    CustomEnchantOverride: []
+  PortalDupe:
+    EndWhiteList: []
+    BlockNonPlayersInNetherPortal: true
+    EndWhiteListMode: true
+    BlockNonPlayersInEndPortal: true
+    NetherWhiteListMode: true
+    NotifyBlockedPortalAttempts: false
+    NetherWhiteList: []
+  1_13_Exploits:
+    Entities:
+      PreventProjectileExploit2: false
+      ProjectileDespawnDelay: 22
+  FishMod:
+    MaxFishToNotifyStaffThenBlock: 5
+    MaxFishAllowedBeforeKick: 5
+    WarnPlayerThenKickInsteadOfNotify: false
+    WatchForAutoFishMod: true
+  TNTDupe:
+    PreventIndirectTNTPowerDupe: true
+  Teleport:
+    PearlPhasing: true
+  RecordDupe: true
+  MineCart:
+    MinecartBlockWhiteList: []
+    PreventHeadInsideBlocks: false
+    RemoveExistingGlitchedMinecarts: false
+    PreventMinecartGlitch: true
+  1_14_Exploits:
+    Traders:
+      ZombieVillagerTransformChance: 65
+      BlockVillagerTradeCheesing: true
+      VillagerRestockTime: 10
+  NegativeDurability: true
+  EndGateway:
+    PreventEndGatewayCrashExploit: true
+  RNGEnchant:
+    PreventRNGEnchant: true
+  BookExploit:
+    DisableBookWriting: false
+  DropperDupe:
+    BlockLoopedDroppers: false
+  NetherPortal:
+    PreventPortalTrap: true
+  1_15_Exploits:
+    Dupes:
+      PreventTripwireDupe: true
+      PreventStringDupe: true
+  3rdParty:
+    BlockCMIShulkerStacking: true
+  SignExploit:
+    DestroyBadSignsOnChunkLoad: false
+  Fishing:
+    KickForAutoClickerFishing: true
+  Minecart:
+    AlsoPreventHeadInside:
+    - COMPOSTER
+UserRequested:
+  ItemRemoval:
+    ItemNamesToRemove: []
+    NameLoreStrictMatchMode: false
+    RemoveItemsMatchingName: false
+    ItemLoresToRemove: []
+    BlockRepairsInstead: false
+    BlockEnchantingInstead: false
+  Obscure:
+    HackedShulker:
+      CheckGroundForBadShulkerAtLogin: false
+      DestroyInvalidShulkers: false
+    IgnoreAllShulkerPlaceChecks: false
+    Misc:
+      RemoveAllRenamedItems: false
+    DisableCraftingRecipes: []
+    HopperCheck:
+      IgnoreAllHopperChecks: false
+    BlockBadItemsFromCreativeTab: false
+  Cobble:
+    PreventCobbleGenerators: false
+  NetherDamage:
+    DamageDelay: 2
+    DamageAmount: 2
+    DamagePlayersAboveNether: false
+  Spawners:
+    ResetSpawnersOfType: []
+    SpawnerReset: false
+    ResetSpawnersOfTypeOnSpawn: []
+  Misc:
+    NotifyInsteadOfBlock: []
+  Mobs:
+    PreventZombieItemPickup: false
+    PreventVexTrapping: false
+Misc:
+  DisableInWorlds: []
+  ItemScanTimer: 10
+  Spawners:
+    PreventSpawnEggsOnSpawners: true
+  BreakMachinesInsteadOfDroppingItems: true
+  LogOffensesInSeparateFile: true
+  NotifyNearbyPlayers: false
+  InGameOffenseNotifications: true
+Exploit:
+  LagMachines:
+    End Crystal: true
+    ArmorStand: true
+  Teleport:
+    CorrectionNotify: false

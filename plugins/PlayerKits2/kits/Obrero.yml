@@ -1,0 +1,236 @@
+cooldown: 1209600
+one_time: false
+auto_armor: false
+permission_required: true
+clear_inventory: false
+save_original_items: true
+allow_placeholders_on_original_items: false
+display:
+  default:
+    id: YELLOW_CANDLE
+    name: '&fEquipamiento &8» &e&lOBRERO'
+    amount: 1
+    lore:
+    - '&8Equipamiento de Paga'
+    - ''
+    - '&e| &e&lINFORMACIÓN'
+    - ''
+    - ' &f14 &eObjetos'
+    - ' &fReclamable: &e2 Semanas.'
+    - ' &fEstado: &e✔ Disponible.'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  no_permission:
+    id: YELLOW_CANDLE
+    name: '&fEquipamiento &8» &e&lOBRERO'
+    amount: 1
+    lore:
+    - '&8Equipamiento de Paga'
+    - ''
+    - '&e| &e&lINFORMACIÓN'
+    - ''
+    - ' &f14 &eObjetos'
+    - ' &fReclamable: &e2 Semanas.'
+    - ' &fEstado: &e❌ Sin Permisos.'
+  cooldown:
+    id: YELLOW_CANDLE
+    name: '&fEquipamiento &8» &e&lOBRERO'
+    amount: 1
+    lore:
+    - '&8Equipamiento de Paga'
+    - ''
+    - '&e| &e&lINFORMACIÓN'
+    - ''
+    - ' &f14 &eObjetos'
+    - ' &fReclamable: &e2 Semanas.'
+    - ' &fEstado: &7❌ %time%.'
+    item_flags:
+    - HIDE_ATTRIBUTES
+items:
+  '1':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: NETHERITE_HELMET
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"🔥","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E4A13A","bold":false},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Casco ","italic":false,"color":"white"},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E4A13A","bold":true},{"text":"B","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#DFA637","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#DAAB33","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D5AF30","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D0B42C","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#CBB929","bold":true}]}'
+        enchants:
+          minecraft:mending: 1
+          minecraft:protection: 5
+          minecraft:unbreaking: 5
+  '2':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: GOLDEN_CHESTPLATE
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"🔥","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E4A13A","bold":false},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Pechera ","italic":false,"color":"white"},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E4A13A","bold":true},{"text":"B","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#DFA637","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#DAAB33","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D5AF30","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D0B42C","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#CBB929","bold":true}]}'
+        enchants:
+          minecraft:mending: 1
+          minecraft:protection: 5
+          minecraft:unbreaking: 5
+  '3':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: GOLDEN_LEGGINGS
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"🔥","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E4A13A","bold":false},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Pantalón ","italic":false,"color":"white"},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E4A13A","bold":true},{"text":"B","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#DFA637","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#DAAB33","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D5AF30","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D0B42C","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#CBB929","bold":true}]}'
+        enchants:
+          minecraft:mending: 1
+          minecraft:protection: 5
+          minecraft:unbreaking: 5
+  '4':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: GOLDEN_BOOTS
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"🔥","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E4A13A","bold":false},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Botas ","italic":false,"color":"white"},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E4A13A","bold":true},{"text":"B","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#DFA637","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#DAAB33","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D5AF30","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D0B42C","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#CBB929","bold":true}]}'
+        enchants:
+          minecraft:mending: 1
+          minecraft:protection: 5
+          minecraft:unbreaking: 5
+  '5':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: NETHERITE_PICKAXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"🔥","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E4A13A","bold":false},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Pico ","italic":false,"color":"white"},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E4A13A","bold":true},{"text":"B","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#DFA637","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#DAAB33","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D5AF30","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D0B42C","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#CBB929","bold":true}]}'
+        enchants:
+          minecraft:efficiency: 6
+          minecraft:fortune: 4
+          minecraft:mending: 1
+          minecraft:unbreaking: 5
+  '6':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: NETHERITE_PICKAXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"🔥","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E4A13A","bold":false},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Pico ","italic":false,"color":"white"},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E4A13A","bold":true},{"text":"B","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#DFA637","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#DAAB33","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D5AF30","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D0B42C","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#CBB929","bold":true}]}'
+        enchants:
+          minecraft:efficiency: 6
+          minecraft:mending: 1
+          minecraft:silk_touch: 1
+          minecraft:unbreaking: 5
+  '7':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: NETHERITE_AXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"🔥","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E4A13A","bold":false},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Hacha ","italic":false,"color":"white"},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E4A13A","bold":true},{"text":"B","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#DFA637","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#DAAB33","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D5AF30","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D0B42C","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#CBB929","bold":true}]}'
+        enchants:
+          minecraft:efficiency: 6
+          minecraft:mending: 1
+          minecraft:silk_touch: 1
+          minecraft:unbreaking: 5
+  '8':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: NETHERITE_SHOVEL
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"🔥","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E4A13A","bold":false},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Pala ","italic":false,"color":"white"},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E4A13A","bold":true},{"text":"B","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#DFA637","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#DAAB33","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D5AF30","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D0B42C","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#CBB929","bold":true}]}'
+        enchants:
+          minecraft:efficiency: 6
+          minecraft:mending: 1
+          minecraft:silk_touch: 1
+          minecraft:unbreaking: 5
+  '9':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: GOLDEN_APPLE
+      amount: 5
+  '10':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: COOKED_PORKCHOP
+      amount: 32
+  '11':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: LIME_SHULKER_BOX
+      meta:
+        ==: ItemMeta
+        meta-type: TILE_ENTITY
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"🔥","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E4A13A","bold":false},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Shulker ","italic":false,"color":"white"},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E4A13A","bold":true},{"text":"B","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#DFA637","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#DAAB33","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D5AF30","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D0B42C","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#CBB929","bold":true}]}'
+        internal: H4sIAAAAAAAA/53QUU7DMAwGYLN2sBWYJgEal9gFeOImkZuFLiyJq8SdNE5PQEhZHswEb7aUz/n1dwAdbHpH+rA1gS2ftpr8SCEvaQkP3gajI77xi6bAmLfYAcCqgTY54jxm31o2fgEzu4OnAoaIKanv0w3MNU3h6/krQLFXlX0s1tMlOqvoWc6djaxG5L0km0o+F/k+hcEZlXB0NgwSb6XMhAflDB5Nkui8opuzbvcmxtMFfS3pn9y/65tKr4o+5klCiwqtC+rR90QSW0oVpWnAqDTKP3b/p7dSWI2aJ7GYO4nhB+ZKJXb/FwbwCTlHCT1oAwAA
+        blockMaterial: LIME_SHULKER_BOX
+  '12':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: ORANGE_SHULKER_BOX
+      meta:
+        ==: ItemMeta
+        meta-type: TILE_ENTITY
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"🔥","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E4A13A","bold":false},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Shulker ","italic":false,"color":"white"},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E4A13A","bold":true},{"text":"B","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#DFA637","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#DAAB33","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D5AF30","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D0B42C","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#CBB929","bold":true}]}'
+        internal: H4sIAAAAAAAA/4XUWU7DMBCA4aELtGHtLsEZegGeuEnkjdYk8US2A+rtCSUiWO1M3xIpn//MKEoGkMFGlqiKrXHRxsNWYVWja2/CFBaVdUZ58R5fFboo2jufAcB6CKNQYmwvWz+y0VQTGFgNsx6gKPISd0MYK2zcz6NvAL27Stw8dV+ImoKDBC57GGrfKMM1hwldnVAuO0rsv8VI69Weq46pF/6VXPSaoh+N25XsrDfUrB3lshMqK5RQVnDZKZXtKJfNErvurRa+yC98T7cJ3pzBXPqOSlfC7Tx+squ+p9J/mEs/UMtWe+P9gQs/UsvuKJd9orJVo3PprSoCRWcJfe5pjaUNe6NzbdG3T1AHzKlth9j+eS7UF+TQKGVpjkdQdkmFpagkYn78EVJ4leCXM2MLp004mRvgG96r695mBQAA
+        blockMaterial: ORANGE_SHULKER_BOX
+  '13':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: RED_SHULKER_BOX
+      meta:
+        ==: ItemMeta
+        meta-type: TILE_ENTITY
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"🔥","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E4A13A","bold":false},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Shulker ","italic":false,"color":"white"},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E4A13A","bold":true},{"text":"B","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#DFA637","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#DAAB33","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D5AF30","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D0B42C","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#CBB929","bold":true}]}'
+        internal: H4sIAAAAAAAA/4XT/06DMBAH8NtguqHO+SOZxmfYC/iXb0JKOaWx9JqjOH17y0wsjbn4D6ENn7vy5agAKtg3lvT7AV0w4eugqffk4mLYwF1vHGpWr+FZkwsqrrgCgF0B5WApxNvoSxOwX8PStHCbAGM7hFiogJWm0U3PvgAkuMjgw19YB2LdSXz5Lz+9lcQL+dgeVUCWYJnB+3lAvVes4qElusroLtGg+A2DxM4y9pTYUX1iW2vyHrluRttIFc6zCvtZYzb+aBjrjkiMap3p2Ui0ZvDoBjmrTSZvZllNV9lV0sehJnb7kOGF1LDlU0qSu5QaajXaaJ0Er6Rkf6fQqt5LepvpbdINWiuh6ww9JtT9DMJpQ/F8nBbTf/oN+bFaCusDAAA=
+        blockMaterial: RED_SHULKER_BOX
+  '14':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: LIGHT_BLUE_SHULKER_BOX
+      meta:
+        ==: ItemMeta
+        meta-type: TILE_ENTITY
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"🔥","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E4A13A","bold":false},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Shulker ","italic":false,"color":"white"},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E4A13A","bold":true},{"text":"B","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#DFA637","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#DAAB33","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D5AF30","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D0B42C","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#CBB929","bold":true}]}'
+        internal: H4sIAAAAAAAA/4XTTW7DIBAF4GnsNIn7k6RV1S56hVygq97Ewngco8AQwSRSbl/SjWEx8sYCic8P9KABaOCzs16fDkhs+HbQ3p09pUncwLszhDqogX+0J1ZpFhoA2FZQR+s5DZOvDaNbw8L0sJ0A+6DHCpbaX+i+8BdgUg+F2k/KKmIMJLmFlKbHtDlJVYX6mFRE1c4k1lKioquxkloW6itLdIZHQ8eWVWdR4o8S///O8pV4Xk7N6gunA0t2Xdi3LFq582CCGLopYHZzOu9PcUQ7SLIp5HdeqolosW9nf/Ek3wuMLKnnQu2yLasQUCz3RWJaUS+38iq1ooLzoY2cdGZ398f1Bw9V/xegAwAA
+        blockMaterial: LIGHT_BLUE_SHULKER_BOX
+actions:
+  claim:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;2'
+      execute_before_items: false
+      count_as_item: false
+  error:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;0.1'
+      execute_before_items: false
+      count_as_item: false

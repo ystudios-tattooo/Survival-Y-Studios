@@ -1,0 +1,20 @@
+location: pvp:-23.482:105.000:-25.481
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&f[&#B6CA59⛃&f] &#E1FF54&lC&#B6CA59&lO&#B6CA59&lI&#E1FF54&lN&#E1FF54&lS'
+    height: 0.3
+  - content: ''
+    height: 0.3
+  - content: Al interactuar con este npc
+    height: 0.3
+  - content: accederás a la tienda de
+    height: 0.3
+  - content: intercambios.
+    height: 0.3
+  actions: {}

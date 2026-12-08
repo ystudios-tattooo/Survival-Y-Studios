@@ -1,0 +1,22 @@
+name: BD_Pablo01106
+kits:
+  Usuario:
+    cooldown: 1767430166590
+    one_time: false
+    bought: false
+  Nexus:
+    cooldown: 1768839190223
+    one_time: false
+    bought: false
+  Inferno:
+    cooldown: 1768839113463
+    one_time: false
+    bought: false
+  Centinela:
+    cooldown: 1768839018268
+    one_time: false
+    bought: false
+  Titán:
+    cooldown: 1768839059104
+    one_time: false
+    bought: false

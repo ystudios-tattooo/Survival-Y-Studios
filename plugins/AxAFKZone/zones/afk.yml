@@ -1,0 +1,42 @@
+messages:
+  entered: '&f¡Has entrado en la zona AFK! Recibirás una recompensa en &a%time%&f!'
+  left: '&f¡Has abandonado la zona AFK! Te quedaste aquí por &c%time%&f!'
+  # the %rewards% line will be duplicated for every reward given
+  reward:
+  - '&fHas esperado &c%time% &fy has sido recompensado'
+  - '&7 - &f%reward%'
+
+# set any of the lines to "" if you want to disable one of them
+in-zone:
+  title: '&#CC0055⌚ &7| &4&lESTAS AFK &7| &#CC0055⌚'
+  subtitle: '&fPróxima recompensa en: &e%time%'
+  actionbar: ''
+  # remove the section to disable
+  bossbar:
+    name: '&#CC0055⌚ &7| &4&lESTAS AFK &7| &fPróxima recompensa en: &c%time%'
+    # colors: https://javadoc.io/static/net.kyori/adventure-api/4.17.0/net/kyori/adventure/bossbar/BossBar.Color.html
+    color: RED
+    # styles: https://javadoc.io/static/net.kyori/adventure-api/4.17.0/net/kyori/adventure/bossbar/BossBar.Overlay.html
+    style: NOTCHED_20
+
+# the required permission to gain rewards in this zone
+# example: axafkzone.vip
+# set to "" to disable, so everyone will get rewards
+permission: ''
+
+# how often should a reward be rolled? (in seconds)
+reward-time-seconds: 1800
+
+# how many rewards should be rolled after the time has passed?
+roll-amount: 3
+
+# chances can go over 100%
+# you can add as many rewards as you would like
+rewards:
+- chance: 100.0
+  commands:
+  - eco give %player% 1000
+  - crate giveKey vote %player% 1  
+zone:
+  location1: hub;-25.0;97.0;17.0;0.0;0.0
+  location2: hub;-44.0;97.0;40.0;0.0;0.0

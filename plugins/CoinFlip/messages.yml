@@ -1,0 +1,74 @@
+# CoinFlip Messages Configuration
+# Supports all color formats: &, §, and #HEX colors
+
+# General
+prefix: '&6&lCASINO &8»&f '
+no-permission: '&cYou don''t have permission to use this command!'
+player-only: '&c¡Este comando sólo puede ser utilizado por jugadores!'
+invalid-player: '&cJugador no encontrado!'
+reload-success: '&aConfiguration reloaded successfully!'
+
+# Economy
+economy:
+  insufficient-funds: '&cYou don''t have enough money! You need {amount}.'
+  invalid-amount: '&cInvalid amount! Please enter a valid number.'
+  amount-too-low: '&cAmount too low! Minimum bet is {min-bet}.'
+  amount-too-high: '&cAmount too high! Maximum bet is {max-bet}.'
+
+# Game
+game:
+  already-have-game: '&cYou already have an active coinflip!'
+  created: '&aYour coinflip has been created! Amount: &6{amount} &a| Choice: &e{choice}'
+  cancelled: '&cYour coinflip has been cancelled and your money has been refunded.'
+  no-active-game: '&cYou don''t have an active coinflip to cancel!'
+  cannot-join-own: '&cYou cannot join your own coinflip!'
+  game-not-found: '&cCoinflip not found or no longer available!'
+  joined: '&aYou joined {creator}''s coinflip!'
+  starting: '&eThe coin is about to be flipped...'
+  flipping: '&6&lFlipping... {coin}'
+  result: '&6&lResult: {result}! &a{winner} &ewon &6{winnings}&e!'
+  expired: '&cYour coinflip expired and has been cancelled. Your money has been refunded.'
+
+# Commands
+commands:
+  help:
+    header: '&6&l=== CoinFlip Help ==='
+    create: '&e/coinflip <amount> &7- Create a new coinflip'
+    cancel: '&e/coinflip cancel &7- Cancel your active coinflip'
+    gui: '&e/coinflip &7- Open the coinflip GUI'
+    stats: '&e/cfstats [player] &7- View statistics'
+    history: '&e/cfhistory [player] &7- View game history'
+    top: '&e/cftop <wins|profit> &7- View leaderboards'
+    announce: '&e/cfannounce &7- Toggle announcements'
+    reload: '&e/cfreload &7- Reload configuration'
+  
+  stats:
+    header: '&6&l=== {player}''s Statistics ==='
+    wins: '&eWins: &a{wins}'
+    losses: '&eLosses: &c{losses}'
+    total-games: '&eTotal Games: &f{total-games}'
+    win-rate: '&eWin Rate: &6{win-rate}%'
+    total-winnings: '&eTotal Winnings: &2{total-winnings}'
+    total-losses: '&eTotal Losses: &c{total-losses}'
+    net-profit: '&eNet Profit: &2{net-profit}'
+    best-win: '&eBest Win: &6{best-win}'
+  
+  history:
+    header: '&6&l=== {player}''s Recent Games ==='
+    entry: '&7{time} &e{opponent} &7({amount}) &a{result}'
+    no-games: '&cNo games found for this player.'
+  
+  top:
+    header-wins: '&6&l=== Top Players by Wins ==='
+    header-profit: '&6&l=== Top Players by Profit ==='
+    entry: '&e{rank}. &f{player} &7- &a{value}'
+    invalid-type: '&cInvalid type! Use ''wins'' or ''profit''.'
+  
+  announce:
+    enabled: '&aGlobal announcements enabled!'
+    disabled: '&cGlobal announcements disabled!'
+
+# Announcements
+announcements:
+  game-created: '&6{player} &ecreated a coinflip! Amount: &6{amount} &e| Choice: &a{choice}'
+  game-finished: '&6{winner} &ewon &6{winnings} &efrom a coinflip! Result: &a{result}'

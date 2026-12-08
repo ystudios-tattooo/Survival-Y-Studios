@@ -1,0 +1,23 @@
+enable: true
+slot: 31
+title: ''
+hidden: false
+sub-section: false
+display-item: false
+fill-item:
+  material: AIR
+nav-bar:
+  mode: INHERIT
+item:
+  material: BREWING_STAND
+  displayname: '&8▸ &fTienda de #c8a2c8&lFABRICACION'
+  lore:
+  - '&8Tienda'
+  - ''
+  - ' &7Encuentra una gran variedad '
+  - ' &7de items para #c8a2c8&nfabricar&r &7pociones'  
+  - ''
+  - '&8► &fItems #c8a2c819'
+  - ''
+  - '&e🖱 Clickea para ver'  
+  name: '&0Tienda de #c8a2c8&lFABRICACION &6&l⚡&0(%page%/1)'

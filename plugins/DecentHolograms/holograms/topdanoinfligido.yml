@@ -1,0 +1,25 @@
+location: hub:53.557:104.500:51.474
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&6&lTOP DAÑO INFLIGIDO'
+  - content: ''
+  - content: '&6#1. &f| &f%ajlb_lb_statistic_damage_dealt_1_alltime_name% &f- &6%ajlb_lb_statistic_damage_dealt_1_alltime_value% 🔥'
+  - content: '&6#2. &f| &f%ajlb_lb_statistic_damage_dealt_2_alltime_name% &f- &6%ajlb_lb_statistic_damage_dealt_2_alltime_value% 🔥'
+  - content: '&6#3. &f| &f%ajlb_lb_statistic_damage_dealt_3_alltime_name% &f- &6%ajlb_lb_statistic_damage_dealt_3_alltime_value% 🔥'
+  - content: '&6#4. &f| &f%ajlb_lb_statistic_damage_dealt_4_alltime_name% &f- &6%ajlb_lb_statistic_damage_dealt_4_alltime_value% 🔥'
+  - content: '&6#5. &f| &f%ajlb_lb_statistic_damage_dealt_5_alltime_name% &f- &6%ajlb_lb_statistic_damage_dealt_5_alltime_value% 🔥'
+  - content: '&6#6. &f| &f%ajlb_lb_statistic_damage_dealt_6_alltime_name% &f- &6%ajlb_lb_statistic_damage_dealt_6_alltime_value% 🔥'
+  - content: '&6#7. &f| &f%ajlb_lb_statistic_damage_dealt_7_alltime_name% &f- &6%ajlb_lb_statistic_damage_dealt_7_alltime_value% 🔥'
+  - content: '&6#8. &f| &f%ajlb_lb_statistic_damage_dealt_8_alltime_name% &f- &6%ajlb_lb_statistic_damage_dealt_8_alltime_value% 🔥'
+  - content: '&6#9. &f| &f%ajlb_lb_statistic_damage_dealt_9_alltime_name% &f- &6%ajlb_lb_statistic_damage_dealt_9_alltime_value% 🔥'
+  - content: '&6#10. &f| &f%ajlb_lb_statistic_damage_dealt_10_alltime_name% &f- &6%ajlb_lb_statistic_damage_dealt_10_alltime_value% 🔥'
+  - content: ''
+  - content: '&6#%ajlb_position_statistic_damage_dealt_alltime% &f| &f%player_name% &f- &6%ajlb_value_statistic_damage_dealt_alltime% 🔥'
+    height: 0.3
+  actions: {}

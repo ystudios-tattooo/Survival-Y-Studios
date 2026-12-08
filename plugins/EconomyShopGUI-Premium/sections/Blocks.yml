@@ -1,0 +1,23 @@
+enable: true
+slot: 11
+title: ''
+hidden: false
+sub-section: false
+display-item: false
+fill-item:
+  material: AIR
+nav-bar:
+  mode: INHERIT
+item:
+  material: GRASS_BLOCK
+  displayname: '&8▸ &fTienda de #6bcd30&lBLOQUES'
+  lore:
+  - '&8Tienda'
+  - ''
+  - ' &7Encuentra una gran variedad '
+  - ' &7de #6bcd30&nbloques&r &7generales'  
+  - ''
+  - '&8► &fItems #6bcd30100'
+  - ''
+  - '&e🖱 Clickea para ver'  
+  name: '&0Tienda de #6bcd30&lBLOQUES &6&l⚡ &0(%page%/4)'

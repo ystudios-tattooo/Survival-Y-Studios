@@ -1,0 +1,411 @@
+pages:
+  page1:
+    items:
+      '1':
+        material: black_stained_glass_pane
+      '2':
+        material: black_stained_glass_pane
+      '3':
+        material: black_stained_glass_pane
+      '4':
+        material: black_stained_glass_pane
+      '5':
+        material: black_stained_glass_pane
+      '6':
+        material: black_stained_glass_pane
+      '7':
+        material: black_stained_glass_pane
+      '8':
+        material: black_stained_glass_pane
+      '9':
+        material: black_stained_glass_pane
+      '10':
+        material: black_stained_glass_pane
+      '11':
+        material: DEAD_TUBE_CORAL_BLOCK
+        buy: 100
+        sell: 5
+      '12':
+        material: DEAD_BRAIN_CORAL_BLOCK
+        buy: 100
+        sell: 5
+      '13':
+        material: DEAD_BUBBLE_CORAL_BLOCK
+        buy: 100
+        sell: 5
+      '14':
+        material: DEAD_FIRE_CORAL_BLOCK
+        buy: 100
+        sell: 5
+      '15':
+        material: DEAD_HORN_CORAL_BLOCK
+        buy: 100
+        sell: 5
+      '16':
+        material: TUBE_CORAL_BLOCK
+        buy: 200
+        sell: 10
+      '17':
+        material: BRAIN_CORAL_BLOCK
+        buy: 200
+        sell: 10
+      '18':
+        material: black_stained_glass_pane
+      '19':
+        material: black_stained_glass_pane
+      '20':
+        material: BUBBLE_CORAL_BLOCK
+        buy: 200
+        sell: 10
+      '21':
+        material: FIRE_CORAL_BLOCK
+        buy: 200
+        sell: 10
+      '22':
+        material: HORN_CORAL_BLOCK
+        buy: 200
+        sell: 10
+      '23':
+        material: DRIED_KELP_BLOCK
+        buy: 50
+        sell: 3
+      '24':
+        material: CHORUS_PLANT
+        buy: 150
+        sell: 8
+      '25':
+        material: CHORUS_FLOWER
+        buy: 300
+        sell: 15
+      '26':
+        material: FARMLAND
+        buy: 160
+        sell: 8
+      '27':
+        material: black_stained_glass_pane
+      '28':
+        material: black_stained_glass_pane
+      '29':
+        material: RED_MUSHROOM_BLOCK
+        buy: 160
+        sell: 8
+      '30':
+        material: BROWN_MUSHROOM_BLOCK
+        buy: 160
+        sell: 8
+      '31':
+        material: SHULKER_BOX
+        buy: 100000
+        sell: -1
+      '32':
+        material: WHITE_SHULKER_BOX
+        buy: 100000
+        sell: -1
+      '33':
+        material: ORANGE_SHULKER_BOX
+        buy: 100000
+        sell: -1
+      '34':
+        material: MAGENTA_SHULKER_BOX
+        buy: 100000
+        sell: -1
+      '35':
+        material: LIGHT_BLUE_SHULKER_BOX
+        buy: 100000
+        sell: -1
+      '36':
+        material: black_stained_glass_pane
+      '37':
+        material: black_stained_glass_pane
+      '38':
+        material: YELLOW_SHULKER_BOX
+        buy: 100000
+        sell: -1
+      '39':
+        material: LIME_SHULKER_BOX
+        buy: 100000
+        sell: -1
+      '40':
+        material: PINK_SHULKER_BOX
+        buy: 100000
+        sell: -1
+      '41':
+        material: GRAY_SHULKER_BOX
+        buy: 100000
+        sell: -1
+      '42':
+        material: LIGHT_GRAY_SHULKER_BOX
+        buy: 100000
+        sell: -1
+      '43':
+        material: CYAN_SHULKER_BOX
+        buy: 100000
+        sell: -1
+      '44':
+        material: PURPLE_SHULKER_BOX
+        buy: 100000
+        sell: -1
+      '45':
+        material: black_stained_glass_pane
+  page2:
+    items:
+      '1':
+        material: black_stained_glass_pane
+      '2':
+        material: black_stained_glass_pane
+      '3':
+        material: black_stained_glass_pane
+      '4':
+        material: black_stained_glass_pane
+      '5':
+        material: black_stained_glass_pane
+      '6':
+        material: black_stained_glass_pane
+      '7':
+        material: black_stained_glass_pane
+      '8':
+        material: black_stained_glass_pane
+      '9':
+        material: black_stained_glass_pane
+      '10':
+        material: black_stained_glass_pane
+      '11':
+        material: BLUE_SHULKER_BOX
+        buy: 100000
+        sell: -1
+      '12':
+        material: BROWN_SHULKER_BOX
+        buy: 100000
+        sell: -1
+      '13':
+        material: GREEN_SHULKER_BOX
+        buy: 100000
+        sell: -1
+      '14':
+        material: RED_SHULKER_BOX
+        buy: 100000
+        sell: -1
+      '15':
+        material: BLACK_SHULKER_BOX
+        buy: 100000
+        sell: -1
+      '16':
+        material: TUBE_CORAL
+        buy: 14
+        sell: 1
+      '17':
+        material: TUBE_CORAL_FAN
+        buy: 30
+        sell: 2
+      '18':
+        material: black_stained_glass_pane
+      '19':
+        material: black_stained_glass_pane
+      '20':
+        material: BRAIN_CORAL
+        buy: 30
+        sell: 2
+      '21':
+        material: BRAIN_CORAL_FAN
+        buy: 30
+        sell: 2
+      '22':
+        material: BUBBLE_CORAL
+        buy: 30
+        sell: 2
+      '23':
+        material: BUBBLE_CORAL_FAN
+        buy: 30
+        sell: 2
+      '24':
+        material: FIRE_CORAL
+        buy: 30
+        sell: 2
+      '25':
+        material: FIRE_CORAL_FAN
+        buy: 100
+        sell: 5
+      '26':
+        material: HORN_CORAL
+        buy: 80
+        sell: 4
+      '27':
+        material: black_stained_glass_pane
+      '28':
+        material: black_stained_glass_pane
+      '29':
+        material: HORN_CORAL_FAN
+        buy: 80
+        sell: 4
+      '30':
+        material: WITHER_ROSE
+        buy: 80
+        sell: 4
+      '31':
+        material: SCAFFOLDING
+        buy: 80
+        sell: 4
+      '32':
+        material: BARREL
+        buy: 80
+        sell: 4
+      '33':
+        material: LOOM
+        buy: 80
+        sell: 4
+      '34':
+        material: SMOKER
+        buy: 80
+        sell: 4
+      '35':
+        material: BLAST_FURNACE
+        buy: 80
+        sell: 4
+      '36':
+        material: black_stained_glass_pane
+      '37':
+        material: black_stained_glass_pane
+      '38':
+        material: CARTOGRAPHY_TABLE
+        buy: 80
+        sell: 4
+      '39':
+        material: FLETCHING_TABLE
+        buy: 80
+        sell: 4
+      '40':
+        material: GRINDSTONE
+        buy: 80
+        sell: 4
+      '41':
+        material: SMITHING_TABLE
+        buy: 80
+        sell: 4
+      '42':
+        material: LANTERN
+        buy: 80
+        sell: 4
+      '43':
+        material: BELL
+        buy: 80
+        sell: 4
+      '44':
+        material: CAMPFIRE
+        buy: 80
+        sell: 4
+      '45':
+        material: black_stained_glass_pane
+  page3:
+    items:
+      '1':
+        material: black_stained_glass_pane
+      '2':
+        material: black_stained_glass_pane
+      '3':
+        material: black_stained_glass_pane
+      '4':
+        material: black_stained_glass_pane
+      '5':
+        material: black_stained_glass_pane
+      '6':
+        material: black_stained_glass_pane
+      '7':
+        material: black_stained_glass_pane
+      '8':
+        material: black_stained_glass_pane
+      '9':
+        material: black_stained_glass_pane
+      '10':
+        material: black_stained_glass_pane
+      '11':
+        material: BEEHIVE
+        buy: 37.5
+        sell: 2
+      '12':
+        material: BEE_NEST
+        buy: 100
+        sell: 5
+      '13':
+        material: HONEY_BLOCK
+        buy: 37.5
+        sell: 2
+      '14':
+        material: HONEYCOMB_BLOCK
+        buy: 50
+        sell: 3
+      '15':
+        material: HONEYCOMB
+        buy: 12.5
+        sell: 1
+      '16':
+        material: SOUL_TORCH
+        buy: 14
+        sell: 1
+      '17':
+        material: SOUL_LANTERN
+        buy: 30
+        sell: 2
+      '18':
+        material: black_stained_glass_pane
+      '19':
+        material: black_stained_glass_pane
+      '20':
+        material: SOUL_CAMPFIRE
+        buy: 30
+        sell: 2
+      '21':
+        material: LODESTONE
+        buy: 30
+        sell: 2
+      '22':
+        material: RESPAWN_ANCHOR
+        buy: 30
+        sell: 2
+      '23':
+        material: TARGET
+        buy: 30
+        sell: 2
+      '24':
+        material: black_stained_glass_pane
+      '25':
+        material: black_stained_glass_pane
+      '26':
+        material: black_stained_glass_pane
+      '27':
+        material: black_stained_glass_pane
+      '28':
+        material: black_stained_glass_pane
+      '29':
+        material: black_stained_glass_pane
+      '30':
+        material: black_stained_glass_pane
+      '31':
+        material: black_stained_glass_pane
+      '32':
+        material: black_stained_glass_pane
+      '33':
+        material: black_stained_glass_pane
+      '34':
+        material: black_stained_glass_pane
+      '35':
+        material: black_stained_glass_pane
+      '36':
+        material: black_stained_glass_pane
+      '37':
+        material: black_stained_glass_pane
+      '38':
+        material: black_stained_glass_pane
+      '39':
+        material: black_stained_glass_pane
+      '40':
+        material: black_stained_glass_pane
+      '41':
+        material: black_stained_glass_pane
+      '42':
+        material: black_stained_glass_pane
+      '43':
+        material: black_stained_glass_pane
+      '44':
+        material: black_stained_glass_pane
+      '45':
+        material: black_stained_glass_pane

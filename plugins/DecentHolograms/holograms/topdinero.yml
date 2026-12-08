@@ -1,0 +1,49 @@
+location: hub:34.522:104.500:38.586
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&a&lTOP RICOS'
+    height: 0.3
+  - content: ''
+    height: 0.3
+  - content: '&a#1.  &f| &f%ajlb_lb_vault_eco_balance_1_alltime_name% &f- &a%ajlb_lb_vault_eco_balance_1_alltime_value%
+      ⛃'
+    height: 0.3
+  - content: '&a#2.  &f| &f%ajlb_lb_vault_eco_balance_2_alltime_name% &f- &a%ajlb_lb_vault_eco_balance_2_alltime_value%
+      ⛃'
+    height: 0.3
+  - content: '&a#3.  &f| &f%ajlb_lb_vault_eco_balance_3_alltime_name% &f- &a%ajlb_lb_vault_eco_balance_3_alltime_value%
+      ⛃'
+    height: 0.3
+  - content: '&a#4.  &f| &f%ajlb_lb_vault_eco_balance_4_alltime_name% &f- &a%ajlb_lb_vault_eco_balance_4_alltime_value%
+      ⛃'
+    height: 0.3
+  - content: '&a#5.  &f| &f%ajlb_lb_vault_eco_balance_5_alltime_name% &f- &a%ajlb_lb_vault_eco_balance_5_alltime_value%
+      ⛃'
+    height: 0.3
+  - content: '&a#6. &f| &f%ajlb_lb_vault_eco_balance_6_alltime_name% &f- &a%ajlb_lb_vault_eco_balance_6_alltime_value%
+      ⛃'
+    height: 0.3
+  - content: '&a#7. &f| &f%ajlb_lb_vault_eco_balance_7_alltime_name% &f- &a%ajlb_lb_vault_eco_balance_7_alltime_value%
+      ⛃'
+    height: 0.3
+  - content: '&a#8. &f| &f%ajlb_lb_vault_eco_balance_8_alltime_name% &f- &a%ajlb_lb_vault_eco_balance_8_alltime_value%
+      ⛃'
+    height: 0.3
+  - content: '&a#9. &f| &f%ajlb_lb_vault_eco_balance_9_alltime_name% &f- &a%ajlb_lb_vault_eco_balance_9_alltime_value%
+      ⛃'
+    height: 0.3
+  - content: '&a#10. &f| &f%ajlb_lb_vault_eco_balance_10_alltime_name% &f- &a%ajlb_lb_vault_eco_balance_10_alltime_value%
+      ⛃'
+    height: 0.3
+  - content: ''
+    height: 0.3
+  - content: '&a#%ajlb_position_vault_eco_balance_alltime% &f| &f%player_name% &f-
+      &a%ajlb_value_vault_eco_balance_alltime% ⛃'
+    height: 0.3
+  actions: {}

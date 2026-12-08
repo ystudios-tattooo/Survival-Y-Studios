@@ -1,0 +1,43 @@
+name: ' &8☠ &8Comandos de &lProtección &r&8☠'
+size: 45
+items:
+  '0':
+    item:
+      material: BLACK_STAINED_GLASS_PANE
+      name: '&f'
+    slots:
+    - 0-8
+    - 9-10
+    - 16-19
+    - 23-24
+    - 25-26
+    - 27-35
+    - 36-39
+    - 40-45
+    - 11-21
+    - 31-31
+  'guia-comandos':
+      slot: 22
+      messages:
+      - "&#840AFF&lS&#8319EE&lO&#8228DC&lU&#8137CB&lL&#8137CB&lC&#8137CB&lR&#8228DC&lA&#8319EE&lF&#840AFF&lT &8»&r &f¡Animate a probar todos los comandos!"
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjJmYmY0NGU1Yjg4MzFhOWU4Y2MzY2EzNzJiNjQyNmEwNjg1NmQyMTU5MTk0NDg2MzRmOGY5YjUxZWY5M2FmMCJ9fX0='
+        name: '&fGuía &8» #FFFB60&lC#F1ED64&lO#E2DF67&lM#E2DF67&lA#E2DF67&lN#FFFB60&lD#FFFB60&lO#FFFB60&lS'
+        lore:
+          - '&8Menú de Protecciones'
+          - ''
+          - ' &fA continuación podrás observar'
+          - ' &fy leer algunos comandos para tu protección:'
+          - ' '
+          - '&7| &f/ps add Jugador &7→ &fDar permisos en tu protección.'
+          - '&7| &f/ps addowner Jugador &7→ &fDar owner en tu protección.'
+          - '&7| &f/ps hide / unhide &7→ &fOcultar o mostrar la protección.'
+          - '&7| &f/ps home &7→ &fVer coordenadas de protecciones.'
+          - '&7| &f/ps info &7→ &fVer info de la protección.'
+          - '&7| &f/ps list &7→ &fVer tus protecciones.'
+          - '&7| &f/ps remove Jugador &7→ &fQuitar permisos.'
+          - '&7| &f/ps removeowner Jugador &7→ &fQuitar owner.'
+          - '&7| &f/ps sethome &7→ &fGuardar home en la protección.'
+          - '&7| &f/ps home Coordenadas &7→ &fTP a un home.'
+          - '&7| &f/ps view &7→ &fVer borde de la protección.'
+          - ''

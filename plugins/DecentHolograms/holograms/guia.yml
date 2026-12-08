@@ -1,0 +1,19 @@
+location: hub:-8.500:104.000:35.500
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&f[#2968AC⚡&f] #4089D9&lG#3B81CE&lU#377AC3&lÍ#3272B7&lA #2C6AAC&lM#2B69AC&lO#2B69AC&lD#2A68AC&lA#2968AC&lL#2F70B7&lI#3579C3&lD#3A81CE&lA#4089D9&lD'
+    height: 0.3
+  - content: '&f'
+    height: 0.3
+  - content: '&f¿Tienes problemas con la modalidad?'
+    height: 0.3
+  - content: '&fExplora nuestro menú de'
+  - content: 'ayuda y guía del servidor.'
+    height: 0.3
+  actions: {}

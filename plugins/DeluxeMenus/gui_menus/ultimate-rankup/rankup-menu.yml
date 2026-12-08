@@ -1,0 +1,934 @@
+open_command:
+    - rank
+    - ranks
+size: 44
+menu_title: "Ultimate Rankup Menú (1/2)"
+update_interval: 1
+open_commands:
+  - '[sound] BLOCK_NOTE_BLOCK_PLING'
+  
+items:
+  'siguiente':
+    material: ARROW
+    slot: 8
+    display_name: "%rp_rp-verde%▶ &7Siguiente"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] rankup-menu-01'
+      
+  'anterior':
+    material: ARROW
+    slot: 0
+    display_name: "%rp_rp-rojo%◀ &7Anterior"
+    click_commands:
+      - '[sound] BLOCK_NOTE_BLOCK_BASS'
+      
+  'cerrar':
+    material: SPRUCE_DOOR
+    slot: 40
+    display_name: "%rp_rp-rojo%▼ &7Cerrar"
+    click_commands:
+      - '[sound] BLOCK_WOODEN_DOOR_CLOSE'
+      - '[close]'
+      
+  ###LIST RANKS
+      
+  ##WandererI
+  'WandererI_progreso': ###----------###
+    material: PURPLE_DYE
+    slot: 9
+    priority: 0
+    view_requirement:
+      requirements:
+        progress:
+          type: 'string equals'
+          input: "%rankup_current_rank%"
+          output: 'default'
+    display_name: "%rp_rp-wanderer%&nWanderer I&r &7(%rp_rp-amarillo%•••&7)"
+    lore:
+      - ""
+      - "%rp_rp-wanderer%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8• &7Dinero: %progress_bar_{rankup_requirement_money_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_default_money_left%&8/&7%rankup_rank_money_default%&8)"
+      - "%rp_rp-wanderer%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-WandererI%"
+      - ""
+      - "%rp_rp-amarillo%◀ ʜᴀɢᴀ ᴄʟɪᴄ ᴘᴀʀᴀ sᴜʙɪʀ ᴅᴇ ʀᴀɴɢᴏ"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] rankup'
+      - '[close]'
+      
+  'WandererI_hecho': ###----------###
+    material: LIME_DYE
+    slot: 9
+    priority: 1
+    view_requirement:
+      requirements:
+        done:
+          type: 'has permission'
+          permission: "rankup.rank.WandererI"
+    display_name: "%rp_rp-wanderer%&nWanderer I&r &7(%rp_rp-verde%✔&7)"
+    lore:
+      - ""
+      - "%rp_rp-wanderer%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-WandererI%"
+      
+  ##WandererII
+  'WandererII_progreso': ###----------###
+    material: PURPLE_DYE
+    slot: 10
+    priority: 0
+    view_requirement:
+      requirements:
+        progress:
+          type: 'string equals'
+          input: "%rankup_current_rank%"
+          output: 'WandererI'
+    display_name: "%rp_rp-wanderer%&nWanderer II&r &7(%rp_rp-amarillo%•••&7)"
+    lore:
+      - ""
+      - "%rp_rp-wanderer%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8• &7Dinero: %progress_bar_{rankup_requirement_money_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_WandererI_money_left%&8/&7%rankup_rank_money_WandererI%&8)"
+      - "%rp_rp-wanderer%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-WandererII%"
+      - ""
+      - "%rp_rp-amarillo%◀ ʜᴀɢᴀ ᴄʟɪᴄ ᴘᴀʀᴀ sᴜʙɪʀ ᴅᴇ ʀᴀɴɢᴏ"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] rankup'
+      - '[close]'
+      
+  'WandererII_hecho': ###----------###
+    material: LIME_DYE
+    slot: 10
+    priority: 1
+    view_requirement:
+      requirements:
+        done:
+          type: 'has permission'
+          permission: "rankup.rank.WandererII"
+    display_name: "%rp_rp-wanderer%&nWanderer II&r &7(%rp_rp-verde%✔&7)"
+    lore:
+      - ""
+      - "%rp_rp-wanderer%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-WandererII%"
+      
+  'WandererII': ###----------###
+    material: GRAY_DYE
+    slot: 10
+    priority: 2
+    display_name: "%rp_rp-wanderer%&nWanderer II&r &7(%rp_rp-rojo%✘&7)"
+    lore:
+      - ""
+      - "%rp_rp-wanderer%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8• &7Dinero: %rp_rp-verde%$%rankup_rank_money_WandererI%"
+      - "%rp_rp-wanderer%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-WandererII%"
+  
+  ##WandererIII
+  'WandererIII_progreso': ###----------###
+    material: PURPLE_DYE
+    slot: 19
+    priority: 0
+    view_requirement:
+      requirements:
+        progress:
+          type: 'string equals'
+          input: "%rankup_current_rank%"
+          output: 'WandererII'
+    display_name: "%rp_rp-wanderer%&nWanderer III&r &7(%rp_rp-amarillo%•••&7)"
+    lore:
+      - ""
+      - "%rp_rp-wanderer%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8• &7Dinero: %progress_bar_{rankup_requirement_money_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_WandererII_money_left%&8/&7%rankup_rank_money_WandererII%&8)"
+      - "%rp_rp-wanderer%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-WandererIII%"
+      - ""
+      - "%rp_rp-amarillo%◀ ʜᴀɢᴀ ᴄʟɪᴄ ᴘᴀʀᴀ sᴜʙɪʀ ᴅᴇ ʀᴀɴɢᴏ"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] rankup'
+      - '[close]'
+      
+  'WandererIII_hecho': ###----------###
+    material: LIME_DYE
+    slot: 19
+    priority: 1
+    view_requirement:
+      requirements:
+        done:
+          type: 'has permission'
+          permission: "rankup.rank.WandererIII"
+    display_name: "%rp_rp-wanderer%&nWanderer III&r &7(%rp_rp-verde%✔&7)"
+    lore:
+      - ""
+      - "%rp_rp-wanderer%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-WandererIII%"
+      
+  'WandererIII': ###----------###
+    material: GRAY_DYE
+    slot: 19
+    priority: 2
+    display_name: "%rp_rp-wanderer%&nWanderer III&r &7(%rp_rp-rojo%✘&7)"
+    lore:
+      - ""
+      - "%rp_rp-wanderer%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8• &7Dinero: %rp_rp-verde%$%rankup_rank_money_WandererII%"
+      - "%rp_rp-wanderer%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-WandererIII%"
+  
+  ##WandererIV
+  'WandererIV_progreso': ###----------###
+    material: PURPLE_DYE
+    slot: 28
+    priority: 0
+    view_requirement:
+      requirements:
+        progress:
+          type: 'string equals'
+          input: "%rankup_current_rank%"
+          output: 'WandererIII'
+    display_name: "%rp_rp-wanderer%&nWanderer IV&r &7(%rp_rp-amarillo%•••&7)"
+    lore:
+      - ""
+      - "%rp_rp-wanderer%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8• &7Dinero: %progress_bar_{rankup_requirement_money_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_WandererIII_money_left%&8/&7%rankup_rank_money_WandererIII%&8)"
+      - "%rp_rp-wanderer%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-WandererIV%"
+      - ""
+      - "%rp_rp-amarillo%◀ ʜᴀɢᴀ ᴄʟɪᴄ ᴘᴀʀᴀ sᴜʙɪʀ ᴅᴇ ʀᴀɴɢᴏ"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] rankup'
+      - '[close]'
+      
+  'WandererIV_hecho': ###----------###
+    material: LIME_DYE
+    slot: 28
+    priority: 1
+    view_requirement:
+      requirements:
+        done:
+          type: 'has permission'
+          permission: "rankup.rank.WandererIV"
+    display_name: "%rp_rp-wanderer%&nWanderer IV&r &7(%rp_rp-verde%✔&7)"
+    lore:
+      - ""
+      - "%rp_rp-wanderer%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-WandererIV%"
+      
+  'WandererIV': ###----------###
+    material: GRAY_DYE
+    slot: 28
+    priority: 2
+    display_name: "%rp_rp-wanderer%&nWanderer IV&r &7(%rp_rp-rojo%✘&7)"
+    lore:
+      - ""
+      - "%rp_rp-wanderer%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8• &7Dinero: %rp_rp-verde%$%rankup_rank_money_WandererIII%"
+      - "%rp_rp-wanderer%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-WandererIV%"
+  
+  ##SurvivorI
+  'SurvivorI_progreso': ###----------###
+    material: PURPLE_DYE
+    slot: 29
+    priority: 0
+    view_requirement:
+      requirements:
+        progress:
+          type: 'string equals'
+          input: "%rankup_current_rank%"
+          output: 'WandererIV'
+    display_name: "%rp_rp-survivor%&nSurvivor I&r &7(%rp_rp-amarillo%•••&7)"
+    lore:
+      - ""
+      - "%rp_rp-survivor%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8• &7Dinero: %progress_bar_{rankup_requirement_money_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_WandererIV_money_left%&8/&7%rankup_rank_money_WandererIV%&8)"
+      - "%rp_rp-survivor%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-SurvivorI%"
+      - ""
+      - "%rp_rp-amarillo%◀ ʜᴀɢᴀ ᴄʟɪᴄ ᴘᴀʀᴀ sᴜʙɪʀ ᴅᴇ ʀᴀɴɢᴏ"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] rankup'
+      - '[close]'
+      
+  'SurvivorI_hecho': ###----------###
+    material: LIME_DYE
+    slot: 29
+    priority: 1
+    view_requirement:
+      requirements:
+        done:
+          type: 'has permission'
+          permission: "rankup.rank.SurvivorI"
+    display_name: "%rp_rp-survivor%&nSurvivor I&r &7(%rp_rp-verde%✔&7)"
+    lore:
+      - ""
+      - "%rp_rp-survivor%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-SurvivorI%"
+      
+  'SurvivorI': ###----------###
+    material: GRAY_DYE
+    slot: 29
+    priority: 2
+    display_name: "%rp_rp-survivor%&nSurvivor I&r &7(%rp_rp-rojo%✘&7)"
+    lore:
+      - ""
+      - "%rp_rp-survivor%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8• &7Dinero: %rp_rp-verde%$%rankup_rank_money_WandererIV%"
+      - "%rp_rp-survivor%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-SurvivorI%"
+  
+  ##SurvivorII
+  'SurvivorII_progreso': ###----------###
+    material: PURPLE_DYE
+    slot: 30
+    priority: 0
+    view_requirement:
+      requirements:
+        progress:
+          type: 'string equals'
+          input: "%rankup_current_rank%"
+          output: 'SurvivorI'
+    display_name: "%rp_rp-survivor%&nSurvivor II&r &7(%rp_rp-amarillo%•••&7)"
+    lore:
+      - ""
+      - "%rp_rp-survivor%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8• &7Dinero: %progress_bar_{rankup_requirement_money_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_SurvivorI_money_left%&8/&7%rankup_rank_money_SurvivorI%&8)"
+      - "%rp_rp-survivor%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-SurvivorII%"
+      - ""
+      - "%rp_rp-amarillo%◀ ʜᴀɢᴀ ᴄʟɪᴄ ᴘᴀʀᴀ sᴜʙɪʀ ᴅᴇ ʀᴀɴɢᴏ"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] rankup'
+      - '[close]'
+      
+  'SurvivorII_hecho': ###----------###
+    material: LIME_DYE
+    slot: 30
+    priority: 1
+    view_requirement:
+      requirements:
+        done:
+          type: 'has permission'
+          permission: "rankup.rank.SurvivorII"
+    display_name: "%rp_rp-survivor%&nSurvivor II&r &7(%rp_rp-verde%✔&7)"
+    lore:
+      - ""
+      - "%rp_rp-survivor%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-SurvivorII%"
+      
+  'SurvivorII': ###----------###
+    material: GRAY_DYE
+    slot: 30
+    priority: 2
+    display_name: "%rp_rp-survivor%&nSurvivor II&r &7(%rp_rp-rojo%✘&7)"
+    lore:
+      - ""
+      - "%rp_rp-survivor%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8• &7Dinero: %rp_rp-verde%$%rankup_rank_money_SurvivorI%"
+      - "%rp_rp-survivor%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-SurvivorII%"
+  
+  ##SurvivorIII
+  'SurvivorIII_progreso': ###----------###
+    material: PURPLE_DYE
+    slot: 21
+    priority: 0
+    view_requirement:
+      requirements:
+        progress:
+          type: 'string equals'
+          input: "%rankup_current_rank%"
+          output: 'SurvivorII'
+    display_name: "%rp_rp-survivor%&nSurvivor III&r &7(%rp_rp-amarillo%•••&7)"
+    lore:
+      - ""
+      - "%rp_rp-survivor%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8• &7Dinero: %progress_bar_{rankup_requirement_money_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_SurvivorII_money_left%&8/&7%rankup_rank_money_SurvivorII%&8)"
+      - "%rp_rp-survivor%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-SurvivorIII%"
+      - ""
+      - "%rp_rp-amarillo%◀ ʜᴀɢᴀ ᴄʟɪᴄ ᴘᴀʀᴀ sᴜʙɪʀ ᴅᴇ ʀᴀɴɢᴏ"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] rankup'
+      - '[close]'
+      
+  'SurvivorIII_hecho': ###----------###
+    material: LIME_DYE
+    slot: 21
+    priority: 1
+    view_requirement:
+      requirements:
+        done:
+          type: 'has permission'
+          permission: "rankup.rank.SurvivorIII"
+    display_name: "%rp_rp-survivor%&nSurvivor III&r &7(%rp_rp-verde%✔&7)"
+    lore:
+      - ""
+      - "%rp_rp-survivor%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-SurvivorIII%"
+      
+  'SurvivorIII': ###----------###
+    material: GRAY_DYE
+    slot: 21
+    priority: 2
+    display_name: "%rp_rp-survivor%&nSurvivor III&r &7(%rp_rp-rojo%✘&7)"
+    lore:
+      - ""
+      - "%rp_rp-survivor%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8• &7Dinero: %rp_rp-verde%$%rankup_rank_money_SurvivorII%"
+      - "%rp_rp-survivor%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-SurvivorIII%"
+  
+  ##SurvivorIV
+  'SurvivorIV_progreso': ###----------###
+    material: PURPLE_DYE
+    slot: 12
+    priority: 0
+    view_requirement:
+      requirements:
+        progress:
+          type: 'string equals'
+          input: "%rankup_current_rank%"
+          output: 'SurvivorIII'
+    display_name: "%rp_rp-survivor%&nSurvivor IV&r &7(%rp_rp-amarillo%•••&7)"
+    lore:
+      - ""
+      - "%rp_rp-survivor%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8• &7Dinero: %progress_bar_{rankup_requirement_money_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_SurvivorIII_money_left%&8/&7%rankup_rank_money_SurvivorIII%&8)"
+      - "%rp_rp-survivor%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-SurvivorIV%"
+      - ""
+      - "%rp_rp-amarillo%◀ ʜᴀɢᴀ ᴄʟɪᴄ ᴘᴀʀᴀ sᴜʙɪʀ ᴅᴇ ʀᴀɴɢᴏ"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] rankup'
+      - '[close]'
+      
+  'SurvivorIV_hecho': ###----------###
+    material: LIME_DYE
+    slot: 12
+    priority: 1
+    view_requirement:
+      requirements:
+        done:
+          type: 'has permission'
+          permission: "rankup.rank.SurvivorIV"
+    display_name: "%rp_rp-survivor%&nSurvivor IV&r &7(%rp_rp-verde%✔&7)"
+    lore:
+      - ""
+      - "%rp_rp-survivor%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-SurvivorIV%"
+      
+  'SurvivorIV': ###----------###
+    material: GRAY_DYE
+    slot: 12
+    priority: 2
+    display_name: "%rp_rp-survivor%&nSurvivor IV&r &7(%rp_rp-rojo%✘&7)"
+    lore:
+      - ""
+      - "%rp_rp-survivor%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8• &7Dinero: %rp_rp-verde%$%rankup_rank_money_SurvivorIII%"
+      - "%rp_rp-survivor%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-SurvivorIV%"
+  
+  ##PioneerI
+  'PioneerI_progreso': ###----------###
+    material: PURPLE_DYE
+    slot: 13
+    priority: 0
+    view_requirement:
+      requirements:
+        progress:
+          type: 'string equals'
+          input: "%rankup_current_rank%"
+          output: 'SurvivorIV'
+    display_name: "%rp_rp-pioneer%&nPioneer I&r &7(%rp_rp-amarillo%•••&7)"
+    lore:
+      - ""
+      - "%rp_rp-pioneer%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %progress_bar_{rankup_requirement_money_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_SurvivorIV_money_left%&8/&7%rankup_rank_money_SurvivorIV%&8)"
+      - "&8| &7Exp: %progress_bar_{rankup_requirement_xp-level_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_SurvivorIV_xp-level_left%&8/&7%rankup_rank_requirement_SurvivorIV_xp-level%&8)"
+      - "%rp_rp-pioneer%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-PioneerI%"
+      - ""
+      - "%rp_rp-amarillo%◀ ʜᴀɢᴀ ᴄʟɪᴄ ᴘᴀʀᴀ sᴜʙɪʀ ᴅᴇ ʀᴀɴɢᴏ"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] rankup'
+      - '[close]'
+      
+  'PioneerI_hecho': ###----------###
+    material: LIME_DYE
+    slot: 13
+    priority: 1
+    view_requirement:
+      requirements:
+        done:
+          type: 'has permission'
+          permission: "rankup.rank.PioneerI"
+    display_name: "%rp_rp-pioneer%&nPioneer I&r &7(%rp_rp-verde%✔&7)"
+    lore:
+      - ""
+      - "%rp_rp-pioneer%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-PioneerI%"
+      
+  'PioneerI': ###----------###
+    material: GRAY_DYE
+    slot: 13
+    priority: 2
+    display_name: "%rp_rp-pioneer%&nPioneer I&r &7(%rp_rp-rojo%✘&7)"
+    lore:
+      - ""
+      - "%rp_rp-pioneer%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %rp_rp-verde%$%rankup_rank_money_SurvivorIV%"
+      - "&8| &7Exp: %rp_rp-amarillo%⚡%rankup_rank_requirement_SurvivorIV_xp-level%"
+      - "%rp_rp-pioneer%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-PioneerI%"
+  
+  ##PioneerII
+  'PioneerII_progreso': ###----------###
+    material: PURPLE_DYE
+    slot: 14
+    priority: 0
+    view_requirement:
+      requirements:
+        progress:
+          type: 'string equals'
+          input: "%rankup_current_rank%"
+          output: 'PioneerI'
+    display_name: "%rp_rp-pioneer%&nPioneer II&r &7(%rp_rp-amarillo%•••&7)"
+    lore:
+      - ""
+      - "%rp_rp-pioneer%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %progress_bar_{rankup_requirement_money_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_PioneerI_money_left%&8/&7%rankup_rank_money_PioneerI%&8)"
+      - "&8| &7Exp: %progress_bar_{rankup_requirement_xp-level_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_PioneerI_xp-level_left%&8/&7%rankup_rank_requirement_PioneerI_xp-level%&8)"
+      - "%rp_rp-pioneer%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-PioneerII%"
+      - ""
+      - "%rp_rp-amarillo%◀ ʜᴀɢᴀ ᴄʟɪᴄ ᴘᴀʀᴀ sᴜʙɪʀ ᴅᴇ ʀᴀɴɢᴏ"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] rankup'
+      - '[close]'
+      
+  'PioneerII_hecho': ###----------###
+    material: LIME_DYE
+    slot: 14
+    priority: 1
+    view_requirement:
+      requirements:
+        done:
+          type: 'has permission'
+          permission: "rankup.rank.PioneerII"
+    display_name: "%rp_rp-pioneer%&nPioneer II&r &7(%rp_rp-verde%✔&7)"
+    lore:
+      - ""
+      - "%rp_rp-pioneer%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-PioneerII%"
+      
+  'PioneerII': ###----------###
+    material: GRAY_DYE
+    slot: 14
+    priority: 2
+    display_name: "%rp_rp-pioneer%&nPioneer II&r &7(%rp_rp-rojo%✘&7)"
+    lore:
+      - ""
+      - "%rp_rp-pioneer%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %rp_rp-verde%$%rankup_rank_money_PioneerI%"
+      - "&8| &7Exp: %rp_rp-amarillo%⚡%rankup_rank_requirement_PioneerI_xp-level%"
+      - "%rp_rp-pioneer%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-PioneerII%"
+  
+  ##PioneerIII
+  'PioneerIII_progreso': ###----------###
+    material: PURPLE_DYE
+    slot: 23
+    priority: 0
+    view_requirement:
+      requirements:
+        progress:
+          type: 'string equals'
+          input: "%rankup_current_rank%"
+          output: 'PioneerII'
+    display_name: "%rp_rp-pioneer%&nPioneer III&r &7(%rp_rp-amarillo%•••&7)"
+    lore:
+      - ""
+      - "%rp_rp-pioneer%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %progress_bar_{rankup_requirement_money_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_PioneerII_money_left%&8/&7%rankup_rank_money_PioneerII%&8)"
+      - "&8| &7Exp: %progress_bar_{rankup_requirement_xp-level_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_PioneerII_xp-level_left%&8/&7%rankup_rank_requirement_PioneerII_xp-level%&8)"
+      - "%rp_rp-pioneer%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-PioneerIII%"
+      - ""
+      - "%rp_rp-amarillo%◀ ʜᴀɢᴀ ᴄʟɪᴄ ᴘᴀʀᴀ sᴜʙɪʀ ᴅᴇ ʀᴀɴɢᴏ"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] rankup'
+      - '[close]'
+      
+  'PioneerIII_hecho': ###----------###
+    material: LIME_DYE
+    slot: 23
+    priority: 1
+    view_requirement:
+      requirements:
+        done:
+          type: 'has permission'
+          permission: "rankup.rank.PioneerIII"
+    display_name: "%rp_rp-pioneer%&nPioneer III&r &7(%rp_rp-verde%✔&7)"
+    lore:
+      - ""
+      - "%rp_rp-pioneer%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-PioneerIII%"
+      
+  'PioneerIII': ###----------###
+    material: GRAY_DYE
+    slot: 23
+    priority: 2
+    display_name: "%rp_rp-pioneer%&nPioneer III&r &7(%rp_rp-rojo%✘&7)"
+    lore:
+      - ""
+      - "%rp_rp-pioneer%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %rp_rp-verde%$%rankup_rank_money_PioneerII%"
+      - "&8| &7Exp: %rp_rp-amarillo%⚡%rankup_rank_requirement_PioneerII_xp-level%"
+      - "%rp_rp-pioneer%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-PioneerIII%"
+  
+  ##PioneerIV
+  'PioneerIV_progreso': ###----------###
+    material: PURPLE_DYE
+    slot: 32
+    priority: 0
+    view_requirement:
+      requirements:
+        progress:
+          type: 'string equals'
+          input: "%rankup_current_rank%"
+          output: 'PioneerIII'
+    display_name: "%rp_rp-pioneer%&nPioneer IV&r &7(%rp_rp-amarillo%•••&7)"
+    lore:
+      - ""
+      - "%rp_rp-pioneer%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %progress_bar_{rankup_requirement_money_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_PioneerIII_money_left%&8/&7%rankup_rank_money_PioneerIII%&8)"
+      - "&8| &7Exp: %progress_bar_{rankup_requirement_xp-level_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_PioneerIII_xp-level_left%&8/&7%rankup_rank_requirement_PioneerIII_xp-level%&8)"
+      - "%rp_rp-pioneer%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-PioneerIV%"
+      - ""
+      - "%rp_rp-amarillo%◀ ʜᴀɢᴀ ᴄʟɪᴄ ᴘᴀʀᴀ sᴜʙɪʀ ᴅᴇ ʀᴀɴɢᴏ"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] rankup'
+      - '[close]'
+      
+  'PioneerIV_hecho': ###----------###
+    material: LIME_DYE
+    slot: 32
+    priority: 1
+    view_requirement:
+      requirements:
+        done:
+          type: 'has permission'
+          permission: "rankup.rank.PioneerIV"
+    display_name: "%rp_rp-pioneer%&nPioneer IV&r &7(%rp_rp-verde%✔&7)"
+    lore:
+      - ""
+      - "%rp_rp-pioneer%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-PioneerIV%"
+      
+  'PioneerIV': ###----------###
+    material: GRAY_DYE
+    slot: 32
+    priority: 2
+    display_name: "%rp_rp-pioneer%&nPioneer IV&r &7(%rp_rp-rojo%✘&7)"
+    lore:
+      - ""
+      - "%rp_rp-pioneer%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %rp_rp-verde%$%rankup_rank_money_PioneerIII%"
+      - "&8| &7Exp: %rp_rp-amarillo%⚡%rankup_rank_requirement_PioneerIII_xp-level%"
+      - "%rp_rp-pioneer%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-PioneerIV%"
+  
+  ##GladiatorI
+  'GladiatorI_progreso': ###----------###
+    material: PURPLE_DYE
+    slot: 33
+    priority: 0
+    view_requirement:
+      requirements:
+        progress:
+          type: 'string equals'
+          input: "%rankup_current_rank%"
+          output: 'PioneerIV'
+    display_name: "%rp_rp-gladiator%&nGladiator I&r &7(%rp_rp-amarillo%•••&7)"
+    lore:
+      - ""
+      - "%rp_rp-gladiator%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %progress_bar_{rankup_requirement_money_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_PioneerIV_money_left%&8/&7%rankup_rank_money_PioneerIV%&8)"
+      - "&8| &7Exp: %progress_bar_{rankup_requirement_xp-level_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_PioneerIV_xp-level_left%&8/&7%rankup_rank_requirement_PioneerIV_xp-level%&8)"
+      - "%rp_rp-gladiator%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-GladiatorI%"
+      - ""
+      - "%rp_rp-amarillo%◀ ʜᴀɢᴀ ᴄʟɪᴄ ᴘᴀʀᴀ sᴜʙɪʀ ᴅᴇ ʀᴀɴɢᴏ"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] rankup'
+      - '[close]'
+      
+  'GladiatorI_hecho': ###----------###
+    material: LIME_DYE
+    slot: 33
+    priority: 1
+    view_requirement:
+      requirements:
+        done:
+          type: 'has permission'
+          permission: "rankup.rank.GladiatorI"
+    display_name: "%rp_rp-gladiator%&nGladiator I&r &7(%rp_rp-verde%✔&7)"
+    lore:
+      - ""
+      - "%rp_rp-gladiator%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-GladiatorI%"
+      
+  'GladiatorI': ###----------###
+    material: GRAY_DYE
+    slot: 33
+    priority: 2
+    display_name: "%rp_rp-gladiator%&nGladiator I&r &7(%rp_rp-rojo%✘&7)"
+    lore:
+      - ""
+      - "%rp_rp-gladiator%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %rp_rp-verde%$%rankup_rank_money_PioneerIV%"
+      - "&8| &7Exp: %rp_rp-amarillo%⚡%rankup_rank_requirement_PioneerIV_xp-level%"
+      - "%rp_rp-gladiator%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-GladiatorI%"
+  
+  ##GladiatorII
+  'GladiatorII_progreso': ###----------###
+    material: PURPLE_DYE
+    slot: 34
+    priority: 0
+    view_requirement:
+      requirements:
+        progress:
+          type: 'string equals'
+          input: "%rankup_current_rank%"
+          output: 'GladiatorI'
+    display_name: "%rp_rp-gladiator%&nGladiator II&r &7(%rp_rp-amarillo%•••&7)"
+    lore:
+      - ""
+      - "%rp_rp-gladiator%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %progress_bar_{rankup_requirement_money_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_GladiatorI_money_left%&8/&7%rankup_rank_money_GladiatorI%&8)"
+      - "&8| &7Exp: %progress_bar_{rankup_requirement_xp-level_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_GladiatorI_xp-level_left%&8/&7%rankup_rank_requirement_GladiatorI_xp-level%&8)"
+      - "%rp_rp-gladiator%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-GladiatorII%"
+      - ""
+      - "%rp_rp-amarillo%◀ ʜᴀɢᴀ ᴄʟɪᴄ ᴘᴀʀᴀ sᴜʙɪʀ ᴅᴇ ʀᴀɴɢᴏ"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] rankup'
+      - '[close]'
+      
+  'GladiatorII_hecho': ###----------###
+    material: LIME_DYE
+    slot: 34
+    priority: 1
+    view_requirement:
+      requirements:
+        done:
+          type: 'has permission'
+          permission: "rankup.rank.GladiatorII"
+    display_name: "%rp_rp-gladiator%&nGladiator II&r &7(%rp_rp-verde%✔&7)"
+    lore:
+      - ""
+      - "%rp_rp-gladiator%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-GladiatorII%"
+      
+  'GladiatorII': ###----------###
+    material: GRAY_DYE
+    slot: 34
+    priority: 2
+    display_name: "%rp_rp-gladiator%&nGladiator II&r &7(%rp_rp-rojo%✘&7)"
+    lore:
+      - ""
+      - "%rp_rp-gladiator%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %rp_rp-verde%$%rankup_rank_money_GladiatorI%"
+      - "&8| &7Exp: %rp_rp-amarillo%⚡%rankup_rank_requirement_GladiatorI_xp-level%"
+      - "%rp_rp-gladiator%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-GladiatorII%"
+  
+  ##GladiatorIII
+  'GladiatorIII_progreso': ###----------###
+    material: PURPLE_DYE
+    slot: 25
+    priority: 0
+    view_requirement:
+      requirements:
+        progress:
+          type: 'string equals'
+          input: "%rankup_current_rank%"
+          output: 'GladiatorII'
+    display_name: "%rp_rp-gladiator%&nGladiator III&r &7(%rp_rp-amarillo%•••&7)"
+    lore:
+      - ""
+      - "%rp_rp-gladiator%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %progress_bar_{rankup_requirement_money_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_GladiatorII_money_left%&8/&7%rankup_rank_money_GladiatorII%&8)"
+      - "&8| &7Exp: %progress_bar_{rankup_requirement_xp-level_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_GladiatorII_xp-level_left%&8/&7%rankup_rank_requirement_GladiatorII_xp-level%&8)"
+      - "%rp_rp-gladiator%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-GladiatorIII%"
+      - ""
+      - "%rp_rp-amarillo%◀ ʜᴀɢᴀ ᴄʟɪᴄ ᴘᴀʀᴀ sᴜʙɪʀ ᴅᴇ ʀᴀɴɢᴏ"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] rankup'
+      - '[close]'
+      
+  'GladiatorIII_hecho': ###----------###
+    material: LIME_DYE
+    slot: 25
+    priority: 1
+    view_requirement:
+      requirements:
+        done:
+          type: 'has permission'
+          permission: "rankup.rank.GladiatorIII"
+    display_name: "%rp_rp-gladiator%&nGladiator III&r &7(%rp_rp-verde%✔&7)"
+    lore:
+      - ""
+      - "%rp_rp-gladiator%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-GladiatorIII%"
+      
+  'GladiatorIII': ###----------###
+    material: GRAY_DYE
+    slot: 25
+    priority: 2
+    display_name: "%rp_rp-gladiator%&nGladiator III&r &7(%rp_rp-rojo%✘&7)"
+    lore:
+      - ""
+      - "%rp_rp-gladiator%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %rp_rp-verde%$%rankup_rank_money_GladiatorII%"
+      - "&8| &7Exp: %rp_rp-amarillo%⚡%rankup_rank_requirement_GladiatorII_xp-level%"
+      - "%rp_rp-gladiator%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-GladiatorIII%"
+  
+  ##GladiatorIV
+  'GladiatorIV_progreso': ###----------###
+    material: PURPLE_DYE
+    slot: 16
+    priority: 0
+    view_requirement:
+      requirements:
+        progress:
+          type: 'string equals'
+          input: "%rankup_current_rank%"
+          output: 'GladiatorIII'
+    display_name: "%rp_rp-gladiator%&nGladiator IV&r &7(%rp_rp-amarillo%•••&7)"
+    lore:
+      - ""
+      - "%rp_rp-gladiator%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %progress_bar_{rankup_requirement_money_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_GladiatorIII_money_left%&8/&7%rankup_rank_money_GladiatorIII%&8)"
+      - "&8| &7Exp: %progress_bar_{rankup_requirement_xp-level_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_GladiatorIII_xp-level_left%&8/&7%rankup_rank_requirement_GladiatorIII_xp-level%&8)"
+      - "%rp_rp-gladiator%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-GladiatorIV%"
+      - ""
+      - "%rp_rp-amarillo%◀ ʜᴀɢᴀ ᴄʟɪᴄ ᴘᴀʀᴀ sᴜʙɪʀ ᴅᴇ ʀᴀɴɢᴏ"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] rankup'
+      - '[close]'
+      
+  'GladiatorIV_hecho': ###----------###
+    material: LIME_DYE
+    slot: 16
+    priority: 1
+    view_requirement:
+      requirements:
+        done:
+          type: 'has permission'
+          permission: "rankup.rank.GladiatorIV"
+    display_name: "%rp_rp-gladiator%&nGladiator IV&r &7(%rp_rp-verde%✔&7)"
+    lore:
+      - ""
+      - "%rp_rp-gladiator%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-GladiatorIV%"
+      
+  'GladiatorIV': ###----------###
+    material: GRAY_DYE
+    slot: 16
+    priority: 2
+    display_name: "%rp_rp-gladiator%&nGladiator IV&r &7(%rp_rp-rojo%✘&7)"
+    lore:
+      - ""
+      - "%rp_rp-gladiator%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %rp_rp-verde%$%rankup_rank_money_GladiatorIII%"
+      - "&8| &7Exp: %rp_rp-amarillo%⚡%rankup_rank_requirement_GladiatorIII_xp-level%"
+      - "%rp_rp-gladiator%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-GladiatorIV%"
+      
+  ##BlazeI
+  'BlazeI_progreso': ###----------###
+    material: PURPLE_DYE
+    slot: 17
+    priority: 0
+    view_requirement:
+      requirements:
+        progress:
+          type: 'string equals'
+          input: "%rankup_current_rank%"
+          output: 'GladiatorIV'
+    display_name: "%rp_rp-blaze%&nBlaze I&r &7(%rp_rp-amarillo%•••&7)"
+    lore:
+      - ""
+      - "%rp_rp-blaze%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %progress_bar_{rankup_requirement_money_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_GladiatorIV_money_left%&8/&7%rankup_rank_money_GladiatorIV%&8)"
+      - "&8| &7Exp: %progress_bar_{rankup_requirement_xp-level_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_GladiatorIV_xp-level_left%&8/&7%rankup_rank_requirement_GladiatorIV_xp-level%&8)"
+      - "&8| &7Tiempo jugado: %progress_bar_{rankup_requirement_playtime-minutes_percent_done}_c:{rp_rp-verde}∎_p:{rp_rp-amarillo}∎_r:&7∎_l:15_m:100_fullbar:{rp_rp-verde}[ᴄᴏᴍᴘʟᴇᴛᴀᴅᴏ]% &8(&f%rankup_rank_requirement_GladiatorIV_playtime-minutes_left%&8/&7%rankup_rank_requirement_GladiatorIV_playtime-minutes%&8)"
+      - "%rp_rp-blaze%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-BlazeI%"
+      - ""
+      - "%rp_rp-amarillo%◀ ʜᴀɢᴀ ᴄʟɪᴄ ᴘᴀʀᴀ sᴜʙɪʀ ᴅᴇ ʀᴀɴɢᴏ"
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] rankup'
+      - '[close]'
+      
+  'BlazeI_hecho': ###----------###
+    material: LIME_DYE
+    slot: 17
+    priority: 1
+    view_requirement:
+      requirements:
+        done:
+          type: 'has permission'
+          permission: "rankup.rank.BlazeI"
+    display_name: "%rp_rp-blaze%&nBlaze I&r &7(%rp_rp-verde%✔&7)"
+    lore:
+      - ""
+      - "%rp_rp-blaze%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-BlazeI%"
+      
+  'BlazeI': ###----------###
+    material: GRAY_DYE
+    slot: 17
+    priority: 2
+    display_name: "%rp_rp-blaze%&nBlaze I&r &7(%rp_rp-rojo%✘&7)"
+    lore:
+      - ""
+      - "%rp_rp-blaze%ʀᴇǫᴜɪsɪᴛᴏs:"
+      - "&8| &7Dinero: %rp_rp-verde%$%rankup_rank_money_GladiatorIV%"
+      - "&8| &7Exp: %rp_rp-amarillo%⚡%rankup_rank_requirement_GladiatorIV_xp-level%"
+      - "&8| &7Tiempo jugado: %rp_rp-verde%⌚%rankup_rank_requirement_GladiatorIV_playtime-minutes%"
+      - "%rp_rp-blaze%ʙᴇɴᴇғɪᴄɪᴏs:"
+      - "%rp_rp-beneficios-BlazeI%"
+  
+      ###FILLER
+      
+  '1':
+    material: GRAY_STAINED_GLASS_PANE
+    priority: 1000
+    slots: [1-44]
+    display_name: "&r"

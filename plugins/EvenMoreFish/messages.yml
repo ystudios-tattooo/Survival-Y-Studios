@@ -1,0 +1,125 @@
+# Enviado a los jugadores cuando pescan un pez de EvenMoreFish
+fish-caught: <b>{player}</b> ha pescado un {length}cm <b>{rarity}</b> {fish}!
+lengthless-fish-caught: <b>{player}</b> ha pescado un <b>{rarity}</b> {fish}!
+fish-hunted: <b>{player}</b> ha cazado un {length}cm <b>{rarity}</b> {fish}!
+lengthless-fish-hunted: <b>{player}</b> ha cazado un <b>{rarity}</b> {fish}!
+
+no-permission: <white>No tienes permiso para ejecutar ese comando.
+
+contest-start: <white>Ha comenzado un concurso de pesca de {type}.
+contest-end: <white>El concurso de pesca ha terminado.
+contest-join: <white>Actualmente hay un concurso de pesca de {type} en curso.
+
+new-first: '<white>{player} ahora es #1'
+action-bar-message: true
+action-bar-types:
+- MOST_FISH
+
+competition-types:
+  most: la mayor cantidad de peces
+  largest: el pez más grande
+  largest-total: la mayor longitud total de peces
+  shortest: el pez más pequeño
+  shortest-total: la menor longitud total de peces
+  specific: '{amount} <b>{rarity}</b> {fish}'
+  specific-rarity: '{amount} peces <b>{rarity}</b>'
+
+bossbar:
+  layout: '{prefix}{time-formatted} {remaining}'
+  remaining: restantes
+
+duration:
+  day: <white>{day}d
+  hour: <white>{hour}h
+  minute: <white>{minute}m
+  second: <white>{second}s
+
+# PREFIJOS SOULCRAFT
+prefix-regular: '<color:#8c40ff><b>SOULCRAFT</b></color> <gray>» <white>'
+prefix-admin: '<color:#8c40ff><b>SOULCRAFT</b></color> <gray>» <white>'
+prefix-error: '<color:#8c40ff><b>SOULCRAFT</b></color> <gray>» <white>'
+
+fish-lore:
+- '{fisherman_lore}'
+- '{length_lore}'
+- ''
+- '{fish_lore}'
+- <b>{rarity}
+
+fisherman-lore:
+- <white>Pescado por {player}
+length-lore:
+- <white>Mide {length}cm.
+
+leaderboard-largest-fish: <white>#{position} | {player} (<b>{rarity}</b> {fish}, {length}cm)
+leaderboard-largest-total: <white>#{position} | {player} ({amount}cm)
+leaderboard-most-fish: <white>#{position} | {player} ({amount} peces)
+leaderboard-shortest-fish: <white>#{position} | {player} (<b>{rarity}</b> {fish}, {length}cm)
+leaderboard-shortest-total: <white>#{position} | {player} ({amount}cm)
+
+single-winner: <white>{player} ha ganado el concurso de {type}. ¡Felicidades!
+total-players: <white>Hay un total de {amount} jugador(es) en la clasificación.
+leaderboard-count: 5
+always-show-pos: true
+no-winners: <white>No se registraron récords de pesca.
+no-record: <white>No pescaste ningún pez.
+
+invalid-type: '<white>Ese no es un tipo de concurso válido. Tipos disponibles: https://evenmorefish.github.io/EvenMoreFish/docs/features/competitions/types'
+not-enough-players: <white>No hay suficientes jugadores en línea para iniciar el concurso de pesca programado.
+
+time-alert: <white>Queda {time_formatted} en el concurso de {type}
+
+sell-price-format: $#,##0.0
+
+fish-sale: <white>Has vendido <green>{amount} <white>pez/peces por <green>{sell-price}<white>.
+no-sellable-fish: <white>¡No tienes nada que vender!
+
+help-format: '[noPrefix]<aqua>{command} <yellow>- {description}'
+
+help-general:
+  title: '[noPrefix]<gradient:#f1ffed:#f1ffed><st>         </st><b><green> EvenMoreFish </green></b><st><gradient:#73ff6b:#f1ffed>         '
+  top: '[noPrefix]Muestra la clasificación del concurso actual.'
+  help: '[noPrefix]Muestra esta página.'
+  shop: '[noPrefix]Abre la tienda para vender tus peces.'
+  toggle: '[noPrefix]Activa o desactiva los peces personalizados.'
+  gui: '[noPrefix]Abre el menú principal.'
+  admin: '[noPrefix]Página de ayuda para administradores.'
+  sellall: '[noPrefix]Vende todos los peces de tu inventario.'
+  next: '[noPrefix]Muestra cuánto falta para el próximo concurso.'
+  applybaits: '[noPrefix]Aplica cebos a tu caña.'
+  journal: '[noPrefix]Ver el registro de peces pescados y sus estadísticas.'
+
+help-list:
+  fish: '[noPrefix]Muestra todos los peces de una rareza específica.'
+  rarities: '[noPrefix]Muestra todas las rarezas.'
+
+help-competition:
+  start: '[noPrefix]Inicia un concurso con una duración específica'
+  end: '[noPrefix]Finaliza el concurso actual'
+
+help-admin:
+  bait: '[noPrefix]Entrega cebos a un jugador.'
+  competition: '[noPrefix]Inicia o detiene un concurso.'
+  clearbaits: '[noPrefix]Elimina todos los cebos de una caña.'
+  fish: '[noPrefix]Entrega un pez a un jugador.'
+  nbt-rod: '[noPrefix]Entrega una caña NBT personalizada.'
+  custom-rod: '[noPrefix]Entrega una caña de pesca personalizada.'
+  reload: '[noPrefix]Recarga la configuración del plugin.'
+  migrate: '[noPrefix]Migra la base de datos de V2 a V3.'
+  addons: '[noPrefix]Muestra todos los addons.'
+  version: '[noPrefix]Muestra información del plugin.'
+  rawitem: '[noPrefix]Muestra el objeto en mano como NBT crudo.'
+
+no-player-in-place: Comienza a pescar para ocupar este puesto
+no-fish-in-place: Comienza a pescar para ocupar este puesto
+no-size-in-place: Comienza a pescar para ocupar este puesto
+no-competition-running: No hay ningún concurso activo ahora mismo.
+no-competition-running-fish: No hay ningún concurso activo ahora mismo.
+no-competition-running-size: No hay ningún concurso activo ahora mismo.
+
+competition-time-extended: <white>El concurso activo ha sido extendido por {duration}!
+
+custom-fishing-enabled: <green>Activado
+custom-fishing-disabled: <red>Desactivado
+
+version: 9

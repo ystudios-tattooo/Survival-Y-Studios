@@ -1,0 +1,10 @@
+name: Camurilo
+kits:
+  Usuario:
+    cooldown: 1769023471356
+    one_time: false
+    bought: false
+  Centinela:
+    cooldown: 1769735288001
+    one_time: false
+    bought: false

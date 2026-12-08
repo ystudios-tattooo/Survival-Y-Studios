@@ -1,0 +1,195 @@
+name: '        &8☠ &8Menú &lPrincipal &r&8☠'
+size: 45
+items:
+  '0':
+    item:
+      material: BLACK_STAINED_GLASS_PANE
+      name: '&f'
+    slots:
+    - 0-8
+    - 9-10
+    - 16-19
+    - 25-26
+    - 27-31
+    - 33-39
+    - 40-45
+  'menu-warp':
+      slot: 11
+      commands:
+      - warps
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmFkNjM1YjBhMjFjZjY3NDFlYTM2ODg0N2QzNGVjNWIwNDFkMzZkMjkyOGJmNDJjNTk0YzY0MWY2N2RiMDQxZSJ9fX0='
+        name: '&fMenú &8» #FFDC66&lV#F1CA5D&lI#E3B855&lS#D4A54C&lI#C69343&lT#C69343&lA #C69343&lO#C69343&lT#C69343&lR#E3B855&lO#FFDC66&lS #FFDC66&lW#FFDC66&lA#FFDC66&lR#FFDC66&lP#FFDC66&lS'
+        lore:
+          - '&8Acceso directo'
+          - ''
+          - ' &fAl interactuar con este icono'
+          - ' &fse abrirá el menú'
+          - ' &fde teletransportes.'
+          - ' '
+          - '#EAEC6A¡Clic para abrir!'
+  'menu-recompensas':
+      slot: 12
+      commands:
+      - recompensas
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjYyYzU5MThiOTZiYzkyYjIzODU2ZjMxZjNjOWVmMmIzNDYxZGFlZDVmM2RmYTAwM2MyNTljNTBmNDE1YWNhYiJ9fX0='
+        name: '&fMenú &8» #FF31E9&lR#F130DD&lE#E330D0&lC#D62FC4&lO#C82FB7&lM#BA2EAB&lP#BA2EAB&lE#BA2EAB&lN#BA2EAB&lS#BA2EAB&lA#D12FC0&lS'
+        lore:
+          - '&8Acceso directo'
+          - ''
+          - ' &fAl interactuar con este icono'
+          - ' &fse abrirá el menú'
+          - ' &fde recompensas diarias.'
+          - ' '
+          - '#EC6AC4¡Clic para abrir!'
+  'menu-protecciones':
+      slot: 13
+      commands:
+      - protecciones
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2UwYWEzYTk1MjVkODY0NmYwNmIxMmE1NGExOTc3MGVhZjMyMDA1N2M5OGViZjYzZTY2M2ZkZTJkOWQ5YjEzMSJ9fX0='
+        name: '&fMenú &8» #C6E95F&lD#C1E458&lE#BBDF51&lS#B6DA4A&lA#B0D543&lRR#ABD03C&lO#ABD03C&lL#ABD03C&lL#ABD03C&lA #ABD03C&lT#ABD03C&lU #B4D848&lH#B9DD4E&lO#BDE153&lG#C2E559&lA#C6E95F&lR'
+        lore:
+          - '&8Acceso directo'
+          - ''
+          - ' &fAl interactuar con este icono'
+          - ' &fse abrirá el menú'
+          - ' &fde protecciones.'
+          - ' '
+          - '#C6FF23¡Clic para abrir!'
+  'menu-kits':
+      slot: 14
+      commands:
+      - kits
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTU0MjBkYjNkYWM4NzFkYmJkZThiYzcwODJkOGM3MDJmMTk4NGE5NmU2ZTczNDg5NDRiZDE3ZmQwNzdiNmViNyJ9fX0='
+        name: '&fMenú &8» #E95FBF&lE#DF58B6&lQ#D552AD&lU#CB4BA4&lI#C1449B&lP#C1449B&lA#C1449B&lM#C1449B&lI#C0499C&lE#C04F9D&lN#BF549E&lT#BE599F&lO'
+        lore:
+          - '&8Acceso directo'
+          - ''
+          - ' &fAl interactuar con este icono'
+          - ' &fse abrirá el menú'
+          - ' &fde kits.'
+          - ' '
+          - '#FF2397¡Clic para abrir!'
+  'menu-tags':
+      slot: 20
+      commands:
+      - tags
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjhkNDA5MzUyNzk3NzFhZGM2MzkzNmVkOWM4NDYzYWJkZjVjNWJhNzhkMmU4NmNiMWVjMTBiNGQxZDIyNWZiIn19fQ=='
+        name: '&fMenú &8» #FF0000&lS#FF2200&lE#FF4500&lL#FF6700&lE#FE9A1B&lC#FECC35&lC#FDFF50&lI#8CFE29&lO#1AFD02&lN#12CE56&lA#0A9EA9&lR #3C39FD&lT#7502FD&lA#7502FD&lG'
+        lore:
+          - '&8Acceso directo'
+          - ''
+          - ' &fAl interactuar con este icono'
+          - ' &fse abrirá el menú'
+          - ' &fde tags.'
+          - ' '
+          - '#FF0000¡#FF5300C#FFA500l#FCC31Fi#F9E13Dc #96E75Ep#35CF5Fa#20C5AFr#0ABAFFa #490AFFa#490AFFb#490AFFr#490AFFi#490AFFr#490AFF!'
+  'menu-clans':
+      slot: 21
+      commands:
+      - clans
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTU5NzdhOTk4NDFlMDIxNzEzZmFjNDhiOGJhZDJiMmRkMjQzZTkxY2QzYzM3OTQ1ZDlkNmYyMTNhYjRjMjI2NSJ9fX0='
+        name: '&fMenú &8» #F6D237&lF#F0CE3B&lO#EACA3F&lR#E3C542&lJ#DDC146&lA #D7BD4A&lU#D7BD4A&lN#D7BD4A&lA #D7BD4A&lA#D7BD4A&lL#DDC146&lI#E3C542&lA#EACA3F&lN#F0CE3B&lZ#F6D237&lA'
+        lore:
+          - '&8Acceso directo'
+          - ''
+          - ' &fAl interactuar con este icono'
+          - ' &fse abrirá el menú'
+          - ' &fde clans.'
+          - ' '
+          - '#FFA500¡Clic para abrir!'
+  'menu-mascotas':
+      slot: 22
+      commands:
+      - mascotas
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTYwZTI0NmJkZmQyNjNlNTQ1YTkwOTEzZTZmMDBlOWI0MTU2ZjFhOGZhODcxMWI0MzljMTI0ZjMwZjM5NDVjNCJ9fX0='
+        name: '&fMenú &8» #F6FF60&lS#EDF65F&lE#E5EC5E&lL#DCE35D&lE#DCE35D&lC#DCE35D&lC#DCE35D&lI#E5EC5E&lO#EDF65F&lN#F6FF60&lA #F6FF60&lT#F6FF60&lU #F6FF60&lM#F6FF60&lA#F6FF60&lS#F6FF60&lC#F6FF60&lO#F6FF60&lT#F6FF60&lA'
+        lore:
+          - '&8Acceso directo'
+          - ''
+          - ' &fAl interactuar con este icono'
+          - ' &fse abrirá el menú'
+          - ' &fde mascotas.'
+          - ' '
+          - '#DCE35D¡Clic para abrir!'
+  'menu-ah':
+      slot: 23
+      commands:
+      - ah
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDA0NTY1MWMwODNiOTg3MzM4NmFjYzA3YjY2Yzc4MGQ3ZGJjODMxOWRkZWJhYjFkMTM4Y2VhZjA5ZjQ5N2UyNyJ9fX0='
+        name: '&fMenú &8» #25A2EA&lC#2599DC&lA#2591CF&lS#2588C1&lA #257FB3&lD#257FB3&lE #257FB3&lS#2591CF&lU#25A2EA&lB#25A2EA&lA#25A2EA&lS#25A2EA&lT#25A2EA&lA#25A2EA&lS'
+        lore:
+          - '&8Acceso directo'
+          - ''
+          - ' &fAl interactuar con este icono'
+          - ' &fse abrirá el menú'
+          - ' &fde subastas.'
+          - ' '
+          - '#0A74FF¡Clic para abrir!'
+  'menu-jobs':
+      slot: 24
+      commands:
+      - jobs
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGFjMzEwMGJkNzZjNTNiNzc5ZTRkNzBhZjBmYzAyZjM0ODE4OWJhNzY2MDY4ZmY3Njg1ZTI0OGQzY2FmNWM2NiJ9fX0='
+        name: '&fMenú &8» #91C4EE&lS#7DAFD9&lE#699BC3&lL#5586AE&lE#5586AE&lC#5586AE&lC#5586AE&lI#699BC3&lO#7DAFD9&lN#91C4EE&lA #91C4EE&lT#91C4EE&lU #91C4EE&lT#91C4EE&lR#91C4EE&lA#91C4EE&lB#91C4EE&lA#91C4EE&lJ#91C4EE&lO'
+        lore:
+          - '&8Acceso directo'
+          - ''
+          - ' &fAl interactuar con este icono'
+          - ' &fse abrirá el menú'
+          - ' &fde subastas.'
+          - ' '
+          - '#91C4EE¡Clic para abrir!'
+  'menu-ayuda':
+      slot: 15
+      commands:
+      - ayuda
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDcwNmIwNWQyZWVlNjU0NDAxNWM4YTY0M2NhNWQzNTcyZjNkOTAwM2M5ZDA4NDJhYjUxNzMyNTgyYmQ4ZDhlOSJ9fX0='
+        name: '&fMenú &8» #4089D9&lG#3B81CE&lU#377AC3&lÍ#3272B7&lA #2C6AAC&lM#2B69AC&lO#2B69AC&lD#2A68AC&lA#2968AC&lL#2F70B7&lI#3579C3&lD#3A81CE&lA#4089D9&lD'
+        lore:
+          - '&8Acceso directo'
+          - ''
+          - ' &fAl interactuar con este icono'
+          - ' &fse abrirá el menú'
+          - ' &fde guía.'
+          - ' '
+          - '#0A74FF¡Clic para abrir!'
+  'menu-shop':
+      slot: 30
+      commands:
+      - shop
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWY2MmZiNTAwODhiNjVlOThmY2M5MWExODE2MjNlZjlhMGQ4MmM4OGZjMGUwZjdmNTdmZWVkZWEzNDg3MWFiNSJ9fX0='
+        name: '&fMenú &8» #EAA740&lM#E3A23D&lE#DC9D3B&lR#D69838&lC#CF9235&lA#C88D33&lD#C18830&lO #C18830&lD#C18830&lE#C18830&lL #C18830&lS#C18830&lE#C88D33&lR#CF9235&lV#D69838&lI#DC9D3B&lD#E3A23D&lO#EAA740&lR'
+        lore:
+          - '&8Acceso directo'
+          - ''
+          - ' &fAl interactuar con este icono'
+          - ' &fse abrirá el menú'
+          - ' &fde shop.'
+          - ' '
+          - '#FFAA3B¡Clic para abrir!'
+  'tp-intercambios':
+      slot: 32
+      commands:
+      - warp intercambios
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjRhMmFmMjYxMDFmNDRmMTE2YWY5MzM3NzRjMDQ3NGI3NjcxODJlNmNhM2Y4ZmRmMTc2NDFlY2YwMmI2YTE4ZCJ9fX0='
+        name: '&fMenú &8» #FF8BDB&lI#F980D3&lN#F275CC&lT#EC6AC4&lE#EC6AC4&lR#EC6AC4&lC#EC6AC4&lA#FF8BDB&lM#FF8BDB&lB#FF8BDB&lI#FF8BDB&lO#FF8BDB&lS'
+        lore:
+          - '&8Acceso directo'
+          - ''
+          - ' &fAl interactuar con este icono'
+          - ' &fserás teletransportado'
+          - ' &fa la zona de intercambios.'
+          - ' '
+          - '#F17CA6¡Clic para abrir!'

@@ -1,0 +1,14 @@
+name: BD_TealRelic0102
+kits:
+  Usuario:
+    cooldown: 1767291971939
+    one_time: false
+    bought: false
+  Titán:
+    cooldown: 1770328062909
+    one_time: false
+    bought: false
+  Centinela:
+    cooldown: 1768420798787
+    one_time: false
+    bought: false

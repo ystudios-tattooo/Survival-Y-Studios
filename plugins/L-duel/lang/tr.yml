@@ -1,0 +1,156 @@
+﻿# Turkish Language File for Duel Plugin
+
+# General Messages
+prefix: "&6[Duel] "
+no-permission: "&cBu komutu kullanma izniniz yok."
+player-not-found: "&cOyuncu bulunamadı: {0}"
+command-only-player: "&cBu komut sadece oyuncular tarafından kullanılabilir."
+duel-self-challenge: "&cKendinize duel talep edemezsiniz!"
+
+# Duel Command Messages
+duel-command-usage: "&cKullanım: /duel [accept|deny|stats|help] veya /duel <oyuncu>"
+duel-help-title: "&6&lDuel Komutları:"
+duel-help-1: "&e/duel &7- Duel menüsünü aç"
+duel-help-2: "&e/duel accept &7- Duel isteğini kabul et"
+duel-help-3: "&e/duel deny &7- Duel isteğini reddet"
+duel-help-4: "&e/duel stats [oyuncu] &7- Duel istatistiklerini görüntüle"
+duel-help-5: "&e/duel help &7- Bu yardım sayfasını göster"
+duel-help-6: "&e/duel <oyuncu> &7- Belirli bir oyuncuya duel isteği gönder"
+
+# Duel Menu Messages
+duel-menu-title: "Duel Menüsü"
+duel-menu-join-queue: "&aDuel Sırasına Katıl"
+duel-menu-leave-queue: "&cDuel Sırasından Çık"
+duel-menu-stats: "&eİstatistiklerin"
+duel-menu-active-duels: "&6Aktif Düello: &e{0}"
+
+# Queue Messages
+queue-joined: "&aDuel sırasına katıldınız!"
+queue-left: "&cDuel sırasından ayrıldınız!"
+already-in-queue: "&cZaten duel sırasındasınız!"
+not-in-queue: "&cDuel sırasında değilsiniz!"
+
+# Duel Request Messages
+duel-request-sent: "&a{0} kişisine duel isteği gönderildi!"
+duel-request-received: "&e{0} &esizinizi istiyor! &7(/duel accept &7veya &c/duel deny&7)"
+duel-request-expired: "&c{0} kişisinden gelen duel isteğinin süresi doldu."
+duel-request-accepted: "&a{0} kişisinin duel isteğini kabul ettiniz!"
+duel-request-accepted-target: "&e{0} &eduel isteğinizi kabul etti!"
+duel-request-denied: "&c{0} kişisinin duel isteğini reddettiniz."
+duel-request-denied-target: "&c{0} &cduel isteğinizi reddetti."
+
+# Duel Start Messages
+duel-starting: "&6{0} &6karşısında duel başlıyor!"
+duel-countdown: "&eDuel &6{0} &esaniye içinde başlıyor!"
+duel-started: "&6&lDUEL! &eSavaş!"
+duel-timeout: "&e&lSÜRE DOLDU! &eDuel zaman aşımı nedeniyle berabere bitti!"
+
+# Duel End Messages
+duel-won: "&6&lZAFER! &6{0}&e kişisini yendiniz!"
+duel-lost: "&c&lYENİLGİ! &6{0} &ctarafından yenildiniz!"
+duel-tie: "&e&lBERABERE! &eDuel berabere bitti!"
+
+# Item Collection Messages
+item-collection-period: "&eEşyaları toplamak için &6{0} saniyeniz &evar. Ardından ışınlanacaksınız."
+item-collection-restricted: "&eBu süre zarfında sadece eşya toplayabilirsiniz. Diğer etkileşimler devre dışı."
+teleport-after-duel: "&eEşya toplama süresi doldu. Başlangıç noktasına ışınlanıyorsunuz..."
+
+# Draw Command Messages
+draw-request-sent: "&eBerabere isteği gönderdiniz. Rakibinizin onayı bekleniyor..."
+draw-request-received: "&eRakibiniz berabere isteği gönderdi. Kabul etmek için /draw komutunu kullanın."
+draw-agreed: "&aBerabere kabul edildi! Duel berabere bitecek."
+draw-not-in-duel: "&cBir duel içinde değilsiniz!"
+draw-opponent-offline: "&cRakibiniz artık çevrimiçi değil!"
+
+# Arena Boundary Messages
+arena-block-place-restricted: "&cArenanın dışında blok koyamazsınız!"
+arena-block-break-restricted: "&cArenanın dışında blok kıramazsınız!"
+arena-command-restricted: "&cDuel sırasında bu komutu kullanamazsınız!"
+arena-movement-restricted: "&cDuel geri sayımı sırasında hareket edemezsiniz!"
+arena-inventory-restricted: "&cDuel sırasında envanterinize erişemezsiniz!"
+
+# Player Leave Messages
+player-left-during-duel: "&c{0} duel sırasında oyundan ayrıldı!"
+player-won-by-default: "&6&lZAFER! &eRakibiniz oyundan ayrıldığı için kazandınız!"
+
+# Stats Messages
+stats-title: "&6&l{0} için Duel İstatistikleri"
+stats-total: "&eToplam Duel: &6{0}"
+stats-won: "&aKazanılan: &6{0}"
+stats-lost: "&cKaybedilen: &6{0}"
+stats-ratio: "&eKazanma Oranı: &6{0}%"
+
+# Arena Messages
+arena-not-ready: "&cArena hazır değil!"
+arena-no-available: "&cKullanılabilir arena yok!"
+
+# Admin Messages
+admin-reload: "&aYapılandırma yeniden yüklendi!"
+admin-arena-created: "&aArena &e{0} &aoluşturuldu!"
+admin-arena-deleted: "&cArena &e{0} &csilindi!"
+admin-arena-list: "&6Mevcut Arenalar: &e{0}"
+admin-duel-already-in: "&cZaten bir düello içindesin!"
+admin-duel-no-pending: "&cBekleyen düello isteğin yok."
+admin-usage-main: "&cKullanım: /duel admin <arena|spectate|watch|forcestop|reload|setspawn> [args...]"
+admin-replay-not-available: "&cTekrar sistemi mevcut değil."
+admin-unknown-command: "&cBilinmeyen admin komutu. Yardım için /duel help kullan."
+admin-usage-arena: "&cKullanım: /duel admin arena <create|delete|list|setspawn1|setspawn2|save|watch> [args...]"
+admin-usage-arena-create: "&cKullanım: /duel admin arena create <isim>"
+admin-wand-required: "&cİlk önce düello asasıyla iki konum seçmelisin! Asayı almak için /duelwand kullan."
+admin-temp-arena-created: "&aGeçici arena '{0}' başarıyla oluşturuldu!"
+admin-set-spawn-instructions: "&eŞimdi spawn noktalarını ayarla:"
+admin-set-spawn1-instruction: "&e  /duel admin arena setspawn1 {0}"
+admin-set-spawn2-instruction: "&e  /duel admin arena setspawn2 {0}"
+admin-save-instructions: "&eArenayı hazır olduğunda kaydet:"
+admin-save-instruction: "&e  /duel admin arena save {0}"
+admin-arena-exists: "&cBu isimde bir arena zaten var!"
+admin-arena-not-found: "&cArena bulunamadı: {0}"
+admin-usage-arena-delete: "&cKullanım: /duel admin arena delete <isim>"
+admin-temp-arena-not-found: "&cGeçici arena bulunamadı: {0}"
+admin-spawn1-set: "&a'{0}' arenası için spawn noktası 1 ayarlandı. Konum: {1},{2},{3}"
+admin-spawn1-failed: "&c'{0}' arenası için spawn noktası 1 ayarlanamadı"
+admin-usage-setspawn1: "&cKullanım: /duel admin arena setspawn1 <arena>"
+admin-spawn2-set: "&a'{0}' arenası için spawn noktası 2 ayarlandı. Konum: {1},{2},{3}"
+admin-spawn2-failed: "&c'{0}' arenası için spawn noktası 2 ayarlanamadı"
+admin-usage-setspawn2: "&cKullanım: /duel admin arena setspawn2 <arena>"
+admin-usage-save: "&cKullanım: /duel admin arena save <arena>"
+admin-save-missing-info: "&c'{0}' arenası kaydedilemez - gerekli bilgiler eksik:"
+admin-boundaries-not-set: "&c  - Arena sınırları ayarlanmadı"
+admin-spawn1-not-set: "&c  - Spawn noktası 1 ayarlanmadı (/duel admin arena setspawn1 {0})"
+admin-spawn2-not-set: "&c  - Spawn noktası 2 ayarlanmadı (/duel admin arena setspawn2 {0})"
+admin-arena-saved: "&a'{0}' arenası başarıyla kaydedildi ve artık aktif!"
+admin-arena-save-failed: "&c'{0}' arenası kaydedilemedi"
+admin-usage-watch: "&cKullanım: /duel admin arena watch <arena>"
+admin-arena-not-in-use: "&cBu arena şu anda kullanımda değil."
+admin-watching-arena: "&aŞu anda '{0}' arenasını izliyorsun."
+admin-unknown-arena-command: "&cBilinmeyen arena komutu. Create, delete, list veya watch kullan."
+admin-usage-spectate: "&cKullanım: /duel admin spectate <oyuncu>"
+admin-player-not-in-duel: "&cBu oyuncu şu anda düello içinde değil."
+admin-spectating-player: "&aŞu anda {0} oyuncusunun düellosunu izliyorsun."
+admin-usage-watch-arena: "&cKullanım: /duel admin watch <arena>"
+admin-config-reloaded: "&aYapılandırma ve dil dosyaları başarıyla yeniden yüklendi!"
+admin-spawn-set: "&aGlobal spawn noktası şu anki konumuna ayarlandı!"
+admin-spawn-location: "&eDünya: {0} X: {1} Y: {2} Z: {3}"
+admin-usage-forcestop: "&cKullanım: /duel admin forcestop <arena>"
+admin-duel-stopped: "&a{0} arenasındaki düello zorla durduruldu."
+
+# Replay System Messages
+replay-list-header: "&6--- Duel Tekrarları ---"
+replay-list-entry: "&e- {0}"
+replay-list-footer: "&6--------------------"
+replay-not-found: "&cTekrar bulunamadı: {0}"
+replay-starting: "&aTekrar başlatılıyor: {0}"
+replay-info: "&eOyuncular: {0} vs {1}"
+replay-winner: "&eKazanan: {0}"
+replay-duration: "&eSüre: {0} saniye"
+replay-playback-not-implemented: "&cTekrar oynatma henüz uygulanmadı."
+replay-deleted: "&aTekrar silindi: {0}"
+replay-none-available: "&cKullanılabilir tekrar yok."
+replay-already-playing: "&cZaten bir tekrar oynatılıyor!"
+replay-start: "&a{player1} ve {player2} arasındaki düello tekrarı başlatılıyor"
+replay-player-damage: "&c{player} hasar aldı: {message}"
+replay-player-death: "&4{player} öldü!"
+replay-chat-message: "&f[{player}] {message}"
+replay-command-use: "&7{player} komut kullandı: {command}"
+replay-end-winner: "&6Tekrar sona erdi. Kazanan: {winner}"
+replay-end-draw: "&6Tekrar berabere sona erdi."

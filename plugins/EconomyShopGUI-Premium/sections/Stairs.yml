@@ -1,0 +1,23 @@
+enable: true
+slot: 26
+title: ''
+hidden: false
+sub-section: false
+display-item: false
+fill-item:
+  material: AIR
+nav-bar:
+  mode: INHERIT
+item:
+  material: END_STONE_BRICK_STAIRS
+  displayname: '&8▸ &fTienda de &x&4&7&7&0&f&f&lE&x&4&8&7&8&f&c&lS&x&4&a&8&1&f&9&lC&x&4&b&8&9&f&6&lA&x&4&c&9&1&f&4&lL&x&4&d&9&9&f&1&lE&x&4&f&a&2&e&e&lR&x&5&0&a&a&e&b&lA&x&5&1&b&2&e&8&lS'
+  lore:
+  - '&8Tienda'
+  - ''
+  - ' &7Encuentra una gran variedad '
+  - ' &7de &x&4&7&7&0&f&f&ne&x&4&8&7&8&f&c&ns&x&4&a&8&1&f&9&nc&x&4&b&8&9&f&6&na&x&4&c&9&1&f&4&nl&x&4&d&9&9&f&1&ne&x&4&f&a&2&e&e&nr&x&5&0&a&a&e&b&na&x&5&1&b&2&e&8&ns&r &7para tu casa'  
+  - ''
+  - '&8► &fItems #6bcd3027'
+  - ''
+  - '&e🖱 Clickea para ver'  
+  name: '&0Tienda de &x&4&7&7&0&f&f&lE&x&4&7&7&0&f&f&lS&x&4&7&7&0&f&f&lC&x&4&7&7&0&f&f&lA&x&4&7&7&0&f&f&lL&x&4&7&7&0&f&f&lE&x&4&7&7&0&f&f&lR&x&4&7&7&0&f&f&lA&x&4&7&7&0&f&f&lS &6&l⚡ &0(%page%/1)'

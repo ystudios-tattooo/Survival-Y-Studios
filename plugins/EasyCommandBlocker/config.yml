@@ -1,0 +1,187 @@
+tab:
+  default:
+    priority: 0
+    commands:
+      - /shop
+      - /recompensas
+      - /rewards
+      - /kits
+      - /jobs
+      - /pwarp
+      - /rank
+      - /pv
+      - /ayuda
+      - /guia
+      - /sg
+      - /duel
+      - /spin
+      - /glay
+      - /sit
+      - /point
+      - /points
+      - /p
+      - /sellall
+      - /sellgui
+      - /spawn
+      - /minas
+      - /friends
+      - /clans
+      - /clan
+      - /rtp
+      - /balance
+      - /baltop
+      - /delhome
+      - /sethome
+      - /home
+      - /homes
+      - /ignore
+      - /money
+      - /msg
+      - /r
+      - /pay
+      - /tpa
+      - /pv
+      - /tpdeny
+      - /tpacancel
+      - /pesca
+      - /pesca sellall
+      - /tpaccept
+      - /ps
+      - /play-time
+      - /menu
+      - /warps
+      - /mundos
+      - /teletransportes
+      - /protectionbuy
+      - /protecciones
+      - /lobby
+      - /trade
+  centinela:
+    priority: 1
+    extends: default
+    commands:
+      - /afk
+      - /feed
+      - /back
+  titan:
+    priority: 2
+    extends: default
+    commands:
+      - /workbench
+      - /feed
+      - /back
+      - /near
+  inferno:
+    priority: 3
+    extends: default
+    commands:
+      - /fly
+      - /ec
+      - /feed
+      - /back
+      - /ptime
+  nexus:
+    priority: 4
+    extends: default
+    commands:
+      - /anvil
+      - /fly
+      - /feed
+      - /back
+      - /invsee
+  soul:
+    priority: 5
+    extends: default
+    commands:
+      - /heal
+      - /fly
+      - /repair
+      - /feed
+      - /back
+      - condense
+  helper:
+    priority: 6
+    extends: default
+    commands:
+      - /warn
+      - /tempmute
+      - /history
+      - /staffchat
+  tmod:
+    priority: 7
+    extends: helper
+    commands:
+      - /tp
+      - /fly
+      - /mute
+      - /tpahere
+      - /kick
+      - /freeze
+      - /vanish
+      - /staff
+  mod:
+    priority: 8
+    extends: tmod
+    commands:
+      - /unwarn
+      - /unmute
+      - /alts
+      - /ban
+      - /tempban
+      - /warnings
+      - /unban
+      - /co
+      - /history
+      - /grim
+      - /tpo
+      - /tphere
+  srmod:
+    priority: 9
+    extends: mod
+    commands:
+      - /checkban
+      - /checkmute
+      - /ipban
+      - /irp
+      - /staff
+  admin:
+    priority: 10
+    extends: srmod
+    commands:
+      - /tpall
+      - /give
+      - /gm
+      - /gamemode
+blocked_command_default_actions:
+  - 'message: #840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT
+    &8»&r Comando desconocido.'
+use_commands_as_whitelist: false
+is_network: true
+update_notify: true
+commands:
+  - /?
+  - /server
+  - /bukkit:?
+  - /bukkit:ver
+  - /bukkit:version
+  - /bukkit:pl
+  - /bukkit:plugins
+  - /bukkit:help
+  - /bukkit:about
+  - /ver
+  - /version
+  - /plugins
+  - /pl
+  - /minecraft:me
+  - /about
+  - /icanhasbukkit
+custom_commands_actions:
+  example1:
+    commands:
+      - /ver
+      - /version
+      - /about
+    actions:
+      - 'message: #840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT
+        &8»&r Comando desconocido.'
+legacy_support: false

@@ -1,0 +1,3 @@
+vault1:
+  '0': '{"==":"org.bukkit.inventory.ItemStack","amount":2,"type":"ENCHANTED_GOLDEN_APPLE","v":3953}'
+  '1': '{"==":"org.bukkit.inventory.ItemStack","amount":6,"type":"GOLDEN_APPLE","v":3953}'

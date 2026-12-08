@@ -1,0 +1,18 @@
+vault1:
+  '0': '{"==":"org.bukkit.inventory.ItemStack","type":"ENCHANTED_BOOK","v":3953,"meta":{"==":"ItemMeta","meta-type":"ENCHANTED","stored-enchants":{"minecraft:density":4}}}'
+  '1': '{"==":"org.bukkit.inventory.ItemStack","type":"ENCHANTED_BOOK","v":3953,"meta":{"==":"ItemMeta","meta-type":"ENCHANTED","stored-enchants":{"minecraft:riptide":3}}}'
+  '2': '{"==":"org.bukkit.inventory.ItemStack","amount":9,"type":"GHAST_TEAR","v":3953}'
+  '3': '{"==":"org.bukkit.inventory.ItemStack","amount":64,"type":"RAW_GOLD","v":3953}'
+  '4': '{"==":"org.bukkit.inventory.ItemStack","amount":64,"type":"RAW_GOLD","v":3953}'
+  '5': '{"==":"org.bukkit.inventory.ItemStack","amount":64,"type":"RAW_IRON","v":3953}'
+  '6': '{"==":"org.bukkit.inventory.ItemStack","type":"ENCHANTED_BOOK","v":3953,"meta":{"==":"ItemMeta","meta-type":"ENCHANTED","stored-enchants":{"minecraft:mending":1}}}'
+  '7': '{"==":"org.bukkit.inventory.ItemStack","type":"ENCHANTED_BOOK","v":3953,"meta":{"==":"ItemMeta","meta-type":"ENCHANTED","stored-enchants":{"minecraft:mending":1}}}'
+  '8': '{"==":"org.bukkit.inventory.ItemStack","type":"ENCHANTED_BOOK","v":3953,"meta":{"==":"ItemMeta","meta-type":"ENCHANTED","stored-enchants":{"minecraft:mending":1}}}'
+  '9': '{"==":"org.bukkit.inventory.ItemStack","type":"DIAMOND_BOOTS","v":3953,"meta":{"==":"ItemMeta","meta-type":"ARMOR","enchants":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"display-name":"{\"text\":\"\",\"extra\":[{\"text\":\"[\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"white\",\"bold\":false},{\"text\":\"⭐\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#9D1717\",\"bold\":true},{\"text\":\"]
+    \",\"italic\":false,\"color\":\"white\",\"bold\":false},{\"text\":\"Botas \",\"italic\":false,\"color\":\"white\"},{\"text\":\"I\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#FF0A0A\",\"bold\":true},{\"text\":\"N\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#CE1111\",\"bold\":true},{\"text\":\"F\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#9D1717\",\"bold\":true},{\"text\":\"E\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#9D1717\",\"bold\":true},{\"text\":\"R\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#9D1717\",\"bold\":true},{\"text\":\"N\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#CE1111\",\"bold\":true},{\"text\":\"O\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#FF0A0A\",\"bold\":true}]}"}}'
+  '10': '{"==":"org.bukkit.inventory.ItemStack","type":"SPLASH_POTION","v":3953,"meta":{"==":"ItemMeta","meta-type":"POTION","potion-type":"minecraft:strong_strength","custom-effects":[]}}'
+  '11': '{"==":"org.bukkit.inventory.ItemStack","amount":27,"type":"GOLDEN_APPLE","v":3953}'
+  '12': '{"==":"org.bukkit.inventory.ItemStack","amount":2,"type":"EXPERIENCE_BOTTLE","v":3953}'
+  '14': '{"==":"org.bukkit.inventory.ItemStack","type":"POTION","v":3953,"meta":{"==":"ItemMeta","meta-type":"POTION","potion-type":"minecraft:long_fire_resistance","custom-effects":[]}}'
+  '15': '{"==":"org.bukkit.inventory.ItemStack","type":"POTION","v":3953,"meta":{"==":"ItemMeta","meta-type":"POTION","potion-type":"minecraft:long_fire_resistance","custom-effects":[]}}'
+  '16': '{"==":"org.bukkit.inventory.ItemStack","amount":4,"type":"GLASS_BOTTLE","v":3953}'

@@ -1,0 +1,26 @@
+name: Farm_With_Joel23
+kits:
+  Usuario:
+    cooldown: 1767305488905
+    one_time: false
+    bought: false
+  Soul:
+    cooldown: 1769199974351
+    one_time: false
+    bought: false
+  Nexus:
+    cooldown: 1769199988795
+    one_time: false
+    bought: false
+  Inferno:
+    cooldown: 1769200008460
+    one_time: false
+    bought: false
+  Titán:
+    cooldown: 1769200017287
+    one_time: false
+    bought: false
+  Centinela:
+    cooldown: 1768582371609
+    one_time: false
+    bought: false

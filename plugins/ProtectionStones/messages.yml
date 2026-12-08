@@ -1,0 +1,372 @@
+cooldown: '&b&lPROTECCIONES &r» &6Peligro: &7Porfavor esperar %tiempo% segundos antes colocación  otra vez!'
+no_such_command: '&b&lPROTECCIONES &r» &cNo hay tal comando. Por favor, escriba /ps Ayuda Para más información'
+no_access: '&b&lPROTECCIONES &r» &cNo está permitido hacer eso aquí.'
+no_room_in_inventory: '&b&lPROTECCIONES &r» &cNo tienes suficiente espacio en tu inventario.'
+no_room_dropping_on_floor: '&b&lPROTECCIONES &r» &cNo tienes suficiente espacio en tu inventario. Cayendo 
+Artículo en el suelo.
+invalid_block: '&b&lPROTECCIONES &r» &cBloque de protección no válido.'
+not_enough_money: '&b&lPROTECCIONES &r» &c¡No tienes suficiente dinero! El precio es el $precio%.'
+paid_money: '&b&lPROTECCIONES &r» &bTu''he pagado $%precio%.'
+invalid_world: '&b&lPROTECCIONES &r» &cMundo inválido.'
+must_be_player: '&b&lPROTECCIONES &r» &cDebes ser un jugador para ejecutar este comando.'
+go_back_page: Retroceder una página.
+go_next_page: Ir a la página siguiente.
+page_does_not_exist: '&b&lPROTECCIONES &r» &cLa página no existe.'
+help: |-
+  &8&m=====&r PS Ayuda &8&m=====
+  &b> &7/ps Ayuda
+help_next: '&b&lPROTECCIONES &r» &7Haz /ps Ayuda %Pagina% para ir a la página siguiente!'
+command_requires_player_name: '&b&lPROTECCIONES &r» &cEste comando requiere un nombre de jugador.'
+no_permission_toggle: '&b&lPROTECCIONES &r» &cNo tienes permiso para usar el comando de alternancia.'
+no_permission_create: '&#840AFF&lS&#8319EE&lO&#8228DC&lU&#8137CB&lL&#8137CB&lC&#8137CB&lR&#8228DC&lA&#8319EE&lF&#840AFF&lT &8»&r No tienes permiso para colocar un bloque de protección.'
+no_permission_create_specific: '&b&lPROTECCIONES &r» &cNo tiene permiso para colocar esta protección
+  Tipo de bloque.'
+no_permission_destroy: '&b&lPROTECCIONES &r» &cNo tienes permiso para destruir un bloque de protección.'
+no_permission_members: '&b&lPROTECCIONES &r» &cNo tiene permiso para usar comandos de miembro.'
+no_permission_owners: '&b&lPROTECCIONES &r» &cNo tiene permiso para usar comandos de propietaria.'
+no_permission_admin: '&b&lPROTECCIONES &r» &cNo tiene permiso para usar ese comando.'
+no_permission_count: '&b&lPROTECCIONES &r» &cNo tiene permiso para usar ese comando.'
+no_permission_count_others: '&b&lPROTECCIONES &r» &cNo tiene permiso para usar ese comando.'
+no_permission_flags: '&b&lPROTECCIONES &r» &cNo tiene permiso para usar comandos de marca.'
+no_permission_per_flag: '&b&lPROTECCIONES &r» &cNo tiene permiso para usar esa marca.'
+no_permission_rent: '&b&lPROTECCIONES &r» &cNo tiene permiso para alquilar.'
+no_permission_tax: '&b&lPROTECCIONES &r» &cNo tiene permiso para usar el comando tax.'
+no_permission_buysell: '&b&lPROTECCIONES &r» &cNo tiene permiso para comprar y vender regiones.'
+no_permission_unhide: '&b&lPROTECCIONES &r» &cNo tiene permiso para mostrar bloques de protección.'
+no_permission_hide: '&b&lPROTECCIONES &r» &cNo tiene permiso para ocultar bloques de protección.'
+no_permission_info: '&b&lPROTECCIONES &r» &cNo tiene permiso para utilizar el comando region info.'
+no_permission_priority: '&b&lPROTECCIONES &r» &cNo tiene permiso para utilizar el comando region info.'
+no_permission_region: '&b&lPROTECCIONES &r» &cNo tiene permiso para utilizar comandos de región.'
+no_permission_tp: '&b&lPROTECCIONES &r» &cNo tienes permiso para teletransportarte a otro jugadors'' protección
+  Bloques.'
+no_permission_home: '&b&lPROTECCIONES &r» &cNo tienes permiso para teletransportarte a tus bloques de protección.'
+no_permission_unclaim: '&b&lPROTECCIONES &r» &cNo tiene permiso para usar el comando unclaim.'
+no_permission_unclaim_remote: '&b&lPROTECCIONES &r» &cNo tiene permiso para usar el control remoto sin reclamo
+  mandar.'
+no_permission_view: '&b&lPROTECCIONES &r» &cNo tiene permiso para utilizar el comando view.'
+no_permission_give: '&b&lPROTECCIONES &r» &cNo tiene permiso para usar el comando give.'
+no_permission_get: '&b&lPROTECCIONES &r» &cNo tiene permiso para utilizar el comando get.'
+no_permission_sethome: '&b&lPROTECCIONES &r» &cNo tiene permiso para utilizar el comando sethome.'
+no_permission_list: '&b&lPROTECCIONES &r» &cNo tiene permiso para utilizar el comando list.'
+no_permission_list_others: '&b&lPROTECCIONES &r» &cNo tiene permiso para utilizar el comando list para
+  otros.'
+no_permission_name: '&b&lPROTECCIONES &r» &cNo tiene permiso para usar el comando name.'
+no_permission_setparent: '&b&lPROTECCIONES &r» &cNo tiene permiso para usar El comando setparent.'
+no_permission_setparent_others: '&b&lPROTECCIONES &r» &cNo tiene permiso para heredar de regiones tú no eres dueña.'
+no_permission_merge: '&b&lPROTECCIONES &r» &cNo tiene permiso para usar /ps merge.'
+psregion:
+  added_to_region: '&b&lPROTECCIONES &r» &b%jugador%&7 se ha agregado a esta región.'
+  added_to_region_specific: '&b&lPROTECCIONES &r» &b%jugador%&7 se ha agregado a la región %region%.'
+  removed_from_region: '&b&lPROTECCIONES &r» &b%player%&7 has been removed from region.'
+  removed_from_region_specific: '&b&lPROTECCIONES &r» &b%jugador%&7 se ha eliminado de la región %region%.'
+  not_in_region: '&b&lPROTECCIONES &r» &cNo estás en una región de piedras de protección!'
+  player_not_found: '&b&lPROTECCIONES &r» &cJugador no encontrado.'
+  not_ps_region: '&b&lPROTECCIONES &r» &cNo es una región de piedras de protección.'
+  region_does_not_exist: '&b&lPROTECCIONES &r» &cLa región no existe.'
+  no_regions_owned: '&b&lPROTECCIONES &r» &cNo posees ninguna región protegida en este mundo!'
+  no_region_permission: '&b&lPROTECCIONES &r» &cNo tiene permiso para hacer esto en esta región.'
+  protected: '&b&lPROTECCIONES &r» &bEsta zona está ahora protegida.'
+  no_longer_protected: '&b&lPROTECCIONES &r» &eEsta zona ya no está protegida.'
+  cant_protect_that: '&b&lPROTECCIONES &r» &cNo se puede proteger esa zona.'
+  reached_region_limit: '&b&lPROTECCIONES &r» &cNo puede tener más regiones protegidas (%límite%).'
+  reached_per_block_region_limit: '&b&lPROTECCIONES &r» &cNo puede tener más regiones de este tipo
+    (límite%%).'
+  world_denied_create: '&b&lPROTECCIONES &r» &cNo se pueden crear protecciones en este mundo.'
+  region_overlap: '&b&lPROTECCIONES &r» &cNo se puede colocar un bloque de protección aquí, ya que se superpone a otro
+    región.'
+  region_too_close: '&b&lPROTECCIONES &r» &cEl bloque de protección debe tener un mínimo de %num% bloques de
+    el borde de otras regiones!'
+  cant_teleport: '&b&lPROTECCIONES &r» &cTu teletransportación fue bloqueada por una región de protección!'
+  specify_id_instead_of_alias: |-
+    &7¡Se encontraron varias regiones con este nombre! En su lugar, utilice un documento de identidad.
+     Regions with this name: &b%regiones%
+  region_not_adjacent: '&b&lPROTECCIONES &r» &cHa superado el límite de regiones no adyacentes! Intenta poner
+    su bloque de protección más cerca de otras regiones que ya deben.'
+  not_overlapping: '&b&lPROTECCIONES &r» &cEstas regiones no se superponen entre sí!'
+  multi_region_does_not_exist: Una de estas regiones no existe!
+  no_region_holes: '&b&lPROTECCIONES &r» &c¡Se ha detectado un área desprotegida dentro de la región! Esto no está permitido!'
+  delete_region_prevented: '&b&lPROTECCIONES &r» &7La región no pudo ser removida, posiblemente porque
+    Crea un agujero en la región existente.'
+  not_owner: '&b&lPROTECCIONES &r» &cUsted no es propietaria de esta región!'
+  cannot_merge_rented_region: '&b&lPROTECCIONES &r» &cNo se pueden fusionar regiones porque la región %region% está en
+    El proceso de ser alquilado!'
+  no_permission_region_type: '&b&lPROTECCIONES &r» &cNo tiene permiso para que este tipo de región.'
+  hidden: '&7El bloque de protección ahora está oculto.'
+  must_be_placed_in_existing_region: '&b&lPROTECCIONES &r» &cEste debe colocarse dentro de un archivo existente
+    región!'
+  already_in_location_is_hidden: '&b&lPROTECCIONES &r» &cA La región ya existe en esta ubicación (es el
+    Bloque de protección oculto?)'
+  cannot_remove_yourself_last_owner: '&b&lPROTECCIONES &r» &cNo puedes eliminarte a ti mismo, ya que eres el
+    Último propietario.'
+  cannot_remove_yourself_all_regions: '&b&lPROTECCIONES &r» &cNo puedes quitarte a ti misma de todos tus regiones a la vez, por razones de seguridad.'
+toggle:
+  help: '&b&lPROTECCIONES &r» &b> &7/ps alternar|on|off'
+  help_desc: Use this command to turn on or off placement of protection blocks.
+  toggle_on: '&b&lPROTECCIONES &r» &bColocación del bloque de protección girado on.'
+  toggle_off: '&b&lPROTECCIONES &r» &bColocación del bloque de protección girado off.'
+count:
+  count_help: '&b&lPROTECCIONES &r» &b> &7/ps contar [jugador (opcional)]'
+  count_help_desc: Cuenta el número de regiones que tienes o que tienes otra jugadora.
+  personal_region_count: '&b&lPROTECCIONES &r» &7Tu región cuenta en este mundo: &b%numero%'
+  personal_region_count_merged: '&b&lPROTECCIONES &r» &7- Inclusión de cada región fusionada: &b%numero%'
+  other_region_count: '&b&lPROTECCIONES &r» &7%player%''s Recuento de regiones en este mundo: &b%numero%'
+  other_region_count_merged: '&b&lPROTECCIONES &r» &7- Inclusión de cada región fusionada: &b%numero%'
+flag:
+  help: '&b&lPROTECCIONES &r» &b> &7/ps bandera [Nombre de la bandera] [valor|nulo|predeterminado]'
+  help_desc: Use this command to set a flag in your protected region.
+  flag_set: '&b&lPROTECCIONES &r» &b%bandera%&7 bandera has been set.'
+  flag_not_set: '&b&lPROTECCIONES &r» &b%bandera%&7 bandera tiene &cno&7 se ha establecido. Vuelva a comprobar los valores.'
+  flag_prevent_exploit: '&b&lPROTECCIONES &r» &Esto se ha deshabilitado para evitar vulnerabilidadesc.'
+  flag_prevent_exploit_hover: '&b&lPROTECCIONES &r» &cDeshabilitado por razones de seguridad.'
+  gui_header: '&b&lPROTECCIONES &r» &8&m=====&r Banderas (Haga clic para cambiar) &8&m====='
+  gui_hover_set: '&b&lPROTECCIONES &r» &bHaga clic para configurar.'
+  gui_hover_set_text: |-
+    &bHaga clic para cambiar.&f
+    Valor actual:
+    %valor%
+  hover_change_group: Click to set this flag to apply to only %group%.
+  hover_change_group_null: '&b&lPROTECCIONES &r» &cDebe establecer este indicador en un valor antes de cambiar el
+    grupo.'
+rent:
+  help: '&b&lPROTECCIONES &r» &b> &7/ps alquilar'
+  help_desc: Use this command to manage rents (buying and selling).
+  help_header: '&b&lPROTECCIONES &r» &8&m=====&r Ayuda para el alquiler &8&m====='
+  already_renting: '&b&lPROTECCIONES &r» &c¡La región ya está en alquiler! Debe dejar de arrendar
+    La región primero.'
+  not_rented: '&b&lPROTECCIONES &r» &cEsta región no se alquila.'
+  lease_success: |-
+    &bRegion leasing terms set:
+    &bPrice: &7%price%
+    &bPayment Term: &7%period%
+  stopped: '&b&lPROTECCIONES &r» &bArrendamiento detenido.'
+  evicted: '&b&lPROTECCIONES &r» &7Inquilino desalojado %arrendatario%.'
+  not_renting: '&b&lPROTECCIONES &r» &cEsta región no se alquila a inquilinos.'
+  paid_landlord: '&b&lPROTECCIONES &r» &b%arrendatario%&7 ha pagado &b$%precio%&7 para alquilar &b%region%&7.'
+  paid_tenant: '&b&lPROTECCIONES &r» &7Pagado &b$%precio%&7 Para &b%propietario%&7 para la región &b%region%&7.'
+  renting_landlord: '&b&lPROTECCIONES &r» &b%jugador%&7 ahora está alquilando la región &b%region%&7.'
+  renting_tenant: '&b&lPROTECCIONES &r» &7Ahora está alquilando nuestra región &b%region%&7 para &b%precio%&7 por
+    &b%periodo%&7.'
+  not_tenant: '&b&lPROTECCIONES &r» &cUsted no es el inquilino de esta región!'
+  tenant_stopped_landlord: '&b&lPROTECCIONES &r» &b%jugador%&7 ha dejado de alquilar la región &b%region%&7.
+    Ahora está disponible para que otros lo alquilen.'
+  tenant_stopped_tenant: '&b&lPROTECCIONES &r» &bHa dejado de alquilar nuestra región %region%.'
+  being_sold: '&b&lPROTECCIONES &r» &cLa región se está vendiendo! Do /ps sell Detente primero.'
+  evict_no_money_tenant: '&b&lPROTECCIONES &r» &7Ustedes han sido &cDesalojado&7 De la región &b%region%&7 porque
+    no tienes suficiente dinero (%precio%) para pagar el alquiler.'
+  evict_no_money_landlord: '&b&lPROTECCIONES &r» &b%arrendatario%&7 ha sido &desalojado&7 De la región &b%region%&7
+    porque no pueden pagar el alquiler.'
+  cannot_rent_own_region: '&b&lPROTECCIONES &r» &cNo puedes alquilar tu propia región!'
+  reached_limit: '&b&lPROTECCIONES &r» &cHas alcanzado el límite de regiones en las que puedes alquilar.!'
+  price_too_low: '&b&lPROTECCIONES &r» &cEl precio del alquiler es demasiado bajo (debe ser mayor que %precio%).'
+  price_too_high: '&b&lPROTECCIONES &r» &cEl precio del alquiler es demasiado alto (debe ser más bajo que %el precio%).'
+  period_too_short: '&b&lPROTECCIONES &r» &cEl período de alquiler es demasiado corto (debe ser más largo que %el período%
+    segundos).'
+  period_too_long: '&b&lPROTECCIONES &r» &cEl período de alquiler es demasiado largo (debe ser más corto que %periodo% seconds).'
+  period_invalid: '&b&lPROTECCIONES &r» &cformato de periodo invalido! ejemplo: 24h por una vez al día.'
+  cannot_break_while_renting: '&b&lPROTECCIONES &r» &cNo se puede romper la región cuando se está alquilando
+    fuera.'
+tax:
+  help: '&b> &7/ps impuesto'
+  help_desc: Use this command to manage and pay taxes.
+  help_header: '&8&m=====&r Ayuda con los impuestos &8&m====='
+  disabled_region: '&b&lPROTECCIONES &r» &cLos impuestos están deshabilitados para esta región.'
+  set_as_autopayer: '&b&lPROTECCIONES &r» &7Los impuestos para la región &b%region%&7 ahora se pagarán automáticamente
+    por ti.'
+  set_no_autopayer: '&b&lPROTECCIONES &r» &7Impuestos por región &b%region%&7 ahora tienen que ser pagados manualmente
+    para.'
+  paid: '&b&lPROTECCIONES &r» &7Pagado &b$%importe%&7 en impuestos por región &b%region%&7.'
+  info_header: '&8&m=====&r Información Fiscal (Haga clic para obtener más información) &8&m====='
+  join_msg_pending_payments: |-
+    &7You have &b$%money%&7 in tax payments due on your regions!
+    View them with /ps tax info.
+  player_region_info: '&b&lPROTECCIONES &r» &7> &b%region%&7 - &3$%dinero% debido'
+  player_region_info_autopayer: '&b&lPROTECCIONES &r» &7> &b%region%&7 - &3$%dinero% debido&7 (Usted paga automáticamente)'
+  click_to_show_more_info: Haga clic para mostrar más información.
+  region_info_header: '&8&m=====&r %region% Información Fiscal &8&m====='
+  region_info: |-
+    &9Tax Rate: &7$%Tasa impositiva% (Suma de todas las regiones fusionadas)
+    &9Time between tax cycles: &7%taxperiod%
+    &9Time to pay taxes after cycle: &7%taxpaymentperiod%
+    &9Tax Autopayer: &7%taxautopayer%
+    &9Taxes Owed: &7$%taxowed%
+  next_page: '&b&lPROTECCIONES &r» &7Haz /ps Información fiscal -p %página% para ir a la página siguiente!'
+buy:
+  help: '&b> &7/ps comprar'
+  help_desc: Buy Esta region Actualmente se encuentra en.
+  not_for_sale: '&b&lPROTECCIONES &r» &cEsta región no está en venta.'
+  stop_sell: '&b&lPROTECCIONES &r» &7La región ya no está a la venta.'
+  sold_buyer: '&b&lPROTECCIONES &r» &7Región comprada &b%region%&7 para &b$%precio%&7 from &b%jugador%&7.'
+  sold_seller: '&b&lPROTECCIONES &r» &7Sold region &b%region%&7 para &b$%precio%&7 Para &b%jugadro%&7.'
+sell:
+  help: '&b&lPROTECCIONES &r» &7/ps vender [precio|parar]'
+  help_desc: Sell the region you are currently in.
+  rented_out: '&b&lPROTECCIONES &r» &c¡La región está en alquiler! Debes dejar de alquilarlo para venderlo.'
+  for_sale: '&b&lPROTECCIONES &r»&7TLa región está ahora a la venta por &b$%precio%&7.'
+visibility:
+  hide_help: '&b&lPROTECCIONES &r» &7/ps esconder'
+  hide_help_desc: Use this command to hide or unhide your protection block.
+  unhide_help: '&b> &7/ps Mostrar'
+  unhide_help_desc: Use this command to hide or unhide your protection block.
+  already_not_hidden: '&b&lPROTECCIONES &r» &7La piedra de protección no''t parecen ocultos...'
+  already_hidden: '&b&lPROTECCIONES &r» &7La piedra de protección parece estar ya oculta...'
+info:
+  help: '&b&lPROTECCIONES &r» &7/ps info miembros|owners|Banderas'
+  help_desc: Use this command inside a ps region to see more information about it.
+  header: '&8&m=====&r PS Info &8&m====='
+  type2: '&9Type: &7%tipo%'
+  may_be_merged: (may be merged with other types)
+  merged2: '&b&lPROTECCIONES &r» &9Combinado regiones: &7%Combinado%'
+  members2: '&b&lPROTECCIONES &r» &9miembros: &7%miemnros%'
+  no_members: '&b&lPROTECCIONES &r» &b&lPROTECCIONES &r» &c(Sin miembros)'
+  owners2: '&b&lPROTECCIONES &r» &9Propietarios: &7%Propietarios%'
+  no_owners: '&b&lPROTECCIONES &r» &c(sin propietarios)'
+  flags2: '&b&lPROTECCIONES &r» &9banderas: &7%banderas%'
+  no_flags: (none)
+  region2: '&b&lPROTECCIONES &r» &9Region: &b%region%'
+  priority2: '&b&lPROTECCIONES &r» &9Prioridad: &b%Prioridad%'
+  parent2: '&b&lPROTECCIONES &r» &9Padre: &b%Región Primaria%'
+  bounds_xyz: '&b&lPROTECCIONES &r» &9Límites: &b(%minimox%,%minimoy%,%minimoz%) -> (%maximox%,%maximoy%,%maximoz%)'
+  bounds_xz: '&b&lPROTECCIONES &r» &9Límites: &b(%minimox%, %minimoz%) -> (%maximox%, %maximoz%)'
+  seller2: '&b&lPROTECCIONES &r» &9Vendedor: &7%Vendedora%'
+  price2: '&b&lPROTECCIONES &r» &9precio: &7%precio%'
+  tenant2: '&b&lPROTECCIONES &r» &9Arrendatario: &7%Arrendataria%'
+  landlord2: '&b&lPROTECCIONES &r» &9Propietario: &7%Propietaria%'
+  rent2: '&b&lPROTECCIONES &r» &9Alquilar: &7%Alquilar%'
+  available_for_sale: '&b&lPROTECCIONES &r» &bRegión disponible para la venta!'
+  available_for_rent: '&b&lPROTECCIONES &r» &bRegión disponible para alquilar
+  !'
+priority:
+  help: '&b&lPROTECCIONES &r» &7/ps prioridad [numero|nulo]'
+  help_desc: Utilice este comando para establecer el valor de su región prioridad.
+  info: '&b&lPROTECCIONES &r» &7prioridad: %prioridad%'
+  set: '&b&lPROTECCIONES &r» &eprioridad se ha establecido.'
+  error: '&b&lPROTECCIONES &r» &cError al analizar la entrada, compruébelo de nuevo?'
+region:
+  help: '&b&lPROTECCIONES &r» &7/ps region [list|eliminar|repudiar] [Nombre del jugador]'
+  help_desc: Usa este comando para buscar información o editar a otros jugadores' (o su
+    propias) regiones protegidas.
+  not_found_for_player: '&b&lPROTECCIONES &r» &7No se han encontrado regiones para %jugador% in this world.'
+  list: '&b&lPROTECCIONES &r» &7%jugador%''s regiones en este mundo: &b%regiones%'en este mundo
+  remove: '&b&lPROTECCIONES &r» &e%jugador%''s regiones han sido eliminadas en este mundo, Y lo han sido
+    removidos de las regiones de las que eran copropietarios.'
+  disown: '&b&lPROTECCIONES &r» &e%jugador% ha sido eliminado como propietario de todas las regiones de este mundo..'
+  error_search: '&b&lPROTECCIONES &r» &cError al buscar %jugador%''s regiones. Por favor, asegúrese de
+    Ha introducido el nombre correcto.'
+tp:
+  help: '&b&lPROTECCIONES &r» &7/ps tp [id/player] [numero (opcional)]'
+  help_desc: Teleports you to one of a given player's regions.
+  number_above_zero: '&b&lPROTECCIONES &r» &cPor favor, introduzca un número arriba 0.'
+  valid_number: '&b&lPROTECCIONES &r» &cPor favor, introduzca un número válido.'
+  only_has_regions: '&b&lPROTECCIONES &r» &c%jugador% solo tiene %numero% regiones protegidas en este mundo!'
+  tping: '&b&lPROTECCIONES &r» &aTeletransportación...'
+  error_name: '&b&lPROTECCIONES &r» &cError al teletransportarse a la región protegida! (análisis del nombre de la región WG
+    error)'
+  error_tp: '&b&lPROTECCIONES &r» &c¡Error al encontrar la región a la que teletransportarse!'
+  in_seconds: '&b&lPROTECCIONES &r» &7Teletransportación en &b%segundos%&7 segundos.'
+  cancelled_moved: '&b&lPROTECCIONES &r» &cTeletransporte cancelado. tú te moviste!'
+home:
+  help: '&b&lPROTECCIONES &r» &7/ps casa [nombre/id]'
+  help_desc: '&b&lPROTECCIONES &r» Teleports you to one of your protected regions.'
+  header: '&8&m=====&r casas (Haz clic para teletransportarte) &8&m====='
+  click_to_tp: '&b&lPROTECCIONES &r» Haz clic para teletransportarte!'
+  next_page: '&b&lPROTECCIONES &r» &7Haz /ps casa -p %pagina% para ir a la página siguiente!'
+unclaim:
+  help: '&b> &7/ps Reclamar'
+  help_desc: Use this command to pickup a placed protection stone and remove the region.
+  header: '&8&m=====&r  Reclamar (Haga clic para anular la reclamación) &8&m====='
+view:
+  help: '&b&lPROTECCIONES &r» &7/ps vista'
+  help_desc: Use this command to view the borders of a protected region.
+  cooldown: '&b&lPROTECCIONES &r» &cEspere un momento antes de usar /ps Ver de nuevo.'
+  generating: '&b&lPROTECCIONES &r» &7Generación de borde...'
+  generate_done: '&b&lPROTECCIONES &r» &aHecho! El borde desaparecerá después de 30 segundos!'
+  removing: |-
+    &bRemoving border...
+    &aIf you still see ghost blocks, relog!
+admin:
+  help: '&b&lPROTECCIONES &r» &7/ps admin'
+  help_desc: Do /ps admin Ayuda para más información.
+  cleanup_header: |-
+    &eCleanup %arg% %days% days
+    ================
+  cleanup_footer: |-
+    &e================
+    Completed %arg% cleanup.
+  hide_toggled: '&b&lPROTECCIONES &r» &eTodas las piedras de protección han sido %Mensaje% en este mundo.'
+  last_logon: '&b&lPROTECCIONES &r» &e%jugador% Jugado por última vez %days% hace días.'
+  is_banned: '&b&lPROTECCIONES &r» &e%jugador% está prohibido.'
+  error_parsing: '&b&lPROTECCIONES &r» &cError al analizar días, ¿está seguro de que es un número??'
+  console_world: '&b&lPROTECCIONES &r» &cEspecifique el mundo como último parámetro.'
+  lastlogons_header: |-
+    &e%days% Days Plus:
+    ================
+  lastlogons_line: '&b&lPROTECCIONES &r» &e%jugador% %tiempo% dias'
+  lastlogons_footer: |-
+    &e================
+    %count% Total Players Shown
+    %checked% Total Players Checked
+reload:
+  help: '&b&lPROTECCIONES &r» &7/ps recargar'
+  help_desc: Reload settings from the config.
+  start: '&b&lPROTECCIONES &r» &bVolver a cargar la configuración...'
+  complete: '&b&lPROTECCIONES &r» &bRecarga de configuración completada!'
+addremove:
+  help: '&b&lPROTECCIONES &r» &7/ps añadir|eliminar [Nombre del jugador]'
+  help_desc: Use this command to add or remove a member of your protected region.
+  owner_help: '&b&lPROTECCIONES &r» &7/ps addowner|Propietario de la eliminación [nombre del jugador]'
+  owner_help_desc: Use this command to add or remove an owner of your protected region.
+  player_reached_limit: '&b&lPROTECCIONES &r» &cEste jugador ha alcanzado el límite de su región.'
+  player_needs_to_be_online: '&b&lPROTECCIONES &r» &cEl jugador debe estar en línea para agregarlos.'
+get:
+  help: '&b&lPROTECCIONES &r» &7/ps obtener [bloque]'
+  help_desc: Use this command to get or purchase a protection block.
+  gotten: '&b&lPROTECCIONES &r» &bSe ha añadido un bloque de protección al inventario.!'
+  no_permission_block: '&b&lPROTECCIONES &r» &cNo tienes permiso para obtener este bloque.'
+  header: '&8&m=====&r Proteger bloques (haga clic para obtener) &8&m====='
+  gui_block: '&7> &b%alias% &7- %descripcion% (&f$%precio%&7)'
+  gui_hover: Click to buy a %alias%!
+give:
+  help: '&b&lPROTECCIONES &r» &7/ps Dar [Bloque] [Jugador] [Cantidad (opcional)]'
+  help_desc: Use this command to give a player a protection block.
+  given: '&b&lPROTECCIONES &r» &7Dio &b%bloque%&7 para &b%jugador%&7.'
+  no_inventory_room: '&b&lPROTECCIONES &r» &cEl jugador no tiene suficiente espacio en el inventario.'
+sethome:
+  help: '&b&lPROTECCIONES &r» &7/ps establecer hogar'
+  help_desc: Use this command to set the home of a region to where you are right now.
+  set: '&b&lPROTECCIONES &r» &7El hogar para &b%psid%&7 se ha establecido en su ubicación.'
+list:
+  help: '&b&lPROTECCIONES &r» &7/ps lista [jugadir (opcional)]'
+  help_desc: Use this command to list the regions you, or another player owns.
+  header: '&8&m=====&r %jugador%''s Regions &8&m====='
+  owner: '&7Owner of:'
+  member: '&7Member of:'Actualmente no es propietario ni miembro de ninguna región
+  no_regions: '&7You Actualmente no son propietarios ni miembros de ninguna región.'
+  no_regions_player: '&b&lPROTECCIONES &r» &b%jugador% &7no es propietario ni miembro de ninguna región.'
+name:
+  help: '&b> &7/ps nombre [nombre|none]'
+  help_desc: Use this command to giveninguno a nickname to your region, to make identifying
+    your region easier.
+  removed: '&b&lPROTECCIONES &r» &7Se ha eliminado el nombre de %id%.'
+  set_name: '&b&lPROTECCIONES &r» &7Establezca el nombre de %id% Para &b%nombre%&7.'
+  taken: '&b&lPROTECCIONES &r» &7El nombre de la región &b%nombre%&7 ¡Ya ha sido tomado! Pruebe con otro.'
+setparent:
+  help: '&b&lPROTECCIONES &r» &7/ps Establecer padre [region|ninguno]'
+  help_desc: Use this command to allow this region Para heredar propiedades de otro
+    región (propietarios, miembros, banderas, etc.).
+  success: '&b&lPROTECCIONES &r» &7Exitosamente Establezca el elemento primario de &b%id%&7 para &b%padre%&7.'
+  success_remove: '&b&lPROTECCIONES &r» &7Exitosamente Se ha eliminado el elemento primario de &b%id%&7.'
+  circular_inheritance: '&b&lPROTECCIONES &r» &cHerencia circular detectada (el padre ya hereda
+    de esta región?). Padre no establecido.'
+merge:
+  help: '&b> &7/ps fusionar'
+  help_desc: Use this command to merge the region you are in with other overlapping
+    regions.
+  disabled: Merging regions is disabled in the config!
+  merged: '&b&lPROTECCIONES &r» &bRegiones se fusionaron con éxito!'
+  header: '&8&m=====&r Fusionar %region% (Haga clic para fusionar) &8&m====='
+  warning: '&7Nota: Esto eliminará No se le permite combinar este tipo de región de proteccióntodas las configuraciones de la región actual!'
+  not_allowed: '&b&lPROTECCIONES &r» &cNo se le permite combinar este tipo de región de protección.'
+  into: '&b&lPROTECCIONES &r» &bEsta región se superpone a otras regiones en las que se puede fusionar!'
+  no_region: '&b&lPROTECCIONES &r» &7No hay regiones superpuestas en las que fusionar.'
+  click_to_merge: Click to merge with %region%!
+  auto_merged: '&b&lPROTECCIONES &r» &7La región se fusionó automáticamente con &b%region%&7.'

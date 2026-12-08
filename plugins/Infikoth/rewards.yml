@@ -1,0 +1,6 @@
+End:
+  items: []
+  commands:
+  - experiencie add %player% 50 levels
+  - eco give %player% 2500
+  - crate giveKey Pots %player%

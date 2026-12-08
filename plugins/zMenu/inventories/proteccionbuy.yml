@@ -1,0 +1,384 @@
+name: ' &8☠ &8Compra de &lProtecciones &r&8☠'
+size: 45
+items:
+  '0':
+    item:
+      material: BLACK_STAINED_GLASS_PANE
+      name: '&f'
+    slots:
+    - 0-8
+    - 9-10
+    - 16-19
+    - 19-20
+    - 25-26
+    - 27-35
+    - 36-39
+    - 22-22
+    - 24-24
+    - 40-45
+  'prote5x5':
+    slot: 11
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%vault_eco_balance%"
+          value: "5000"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    commands:
+    - "ps get 1"
+    item:
+      material: COAL_ORE
+      name: "#5C5E5E🔥 &fProtección de Carbón &7[5x5&7]"
+      lore: 
+      - "&8(Piedra de Protección)"
+      -  ""
+      -  " &fAl colocar este bloque en un terreno protegerás"
+      -  " &fun radio de 5X5 bloques"
+      -  " &fla altura de la protección es infinita."
+      -  ""
+      -  " &7&n☁ Información"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e$5,000&f."
+      -  " &e&l🌎 &r&fTamaño: &e5X5&f."
+      -  ""
+      - "&e⬆ Clic der. para comprar"
+    else:
+      messages:
+        - "#8E7DC5&lT#8C7AC5&lI#8977C5&lE#8774C6&lN#8571C6&lD#836EC6&lA #7E68C7&lD#7C65C7&lE #775FC7&lP#755BC8&lR#7358C8&lO#7055C8&lT#6E52C8&lE#6C4FC9&lC#694CC9&lC#6749C9&lI#6546C9&lO#6343CA&lN#6040CA&lE#5E3DCA&lS&r &f» &f¡No tienes el suficiente dinero para comprar esta protección!"
+      item:
+        material: COAL_ORE
+        name: "#5C5E5E🔥 &fProtección de Carbón &7[5x5&7]"
+        lore: 
+        - "&8(Piedra de Protección)"
+        -  ""
+        -  " &fAl colocar este bloque en un terreno protegerás"
+        -  " &fun radio de 5x5 bloques"
+        -  " &fla altura de la protección es infinita."
+        -  ""
+        -  " &7&n☁ Información"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e$5,000&f."
+        -  " &e&l🌎 &r&fTamaño: &e5X5&f."
+        -  ""
+        - "&e⬆ Clic der. para comprar"
+  'prote10x10':
+    slot: 12
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%vault_eco_balance%"
+          value: "8500"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    commands:
+    - "ps get 8"
+    item:
+      material: WAXED_EXPOSED_COPPER_BULB
+      name: "#FFB33D🔥 &fProtección de Cobre &7[10x10&7]"
+      lore: 
+      - "&8(Piedra de Protección)"
+      -  ""
+      -  " &fAl colocar este bloque en un terreno protegerás"
+      -  " &fun radio de 10X10 bloques"
+      -  " &fla altura de la protección es infinita."
+      -  ""
+      -  " &7&n☁ Información"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e$8,500&f."
+      -  " &e&l🌎 &r&fTamaño: &e10X10&f."
+      -  ""
+      - "&e⬆ Clic der. para comprar"
+    else:
+      messages:
+        - "#8E7DC5&lT#8C7AC5&lI#8977C5&lE#8774C6&lN#8571C6&lD#836EC6&lA #7E68C7&lD#7C65C7&lE #775FC7&lP#755BC8&lR#7358C8&lO#7055C8&lT#6E52C8&lE#6C4FC9&lC#694CC9&lC#6749C9&lI#6546C9&lO#6343CA&lN#6040CA&lE#5E3DCA&lS&r &f» &f¡No tienes el suficiente dinero para comprar esta protección!"
+      item:
+        material: WAXED_EXPOSED_COPPER_BULB
+        name: "#FFB33D🔥 &fProtección de Cobre &7[10x10&7]"
+        lore: 
+        - "&8(Piedra de Protección)"
+        -  ""
+        -  " &fAl colocar este bloque en un terreno protegerás"
+        -  " &fun radio de 10x10 bloques"
+        -  " &fla altura de la protección es infinita."
+        -  ""
+        -  " &7&n☁ Información"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e$8,500&f."
+        -  " &e&l🌎 &r&fTamaño: &e10X10&f."
+        -  ""
+        - "&e⬆ Clic der. para comprar"
+  'prote21x21':
+    slot: 13
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%vault_eco_balance%"
+          value: "15000"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    commands:
+    - "ps get 2"
+    item:
+      material: IRON_ORE
+      name: "#C9C9C9🔥 &fProtección de Hierro &7[21x21&7]"
+      lore: 
+      - "&8(Piedra de Protección)"
+      -  ""
+      -  " &fAl colocar este bloque en un terreno protegerás"
+      -  " &fun radio de 21X21 bloques"
+      -  " &fla altura de la protección es infinita."
+      -  ""
+      -  " &7&n☁ Información"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e$15,000&f."
+      -  " &e&l🌎 &r&fTamaño: &e21X21&f."
+      -  ""
+      - "&e⬆ Clic der. para comprar"
+    else:
+      messages:
+        - "#8E7DC5&lT#8C7AC5&lI#8977C5&lE#8774C6&lN#8571C6&lD#836EC6&lA #7E68C7&lD#7C65C7&lE #775FC7&lP#755BC8&lR#7358C8&lO#7055C8&lT#6E52C8&lE#6C4FC9&lC#694CC9&lC#6749C9&lI#6546C9&lO#6343CA&lN#6040CA&lE#5E3DCA&lS&r &f» &f¡No tienes el suficiente dinero para comprar esta protección!"
+      item:
+        material: IRON_ORE
+        name: "#C9C9C9🔥 &fProtección de Hierro &7[21x21&7]"
+        lore: 
+        - "&8(Piedra de Protección)"
+        -  ""
+        -  " &fAl colocar este bloque en un terreno protegerás"
+        -  " &fun radio de 21X21 bloques"
+        -  " &fla altura de la protección es infinita."
+        -  ""
+        -  " &7&n☁ Información"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e$15,000&f."
+        -  " &e&l🌎 &r&fTamaño: &e21X21&f."
+        -  ""
+        - "&e⬆ Clic der. para comprar"
+  'prote44x44':
+    slot: 14
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%vault_eco_balance%"
+          value: "45000"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    commands:
+    - "ps get 3"
+    item:
+      material: END_STONE_BRICKS
+      name: "#88AF65🔥 &fProtección de End Stone &7[44x44&7]"
+      lore: 
+      - "&8(Piedra de Protección)"
+      -  ""
+      -  " &fAl colocar este bloque en un terreno protegerás"
+      -  " &fun radio de 44X44 bloques"
+      -  " &fla altura de la protección es infinita."
+      -  ""
+      -  " &7&n☁ Información"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e$45,000&f."
+      -  " &e&l🌎 &r&fTamaño: &e44X44&f."
+      -  ""
+      - "&e⬆ Clic der. para comprar"
+    else:
+      messages:
+        - "#8E7DC5&lT#8C7AC5&lI#8977C5&lE#8774C6&lN#8571C6&lD#836EC6&lA #7E68C7&lD#7C65C7&lE #775FC7&lP#755BC8&lR#7358C8&lO#7055C8&lT#6E52C8&lE#6C4FC9&lC#694CC9&lC#6749C9&lI#6546C9&lO#6343CA&lN#6040CA&lE#5E3DCA&lS&r &f» &f¡No tienes el suficiente dinero para comprar esta protección!"
+      item:
+        material: END_STONE_BRICKS
+        name: "#88AF65🔥 &fProtección de End Stone &7[44x44&7]"
+        lore: 
+        - "&8(Piedra de Protección)"
+        -  ""
+        -  " &fAl colocar este bloque en un terreno protegerás"
+        -  " &fun radio de 44X44 bloques"
+        -  " &fla altura de la protección es infinita."
+        -  ""
+        -  " &7&n☁ Información"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e$45,000&f."
+        -  " &e&l🌎 &r&fTamaño: &e44X44&f."
+        -  ""
+        - "&e⬆ Clic der. para comprar"
+  'prote74x74':
+    slot: 15
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%vault_eco_balance%"
+          value: "70000"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    commands:
+    - "ps get 4"
+    item:
+      material: QUARTZ_BLOCK
+      name: "#D8D8D8🔥 &fProtección de Cuarzo &7[#D8D8D87#D8D8D84#D8D8D8X#D8D8D87#D8D8D84&7]"
+      lore: 
+      - "&8(Piedra de Protección)"
+      -  ""
+      -  " &fAl colocar este bloque en un terreno protegerás"
+      -  " &fun radio de 74X74 bloques"
+      -  " &fla altura de la protección es infinita."
+      -  ""
+      -  " &7&n☁ Información"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e$70,000&f."
+      -  " &e&l🌎 &r&fTamaño: &e74X74&f."
+      -  ""
+      - "&e⬆ Clic der. para comprar"
+    else:
+      messages:
+        - "#8E7DC5&lT#8C7AC5&lI#8977C5&lE#8774C6&lN#8571C6&lD#836EC6&lA #7E68C7&lD#7C65C7&lE #775FC7&lP#755BC8&lR#7358C8&lO#7055C8&lT#6E52C8&lE#6C4FC9&lC#694CC9&lC#6749C9&lI#6546C9&lO#6343CA&lN#6040CA&lE#5E3DCA&lS&r &f» &f¡No tienes el suficiente dinero para comprar esta protección!"
+      item:
+        material: QUARTZ_BLOCK
+        name: "#D8D8D8🔥 &fProtección de Cuarzo &7[#D8D8D87#D8D8D84#D8D8D8X#D8D8D87#D8D8D84&7]"
+        lore: 
+        - "&8(Piedra de Protección)"
+        -  ""
+        -  " &fAl colocar este bloque en un terreno protegerás"
+        -  " &fun radio de 74X74 bloques"
+        -  " &fla altura de la protección es infinita."
+        -  ""
+        -  " &7&n☁ Información"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e$70,000&f."
+        -  " &e&l🌎 &r&fTamaño: &e74X74&f."
+        -  ""
+        - "&e⬆ Clic der. para comprar"
+  'prote104x104':
+    slot: 21
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%vault_eco_balance%"
+          value: "99999"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    commands:
+    - "ps get 5"
+    item:
+      material: BAMBOO_BLOCK
+      name: "#D8D8D8🔥 &fProtección de Bambú &7[104x104]"
+      lore: 
+      - "&8(Piedra de Protección)"
+      -  ""
+      -  " &fAl colocar este bloque en un terreno protegerás"
+      -  " &fun radio de 104X104 bloques"
+      -  " &fla altura de la protección es infinita."
+      -  ""
+      -  " &7&n☁ Información"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e$99,999&f."
+      -  " &e&l🌎 &r&fTamaño: &e104X104&f."
+      -  ""
+      - "&e⬆ Clic der. para comprar"
+    else:
+      messages:
+        - "#8E7DC5&lT#8C7AC5&lI#8977C5&lE#8774C6&lN#8571C6&lD#836EC6&lA #7E68C7&lD#7C65C7&lE #775FC7&lP#755BC8&lR#7358C8&lO#7055C8&lT#6E52C8&lE#6C4FC9&lC#694CC9&lC#6749C9&lI#6546C9&lO#6343CA&lN#6040CA&lE#5E3DCA&lS&r &8»&r ¡No tienes el suficiente dinero para comprar esta protección!"
+      item:
+        material: BAMBOO_BLOCK
+        name: "#D8D8D8🔥 &fProtección de Bambú &7[&7104x104]"
+        lore: 
+        - "&8(Piedra de Protección)"
+        -  ""
+        -  " &fAl colocar este bloque en un terreno protegerás"
+        -  " &fun radio de 104X104 bloques"
+        -  " &fla altura de la protección es infinita."
+        -  ""
+        -  " &7&n☁ Información"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e$99,999&f."
+        -  " &e&l🌎 &r&fTamaño: &e104X104&f."
+        -  ""
+        - "&e⬆ Clic der. para comprar" 
+  'prote150x150':
+    slot: 22
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%vault_eco_balance%"
+          value: "150000"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    commands:
+    - "ps get 6"
+    item:
+      material: NETHERITE_BLOCK
+      name: "&fProtección de Netherite &7[150x150]"
+      lore:
+      - "&8(Piedra de Protección)"
+      - ""
+      - " &fProtege un terreno con un radio de 150 bloques."
+      - " &fLa altura de la protección es infinita."
+      - ""
+      - " &a💲 Precio: &e$150,000"
+      - " &e🌎 Tamaño: &e150x150"
+      - ""
+      - "&e⬆ Clic para comprar"
+    else:
+      messages:
+      - "&cNo tienes suficiente dinero para comprar esta protección."
+      item:
+        material: NETHERITE_BLOCK
+        name: "&fProtección de Netherite &7[150x150]"
+        lore:
+        - "&8(Piedra de Protección)"
+        - ""
+        - " &a💲 Precio: &e$150,000"
+        - " &e🌎 Tamaño: &e150x150"
+        - ""
+        - "&cNecesitas más dinero para comprarla"
+  'prote200x200':
+    slot: 23
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%vault_eco_balance%"
+          value: "200000"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    commands:
+    - "ps get 7"
+    item:
+      material: OBSIDIAN
+      name: "&fProtección de Obsidiana &7[200x200]"
+      lore:
+      - "&8(Piedra de Protección)"
+      - ""
+      - " &fProtege un terreno con un radio de 200 bloques."
+      - " &fLa altura de la protección es infinita."
+      - ""
+      - " &a💲 Precio: &e$200,000"
+      - " &e🌎 Tamaño: &e200x200"
+      - ""
+      - "&e⬆ Clic para comprar"
+    else:
+      messages:
+      - "&cNo tienes suficiente dinero para comprar esta protección."
+      item:
+        material: OBSIDIAN
+        name: "&fProtección de Obsidiana &7[200x200]"
+        lore:
+        - "&8(Piedra de Protección)"
+        - ""
+        - " &a💲 Precio: &e$200,000"
+        - " &e🌎 Tamaño: &e200x200"
+        - ""
+        - "&cNecesitas más dinero para comprarla"

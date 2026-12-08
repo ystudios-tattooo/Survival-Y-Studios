@@ -1,0 +1,161 @@
+name: <#00AAFF>ᴍɪɴᴇʀᴏ <white>[ᴍɪɴɪᴏɴ]
+
+entity:
+  name: <level_color>[<level>] <#00AAFF>ᴍɪɴᴇʀᴏ <white>[ᴍɪɴɪᴏɴ] <gray>[<owner>]
+
+tool:
+  material:
+  - WOODEN_PICKAXE
+  - STONE_PICKAXE
+  - GOLDEN_PICKAXE
+  - IRON_PICKAXE
+  - DIAMOND_PICKAXE
+  - NETHERITE_PICKAXE
+
+# Puede ser: sphere, line, face, asphere
+# Si se establece en sphere: revisa bloques en una esfera con el rango del minion como radio (más intensivo en recursos, mientras más grande el radio, peor rendimiento)
+# Si se establece en line: revisa bloques en las 4 direcciones desde el minion en el rango del minion (mejor rendimiento en relación bloques rotos)
+# Si se establece en face: revisa bloques solo en la dirección en la que mira el minion (menos intensivo en recursos)
+# Si se establece en asphere: revisa bloques en una esfera con el rango del minion como radio, alrededor del minion
+# Solo cambia a modo asphere si sabes lo que haces,
+# ya que puede causar problemas debido a estados modificados concurrentemente.
+mode: line
+
+# Puede ser generator o whitelist
+# con generator el minion solo mina bloques que provienen de un generador de piedra (agua y lava a los lados del bloque)
+# con whitelist romperá todos los bloques que coincidan con la lista blanca
+break: whitelist
+
+whitelist:
+- stone
+- cobblestone
+- iron_ore
+- gold_ore
+- redstone_ore
+
+item:
+  type: player_head
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzk2MjdiZTYyY2VkNzE0MTEzOWQzZjE1NTc5MGE1ZDQzNTZlYjdiOWVlOTVlNTA0YjMzMjI5NzRjYmM1MTVlYSJ9fX0=
+  name: <#00AAFF>ᴍɪɴᴇʀᴏ <white>[ᴍɪɴɪᴏɴ]
+  lore:
+  - ''
+  - ' <gray>- <white>Recoge todos los objetos a su alrededor.'
+  - ''
+  - <#00AAFF>ᴇsᴛᴀᴅɪsᴛɪᴄᴀs
+  - ' <#00AAFF>❙ <white>ɴɪᴠᴇʟ: <#FFEEAA><level>'
+  - ' <#00AAFF>❙ <white>ʙʟᴏǫᴜᴇs ʀᴏᴛᴏs: <#FFEEAA><actions>'
+  - ''
+  - <#00AAFF><b>(!)</b> ¡Coloca el minion y dale un pico!
+
+gui:
+  upgrade:
+    type: chest_minecart
+    name: <#00CCFF><b>ᴍᴇᴊᴏʀᴀʀ ᴍɪɴɪᴏɴ
+    lore:
+    - ''
+    - ' <gray>- <white>ɴɪᴠᴇʟ: <green><level> » <dark_green><next_level>'
+    - ' <gray>- <white>ʀᴀɴɢᴏ: <green><range> » <dark_green><next_range>'
+    - ' <gray>- <white>ᴠᴇʟᴏᴄɪᴅᴀᴅ: <green><speed> » <dark_green><next_speed>'
+    - ''
+    - '<#00CCFF>ʀᴇǫᴜɪsɪᴛᴏs:'
+    - ' <gray>- <white>ᴅɪɴᴇʀᴏ: <#33FF33><price>$'
+    - ' <gray>- <white>ʙʟᴏǫᴜᴇs ʀᴏᴛᴏs: <#33FF33><required_actions>'
+    - ''
+    - <#00CCFF><b>(!)</b> ¡Haz clic aquí para mejorar tu minion!
+  statistics:
+    type: lectern
+    name: <#00AAFF><b>ᴇsᴛᴀᴅɪsᴛɪᴄᴀs
+    lore:
+    - ''
+    - ' <gray>- <white>ʙʟᴏǫᴜᴇs ʀᴏᴛᴏs: <#00AAFF><actions>'
+    - ''
+
+upgrades:
+  '1':
+    range: 3
+    speed: 200
+    items:
+      helmet:
+        type: player_head
+        texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzk2MjdiZTYyY2VkNzE0MTEzOWQzZjE1NTc5MGE1ZDQzNTZlYjdiOWVlOTVlNTA0YjMzMjI5NzRjYmM1MTVlYSJ9fX0=
+      chestplate:
+        type: leather_chestplate
+        color: 200, 200, 200
+        glow: false
+      leggings:
+        type: leather_leggings
+        color: 200, 200, 200
+        glow: false
+      boots:
+        type: leather_boots
+        color: 200, 200, 200
+        glow: false
+  '2':
+    range: 3
+    speed: 185
+    requirements:
+      money: 1000
+      actions: 100
+  '3':
+    range: 3
+    speed: 175
+    requirements:
+      money: 3000
+      actions: 300
+  '4':
+    range: 4
+    speed: 160
+    requirements:
+      money: 10000
+      actions: 1000
+  '5':
+    range: 4
+    speed: 150
+    requirements:
+      money: 20000
+      actions: 3000
+  '6':
+    range: 5
+    speed: 130
+    requirements:
+      money: 50000
+      actions: 6000
+  '7':
+    range: 5
+    speed: 115
+    requirements:
+      money: 150000
+      actions: 10000
+  '8':
+    range: 6
+    speed: 100
+    requirements:
+      money: 500000
+      actions: 17500
+  '9':
+    range: 6
+    speed: 85
+    requirements:
+      money: 1000000
+      actions: 25000
+  '10':
+    range: 7
+    speed: 60
+    requirements:
+      money: 5000000
+      actions: 50000
+    items:
+      chestplate:
+        type: LEATHER_CHESTPLATE
+        color: 150, 150, 150
+        glow: true
+      leggings:
+        type: LEATHER_LEGGINGS
+        color: 150, 150, 150
+        glow: true
+      boots:
+        type: LEATHER_BOOTS
+        color: 150, 150, 150
+        glow: true
+
+config-version: 1

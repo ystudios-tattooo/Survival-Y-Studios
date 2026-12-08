@@ -1,0 +1,23 @@
+enable: true
+slot: 38
+title: ''
+hidden: false
+sub-section: false
+display-item: false
+fill-item:
+  material: AIR
+nav-bar:
+  mode: INHERIT
+item:
+  material: OAK_LOG
+  displayname: '&8▸ &fTienda de #a18262&lMADERA'
+  lore:
+  - '&8Tienda'
+  - ''
+  - ' &7Encuentra una gran variedad '
+  - ' &7de #a18262&nmadera&r &7de diferentes tipos'  
+  - ''
+  - '&8► &fItems #a18262100'
+  - ''
+  - '&e🖱 Clickea para ver'  
+  name: '&0Tienda de #a18262&lMADERA &6⚡ &0(%page%/4)'

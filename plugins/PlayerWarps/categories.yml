@@ -1,0 +1,95 @@
+categories:
+  event:
+    name: '&aEventos &7(%number%)'
+    permission: playerwarps.category.events
+    position: 20
+    item: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzFlNjI0ZmVhNGY1YjQ5YjY3OGYxMWUzZWVkOTZmYWE4ZTE5ZDkyMjEzZGI4MzUxOTFiZTE2YmU1ZTQ2YjI1NyJ9fX0=
+    lore:
+    - '&a| &fTipo de warp: &aEventos'
+    - ' '
+    - '&a| &fParticipa en eventos'
+    - '&a| &fcreados por jugadores'
+    - ' '
+    - '&a| &fDiviértete con amigos'
+    - '&a| &fy gana grandes premios'
+    - ' '
+    - '&e&n» Click para abrir'
+  
+  building:
+    name: '&6Construcciones &7(%number%)'
+    permission: playerwarps.category.buildings
+    position: 21
+    item: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjcyMTUwYjY0NjZiOWQ2YWFhMTg1M2RkNzQ2MTYzNzhmNzg5NmI4N2FjY2FjM2Y2NGFkNDNlYzMyZGI4ODFjIn19fQ==
+    lore:
+    - '&6| &fTipo de warp: &6Construcciones'
+    - ' '
+    - '&6| &fExplora casas,'
+    - '&6| &fciudades y builds'
+    - ' '
+    - '&6| &fInspiración creada'
+    - '&6| &fpor jugadores'
+    - ' '
+    - '&e&n» Click para abrir'
+  
+  shop:
+    name: '&bShops &7(%number%)'
+    permission: playerwarps.category.shops
+    position: 22
+    item: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTgzMmZkYzM4ZTZhOGUwNWVlYzM5NmJhZmIwYTgxZjkzN2E2MTdmMTVhNzUwOWQ4NWRjOTgyZGJmMGFiNWE5ZiJ9fX0=
+    lore:
+    - '&b| &fTipo de warp: &bTiendas'
+    - ' '
+    - '&b| &fCompra y vende'
+    - '&b| &fcon otros jugadores'
+    - ' '
+    - '&b| &fEncuentra los'
+    - '&b| &fmejores precios'
+    - ' '
+    - '&e&n» Click para abrir'
+  
+  farm:
+    name: '&2Farms &7(%number%)'
+    permission: playerwarps.category.farms
+    position: 23
+    item: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2VjZDVjYzQwMzU2ZGE3N2ZkMjU1NzI3NjNlMzkzNjE3Njc2NzEwZDNiNjEwZjY1ZDZmNTgwNjI0NmQ5Nzc3NyJ9fX0=
+    lore:
+    - '&2| &fTipo de warp: &2Granjas'
+    - ' '
+    - '&2| &fGranjas públicas'
+    - '&2| &fpara recolectar'
+    - ' '
+    - '&2| &fConsigue recursos'
+    - '&2| &fde forma rápida'
+    - ' '
+    - '&e&n» Click para abrir'
+  
+  other:
+    name: '&dOther &7(%number%)'
+    permission: playerwarps.category.other
+    position: 24
+    item: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTg0ODlkYWZjOTVmMjU1NGNlYjM3NDkzODJmNGY5NDNhNWUwMzUyMzgzMjgxNzAyMWM5YTY4NDVlNGE0NDk5YiJ9fX0=
+    lore:
+    - '&d| &fTipo de warp: &dOtros'
+    - ' '
+    - '&d| &fWarps variados'
+    - '&d| &fno clasificados'
+    - ' '
+    - '&d| &fDescubre lugares'
+    - '&d| &fúnicos'
+    - ' '
+    - '&e&n» Click para abrir'
+  
+  all:
+    default: true
+    name: '&fAll Warps &7(%number%)'
+    position: 31
+    item: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjM4ODc5NGI5OGVkMjUzZTIyNzE2NjFmZTNhYTIzZTJkNjg0MDkyNmVlODFlMWViOTk2YTVjNDdiZmFkY2NlIn19fQ==
+    lore:
+    - '&f| &fTodas las warps'
+    - ' '
+    - '&f| &fAccede a todas'
+    - '&f| &flas categorías'
+    - ' '
+    - '&f| &fExplora sin límites'
+    - ' '
+    - '&e&n» Click para abrir'

@@ -1,0 +1,630 @@
+12/28/25 19:48:36 - Illegal stack of items removed: DIAMOND_PICKAXE (64) from player: eladrix_011 at item scan.
+12/28/25 19:48:36 - Illegal stack of items removed: DIAMOND_PICKAXE (64) from player: _f3l1xxx at item scan.
+01/01/26 18:37:00 - §aBD_Syd3rNycrux appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=hub},x=2.6424851,y=99.0,z=13.142921,pitch=1.5944824,yaw=173.81079}
+01/01/26 19:23:56 - §aBD_TealRelic0102 appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=hub},x=-73.71609,y=100.0,z=118.48463,pitch=34.45836,yaw=-82.5246}
+01/02/26 00:01:28 - Illegal stack of items removed: SPLASH_POTION (2) from player: Farm_With_Joel23 at item scan.
+01/02/26 00:01:28 - Illegal stack of items removed: SPLASH_POTION (3) from player: Farm_With_Joel23 at item scan.
+01/02/26 00:01:28 - Illegal stack of items removed: SPLASH_POTION (4) from player: Farm_With_Joel23 at item scan.
+01/02/26 00:01:28 - Illegal stack of items removed: SPLASH_POTION (5) from player: Farm_With_Joel23 at item scan.
+01/02/26 00:01:28 - Illegal stack of items removed: SPLASH_POTION (6) from player: Farm_With_Joel23 at item scan.
+01/02/26 00:01:28 - Illegal stack of items removed: SPLASH_POTION (7) from player: Farm_With_Joel23 at item scan.
+01/02/26 00:01:28 - Illegal stack of items removed: SPLASH_POTION (8) from player: Farm_With_Joel23 at item scan.
+01/02/26 00:01:28 - Illegal stack of items removed: SPLASH_POTION (9) from player: Farm_With_Joel23 at item scan.
+01/02/26 00:01:57 - §aBD_TealRelic0102 appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=hub},x=-61.59042,y=100.0,z=113.63337,pitch=28.22705,yaw=30.98587}
+01/02/26 00:05:44 - §aBD_TealRelic0102 appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=hub},x=-60.425083,y=100.0,z=115.65676,pitch=37.554535,yaw=66.05774}
+01/02/26 02:31:21 - §aGhostkun4 appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=world},x=356.4390710008439,y=68.0,z=-818.7830992695697,pitch=-30.78012,yaw=56.46865}
+01/02/26 16:51:23 - Illegal stack of items removed: SPLASH_POTION (2) from player: Farm_With_Joel23 at item scan.
+01/02/26 16:51:23 - Illegal stack of items removed: SPLASH_POTION (3) from player: Farm_With_Joel23 at item scan.
+01/02/26 16:51:23 - Illegal stack of items removed: SPLASH_POTION (4) from player: Farm_With_Joel23 at item scan.
+01/02/26 16:51:23 - Illegal stack of items removed: SPLASH_POTION (5) from player: Farm_With_Joel23 at item scan.
+01/02/26 16:51:23 - Illegal stack of items removed: SPLASH_POTION (6) from player: Farm_With_Joel23 at item scan.
+01/02/26 16:51:23 - Illegal stack of items removed: SPLASH_POTION (7) from player: Farm_With_Joel23 at item scan.
+01/02/26 16:51:23 - Illegal stack of items removed: SPLASH_POTION (8) from player: Farm_With_Joel23 at item scan.
+01/02/26 16:51:23 - Illegal stack of items removed: SPLASH_POTION (9) from player: Farm_With_Joel23 at item scan.
+01/02/26 23:17:40 - §aBD_Syd3rNycrux appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=hub},x=9.038057,y=99.0,z=16.842546,pitch=-58.64308,yaw=-137.05469}
+01/03/26 03:13:22 - Illegal stack of items removed: TRIPWIRE_HOOK (99) from player: _f3l1xxx on click in inventory.
+01/03/26 03:13:22 - Illegal stack of items removed: TRIPWIRE_HOOK (78) from player: _f3l1xxx on click in inventory.
+01/03/26 03:13:53 - Illegal stack of items removed: TRIPWIRE_HOOK (83) from player: _f3l1xxx on click in inventory.
+01/03/26 03:14:34 - Illegal stack of items removed: TRIPWIRE_HOOK (99) from player: _f3l1xxx on click in inventory.
+01/03/26 07:36:17 - Illegal stack of items removed: DIAMOND_SHOVEL (9) from player: wFaso at item scan.
+01/03/26 09:40:24 - Illegal stack of items removed: IRON_BLOCK (71) from player: Farm_With_Joel23 at item scan.
+01/03/26 09:48:55 - Illegal stack of items removed: EMERALD (72) from player: Farm_With_Joel23 at item scan.
+01/03/26 09:53:12 - Illegal stack of items removed: EMERALD (73) from player: Farm_With_Joel23 at item scan.
+01/03/26 10:03:36 - Illegal stack of items removed: SPLASH_POTION (2) from player: Farm_With_Joel23 at item scan.
+01/03/26 10:12:00 - Illegal stack of items removed: EMERALD (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 10:12:02 - Illegal stack of items removed: DIAMOND (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 10:12:08 - Illegal stack of items removed: IRON_INGOT (71) from player: Farm_With_Joel23 at item scan.
+01/03/26 10:15:18 - Illegal stack of items removed: DIAMOND (65) from player: Farm_With_Joel23 at item scan.
+01/03/26 10:15:20 - Illegal stack of items removed: EMERALD (67) from player: Farm_With_Joel23 at item scan.
+01/03/26 10:28:29 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 10:28:31 - Illegal stack of items removed: DIAMOND (85) from player: Farm_With_Joel23 at item scan.
+01/03/26 10:28:35 - Illegal stack of items removed: EMERALD (87) from player: Farm_With_Joel23 at item scan.
+01/03/26 11:16:14 - Illegal stack of items removed: DIAMOND (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 11:16:16 - Illegal stack of items removed: EMERALD (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 11:16:18 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 11:29:11 - Illegal stack of items removed: DIAMOND (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 11:29:12 - Illegal stack of items removed: EMERALD (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 11:29:17 - Illegal stack of items removed: IRON_INGOT (90) from player: Farm_With_Joel23 at item scan.
+01/03/26 11:43:10 - Illegal stack of items removed: DIAMOND (66) from player: Farm_With_Joel23 at item scan.
+01/03/26 11:43:14 - Illegal stack of items removed: EMERALD (67) from player: Farm_With_Joel23 at item scan.
+01/03/26 11:51:59 - Illegal stack of items removed: DIAMOND (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 11:52:01 - Illegal stack of items removed: EMERALD (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 11:52:03 - Illegal stack of items removed: IRON_INGOT (92) from player: Farm_With_Joel23 at item scan.
+01/03/26 12:30:24 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 12:30:26 - Illegal stack of items removed: GOLD_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 12:30:27 - Illegal stack of items removed: EMERALD (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 12:30:29 - Illegal stack of items removed: DIAMOND (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 12:32:54 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 12:35:27 - Illegal stack of items removed: COPPER_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 12:35:33 - Illegal stack of items removed: IRON_INGOT (88) from player: Farm_With_Joel23 at item scan.
+01/03/26 12:39:07 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 12:41:41 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 12:41:43 - Illegal stack of items removed: EMERALD (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 12:41:46 - Illegal stack of items removed: GOLD_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 12:41:50 - Illegal stack of items removed: DIAMOND (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 12:47:08 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 12:47:11 - Illegal stack of items removed: EMERALD (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 12:47:13 - Illegal stack of items removed: DIAMOND (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 12:47:16 - Illegal stack of items removed: GOLD_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 12:48:48 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 12:52:38 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 12:54:22 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 12:54:23 - Illegal stack of items removed: DIAMOND (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 12:54:25 - Illegal stack of items removed: EMERALD (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 12:56:23 - Illegal stack of items removed: IRON_INGOT (73) from player: Farm_With_Joel23 at item scan.
+01/03/26 13:04:59 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 13:05:01 - Illegal stack of items removed: EMERALD (98) from player: Farm_With_Joel23 at item scan.
+01/03/26 13:05:02 - Illegal stack of items removed: DIAMOND (89) from player: Farm_With_Joel23 at item scan.
+01/03/26 13:06:00 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 13:14:26 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 13:14:29 - Illegal stack of items removed: EMERALD (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 13:14:31 - Illegal stack of items removed: DIAMOND (65) from player: Farm_With_Joel23 at item scan.
+01/03/26 13:14:34 - Illegal stack of items removed: GOLD_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 13:15:06 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 13:19:42 - Illegal stack of items removed: ENDER_PEARL (33) from player: eladrix_011 at item scan.
+01/03/26 13:27:01 - Illegal stack of items removed: SPLASH_POTION (5) from player: Cris0013G at item scan.
+01/03/26 13:27:28 - Illegal stack of items removed: SPLASH_POTION (4) from player: Cris0013G at item scan.
+01/03/26 13:28:32 - Illegal stack of items removed: ENDER_PEARL (17) from player: Farm_With_Joel23 at item scan.
+01/03/26 13:29:54 - Illegal stack of items removed: ENDER_PEARL (33) from player: eladrix_011 at item scan.
+01/03/26 13:33:10 - Illegal stack of items removed: SPLASH_POTION (4) from player: Sulhper at item scan.
+01/03/26 15:11:44 - §aBD_TealRelic0102 appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=hub},x=-61.426758,y=100.0,z=114.37413,pitch=35.431046,yaw=38.52234}
+01/03/26 15:17:39 - §aBD_TealRelic0102 appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=hub},x=-64.94824,y=100.0,z=112.62566,pitch=46.742752,yaw=31.736542}
+01/03/26 15:19:27 - §aBD_TealRelic0102 appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=hub},x=-64.94824,y=100.0,z=112.62566,pitch=41.37549,yaw=15.424088}
+01/03/26 17:29:06 - Illegal stack of items removed: ENDER_PEARL (17) from player: BD_Syd3rNycrux at item scan.
+01/03/26 18:01:12 - §aBD_TealRelic0102 appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=world},x=-398.58386,y=63.0,z=303.5376,pitch=38.556183,yaw=-3.3886414}
+01/03/26 18:01:46 - Illegal stack of items removed: DIAMOND (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 18:01:48 - Illegal stack of items removed: EMERALD (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 18:01:50 - Illegal stack of items removed: IRON_INGOT (87) from player: Farm_With_Joel23 at item scan.
+01/03/26 18:04:24 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 18:04:26 - Illegal stack of items removed: GOLD_INGOT (83) from player: Farm_With_Joel23 at item scan.
+01/03/26 18:06:52 - §aBD_TealRelic0102 appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=world},x=-388.93948,y=63.0,z=238.58186,pitch=40.302002,yaw=165.2956}
+01/03/26 18:09:35 - §aBD_TealRelic0102 appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=world},x=-388.93948,y=63.0,z=238.58186,pitch=29.939468,yaw=169.56165}
+01/03/26 18:10:37 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 18:12:17 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 18:16:44 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 18:16:47 - Illegal stack of items removed: EMERALD (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 18:16:48 - Illegal stack of items removed: DIAMOND (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 18:19:10 - Illegal stack of items removed: EMERALD (89) from player: Farm_With_Joel23 at item scan.
+01/03/26 18:19:11 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 18:19:13 - Illegal stack of items removed: DIAMOND (70) from player: Farm_With_Joel23 at item scan.
+01/03/26 18:21:18 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 18:21:23 - Illegal stack of items removed: DIAMOND (69) from player: Farm_With_Joel23 at item scan.
+01/03/26 18:31:59 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 18:32:01 - Illegal stack of items removed: EMERALD (93) from player: Farm_With_Joel23 at item scan.
+01/03/26 18:32:03 - Illegal stack of items removed: DIAMOND (76) from player: Farm_With_Joel23 at item scan.
+01/03/26 18:34:43 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 18:34:45 - Illegal stack of items removed: EMERALD (93) from player: Farm_With_Joel23 at item scan.
+01/03/26 18:38:59 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 18:39:01 - Illegal stack of items removed: EMERALD (80) from player: Farm_With_Joel23 at item scan.
+01/03/26 18:39:03 - Illegal stack of items removed: DIAMOND (88) from player: Farm_With_Joel23 at item scan.
+01/03/26 18:40:32 - §aPatito_god is spam fishing! ~casts~ casts without a 2 second break! @ Location{world=CraftWorld{name=hub},x=7.8619962708088424,y=99.0,z=27.453111723003104,pitch=54.75537,yaw=20.605225}
+01/03/26 18:41:04 - §aPatito_god is spam fishing! ~casts~ casts without a 2 second break! @ Location{world=CraftWorld{name=hub},x=0.8881923232334644,y=99.0,z=27.52954645860958,pitch=28.505365,yaw=172.4053}
+01/03/26 18:42:25 - §aPatito_god is spam fishing! ~casts~ casts without a 2 second break! @ Location{world=CraftWorld{name=hub},x=0.6773796344503544,y=99.0,z=27.32182097421739,pitch=14.2553625,yaw=124.705315}
+01/03/26 18:42:47 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 18:42:50 - Illegal stack of items removed: EMERALD (79) from player: Farm_With_Joel23 at item scan.
+01/03/26 18:42:58 - §aPatito_god is spam fishing! ~casts~ casts without a 2 second break! @ Location{world=CraftWorld{name=hub},x=2.6883689494691527,y=99.0,z=31.04622275638361,pitch=24.155367,yaw=28.855297}
+01/03/26 18:43:26 - §aPatito_god is spam fishing! ~casts~ casts without a 2 second break! @ Location{world=CraftWorld{name=hub},x=0.07797682684245688,y=99.0,z=8.64134363712458,pitch=37.65537,yaw=-170.04465}
+01/03/26 18:48:57 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 18:48:59 - Illegal stack of items removed: EMERALD (73) from player: Farm_With_Joel23 at item scan.
+01/03/26 18:49:00 - Illegal stack of items removed: DIAMOND (86) from player: Farm_With_Joel23 at item scan.
+01/03/26 18:52:09 - Illegal stack of items removed: DIAMOND (68) from player: Farm_With_Joel23 at item scan.
+01/03/26 18:52:11 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 18:52:12 - Illegal stack of items removed: EMERALD (73) from player: Farm_With_Joel23 at item scan.
+01/03/26 18:57:05 - Illegal stack of items removed: EMERALD (88) from player: Farm_With_Joel23 at item scan.
+01/03/26 18:57:07 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 18:57:09 - Illegal stack of items removed: DIAMOND (90) from player: Farm_With_Joel23 at item scan.
+01/03/26 19:28:10 - Illegal stack of items removed: EMERALD (65) from player: Farm_With_Joel23 at item scan.
+01/03/26 19:28:11 - Illegal stack of items removed: DIAMOND (72) from player: Farm_With_Joel23 at item scan.
+01/03/26 19:28:13 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 19:28:15 - Illegal stack of items removed: GOLD_INGOT (65) from player: Farm_With_Joel23 at item scan.
+01/03/26 19:38:28 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 19:38:30 - Illegal stack of items removed: GOLD_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 19:38:32 - Illegal stack of items removed: EMERALD (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 19:38:33 - Illegal stack of items removed: DIAMOND (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 19:40:48 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 19:40:50 - Illegal stack of items removed: DIAMOND (81) from player: Farm_With_Joel23 at item scan.
+01/03/26 19:40:52 - Illegal stack of items removed: EMERALD (95) from player: Farm_With_Joel23 at item scan.
+01/03/26 19:41:31 - Illegal stack of items removed: IRON_INGOT (99) from player: VictorSC_YT at item scan.
+01/03/26 19:43:45 - Illegal stack of items removed: DIAMOND (72) from player: Farm_With_Joel23 at item scan.
+01/03/26 19:43:46 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/03/26 19:43:48 - Illegal stack of items removed: EMERALD (92) from player: Farm_With_Joel23 at item scan.
+01/03/26 19:44:26 - Illegal stack of items removed: DIAMOND_PICKAXE (10) from player: VictorSC_YT at item scan.
+01/03/26 19:44:42 - Illegal stack of items removed: DIAMOND_PICKAXE (11) from player: VictorSC_YT at item scan.
+01/03/26 19:45:05 - Illegal stack of items removed: DIAMOND_PICKAXE (12) from player: VictorSC_YT at item scan.
+01/03/26 19:45:57 - Illegal stack of items removed: DIAMOND_SHOVEL (26) from player: VictorSC_YT at item scan.
+01/03/26 19:46:10 - Illegal stack of items removed: DIAMOND_SHOVEL (7) from player: VictorSC_YT at item scan.
+01/03/26 19:48:13 - Illegal stack of items removed: DIAMOND_SHOVEL (25) from player: VictorSC_YT at item scan.
+01/03/26 19:48:29 - Illegal stack of items removed: DIAMOND_SHOVEL (26) from player: VictorSC_YT at item scan.
+01/03/26 19:48:46 - Illegal stack of items removed: DIAMOND_SHOVEL (13) from player: VictorSC_YT at item scan.
+01/03/26 19:49:50 - Illegal stack of items removed: DIAMOND_SHOVEL (24) from player: VictorSC_YT at item scan.
+01/03/26 19:50:00 - Illegal stack of items removed: DIAMOND_SHOVEL (23) from player: VictorSC_YT at item scan.
+01/03/26 19:51:32 - Illegal stack of items removed: DIAMOND_SHOVEL (34) from player: VictorSC_YT at item scan.
+01/03/26 19:51:39 - Illegal stack of items removed: DIAMOND_SHOVEL (30) from player: VictorSC_YT at item scan.
+01/03/26 19:51:51 - Illegal stack of items removed: DIAMOND_SHOVEL (32) from player: VictorSC_YT at item scan.
+01/03/26 19:52:04 - Illegal stack of items removed: DIAMOND_SHOVEL (34) from player: VictorSC_YT at item scan.
+01/03/26 19:52:45 - Illegal stack of items removed: DIAMOND_SHOVEL (2) from player: VictorSC_YT at item scan.
+01/03/26 19:54:12 - Illegal stack of items removed: DIAMOND_SHOVEL (35) from player: VictorSC_YT at item scan.
+01/03/26 19:54:22 - Illegal stack of items removed: DIAMOND_SHOVEL (29) from player: VictorSC_YT at item scan.
+01/03/26 20:11:20 - Illegal stack of items removed: WHITE_BED (5) from player: Farm_With_Joel23 at item scan.
+01/03/26 20:15:17 - Illegal stack of items removed: FISHING_ROD (21) from player: VictorSC_YT at item scan.
+01/03/26 21:37:34 - §aPatito_god appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=hub},x=13.28082255657188,y=125.5,z=53.53878171941673,pitch=62.55537,yaw=94.85873}
+01/03/26 21:43:01 - §aPatito_god appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=hub},x=12.610049308060459,y=99.0,z=46.80898685927818,pitch=17.405344,yaw=-117.99139}
+01/03/26 21:43:03 - §aPatito_god is spam fishing! ~casts~ casts without a 2 second break! @ Location{world=CraftWorld{name=hub},x=10.432795628527552,y=99.0,z=47.69999998807907,pitch=28.205341,yaw=-178.2914}
+01/03/26 21:43:26 - §aAdriann009 appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=hub},x=6.919563987800193,y=99.0,z=48.49020378532408,pitch=6.155376,yaw=26.15865}
+01/03/26 21:43:28 - §aPatito_god appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=hub},x=4.8559426142093125,y=99.0,z=52.54413259996084,pitch=5.855332,yaw=-155.0415}
+01/03/26 21:43:30 - §aAdriann009 is spam fishing! ~casts~ casts without a 2 second break! @ Location{world=CraftWorld{name=hub},x=6.452925720805001,y=99.0,z=49.17936457659593,pitch=62.105408,yaw=33.95866}
+01/03/26 21:46:28 - §aAdriann009 appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=hub},x=-28.04431562309758,y=98.0,z=16.304343541617786,pitch=5.705365,yaw=77.00879}
+01/03/26 22:00:17 - §aAdriann009 appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=pvp},x=2.6133540716258294,y=100.0,z=-20.73169173844644,pitch=39.44993,yaw=-64.6268}
+01/03/26 22:14:10 - Illegal stack of items removed: GRAY_BED (4) from player: _f3l1xxx at item scan.
+01/04/26 03:20:23 - Illegal stack of items removed: ENDER_PEARL (30) from player: _f3l1xxx on click in inventory.
+01/04/26 03:20:25 - BD_zNico5588 was prevented from accessing the top of the nether @ Location{world=CraftWorld{name=world_nether},x=-25.73485,y=129.0,z=13.699932,pitch=-11.541138,yaw=55.925873}
+01/04/26 03:20:27 - BD_zNico5588 was prevented from accessing the top of the nether @ Location{world=CraftWorld{name=world_nether},x=-25.73485,y=129.0,z=13.699932,pitch=-15.001831,yaw=71.72423}
+01/04/26 03:20:28 - BD_zNico5588 was prevented from accessing the top of the nether @ Location{world=CraftWorld{name=world_nether},x=-25.73485,y=129.0,z=13.699932,pitch=-14.996338,yaw=71.71875}
+01/04/26 03:20:36 - BD_zNico5588 has been teleported down from above the nether ceiling @ Location{world=CraftWorld{name=world_nether},x=-26.010624,y=129.0,z=13.445673,pitch=-2.3730469,yaw=26.548462}
+01/04/26 03:20:37 - BD_zNico5588 has been teleported down from above the nether ceiling @ Location{world=CraftWorld{name=world_nether},x=-26.010618,y=129.0,z=13.44566,pitch=-2.3730469,yaw=26.548462}
+01/04/26 03:20:44 - BD_zNico5588 was prevented from accessing the top of the nether @ Location{world=CraftWorld{name=world_nether},x=-26.69999,y=123.0,z=12.417839,pitch=-18.995438,yaw=-32.606598}
+01/04/26 04:12:23 - Illegal stack of items removed: DIAMOND_SHOVEL (4) from player: Tecojo_010 at item scan.
+01/04/26 04:12:25 - Illegal stack of items removed: DIAMOND_SHOVEL (2) from player: Tecojo_010 at item scan.
+01/04/26 04:13:33 - Illegal stack of items removed: DIAMOND_SHOVEL (7) from player: Tecojo_010 at item scan.
+01/04/26 04:13:33 - Illegal stack of items removed: DIAMOND_SHOVEL (7) from player: Tecojo_010 at item scan.
+01/04/26 04:13:34 - Illegal stack of items removed: DIAMOND_SHOVEL (7) from player: Tecojo_010 at item scan.
+01/04/26 04:14:01 - Illegal stack of items removed: DIAMOND_SHOVEL (11) from player: Tecojo_010 at item scan.
+01/04/26 04:14:17 - Illegal stack of items removed: DIAMOND_SHOVEL (8) from player: Tecojo_010 at item scan.
+01/04/26 04:14:18 - Illegal stack of items removed: DIAMOND_SHOVEL (8) from player: Tecojo_010 at item scan.
+01/04/26 04:14:18 - Illegal stack of items removed: DIAMOND_SHOVEL (4) from player: Tecojo_010 at item scan.
+01/04/26 04:14:47 - Illegal stack of items removed: DIAMOND_SHOVEL (7) from player: Tecojo_010 at item scan.
+01/04/26 04:14:47 - Illegal stack of items removed: DIAMOND_SHOVEL (7) from player: Tecojo_010 at item scan.
+01/04/26 04:14:48 - Illegal stack of items removed: DIAMOND_SHOVEL (7) from player: Tecojo_010 at item scan.
+01/04/26 04:15:02 - Illegal stack of items removed: DIAMOND_SHOVEL (4) from player: Tecojo_010 at item scan.
+01/04/26 04:15:02 - Illegal stack of items removed: DIAMOND_SHOVEL (4) from player: Tecojo_010 at item scan.
+01/04/26 04:15:03 - Illegal stack of items removed: DIAMOND_SHOVEL (4) from player: Tecojo_010 at item scan.
+01/04/26 04:15:03 - Illegal stack of items removed: DIAMOND_SHOVEL (4) from player: Tecojo_010 at item scan.
+01/04/26 04:15:03 - Illegal stack of items removed: DIAMOND_SHOVEL (4) from player: Tecojo_010 at item scan.
+01/04/26 04:15:03 - Illegal stack of items removed: DIAMOND_SHOVEL (3) from player: Tecojo_010 at item scan.
+01/04/26 04:15:26 - Illegal stack of items removed: DIAMOND_SHOVEL (4) from player: Tecojo_010 at item scan.
+01/04/26 04:15:26 - Illegal stack of items removed: DIAMOND_SHOVEL (4) from player: Tecojo_010 at item scan.
+01/04/26 04:15:36 - Illegal stack of items removed: DIAMOND_SHOVEL (5) from player: Tecojo_010 at item scan.
+01/04/26 04:15:37 - Illegal stack of items removed: DIAMOND_SHOVEL (5) from player: Tecojo_010 at item scan.
+01/04/26 04:15:37 - Illegal stack of items removed: DIAMOND_SHOVEL (3) from player: Tecojo_010 at item scan.
+01/04/26 04:17:54 - Illegal stack of items removed: DIAMOND_SHOVEL (4) from player: Tecojo_010 at item scan.
+01/04/26 04:17:54 - Illegal stack of items removed: DIAMOND_SHOVEL (4) from player: Tecojo_010 at item scan.
+01/04/26 04:17:55 - Illegal stack of items removed: DIAMOND_SHOVEL (3) from player: Tecojo_010 at item scan.
+01/04/26 04:18:12 - Illegal stack of items removed: IRON_SHOVEL (6) from player: Tecojo_010 at item scan.
+01/04/26 04:18:13 - Illegal stack of items removed: IRON_SHOVEL (6) from player: Tecojo_010 at item scan.
+01/04/26 04:18:13 - Illegal stack of items removed: IRON_SHOVEL (2) from player: Tecojo_010 at item scan.
+01/04/26 04:18:28 - Illegal stack of items removed: IRON_SHOVEL (5) from player: Tecojo_010 at item scan.
+01/04/26 04:18:28 - Illegal stack of items removed: IRON_SHOVEL (5) from player: Tecojo_010 at item scan.
+01/04/26 04:18:28 - Illegal stack of items removed: IRON_SHOVEL (5) from player: Tecojo_010 at item scan.
+01/04/26 04:18:28 - Illegal stack of items removed: IRON_SHOVEL (5) from player: Tecojo_010 at item scan.
+01/04/26 04:18:29 - Illegal stack of items removed: IRON_SHOVEL (5) from player: Tecojo_010 at item scan.
+01/04/26 04:18:29 - Illegal stack of items removed: IRON_SHOVEL (2) from player: Tecojo_010 at item scan.
+01/04/26 04:18:58 - Illegal stack of items removed: IRON_SHOVEL (17) from player: Tecojo_010 at item scan.
+01/04/26 04:19:02 - Illegal stack of items removed: IRON_SHOVEL (2) from player: Tecojo_010 at item scan.
+01/04/26 04:19:37 - Illegal stack of items removed: IRON_SHOVEL (17) from player: Tecojo_010 at item scan.
+01/04/26 04:19:44 - Illegal stack of items removed: IRON_SHOVEL (2) from player: Tecojo_010 at item scan.
+01/04/26 04:19:44 - Illegal stack of items removed: IRON_SHOVEL (2) from player: Tecojo_010 at item scan.
+01/04/26 04:20:04 - Illegal stack of items removed: IRON_SHOVEL (7) from player: Tecojo_010 at item scan.
+01/04/26 04:20:05 - Illegal stack of items removed: IRON_SHOVEL (7) from player: Tecojo_010 at item scan.
+01/04/26 04:20:05 - Illegal stack of items removed: IRON_SHOVEL (7) from player: Tecojo_010 at item scan.
+01/04/26 04:20:05 - Illegal stack of items removed: IRON_SHOVEL (2) from player: Tecojo_010 at item scan.
+01/04/26 04:20:20 - Illegal stack of items removed: IRON_SHOVEL (17) from player: Tecojo_010 at item scan.
+01/04/26 04:20:20 - Illegal stack of items removed: IRON_SHOVEL (7) from player: Tecojo_010 at item scan.
+01/04/26 04:20:35 - Illegal stack of items removed: IRON_SHOVEL (6) from player: Tecojo_010 at item scan.
+01/04/26 04:20:35 - Illegal stack of items removed: IRON_SHOVEL (6) from player: Tecojo_010 at item scan.
+01/04/26 04:20:35 - Illegal stack of items removed: IRON_SHOVEL (6) from player: Tecojo_010 at item scan.
+01/04/26 04:20:36 - Illegal stack of items removed: IRON_SHOVEL (6) from player: Tecojo_010 at item scan.
+01/04/26 04:20:36 - Illegal stack of items removed: IRON_SHOVEL (2) from player: Tecojo_010 at item scan.
+01/04/26 04:21:09 - Illegal stack of items removed: IRON_SHOVEL (17) from player: Tecojo_010 at item scan.
+01/04/26 04:21:10 - Illegal stack of items removed: IRON_SHOVEL (8) from player: Tecojo_010 at item scan.
+01/04/26 04:21:31 - Illegal stack of items removed: IRON_SHOVEL (17) from player: Tecojo_010 at item scan.
+01/04/26 04:21:31 - Illegal stack of items removed: IRON_SHOVEL (10) from player: Tecojo_010 at item scan.
+01/04/26 04:21:47 - Illegal stack of items removed: IRON_SHOVEL (3) from player: Tecojo_010 at item scan.
+01/04/26 04:22:18 - Illegal stack of items removed: IRON_SHOVEL (5) from player: Tecojo_010 at item scan.
+01/04/26 04:22:19 - Illegal stack of items removed: IRON_SHOVEL (2) from player: Tecojo_010 at item scan.
+01/04/26 04:22:36 - Illegal stack of items removed: GOLDEN_SHOVEL (24) from player: Tecojo_010 at item scan.
+01/04/26 04:22:48 - Illegal stack of items removed: GOLDEN_SHOVEL (30) from player: Tecojo_010 at item scan.
+01/04/26 04:23:01 - Illegal stack of items removed: GOLDEN_SHOVEL (22) from player: Tecojo_010 at item scan.
+01/04/26 04:26:59 - Illegal stack of items removed: IRON_SHOVEL (11) from player: Tecojo_010 at item scan.
+01/04/26 04:27:03 - Illegal stack of items removed: GOLDEN_SHOVEL (8) from player: Tecojo_010 at item scan.
+01/04/26 04:27:10 - Illegal stack of items removed: DIAMOND_SHOVEL (7) from player: Tecojo_010 at item scan.
+01/04/26 07:56:03 - Illegal stack of items removed: SPLASH_POTION (2) from player: Tecojo_010 at item scan.
+01/04/26 10:37:37 - Illegal stack of items removed: GOLDEN_SHOVEL (21) from player: tranox9 at item scan.
+01/04/26 10:37:59 - Illegal stack of items removed: GOLDEN_SHOVEL (21) from player: tranox9 at item scan.
+01/04/26 10:38:13 - Illegal stack of items removed: DIAMOND_SHOVEL (13) from player: tranox9 at item scan.
+01/04/26 10:39:41 - Illegal stack of items removed: IRON_SHOVEL (18) from player: tranox9 at item scan.
+01/04/26 10:39:49 - Illegal stack of items removed: DIAMOND_SHOVEL (5) from player: tranox9 at item scan.
+01/04/26 11:20:13 - Illegal stack of items removed: DIAMOND_SHOVEL (22) from player: tranox9 at item scan.
+01/04/26 11:20:47 - Illegal stack of items removed: IRON_SHOVEL (16) from player: tranox9 at item scan.
+01/04/26 11:20:50 - Illegal stack of items removed: DIAMOND_SHOVEL (7) from player: tranox9 at item scan.
+01/04/26 11:21:00 - Illegal stack of items removed: GOLDEN_SHOVEL (24) from player: tranox9 at item scan.
+01/04/26 11:21:09 - Illegal stack of items removed: GOLDEN_SHOVEL (13) from player: tranox9 at item scan.
+01/04/26 16:17:23 - Illegal stack of items removed: ENDER_PEARL (18) from player: _f3l1xxx at item scan.
+01/04/26 16:39:33 - Illegal stack of items removed: ENDER_PEARL (17) from player: eladrix_011 at item scan.
+01/04/26 16:44:06 - Illegal stack of items removed: SPLASH_POTION (2) from player: batidoraamzonzi at item scan.
+01/04/26 17:06:27 - Illegal stack of items removed: SPLASH_POTION (33) from player: Cris0013G at item scan.
+01/04/26 17:08:53 - Illegal stack of items removed: SPLASH_POTION (8) from player: Cris0013G at item scan.
+01/04/26 17:08:54 - Illegal stack of items removed: SPLASH_POTION (8) from player: Cris0013G at item scan.
+01/04/26 17:09:12 - Illegal stack of items removed: SPLASH_POTION (4) from player: Cris0013G at item scan.
+01/04/26 17:09:13 - Illegal stack of items removed: SPLASH_POTION (4) from player: Cris0013G at item scan.
+01/04/26 17:26:15 - Illegal stack of items removed: SPLASH_POTION (2) from player: Cris0013G at item scan.
+01/04/26 17:26:16 - Illegal stack of items removed: SPLASH_POTION (2) from player: Cris0013G at item scan.
+01/04/26 17:28:08 - Illegal stack of items removed: SPLASH_POTION (4) from player: _f3l1xxx at item scan.
+01/04/26 17:28:47 - Illegal stack of items removed: SPLASH_POTION (5) from player: _f3l1xxx at item scan.
+01/04/26 17:43:55 - Illegal stack of items removed: ENDER_PEARL (17) from player: eladrix_011 at item scan.
+01/04/26 17:52:03 - Illegal stack of items removed: SPLASH_POTION (4) from player: batidoraamzonzi at item scan.
+01/04/26 17:53:18 - Illegal stack of items removed: SPLASH_POTION (3) from player: batidoraamzonzi at item scan.
+01/04/26 18:34:21 - Illegal stack of items removed: SPLASH_POTION (4) from player: Cris0013G at item scan.
+01/04/26 19:00:14 - Illegal stack of items removed: SPLASH_POTION (7) from player: _f3l1xxx at item scan.
+01/04/26 19:13:58 - Illegal stack of items removed: SPLASH_POTION (8) from player: _f3l1xxx at item scan.
+01/04/26 19:37:59 - Illegal stack of items removed: DIAMOND_SHOVEL (2) from player: Tecojo_010 at item scan.
+01/04/26 19:43:48 - Illegal stack of items removed: DIAMOND_SHOVEL (16) from player: Tecojo_010 at item scan.
+01/04/26 19:44:29 - Illegal stack of items removed: DIAMOND_SHOVEL (32) from player: Tecojo_010 at item scan.
+01/04/26 19:44:41 - Illegal stack of items removed: DIAMOND_SHOVEL (8) from player: Tecojo_010 at item scan.
+01/04/26 19:45:34 - Illegal stack of items removed: DIAMOND_SHOVEL (4) from player: Tecojo_010 at item scan.
+01/04/26 19:45:38 - Illegal stack of items removed: GOLDEN_SHOVEL (9) from player: Tecojo_010 at item scan.
+01/04/26 19:45:41 - Illegal stack of items removed: IRON_SHOVEL (11) from player: Tecojo_010 at item scan.
+01/04/26 20:14:21 - Illegal stack of items removed: SPLASH_POTION (3) from player: batidoraamzonzi at item scan.
+01/04/26 20:36:40 - Illegal stack of items removed: SPLASH_POTION (4) from player: Farm_With_Joel23 at item scan.
+01/04/26 20:36:52 - Illegal stack of items removed: SPLASH_POTION (6) from player: _f3l1xxx at item scan.
+01/04/26 21:45:15 - Illegal stack of items removed: SPLASH_POTION (9) from player: Cris0013G at item scan.
+01/04/26 21:47:39 - Farm_With_Joel23 has been teleported down from above the nether ceiling @ Location{world=CraftWorld{name=world_nether},x=110.15930617021877,y=128.43374411906007,z=-637.8300460298581,pitch=-5.565113,yaw=132.75298}
+01/04/26 21:47:40 - Farm_With_Joel23 has been teleported down from above the nether ceiling @ Location{world=CraftWorld{name=world_nether},x=110.35030617284137,y=128.82374413455727,z=-637.6390460272354,pitch=11.758152,yaw=85.4027}
+01/04/26 21:47:40 - Farm_With_Joel23 has been teleported down from above the nether ceiling @ Location{world=CraftWorld{name=world_nether},x=110.35030617284137,y=128.97374414051774,z=-637.6390460272354,pitch=11.886473,yaw=85.146065}
+01/04/26 21:48:27 - Illegal stack of items removed: SPLASH_POTION (2) from player: Cris0013G at item scan.
+01/04/26 21:49:15 - Farm_With_Joel23 was prevented from accessing the top of the nether @ Location{world=CraftWorld{name=world_nether},x=110.69999998807907,y=123.0,z=-635.3000000119209,pitch=-23.226013,yaw=168.613}
+01/04/26 21:49:32 - Farm_With_Joel23 was prevented from accessing the top of the nether @ Location{world=CraftWorld{name=world_nether},x=110.69999998807907,y=123.0,z=-635.9000136127978,pitch=-21.557844,yaw=167.20142}
+01/04/26 21:49:35 - Farm_With_Joel23 was prevented from accessing the top of the nether @ Location{world=CraftWorld{name=world_nether},x=110.69999998807907,y=123.0,z=-637.6999999880791,pitch=0.12832427,yaw=118.69625}
+01/04/26 21:49:48 - Farm_With_Joel23 was prevented from accessing the top of the nether @ Location{world=CraftWorld{name=world_nether},x=109.30000001192093,y=123.0,z=-636.6999999880791,pitch=-6.4970245,yaw=100.85957}
+01/04/26 22:00:18 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=42.0,y=103.0,z=0.0,pitch=0.0,yaw=0.0}
+01/04/26 22:00:20 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=33.0,y=94.0,z=24.0,pitch=0.0,yaw=0.0}
+01/04/26 22:00:22 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=12.0,y=85.0,z=39.0,pitch=0.0,yaw=0.0}
+01/04/26 22:00:22 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=-6.0,y=63.0,z=-15.0,pitch=0.0,yaw=0.0}
+01/04/26 22:00:24 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=-13.0,y=91.0,z=39.0,pitch=0.0,yaw=0.0}
+01/04/26 22:00:26 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=-34.0,y=100.0,z=24.0,pitch=0.0,yaw=0.0}
+01/04/26 22:00:28 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=-42.0,y=88.0,z=-1.0,pitch=0.0,yaw=0.0}
+01/04/26 22:00:30 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=-34.0,y=97.0,z=-25.0,pitch=0.0,yaw=0.0}
+01/04/26 22:00:32 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=-13.0,y=82.0,z=-40.0,pitch=0.0,yaw=0.0}
+01/04/26 22:00:34 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=12.0,y=79.0,z=-40.0,pitch=0.0,yaw=0.0}
+01/04/26 22:00:36 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=33.0,y=76.0,z=-25.0,pitch=0.0,yaw=0.0}
+01/04/26 22:01:20 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=2.0,y=92.0,z=-15.0,pitch=0.0,yaw=0.0}
+01/04/26 22:02:09 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=22.0,y=92.0,z=20.0,pitch=0.0,yaw=0.0}
+01/04/26 22:02:16 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=0.0,y=77.0,z=0.0,pitch=0.0,yaw=0.0}
+01/04/26 22:02:27 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=2.0,y=65.0,z=-1.0,pitch=0.0,yaw=0.0}
+01/04/26 22:03:49 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=42.0,y=103.0,z=0.0,pitch=0.0,yaw=0.0}
+01/04/26 22:03:51 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=33.0,y=94.0,z=24.0,pitch=0.0,yaw=0.0}
+01/04/26 22:03:53 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=12.0,y=85.0,z=39.0,pitch=0.0,yaw=0.0}
+01/04/26 22:03:55 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=-13.0,y=91.0,z=39.0,pitch=0.0,yaw=0.0}
+01/04/26 22:03:57 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=-34.0,y=100.0,z=24.0,pitch=0.0,yaw=0.0}
+01/04/26 22:03:59 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=-42.0,y=88.0,z=-1.0,pitch=0.0,yaw=0.0}
+01/04/26 22:04:01 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=-34.0,y=97.0,z=-25.0,pitch=0.0,yaw=0.0}
+01/04/26 22:04:03 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=-13.0,y=82.0,z=-40.0,pitch=0.0,yaw=0.0}
+01/04/26 22:04:05 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=12.0,y=79.0,z=-40.0,pitch=0.0,yaw=0.0}
+01/04/26 22:04:07 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=33.0,y=76.0,z=-25.0,pitch=0.0,yaw=0.0}
+01/04/26 22:06:51 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=-36.0,y=63.0,z=7.0,pitch=0.0,yaw=0.0}
+01/04/26 22:06:54 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=-36.0,y=61.0,z=13.0,pitch=0.0,yaw=0.0}
+01/04/26 22:06:57 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=-36.0,y=60.0,z=18.0,pitch=0.0,yaw=0.0}
+01/04/26 22:07:26 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=15.0,y=61.0,z=-3.0,pitch=0.0,yaw=0.0}
+01/04/26 22:07:34 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=30.0,y=59.0,z=2.0,pitch=0.0,yaw=0.0}
+01/04/26 22:07:59 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=3.0,y=61.0,z=-21.0,pitch=0.0,yaw=0.0}
+01/04/26 22:08:02 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=2.0,y=62.0,z=-19.0,pitch=0.0,yaw=0.0}
+01/04/26 22:08:24 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=-9.0,y=62.0,z=-15.0,pitch=0.0,yaw=0.0}
+01/04/26 22:08:26 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=-9.0,y=62.0,z=-16.0,pitch=0.0,yaw=0.0}
+01/04/26 23:24:27 - §aPiero364 appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=world_the_end},x=-312.11795670607444,y=3.0,z=17.79983563856869,pitch=0.05257711,yaw=155.18759}
+01/04/26 23:36:51 - Illegal stack of items removed: DIAMOND_SHOVEL (16) from player: Tecojo_010 at item scan.
+01/05/26 00:05:42 - Illegal stack of items removed: NETHERITE_PICKAXE (2) from player: Cris0013G at item scan.
+01/05/26 07:11:17 - Illegal stack of items removed: MUSHROOM_STEW (5) from player: Spuhler1 at item scan.
+01/05/26 07:11:39 - Illegal stack of items removed: SPLASH_POTION (17) from player: Spuhler1 at item scan.
+01/05/26 08:19:53 - §aSpuhler1 appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=hub},x=-38.12421703908569,y=97.0,z=30.978894572241657,pitch=5.717015,yaw=-154.57025}
+01/05/26 09:01:50 - Illegal stack of items removed: DIAMOND_SHOVEL (7) from player: Tecojo_010 at item scan.
+01/05/26 09:01:55 - Illegal stack of items removed: GOLDEN_SHOVEL (12) from player: Tecojo_010 at item scan.
+01/05/26 09:01:58 - Illegal stack of items removed: IRON_SHOVEL (11) from player: Tecojo_010 at item scan.
+01/05/26 09:44:16 - Illegal stack of items removed: DIAMOND_SHOVEL (28) from player: Tecojo_010 at item scan.
+01/05/26 10:02:05 - §aSpuhler1 appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=hub},x=-25.54290475574759,y=98.0,z=36.75095525481885,pitch=-0.6055431,yaw=-128.18869}
+01/05/26 10:02:14 - §aSpuhler1 is spam fishing! ~casts~ casts without a 2 second break! @ Location{world=CraftWorld{name=hub},x=-24.68563468471503,y=98.0,z=33.50965687558606,pitch=21.297026,yaw=-58.213593}
+01/05/26 10:54:45 - Illegal stack of items removed: SPLASH_POTION (3) from player: Spuhler1 at item scan.
+01/05/26 10:54:51 - Illegal stack of items removed: ENDER_PEARL (17) from player: Spuhler1 at item scan.
+01/05/26 11:30:57 - Illegal stack of items removed: SPLASH_POTION (3) from player: Tecojo_010 at item scan.
+01/05/26 11:44:33 - Illegal stack of items removed: SPLASH_POTION (2) from player: Spuhler1 at item scan.
+01/05/26 11:44:49 - Illegal stack of items removed: SPLASH_POTION (3) from player: Tecojo_010 at item scan.
+01/05/26 11:49:27 - Illegal stack of items removed: SPLASH_POTION (9) from player: Tecojo_010 at item scan.
+01/05/26 11:49:53 - Illegal stack of items removed: SPLASH_POTION (17) from player: wFaso at item scan.
+01/05/26 11:49:59 - Illegal stack of items removed: SPLASH_POTION (5) from player: Tecojo_010 at item scan.
+01/05/26 11:55:37 - Illegal stack of items removed: SPLASH_POTION (11) from player: wFaso at item scan.
+01/05/26 11:58:48 - Illegal stack of items removed: SPLASH_POTION (4) from player: _skividitoilles_ at item scan.
+01/05/26 11:59:18 - Illegal stack of items removed: SPLASH_POTION (33) from player: _skividitoilles_ at item scan.
+01/05/26 11:59:40 - Illegal stack of items removed: SPLASH_POTION (3) from player: Tecojo_010 at item scan.
+01/05/26 11:59:41 - Illegal stack of items removed: SPLASH_POTION (4) from player: Tecojo_010 at item scan.
+01/05/26 11:59:50 - Illegal stack of items removed: SPLASH_POTION (3) from player: _skividitoilles_ at item scan.
+01/05/26 12:00:02 - Illegal stack of items removed: SPLASH_POTION (3) from player: wFaso at item scan.
+01/05/26 12:00:07 - Illegal stack of items removed: SPLASH_POTION (3) from player: Tecojo_010 at item scan.
+01/05/26 13:49:40 - §aBD_Alvaropro1762 appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=pvp},x=19.559612,y=178.0,z=-10.609719,pitch=1.1559448,yaw=61.465866}
+01/05/26 17:41:03 - Illegal stack of items removed: SPLASH_POTION (2) from player: Rip_kevin76 at item scan.
+01/05/26 19:06:11 - Illegal stack of items removed: SPLASH_POTION (17) from player: BD_Pepepro656565 at item scan.
+01/05/26 19:06:44 - Illegal stack of items removed: SPLASH_POTION (19) from player: BD_Pepepro656565 at item scan.
+01/05/26 19:07:14 - Illegal stack of items removed: SPLASH_POTION (3) from player: BD_Pepepro656565 at item scan.
+01/05/26 19:07:33 - Illegal stack of items removed: SPLASH_POTION (2) from player: BD_Pepepro656565 at item scan.
+01/05/26 19:07:59 - Illegal stack of items removed: SPLASH_POTION (2) from player: BD_Pepepro656565 at item scan.
+01/05/26 19:09:59 - Illegal stack of items removed: SPLASH_POTION (20) from player: BD_Pepepro656565 at item scan.
+01/05/26 19:10:39 - Illegal stack of items removed: SPLASH_POTION (6) from player: BD_Pepepro656565 at item scan.
+01/05/26 19:16:50 - Illegal stack of items removed: SPLASH_POTION (33) from player: BD_Pepepro656565 at item scan.
+01/05/26 19:17:58 - Illegal stack of items removed: SPLASH_POTION (17) from player: BD_Pepepro656565 at item scan.
+01/05/26 19:20:16 - Illegal stack of items removed: SPLASH_POTION (49) from player: BD_Pepepro656565 at item scan.
+01/05/26 21:35:23 - Illegal stack of items removed: SPLASH_POTION (2) from player: batidoraamzonzi at item scan.
+01/05/26 21:35:32 - Illegal stack of items removed: SPLASH_POTION (2) from player: batidoraamzonzi at item scan.
+01/05/26 21:48:02 - Illegal stack of items removed: SPLASH_POTION (4) from player: Spuhler1 at item scan.
+01/05/26 21:48:06 - Illegal stack of items removed: SPLASH_POTION (4) from player: Spuhler1 at item scan.
+01/05/26 22:13:26 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/05/26 22:13:31 - Illegal stack of items removed: GOLD_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/05/26 22:15:49 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/05/26 22:15:50 - Illegal stack of items removed: EMERALD (83) from player: Farm_With_Joel23 at item scan.
+01/05/26 22:18:28 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/05/26 22:18:29 - Illegal stack of items removed: GOLD_INGOT (72) from player: Farm_With_Joel23 at item scan.
+01/05/26 22:18:31 - Illegal stack of items removed: EMERALD (81) from player: Farm_With_Joel23 at item scan.
+01/05/26 22:22:38 - Illegal stack of items removed: GOLD_INGOT (79) from player: Farm_With_Joel23 at item scan.
+01/05/26 22:22:40 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/05/26 22:22:41 - Illegal stack of items removed: EMERALD (89) from player: Farm_With_Joel23 at item scan.
+01/05/26 22:22:42 - Illegal stack of items removed: DIAMOND (80) from player: Farm_With_Joel23 at item scan.
+01/05/26 22:28:33 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/05/26 22:28:35 - Illegal stack of items removed: GOLD_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/05/26 22:28:36 - Illegal stack of items removed: EMERALD (99) from player: Farm_With_Joel23 at item scan.
+01/05/26 22:28:37 - Illegal stack of items removed: DIAMOND (84) from player: Farm_With_Joel23 at item scan.
+01/05/26 22:33:32 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/05/26 22:33:34 - Illegal stack of items removed: EMERALD (75) from player: Farm_With_Joel23 at item scan.
+01/05/26 22:33:36 - Illegal stack of items removed: GOLD_INGOT (83) from player: Farm_With_Joel23 at item scan.
+01/05/26 22:33:37 - Illegal stack of items removed: DIAMOND (92) from player: Farm_With_Joel23 at item scan.
+01/05/26 22:35:31 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/05/26 22:40:26 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/05/26 22:40:28 - Illegal stack of items removed: GOLD_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/05/26 22:40:31 - Illegal stack of items removed: EMERALD (99) from player: Farm_With_Joel23 at item scan.
+01/05/26 22:42:56 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/05/26 22:42:58 - Illegal stack of items removed: DIAMOND (99) from player: Farm_With_Joel23 at item scan.
+01/05/26 22:46:54 - Illegal stack of items removed: GOLD_INGOT (88) from player: Farm_With_Joel23 at item scan.
+01/05/26 22:46:55 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/05/26 22:46:56 - Illegal stack of items removed: EMERALD (81) from player: Farm_With_Joel23 at item scan.
+01/05/26 22:46:58 - Illegal stack of items removed: DIAMOND (78) from player: Farm_With_Joel23 at item scan.
+01/05/26 22:50:50 - Illegal stack of items removed: IRON_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/06/26 15:29:46 - Illegal stack of items removed: EMERALD (99) from player: Farm_With_Joel23 at item scan.
+01/06/26 15:29:48 - Illegal stack of items removed: DIAMOND (99) from player: Farm_With_Joel23 at item scan.
+01/06/26 15:31:50 - Illegal stack of items removed: NETHERITE_INGOT (96) from player: Farm_With_Joel23 at item scan.
+01/06/26 15:37:15 - Illegal stack of items removed: NETHERITE_INGOT (99) from player: Farm_With_Joel23 at item scan.
+01/06/26 15:38:19 - Illegal stack of items removed: NETHERITE_SCRAP (99) from player: Farm_With_Joel23 at item scan.
+01/06/26 15:47:25 - Illegal stack of items removed: COAL (99) from player: tranox9 at item scan.
+01/06/26 16:25:09 - §aPiero364 is spam fishing! ~casts~ casts without a 2 second break! @ Location{world=CraftWorld{name=hub},x=-14.416824391332158,y=101.25220334025373,z=-13.085379139649051,pitch=-14.818577,yaw=39.77942}
+01/06/26 19:44:32 - Illegal stack of items removed: EMERALD (99) from player: Farm_With_Joel23 at item scan.
+01/06/26 19:44:35 - Illegal stack of items removed: DIAMOND (99) from player: Farm_With_Joel23 at item scan.
+01/06/26 19:46:23 - Illegal stack of items removed: DIAMOND (99) from player: Farm_With_Joel23 at item scan.
+01/06/26 19:47:24 - Illegal stack of items removed: DIAMOND (72) from player: Farm_With_Joel23 at item scan.
+01/06/26 19:56:50 - Illegal stack of items removed: DIAMOND (99) from player: Farm_With_Joel23 at item scan.
+01/06/26 19:56:51 - Illegal stack of items removed: EMERALD (99) from player: Farm_With_Joel23 at item scan.
+01/06/26 21:04:24 - Illegal stack of items removed: WHITE_BED (4) from player: Tecojo_010 at item scan.
+01/06/26 22:00:15 - Illegal stack of items removed: YELLOW_BED (2) from player: Patito_god at item scan.
+01/06/26 22:13:41 - Illegal stack of items removed: ENDER_PEARL (33) from player: eladrix_011 at item scan.
+01/07/26 00:42:52 - Illegal stack of items removed: DIAMOND (99) from player: _f3l1xxx at item scan.
+01/07/26 02:38:07 - Spuhler1 has been teleported down from above the nether ceiling @ Location{world=CraftWorld{name=world_nether},x=-102.92357148843637,y=128.00133597911216,z=-129.38195727271088,pitch=-11.809265,yaw=111.04233}
+01/07/26 02:38:07 - Spuhler1 has been teleported down from above the nether ceiling @ Location{world=CraftWorld{name=world_nether},x=-102.918287194704,y=128.0,z=-129.51034643578504,pitch=-6.7976685,yaw=107.05165}
+01/07/26 02:38:33 - Illegal stack of items removed: ENDER_PEARL (33) from player: Spuhler1 at item scan.
+01/07/26 02:39:15 - Spuhler1 has been teleported down from above the nether ceiling @ Location{world=CraftWorld{name=world_nether},x=-101.30000001192093,y=129.0,z=-126.60711466294302,pitch=-31.06736,yaw=-99.02504}
+01/07/26 02:39:15 - Spuhler1 has been teleported down from above the nether ceiling @ Location{world=CraftWorld{name=world_nether},x=-101.30000001192093,y=129.0,z=-126.60711466294302,pitch=-31.06736,yaw=-99.02504}
+01/07/26 02:39:16 - Spuhler1 has been teleported down from above the nether ceiling @ Location{world=CraftWorld{name=world_nether},x=-101.30000001192093,y=129.0,z=-126.60711466294302,pitch=-22.993116,yaw=-94.199066}
+01/07/26 05:00:17 - Illegal stack of items removed: ENDER_PEARL (17) from player: Cris0013G at item scan.
+01/07/26 06:29:35 - §atebyzznopremium is spam fishing! ~casts~ casts without a 2 second break! @ Location{world=CraftWorld{name=hub},x=-0.23555765003671672,y=99.0,z=31.744319922505774,pitch=84.58001,yaw=-170.4142}
+01/07/26 08:16:37 - Illegal stack of items removed: ENDER_PEARL (17) from player: Spuhler1 at item scan.
+01/07/26 08:43:00 - Illegal stack of items removed: EGG (33) from player: Spuhler1 at item scan.
+01/07/26 09:22:13 - Illegal stack of items removed: ENDER_PEARL (33) from player: Spuhler1 at item scan.
+01/07/26 12:09:11 - Adriann009 has been teleported down from above the nether ceiling @ Location{world=CraftWorld{name=world_nether},x=181.18327146004424,y=128.0,z=-65.95097906001577,pitch=7.049983,yaw=159.36087}
+01/07/26 15:57:25 - Illegal stack of items removed: ENDER_PEARL (17) from player: Patito_god at item scan.
+01/07/26 17:40:38 - Illegal stack of items removed: ENDER_PEARL (17) from player: Patito_god at item scan.
+01/07/26 18:32:13 - Illegal stack of items removed: ENDER_PEARL (33) from player: Spuhler1 at item scan.
+01/07/26 18:38:29 - §aAdriann009 is spam fishing! ~casts~ casts without a 2 second break! @ Location{world=CraftWorld{name=world},x=306.67736965081633,y=70.0,z=340.2967527776644,pitch=-1.3498918,yaw=51.320232}
+01/07/26 19:30:20 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=5038.0,y=60.0,z=9940.0,pitch=0.0,yaw=0.0}
+01/07/26 19:30:31 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=5024.0,y=60.0,z=9944.0,pitch=0.0,yaw=0.0}
+01/07/26 19:31:08 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=5018.0,y=62.0,z=9952.0,pitch=0.0,yaw=0.0}
+01/07/26 20:25:49 - Illegal stack of items removed: ENDER_PEARL (33) from player: Spuhler1 at item scan.
+01/07/26 20:49:34 - Illegal stack of items removed: WHITE_BED (3) from player: Patito_god at item scan.
+01/08/26 00:42:25 - Illegal stack of items removed: ENDER_PEARL (64) from player: Patito_god at item scan.
+01/08/26 08:32:09 - Illegal stack of items removed: ENDER_PEARL (17) from player: Tecojo_010 at item scan.
+01/08/26 08:32:10 - Illegal stack of items removed: ENDER_PEARL (17) from player: Tecojo_010 at item scan.
+01/08/26 08:59:37 - Illegal stack of items removed: ENDER_PEARL (17) from player: Spuhler1 at item scan.
+01/08/26 09:06:17 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=42.0,y=103.0,z=0.0,pitch=0.0,yaw=0.0}
+01/08/26 09:06:19 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=33.0,y=94.0,z=24.0,pitch=0.0,yaw=0.0}
+01/08/26 09:06:21 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=12.0,y=85.0,z=39.0,pitch=0.0,yaw=0.0}
+01/08/26 09:06:23 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=-13.0,y=91.0,z=39.0,pitch=0.0,yaw=0.0}
+01/08/26 09:06:25 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=-34.0,y=100.0,z=24.0,pitch=0.0,yaw=0.0}
+01/08/26 09:06:27 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=-42.0,y=88.0,z=-1.0,pitch=0.0,yaw=0.0}
+01/08/26 09:06:29 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=-34.0,y=97.0,z=-25.0,pitch=0.0,yaw=0.0}
+01/08/26 09:06:31 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=-13.0,y=82.0,z=-40.0,pitch=0.0,yaw=0.0}
+01/08/26 09:06:33 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=12.0,y=79.0,z=-40.0,pitch=0.0,yaw=0.0}
+01/08/26 09:06:35 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=33.0,y=76.0,z=-25.0,pitch=0.0,yaw=0.0}
+01/08/26 16:31:46 - Illegal stack of items removed: ENDER_PEARL (33) from player: BD_zNico5588 at item scan.
+01/08/26 16:32:20 - BD_zNico5588 was prevented from accessing the top of the nether @ Location{world=CraftWorld{name=world_nether},x=-55.30001,y=122.0,z=-186.69999,pitch=62.799667,yaw=172.46825}
+01/08/26 16:32:44 - BD_zNico5588 was prevented from accessing the top of the nether @ Location{world=CraftWorld{name=world_nether},x=-55.816936,y=122.0,z=-186.54054,pitch=-19.533127,yaw=-127.33482}
+01/08/26 16:32:46 - BD_zNico5588 was prevented from accessing the top of the nether @ Location{world=CraftWorld{name=world_nether},x=-55.816936,y=122.0,z=-186.54054,pitch=-19.533127,yaw=-127.33482}
+01/08/26 16:33:06 - sifonario has been teleported down from above the nether ceiling @ Location{world=CraftWorld{name=world_nether},x=-56.02578142238348,y=128.0,z=-185.93355515321582,pitch=37.49999,yaw=19.35032}
+01/08/26 17:58:59 - Illegal stack of items removed: ENDER_PEARL (32) from player: Spuhler1 at item scan.
+01/08/26 18:14:04 - Illegal stack of items removed: ENDER_PEARL (33) from player: eladrix_011 at item scan.
+01/08/26 20:19:01 - Illegal stack of items removed: ENDER_PEARL (33) from player: AnotherNova at item scan.
+01/09/26 15:15:35 - Illegal stack of items removed: ENDER_PEARL (17) from player: Patito_god at item scan.
+01/10/26 15:09:23 - Illegal stack of items removed: DIAMOND (99) from player: Farm_With_Joel23 at item scan.
+01/10/26 15:09:25 - Illegal stack of items removed: EMERALD (99) from player: Farm_With_Joel23 at item scan.
+01/10/26 15:13:09 - Illegal stack of items removed: EMERALD (99) from player: Farm_With_Joel23 at item scan.
+01/10/26 15:13:14 - Illegal stack of items removed: LAPIS_LAZULI (99) from player: Farm_With_Joel23 at item scan.
+01/10/26 15:13:17 - Illegal stack of items removed: DIAMOND (99) from player: Farm_With_Joel23 at item scan.
+01/10/26 15:24:22 - Illegal stack of items removed: LAPIS_LAZULI (99) from player: Farm_With_Joel23 at item scan.
+01/10/26 15:24:26 - Illegal stack of items removed: EMERALD (76) from player: Farm_With_Joel23 at item scan.
+01/10/26 15:24:30 - Illegal stack of items removed: DIAMOND (81) from player: Farm_With_Joel23 at item scan.
+01/10/26 15:25:40 - Illegal stack of items removed: LAPIS_LAZULI (99) from player: Farm_With_Joel23 at item scan.
+01/10/26 15:25:42 - Illegal stack of items removed: EMERALD (81) from player: Farm_With_Joel23 at item scan.
+01/10/26 15:25:44 - Illegal stack of items removed: DIAMOND (90) from player: Farm_With_Joel23 at item scan.
+01/10/26 17:25:14 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 17:25:57 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 17:26:13 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 17:30:02 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 17:30:50 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 17:32:39 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 17:34:02 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 17:35:37 - Illegal stack of items removed: COAL (99) from player: Piero364 at item scan.
+01/10/26 17:35:46 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 17:37:12 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 17:37:45 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 17:38:28 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 17:39:43 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 17:40:54 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 17:40:54 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 17:43:54 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 17:43:54 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 17:47:44 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 17:47:44 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 17:55:25 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 17:55:35 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 18:00:25 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 18:05:34 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 18:06:25 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 18:07:25 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 18:14:57 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 18:15:41 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 18:48:23 - Illegal stack of items removed: ENDER_PEARL (17) from player: Adriann009 at item scan.
+01/10/26 21:24:39 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 21:25:26 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 21:26:19 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 21:27:42 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 21:28:09 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 21:53:41 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 21:54:55 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 21:56:37 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 21:59:29 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:00:16 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:01:18 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:01:42 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:07:37 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:07:37 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:08:17 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:08:53 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:09:25 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:10:16 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:11:04 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:11:23 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:11:51 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:12:27 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:16:18 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:16:50 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:17:03 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:17:46 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:19:06 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:19:29 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:20:01 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:20:43 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:21:04 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:29:21 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:30:01 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:30:43 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:31:52 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:32:05 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:33:56 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:34:33 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:35:04 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:35:44 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:36:00 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:36:47 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:37:13 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 22:37:45 - Illegal stack of items removed: TORCH (99) from player: Piero364 at item scan.
+01/10/26 23:16:39 - §aCris0013G appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=hub},x=0.7123888522615565,y=100.0,z=3.1870547661319732,pitch=7.576736,yaw=179.54343}
+01/11/26 13:15:40 - Removed a string that would have been broken by water..  Possible string dupe @ Location{world=CraftWorld{name=world},x=1556.0,y=-41.0,z=1742.0,pitch=0.0,yaw=0.0}
+01/11/26 13:16:02 - Removed a string that would have been broken by water..  Possible string dupe @ Location{world=CraftWorld{name=world},x=1562.0,y=-41.0,z=1742.0,pitch=0.0,yaw=0.0}
+01/11/26 19:45:46 - Illegal stack of items removed: TOTEM_OF_UNDYING (3) from player: _f3l1xxx at item scan.
+01/11/26 19:45:47 - Illegal stack of items removed: TOTEM_OF_UNDYING (3) from player: _f3l1xxx at item scan.
+01/11/26 19:45:55 - Illegal stack of items removed: TOTEM_OF_UNDYING (2) from player: _f3l1xxx at item scan.
+01/14/26 00:25:57 - §aPiero364 appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=pvp},x=15.817087017917888,y=178.7531999805212,z=-16.69999998807907,pitch=49.13488,yaw=-77.316925}
+01/14/26 17:10:11 - Illegal stack of items removed: ENDER_PEARL (17) from player: eladrix_011 at item scan.
+01/14/26 21:23:15 - Illegal stack of items removed: SPLASH_POTION (2) from player: Cris0013G at item scan.
+01/14/26 21:33:56 - Illegal stack of items removed: SPLASH_POTION (2) from player: Cris0013G at item scan.
+01/15/26 02:35:40 - Illegal stack of items removed: WOODEN_SHOVEL (2) from player: eladrix_011 at item scan.
+01/15/26 17:28:50 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=5111.0,y=138.0,z=-274.0,pitch=0.0,yaw=0.0}
+01/16/26 22:41:18 - Illegal stack of items removed: SPLASH_POTION (7) from player: Cris0013G at item scan.
+01/16/26 22:41:25 - Illegal stack of items removed: SPLASH_POTION (7) from player: Cris0013G at item scan.
+01/16/26 22:42:37 - Illegal stack of items removed: SPLASH_POTION (2) from player: Cris0013G at item scan.
+01/16/26 22:42:59 - Illegal stack of items removed: SPLASH_POTION (2) from player: BD_Alvaropro1762 at item scan.
+01/16/26 22:43:18 - Illegal stack of items removed: SPLASH_POTION (2) from player: BD_Alvaropro1762 at item scan.
+01/16/26 22:52:03 - Illegal stack of items removed: SPLASH_POTION (4) from player: BD_Alvaropro1762 at item scan.
+01/16/26 22:52:18 - Illegal stack of items removed: SPLASH_POTION (4) from player: BD_Alvaropro1762 at item scan.
+01/16/26 22:52:31 - Illegal stack of items removed: SPLASH_POTION (4) from player: BD_Alvaropro1762 at item scan.
+01/17/26 16:22:24 - §aGeyori99 appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=hub},x=-5.494538057953723,y=99.0,z=5.4115175160100435,pitch=-24.892796,yaw=-128.7085}
+01/17/26 16:22:53 - §aGeyori99 appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=hub},x=2.670038428622997,y=99.0,z=33.46389940050821,pitch=-82.032,yaw=51.92273}
+01/18/26 10:19:53 - Illegal stack of items removed: ENDER_PEARL (17) from player: Spuhler1 at item scan.
+01/18/26 11:07:31 - Illegal stack of items removed: DIAMOND_SHOVEL (11) from player: Tecojo_010 at item scan.
+01/18/26 13:49:13 - Illegal stack of items removed: SPLASH_POTION (2) from player: Spuhler1 at item scan.
+01/18/26 15:52:28 - Illegal stack of items removed: ENDER_PEARL (17) from player: Spuhler1 at item scan.
+01/18/26 16:15:40 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=-319.0,y=5.0,z=26.0,pitch=0.0,yaw=0.0}
+01/18/26 16:15:46 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=-319.0,y=5.0,z=26.0,pitch=0.0,yaw=0.0}
+01/18/26 16:15:48 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=-319.0,y=7.0,z=24.0,pitch=0.0,yaw=0.0}
+01/18/26 16:15:50 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=-319.0,y=6.0,z=22.0,pitch=0.0,yaw=0.0}
+01/18/26 16:15:51 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=-319.0,y=3.0,z=26.0,pitch=0.0,yaw=0.0}
+01/18/26 16:16:16 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=-350.0,y=5.0,z=17.0,pitch=0.0,yaw=0.0}
+01/18/26 16:16:22 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=-344.0,y=4.0,z=27.0,pitch=0.0,yaw=0.0}
+01/18/26 16:16:24 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=-347.0,y=6.0,z=23.0,pitch=0.0,yaw=0.0}
+01/18/26 16:16:27 - Prevented a bed from being used as an explosive @Location{world=CraftWorld{name=world_the_end},x=-343.0,y=4.0,z=23.0,pitch=0.0,yaw=0.0}
+01/18/26 19:59:44 - Illegal stack of items removed: ENDER_PEARL (17) from player: eladrix_011 at item scan.
+01/18/26 20:38:22 - Illegal stack of items removed: ENDER_PEARL (44) from player: Piero364 at item scan.
+01/18/26 20:41:44 - Illegal stack of items removed: ENDER_PEARL (34) from player: Piero364 at item scan.
+01/18/26 20:46:04 - Illegal stack of items removed: ENDER_PEARL (64) from player: Piero364 at item scan.
+01/20/26 15:39:44 - Illegal stack of items removed: ENDER_PEARL (17) from player: Spuhler1 at item scan.
+01/21/26 20:16:55 - §aSpartaioe appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=hub},x=3.749721883101162,y=100.0,z=-0.2728690163057527,pitch=-29.700018,yaw=-2.2511387}
+01/22/26 01:15:00 - §aCris0013G appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=hub},x=-33.364898435934045,y=101.16241635619771,z=108.70097815828962,pitch=-21.292025,yaw=110.13084}
+01/22/26 01:15:11 - §aOnni0001 appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=hub},x=-34.07222267687431,y=100.0,z=111.39194836927447,pitch=15.671244,yaw=-166.54816}
+01/22/26 01:15:16 - §aOnni0001 appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=hub},x=-33.05758376917191,y=100.49520087700593,z=107.61534689256644,pitch=24.356762,yaw=156.77966}
+01/22/26 02:40:02 - Prevented an entity (armor stand/end crystal) from being pushed into another entity @ Location{world=CraftWorld{name=world},x=3314.5,y=174.0,z=-2138.5,pitch=0.0,yaw=90.0}
+01/22/26 02:49:05 - Prevented an entity (armor stand/end crystal) from being pushed into another entity @ Location{world=CraftWorld{name=world},x=3304.5,y=174.0,z=-2132.5,pitch=0.0,yaw=-90.0}
+01/22/26 06:09:17 - Illegal stack of items removed: ENDER_PEARL (17) from player: Onni0001 at item scan.
+01/22/26 14:08:27 - Illegal stack of items removed: DIAMOND (90) from player: BicSonic at item scan.
+01/22/26 16:30:27 - Stopped Rail/Carpet Dupe & Removed Piston @ Location{world=CraftWorld{name=world},x=3247.0,y=71.0,z=-2147.0,pitch=0.0,yaw=0.0}  POWERED_RAIL POWERED_RAIL POWERED_RAIL POWERED_RAIL POWERED_RAIL POWERED_RAIL
+01/22/26 20:11:51 - Illegal stack of items removed: NETHERRACK (99) from player: Onni0001 at item scan.
+01/23/26 02:11:44 - Player Spuhler1 used ZOMBIE_SPAWN_EGG to change a spawner type @ Location{world=CraftWorld{name=world_the_end},x=4989.35277798617,y=44.11523063584131,z=10000.316200528554,pitch=5.2407646,yaw=96.881714}
+01/23/26 02:11:44 - Player Spuhler1 used ZOMBIE_SPAWN_EGG to change a spawner type @ Location{world=CraftWorld{name=world_the_end},x=4990.259174996385,y=44.11523063584131,z=10000.44666962124,pitch=5.023493,yaw=91.37752}
+01/23/26 02:11:45 - Player Spuhler1 used ZOMBIE_SPAWN_EGG to change a spawner type @ Location{world=CraftWorld{name=world_the_end},x=4989.788194498008,y=44.11523063584131,z=10005.401106134983,pitch=4.2992535,yaw=97.17151}
+01/23/26 02:11:45 - Player Spuhler1 used ZOMBIE_SPAWN_EGG to change a spawner type @ Location{world=CraftWorld{name=world_the_end},x=4989.000346386843,y=44.11523063584131,z=10005.926250727562,pitch=4.951069,yaw=92.898544}
+01/23/26 22:37:45 - Player Onni0001 attempted to place a tripwire hook on a trap door, it has been removed (PreventTripwireDupe = true)
+01/23/26 22:38:26 - Player Onni0001 attempted to place a tripwire hook on a trap door, it has been removed (PreventTripwireDupe = true)
+01/23/26 22:38:41 - Player Onni0001 attempted to place a tripwire hook on a trap door, it has been removed (PreventTripwireDupe = true)
+01/23/26 22:39:14 - Player Onni0001 attempted to place a tripwire hook on a trap door, it has been removed (PreventTripwireDupe = true)
+01/23/26 22:39:31 - Player Onni0001 attempted to place a tripwire hook on a trap door, it has been removed (PreventTripwireDupe = true)
+01/23/26 22:39:58 - Player Onni0001 attempted to place a tripwire hook on a trap door, it has been removed (PreventTripwireDupe = true)
+01/23/26 22:40:35 - Player Onni0001 attempted to place a tripwire hook on a trap door, it has been removed (PreventTripwireDupe = true)
+01/23/26 22:41:22 - Player Onni0001 attempted to place a tripwire hook on a trap door, it has been removed (PreventTripwireDupe = true)
+01/23/26 22:41:35 - Player Onni0001 attempted to place a tripwire hook on a trap door, it has been removed (PreventTripwireDupe = true)
+01/25/26 02:46:07 - Illegal stack of items removed: DIAMOND (87) from player: BicSonic at item scan.
+01/26/26 09:44:47 - §apatrox1901 is spam fishing! ~casts~ casts without a 2 second break! @ Location{world=CraftWorld{name=hub},x=2.2739864575947717,y=99.0,z=37.904364561688965,pitch=26.304264,yaw=-28.70932}
+01/26/26 09:45:04 - §apatrox1901 appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=hub},x=8.426992492761517,y=99.0,z=32.207080258119184,pitch=18.101664,yaw=-102.53894}
+01/26/26 09:45:07 - §apatrox1901 is spam fishing! ~casts~ casts without a 2 second break! @ Location{world=CraftWorld{name=hub},x=8.426992492761517,y=99.0,z=32.207080258119184,pitch=-21.069946,yaw=-172.26103}
+01/26/26 09:45:25 - §apatrox1901 appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=hub},x=11.522961657952361,y=99.0,z=28.243265684542436,pitch=1.4454244,yaw=-71.90431}
+01/26/26 09:45:37 - §apatrox1901 appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=hub},x=11.420791171451455,y=100.25220334025373,z=28.32001263540135,pitch=8.01269,yaw=50.046623}
+01/26/26 09:45:41 - §apatrox1901 is spam fishing! ~casts~ casts without a 2 second break! @ Location{world=CraftWorld{name=hub},x=2.137848433378909,y=99.0,z=34.53538066732059,pitch=34.33952,yaw=118.77048}
+01/26/26 13:52:02 - §aSrLeon10Messi appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=world},x=-263.69999998807907,y=63.0,z=-205.30000001192093,pitch=1.7155347,yaw=-167.57379}
+01/26/26 14:10:03 - §aSrLeon10Messi appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=world},x=-263.47748970972486,y=63.0,z=-205.51013234359672,pitch=-6.368681,yaw=-179.50882}
+01/26/26 15:03:52 - §aSrLeon10Messi appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=world},x=-263.46442856881583,y=63.0,z=-205.30000001192093,pitch=-0.51469195,yaw=162.4056}
+01/26/26 15:16:14 - Illegal stack of items removed: COBBLESTONE (99) from player: SrLeon10Messi at item scan.
+01/26/26 15:16:27 - Illegal stack of items removed: LAPIS_LAZULI (99) from player: SrLeon10Messi at item scan.
+01/26/26 15:17:07 - Illegal stack of items removed: COBBLED_DEEPSLATE (99) from player: SrLeon10Messi at item scan.
+01/26/26 15:28:10 - Illegal stack of items removed: CHISELED_DEEPSLATE (99) from player: SrLeon10Messi at item scan.
+01/26/26 15:29:37 - Removed a shulker box from inside another shulker box clicked by: SrLeon10Messi
+01/26/26 15:29:39 - Removed a shulker box from inside another shulker box clicked by: SrLeon10Messi
+01/26/26 18:38:09 - §aSrLeon10Messi appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=hub},x=9.711600903234684,y=99.0,z=65.26158288038546,pitch=-4.424348,yaw=72.45825}
+01/26/26 18:38:58 - §aSrLeon10Messi appears to be using an autofishing mod..  4 caught within 0.3 blocks of each other @ Location{world=CraftWorld{name=hub},x=-8.235487628859918,y=99.0,z=25.79486633463471,pitch=-10.583735,yaw=-131.44226}

@@ -1,0 +1,15 @@
+location: hub:14.534:102.800:10.403
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&f[#D7BD4A★&f] #F6D237&lF#F0CE3B&lO#EACA3F&lR#E3C542&lJ#DDC146&lA #D7BD4A&lU#D7BD4A&lN#D7BD4A&lA #D7BD4A&lA#D7BD4A&lL#DDC146&lI#E3C542&lA#EACA3F&lN#F0CE3B&lZ#F6D237&lA'
+  - content: ''
+  - content: 'Crea una alianza con otros jugadores'
+  - content: 'para dominar el servidor.'
+    height: 0.3
+  actions: {}

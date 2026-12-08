@@ -1,0 +1,15 @@
+location: hub:-47.379:101.700:63.388
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&f[#265E9B👥&f] #2885EC&lA#287BD8&lG#2772C4&lR#2768AF&lE#265E9B&lG#265E9B&lA #265E9B&lA #276BB6&lT#2778D1&lU #2885EC&lA#2885EC&lM#2885EC&lI#2885EC&lG#2885EC&lO'
+  - content: ''
+  - content: 'Agrega y juega con tus amigos'
+  - content: 'dando clic a este npc.'
+    height: 0.3
+  actions: {}

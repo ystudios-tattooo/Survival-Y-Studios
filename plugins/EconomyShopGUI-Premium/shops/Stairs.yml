@@ -1,0 +1,121 @@
+pages:
+  page1:
+    items:
+      '1':
+        material: black_stained_glass_pane
+      '2':
+        material: black_stained_glass_pane
+      '3':
+        material: black_stained_glass_pane
+      '4':
+        material: black_stained_glass_pane
+      '5':
+        material: black_stained_glass_pane
+      '6':
+        material: black_stained_glass_pane
+      '7':
+        material: black_stained_glass_pane
+      '8':
+        material: black_stained_glass_pane
+      '9':
+        material: black_stained_glass_pane
+      '10':
+        material: black_stained_glass_pane
+      '11':
+        material: STONE_STAIRS
+        buy: 50
+      '12':
+        material: COBBLESTONE_STAIRS
+        buy: 75
+      '13':
+        material: MOSSY_COBBLESTONE_STAIRS
+        buy: 100
+      '14':
+        material: STONE_BRICK_STAIRS
+        buy: 150
+      '15':
+        material: MOSSY_STONE_BRICK_STAIRS
+        buy: 200
+      '16':
+        material: GRANITE_STAIRS
+        buy: 100
+      '17':
+        material: POLISHED_GRANITE_STAIRS
+        buy: 150
+      '18':
+        material: black_stained_glass_pane
+      '19':
+        material: black_stained_glass_pane
+      '20':
+        material: DIORITE_STAIRS
+        buy: 100
+      '21':
+        material: POLISHED_DIORITE_STAIRS
+        buy: 150
+      '22':
+        material: RED_SANDSTONE_STAIRS
+        buy: 200
+      '23':
+        material: DARK_PRISMARINE_STAIRS
+        buy: 300
+      '24':
+        material: BLACKSTONE_STAIRS
+        buy: 150
+      '25':
+        material: POLISHED_BLACKSTONE_STAIRS
+        buy: 250
+      '26':
+        material: COBBLED_DEEPSLATE_STAIRS
+        buy: 150
+      '27':
+        material: black_stained_glass_pane
+      '28':
+        material: black_stained_glass_pane
+      '29':
+        material: SANDSTONE_STAIRS
+        buy: 200
+      '30':
+        material: SMOOTH_RED_SANDSTONE_STAIRS
+        buy: 250
+      '31':
+        material: RED_SANDSTONE_STAIRS
+        buy: 200
+      '32':
+        material: NETHER_BRICK_STAIRS
+        buy: 400
+      '33':
+        material: END_STONE_BRICK_STAIRS
+        buy: 500
+      '34':
+        material: SMOOTH_QUARTZ_STAIRS
+        buy: 600
+      '35':
+        material: CUT_COPPER_STAIRS
+        buy: 1000
+      '36':
+        material: black_stained_glass_pane
+      '37':
+        material: black_stained_glass_pane
+      '38':
+        material: POLISHED_ANDESITE_STAIRS
+        buy: 150
+      '39':
+        material: POLISHED_TUFF_STAIRS
+        buy: 200
+      '40':
+        material: BRICK_STAIRS
+        buy: 300
+      '41':
+        material: TUFF_BRICK_STAIRS
+        buy: 250
+      '42':
+        material: RESIN_BRICK_STAIRS
+        buy: 300
+      '43':
+        material: SMOOTH_SANDSTONE_STAIRS
+        buy: 250
+      '44':
+        material: QUARTZ_STAIRS
+        buy: 500
+      '45':
+        material: black_stained_glass_pane

@@ -1,0 +1,50 @@
+name: '     &8☠ &8Selecciona una &lMina &r&8☠'
+size: 45
+items:
+  '0':
+    item:
+      material: BLACK_STAINED_GLASS_PANE
+      name: '&f'
+    slots:
+    - 1-8
+    - 9-17
+    - 16-19
+    - 20-21
+    - 22-23
+    - 19-20
+    - 25-26
+    - 27-35
+    - 36-39
+    - 24-24
+    - 22-22
+    - 40-45
+  'pvp':
+      slot: 19
+      commands:
+      - warp MinaPvp
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTI0YWYwYjZkNTM5MGI4OTAzMGIzNmU1MzE0NTUzNWE4YzYwNDZiYWJlZWIyMTJjNWQ4MTFkYzViYzA0Yjc4MCJ9fX0='
+        name: '&fMina &8» #16FF4C&lP#2FD956&lÚ#2FD956&lB#16FF4C&lL#16FF4C&lI#16FF4C&lC#16FF4C&lA'
+        lore:
+          - '&8Mina Pública'
+          - ''
+          - ' &fAl interactuar con este icono'
+          - ' &fserás teletransportado a la mina'
+          - ' &fpública del servidor.'
+          - ''
+          - '#2FD956¡Clickea para ver!'
+  'minavip':
+      slot: 25
+      commands:
+      - warp MinaVip
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDZlYTEzYzAyYTYwZGI3MWVhZWQ5ZTA5MGVmZTdkNzI4YWNmYzU2MzM1M2Q2OWJhZjM0MjNkMjMxNjAxNDcwIn19fQ=='
+        name: '&fMina &8» #FD1616&lP#B02323&lR#B02323&lI#FD1616&lV#FD1616&lA#FD1616&lD#FD1616&lA'
+        lore:
+          - '&8Mina Privada'
+          - ''
+          - ' &fAl interactuar con este icono'
+          - ' &fserás teletransportado a la mina'
+          - ' &fprivada del servidor.'
+          - ''
+          - '#B02323¡Clickea para ver!'

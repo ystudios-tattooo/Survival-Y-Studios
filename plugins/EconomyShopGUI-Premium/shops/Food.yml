@@ -1,0 +1,429 @@
+pages:
+  page1:
+    items:
+      '1':
+        material: black_stained_glass_pane
+      '2':
+        material: black_stained_glass_pane
+      '3':
+        material: black_stained_glass_pane
+      '4':
+        material: black_stained_glass_pane
+      '5':
+        material: black_stained_glass_pane
+      '6':
+        material: black_stained_glass_pane
+      '7':
+        material: black_stained_glass_pane
+      '8':
+        material: black_stained_glass_pane
+      '9':
+        material: black_stained_glass_pane
+      '10':
+        material: black_stained_glass_pane
+      '11':
+        material: VINE
+        buy: 50
+        sell: 2
+      '12':
+        material: LILY_PAD
+        buy: 75
+        sell: 3
+      '13':
+        material: NETHER_WART
+        buy: 200
+        sell: 6
+      '14':
+        material: WHEAT_SEEDS
+        buy: 50
+        sell: 1
+      '15':
+        material: PUMPKIN_SEEDS
+        buy: 100
+        sell: 3
+      '16':
+        material: MELON_SEEDS
+        buy: 100
+        sell: 3
+      '17':
+        material: COCOA_BEANS
+        buy: 50
+        sell: 2
+      '18':
+        material: black_stained_glass_pane
+      '19':
+        material: black_stained_glass_pane
+      '20':
+        material: MELON_SLICE
+        buy: 150
+        sell: 4
+      '21':
+        material: POTATO
+        buy: 150
+        sell: 4
+      '22':
+        material: MUSHROOM_STEW
+        buy: 200
+        sell: 5
+      '23':
+        material: CARROT
+        buy: 75
+        sell: 2
+      '24':
+        material: WHEAT
+        buy: 100
+        sell: 3
+      '25':
+        material: PUMPKIN
+        buy: 150
+        sell: 4
+      '26':
+        material: MELON
+        buy: 100
+        sell: 3
+      '27':
+        material: black_stained_glass_pane
+      '28':
+        material: black_stained_glass_pane
+      '29':
+        material: SUGAR_CANE
+        buy: 75
+        sell: 2
+      '30':
+        material: CACTUS
+        buy: 75
+        sell: 2
+      '31':
+        material: BROWN_MUSHROOM
+        buy: 50
+        sell: 1
+      '32':
+        material: RED_MUSHROOM
+        buy: 50
+        sell: 1
+      '33':
+        material: APPLE
+        buy: 100
+        sell: 3
+      '34':
+        material: GOLDEN_APPLE
+        buy: 5000
+        sell: -1
+      '35':
+        material: COOKIE
+        buy: 200
+        sell: 5
+      '36':
+        material: black_stained_glass_pane
+      '37':
+        material: black_stained_glass_pane
+      '38':
+        material: SCULK_VEIN
+        buy: 300
+        sell: 6
+      '39':
+        material: CAKE
+        buy: 300
+        sell: 6
+      '40':
+        material: PUMPKIN_PIE
+        buy: 200
+        sell: 5
+      '41':
+        material: BREAD
+        buy: 100
+        sell: 3
+      '42':
+        material: BAKED_POTATO
+        buy: 75
+        sell: 2
+      '43':
+        material: COOKED_MUTTON
+        buy: 50
+        sell: 1
+      '44':
+        material: COOKED_CHICKEN
+        buy: 100
+        sell: 3
+      '45':
+        material: black_stained_glass_pane
+  page2:
+    items:
+      '1':
+        material: black_stained_glass_pane
+      '2':
+        material: black_stained_glass_pane
+      '3':
+        material: black_stained_glass_pane
+      '4':
+        material: black_stained_glass_pane
+      '5':
+        material: black_stained_glass_pane
+      '6':
+        material: black_stained_glass_pane
+      '7':
+        material: black_stained_glass_pane
+      '8':
+        material: black_stained_glass_pane
+      '9':
+        material: black_stained_glass_pane
+      '10':
+        material: black_stained_glass_pane
+      '11':
+        material: COOKED_BEEF
+        buy: 100
+        sell: 3
+      '12':
+        material: COOKED_PORKCHOP
+        buy: 150
+        sell: 4
+      '13':
+        material: COD
+        buy: 200
+        sell: 5
+      '14':
+        material: TROPICAL_FISH
+        buy: 300
+        sell: 6
+      '15':
+        material: COOKED_COD
+        buy: 100
+        sell: 3
+      '16':
+        material: COOKED_SALMON
+        buy: 75
+        sell: 2
+      '17':
+        material: DANDELION
+        buy: 50
+        sell: 1
+      '18':
+        material: black_stained_glass_pane
+      '19':
+        material: black_stained_glass_pane
+      '20':
+        material: POPPY
+        buy: 50
+        sell: 1
+      '21':
+        material: BLUE_ORCHID
+        buy: 100
+        sell: 3
+      '22':
+        material: ALLIUM
+        buy: 50
+        sell: 1
+      '23':
+        material: AZURE_BLUET
+        buy: 75
+        sell: 2
+      '24':
+        material: RED_TULIP
+        buy: 100
+        sell: 3
+      '25':
+        material: ORANGE_TULIP
+        buy: 100
+        sell: 3
+      '26':
+        material: WHITE_TULIP
+        buy: 150
+        sell: 4
+      '27':
+        material: black_stained_glass_pane
+      '28':
+        material: black_stained_glass_pane
+      '29':
+        material: PINK_TULIP
+        buy: 150
+        sell: 4
+      '30':
+        material: OXEYE_DAISY
+        buy: 200
+        sell: 5
+      '31':
+        material: SUNFLOWER
+        buy: 100
+        sell: 3
+      '32':
+        material: LILAC
+        buy: 150
+        sell: 4
+      '33':
+        material: TALL_GRASS
+        buy: 150
+        sell: 4
+      '34':
+        material: LARGE_FERN
+        buy: 150
+        sell: 4
+      '35':
+        material: ROSE_BUSH
+        buy: 150
+        sell: 4
+      '36':
+        material: black_stained_glass_pane
+      '37':
+        material: black_stained_glass_pane
+      '38':
+        material: TORCHFLOWER
+        buy: 300
+        sell: 6
+      '39':
+        material: DEAD_BUSH
+        buy: 100
+        sell: 3
+      '40':
+        material: KELP
+        buy: 100
+        sell: 3
+      '41':
+        material: TURTLE_SCUTE
+        buy: 500
+        sell: 7
+      '42':
+        material: DRIED_KELP
+        buy: 100
+        sell: 3
+      '43':
+        material: CRIMSON_ROOTS
+        buy: 1000
+        sell: 10
+      '44':
+        material: WEEPING_VINES
+        buy: 1000
+        sell: 10
+      '45':
+        material: black_stained_glass_pane
+  page3:
+    items:
+      '1':
+        material: black_stained_glass_pane
+      '2':
+        material: black_stained_glass_pane
+      '3':
+        material: black_stained_glass_pane
+      '4':
+        material: black_stained_glass_pane
+      '5':
+        material: black_stained_glass_pane
+      '6':
+        material: black_stained_glass_pane
+      '7':
+        material: black_stained_glass_pane
+      '8':
+        material: black_stained_glass_pane
+      '9':
+        material: black_stained_glass_pane
+      '10':
+        material: black_stained_glass_pane
+      '11':
+        material: WARPED_ROOTS
+        buy: 100
+        sell: 3
+      '12':
+        material: WARPED_FUNGUS
+        buy: 100
+        sell: 3
+      '13':
+        material: TWISTING_VINES
+        buy: 200
+        sell: 5
+      '14':
+        material: BEETROOT
+        buy: 150
+        sell: 4
+      '15':
+        material: TORCHFLOWER_SEEDS
+        buy: 500
+        sell: 7
+      '16':
+        material: HONEY_BLOCK
+        buy: 300
+        sell: 6
+      '17':
+        material: PINK_PETALS
+        buy: 100
+        sell: 3
+      '18':
+        material: black_stained_glass_pane
+      '19':
+        material: black_stained_glass_pane
+      '20':
+        material: WILDFLOWERS
+        buy: 75
+        sell: 2
+      '21':
+        material: FIREFLY_BUSH
+        buy: 100
+        sell: 3
+      '22':
+        material: BAMBOO
+        buy: 75
+        sell: 2
+      '23':
+        material: CACTUS_FLOWER
+        buy: 100
+        sell: 3
+      '24':
+        material: CLOSED_EYEBLOSSOM
+        buy: 200
+        sell: 5
+      '25':
+        material: OPEN_EYEBLOSSOM
+        buy: 100
+        sell: 3
+      '26':
+        material: TALL_DRY_GRASS
+        buy: 100
+        sell: 3
+      '27':
+        material: black_stained_glass_pane
+      '28':
+        material: black_stained_glass_pane
+      '29':
+        material: BIG_DRIPLEAF
+        buy: 150
+        sell: 4
+      '30':
+        material: GLOW_LICHEN
+        buy: 100
+        sell: 3
+      '31':
+        material: SEA_PICKLE
+        buy: 150
+        sell: 4
+      '32':
+        material: SWEET_BERRIES
+        buy: 75
+        sell: 2
+      '33':
+        material: GLOW_BERRIES
+        buy: 150
+        sell: 4
+      '34':
+        material: FROGSPAWN
+        buy: 200
+        sell: 5
+      '35':
+        material: black_stained_glass_pane
+      '36':
+        material: black_stained_glass_pane
+      '37':
+        material: black_stained_glass_pane
+      '38':
+        material: black_stained_glass_pane
+      '39':
+        material: black_stained_glass_pane
+      '40':
+        material: black_stained_glass_pane
+      '41':
+        material: black_stained_glass_pane
+      '42':
+        material: black_stained_glass_pane
+      '43':
+        material: black_stained_glass_pane
+      '44':
+        material: black_stained_glass_pane
+      '45':
+        material: black_stained_glass_pane

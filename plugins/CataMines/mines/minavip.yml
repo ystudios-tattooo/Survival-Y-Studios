@@ -1,0 +1,77 @@
+Mine:
+  ==: de.c4t4lysm.catamines.utils.mine.mines.CuboidCataMine
+  name: minavip
+  region:
+    type: CUBOID
+    world: minavip
+    p1:
+      ==: org.bukkit.Location
+      world: minavip
+      x: -20.0
+      y: -63.0
+      z: 55.0
+      pitch: 0.0
+      yaw: 0.0
+    p2:
+      ==: org.bukkit.Location
+      world: minavip
+      x: 11.0
+      y: -51.0
+      z: 78.0
+      pitch: 0.0
+      yaw: 0.0
+  composition:
+  - block: minecraft:iron_ore
+    chance: 19.0
+    addLootTable: false
+    lootTable: []
+  - block: minecraft:gold_ore
+    chance: 18.5
+    addLootTable: false
+    lootTable: []
+  - block: minecraft:diamond_ore
+    chance: 10.5
+    addLootTable: false
+    lootTable: []
+  - block: minecraft:emerald_ore
+    chance: 1.5
+    addLootTable: false
+    lootTable: []
+  - block: minecraft:deepslate
+    chance: 44.0
+    addLootTable: false
+    lootTable:
+    - item:
+        v: 3953
+        type: DEEPSLATE
+      chance: 100.0
+      fortune: false
+  - block: minecraft:lapis_ore
+    chance: 6.5
+    addLootTable: false
+    lootTable: []
+  resetMode: TIME
+  resetDelay: 1070
+  countdown: 259
+  resetPercentage: 0.0
+  replaceMode: false
+  teleportPlayers: false
+  teleportPlayersToResetLocation: false
+  isStopped: false
+  warn:
+    warnHotbar: false
+    warnHotbarMessage: default
+    enableWarn: false
+    warnGlobal: false
+    warnMessage: default
+    resetMessage: default
+    warnSeconds:
+    - 600
+    - 300
+    - 60
+    - 20
+    - 5
+    warnDistance: 5
+  minEfficiencyLvl: 0
+  teleportLocation: null
+  teleportResetLocation: null

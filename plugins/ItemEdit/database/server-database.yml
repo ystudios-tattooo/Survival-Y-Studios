@@ -1,0 +1,494 @@
+killbloque:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: REDSTONE_BLOCK
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"⭐","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B82353","bold":true},{"text":"]
+        ","italic":false,"color":"white","bold":false},{"text":"Bloque Especial ","italic":false,"color":"white"},{"text":"K","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#CB5F8B","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#C54B78","bold":true},{"text":"L","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#BE3766","bold":true},{"text":"L","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B82353","bold":true}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Item especial","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false}]}'
+      - '""'
+      - '{"text":"","extra":[" ",{"text":"Este bloque se consigue","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false}]}'
+      - '{"text":"","extra":[" ",{"text":"matando a jugadores.","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false}]}'
+      - '""'
+      - '{"text":"","extra":[{"text":" ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"bold":false},{"text":"Úsalo
+        en /intercambios.","italic":false,"color":"white"}]}'
+      enchants:
+        minecraft:unbreaking: 10
+      ItemFlags:
+      - HIDE_ENCHANTS
+      - HIDE_ADDITIONAL_TOOLTIP
+3x3:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_PICKAXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"⭐","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#CFA947","bold":true},{"text":"]
+        ","italic":false,"color":"white","bold":false},{"text":"Pico ","italic":false,"color":"white"},{"text":"3","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FCD05C","bold":true},{"text":"X","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#CFA947","bold":true},{"text":"3","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FCD05C","bold":true}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Excavation","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gray","bold":false}]}'
+      enchants:
+        minecraft:efficiency: 3
+        minecraft:unbreaking: 4
+      PublicBukkitValues: |-
+        {
+            "enchantssquared:es_enchantments": "1:3"
+        }
+3x3pala:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_SHOVEL
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"⭐","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#CFA947","bold":true},{"text":"]
+        ","italic":false,"color":"white","bold":false},{"text":"Pala ","italic":false,"color":"white"},{"text":"3","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FCD05C","bold":true},{"text":"X","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#CFA947","bold":true},{"text":"3","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FCD05C","bold":true}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Excavation","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gray","bold":false}]}'
+      enchants:
+        minecraft:efficiency: 3
+        minecraft:unbreaking: 4
+      PublicBukkitValues: |-
+        {
+            "enchantssquared:es_enchantments": "1:3"
+        }
+tier1casco:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_HELMET
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      display-name: '{"text":"","extra":[{"text":"Casco ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"T","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FFFB60","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E2DF67","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E2DF67","bold":true},{"text":"R
+        ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E2DF67","bold":true},{"text":"1","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FFFB60","bold":true}]}'
+      enchants:
+        minecraft:protection: 1
+        minecraft:unbreaking: 1
+tier1peto:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_CHESTPLATE
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      display-name: '{"text":"","extra":[{"text":"Pechera ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"T","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FFFB60","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E2DF67","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E2DF67","bold":true},{"text":"R
+        ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E2DF67","bold":true},{"text":"1","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FFFB60","bold":true}]}'
+      enchants:
+        minecraft:protection: 1
+        minecraft:unbreaking: 1
+tier1pantalones:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_LEGGINGS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      display-name: '{"text":"","extra":[{"text":"Pantalón ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"T","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FFFB60","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E2DF67","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E2DF67","bold":true},{"text":"R
+        ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E2DF67","bold":true},{"text":"1","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FFFB60","bold":true}]}'
+      enchants:
+        minecraft:protection: 1
+        minecraft:unbreaking: 1
+tier1botas:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_BOOTS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      display-name: '{"text":"","extra":[{"text":"Botas ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"T","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FFFB60","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E2DF67","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E2DF67","bold":true},{"text":"R
+        ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E2DF67","bold":true},{"text":"1","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FFFB60","bold":true}]}'
+      enchants:
+        minecraft:protection: 1
+        minecraft:unbreaking: 1
+tier1espada:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_SWORD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Espada ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"T","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FFFB60","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E2DF67","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E2DF67","bold":true},{"text":"R
+        ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E2DF67","bold":true},{"text":"1","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FFFB60","bold":true}]}'
+      enchants:
+        minecraft:sharpness: 1
+        minecraft:unbreaking: 1
+tier2casco:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_HELMET
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      display-name: '{"text":"","extra":[{"text":"Casco ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"T","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#43FFE1","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#4ED7C1","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#4ED7C1","bold":true},{"text":"R
+        ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#4ED7C1","bold":true},{"text":"2","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#43FFE1","bold":true}]}'
+      enchants:
+        minecraft:protection: 2
+        minecraft:unbreaking: 2
+tier2peto:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_CHESTPLATE
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      display-name: '{"text":"","extra":[{"text":"Pechera ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"T","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#43FFE1","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#4ED7C1","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#4ED7C1","bold":true},{"text":"R
+        ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#4ED7C1","bold":true},{"text":"2","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#43FFE1","bold":true}]}'
+      enchants:
+        minecraft:protection: 2
+        minecraft:unbreaking: 2
+tier2pantalon:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_LEGGINGS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      display-name: '{"text":"","extra":[{"text":"Pantalón ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"T","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#43FFE1","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#4ED7C1","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#4ED7C1","bold":true},{"text":"R
+        ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#4ED7C1","bold":true},{"text":"2","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#43FFE1","bold":true}]}'
+      enchants:
+        minecraft:protection: 2
+        minecraft:unbreaking: 2
+tier2botas:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_BOOTS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      display-name: '{"text":"","extra":[{"text":"Botas ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"T","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#43FFE1","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#4ED7C1","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#4ED7C1","bold":true},{"text":"R
+        ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#4ED7C1","bold":true},{"text":"2","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#43FFE1","bold":true}]}'
+      enchants:
+        minecraft:protection: 2
+        minecraft:unbreaking: 2
+tier2espada:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_SWORD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Espada ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"T","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#43FFE1","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#4ED7C1","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#4ED7C1","bold":true},{"text":"R
+        ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#4ED7C1","bold":true},{"text":"2","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#43FFE1","bold":true}]}'
+      enchants:
+        minecraft:sharpness: 2
+        minecraft:unbreaking: 2
+tier2arco:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: BOW
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Arco ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"T","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#43FFE1","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#4ED7C1","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#4ED7C1","bold":true},{"text":"R
+        ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#4ED7C1","bold":true},{"text":"2","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#43FFE1","bold":true}]}'
+      enchants:
+        minecraft:power: 2
+        minecraft:unbreaking: 2
+tier3casco:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_HELMET
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      display-name: '{"text":"","extra":[{"text":"Casco ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"T","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#8D1BFF","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#BD7AFF","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#BD7AFF","bold":true},{"text":"R
+        ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#BD7AFF","bold":true},{"text":"3","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#8D1BFF","bold":true}]}'
+      enchants:
+        minecraft:protection: 3
+        minecraft:unbreaking: 3
+tier3peto:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_CHESTPLATE
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      display-name: '{"text":"","extra":[{"text":"Pechera ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"T","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#8D1BFF","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#9E48F3","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#AE61F9","bold":true},{"text":"R
+        ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#BD7AFF","bold":true},{"text":"3","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#8D1BFF","bold":true}]}'
+      enchants:
+        minecraft:protection: 3
+        minecraft:unbreaking: 3
+tier3botas:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_BOOTS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      display-name: '{"text":"","extra":[{"text":"Botas ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"T","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#8D1BFF","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#9E48F3","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#AE61F9","bold":true},{"text":"R
+        ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#BD7AFF","bold":true},{"text":"3","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#8D1BFF","bold":true}]}'
+      enchants:
+        minecraft:protection: 3
+        minecraft:unbreaking: 3
+tier3espada:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_SWORD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Espada ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"T","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#8D1BFF","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#9E48F3","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#AE61F9","bold":true},{"text":"R
+        ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#BD7AFF","bold":true},{"text":"3","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#8D1BFF","bold":true}]}'
+      enchants:
+        minecraft:sharpness: 3
+        minecraft:unbreaking: 3
+tier3arco:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: BOW
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Arco ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"T","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#8D1BFF","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#9E48F3","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#AE61F9","bold":true},{"text":"R
+        ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#BD7AFF","bold":true},{"text":"3","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#8D1BFF","bold":true}]}'
+      enchants:
+        minecraft:power: 3
+        minecraft:unbreaking: 3
+tier4casco:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_HELMET
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      display-name: '{"text":"","extra":[{"text":"Casco ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"T","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FF163C","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B7233B","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B7233B","bold":true},{"text":"R
+        ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B7233B","bold":true},{"text":"4","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FF163C","bold":true}]}'
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 4
+tier4peto:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_CHESTPLATE
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      display-name: '{"text":"","extra":[{"text":"Pechera ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"T","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FF163C","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B7233B","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B7233B","bold":true},{"text":"R
+        ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B7233B","bold":true},{"text":"4","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FF163C","bold":true}]}'
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 4
+tier4botas:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_BOOTS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      display-name: '{"text":"","extra":[{"text":"Botas ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"T","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FF163C","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B7233B","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B7233B","bold":true},{"text":"R
+        ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B7233B","bold":true},{"text":"4","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FF163C","bold":true}]}'
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 4
+tier4arco:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: BOW
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Arco ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"T","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FF163C","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B7233B","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B7233B","bold":true},{"text":"R
+        ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B7233B","bold":true},{"text":"4","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FF163C","bold":true}]}'
+      enchants:
+        minecraft:mending: 1
+        minecraft:power: 4
+        minecraft:unbreaking: 4
+tier4espada:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_SWORD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Espada ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"T","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FF163C","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B7233B","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B7233B","bold":true},{"text":"R
+        ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B7233B","bold":true},{"text":"4","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FF163C","bold":true}]}'
+      enchants:
+        minecraft:mending: 1
+        minecraft:sharpness: 4
+        minecraft:unbreaking: 4
+coin:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: BOOK
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Libro ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"»","italic":false,"color":"dark_gray"},{"text":"
+        ","italic":false},{"text":"C","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E1FF54","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B6CA59","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B6CA59","bold":true},{"text":"N","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E1FF54","bold":true},{"text":"S","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E1FF54","bold":true}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"(Reclamar Coins)","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false}]}'
+      - '""'
+      - '{"text":"","extra":[" ",{"text":"Da clic a este","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false}]}'
+      - '{"text":"","extra":[" ",{"text":"item para reclamar","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false}]}'
+      - '{"text":"","extra":[{"text":" ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"bold":false},{"text":"las
+        coins.","italic":false,"color":"white"}]}'
+      PublicBukkitValues: |-
+        {
+            "itemtag:actions": "commandasop%%:%%-pineb375f5ba759e1b3898dac92595f374ed830901a929d382f1da6193be16a96ee p give %player% 1"
+        }
+tier3pantalones:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_LEGGINGS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      display-name: '{"text":"","extra":[{"text":"Pantalón ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"T","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#8D1BFF","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#9E48F3","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#AE61F9","bold":true},{"text":"R
+        ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#BD7AFF","bold":true},{"text":"3","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#8D1BFF","bold":true}]}'
+      enchants:
+        minecraft:protection: 3
+        minecraft:unbreaking: 3
+      PublicBukkitValues: |-
+        {
+            "itemtag:effects_equips": "LEGS",
+            "itemtag:effects_list": "HEALTH_BOOST,1,true,true,true"
+        }
+tier4pantalones:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_LEGGINGS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      display-name: '{"text":"","extra":[{"text":"Pantalón ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"T","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FF163C","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B7233B","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B7233B","bold":true},{"text":"R
+        ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B7233B","bold":true},{"text":"4","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FF163C","bold":true}]}'
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 4
+      PublicBukkitValues: |-
+        {
+            "itemtag:effects_equips": "LEGS",
+            "itemtag:effects_list": "HEALTH_BOOST,1,true,true,true"
+        }
+tier1arco:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: BOW
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Arco ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"T","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FFFB60","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E2DF67","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E2DF67","bold":true},{"text":"R
+        ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E2DF67","bold":true},{"text":"1","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FFFB60","bold":true}]}'
+      enchants:
+        minecraft:power: 1
+        minecraft:unbreaking: 1
+pico1:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_PICKAXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"☁","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#3AE4B4","bold":true},{"text":"]
+        ","italic":false,"color":"white","bold":false},{"text":"Pico ","italic":false,"color":"white"},{"text":"M","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#3AE4B4","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#38E1AE","bold":true},{"text":"J","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#36DEA8","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#34DCA1","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#32D99B","bold":true},{"text":"A","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#31D695","bold":true},{"text":"D","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#2FD38F","bold":true},{"text":"O
+        ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#2DD188","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#29CB7C","bold":true}]}'
+      enchants:
+        minecraft:efficiency: 2
+pico2:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_PICKAXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"☁","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E4CB3A","bold":true},{"text":"]
+        ","italic":false,"color":"white","bold":false},{"text":"Pico ","italic":false,"color":"white"},{"text":"M","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E4CB3A","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E0CB38","bold":true},{"text":"J","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#DCCB37","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D8CB35","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D4CB33","bold":true},{"text":"A","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D0CB32","bold":true},{"text":"D","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#CCCB30","bold":true},{"text":"O
+        ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#C8CB2E","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#C0CB2B","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#BCCB29","bold":true}]}'
+      enchants:
+        minecraft:efficiency: 3
+        minecraft:unbreaking: 2
+pico3:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: GOLDEN_PICKAXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"☁","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#3AA6E4","bold":true},{"text":"]
+        ","italic":false,"color":"white","bold":false},{"text":"Pico ","italic":false,"color":"white"},{"text":"M","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#3AA6E4","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#38A5E2","bold":true},{"text":"J","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#37A4DF","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#35A4DD","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#34A3DB","bold":true},{"text":"A","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#32A2D9","bold":true},{"text":"D","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#31A1D6","bold":true},{"text":"O
+        ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#2FA0D4","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#2C9FD0","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#2B9ECD","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#299DCB","bold":true}]}'
+      enchants:
+        minecraft:efficiency: 6
+        minecraft:fortune: 3
+        minecraft:mending: 1
+        minecraft:unbreaking: 6
+pico4:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_PICKAXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"☁","italic":false,"color":"dark_green","bold":true},{"text":"]
+        Pico ","italic":false,"color":"white","bold":false},{"text":"MEJORADO 4","italic":false,"color":"dark_green","bold":true}]}'
+      enchants:
+        minecraft:efficiency: 10
+hacha1:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_AXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"☁","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E4C43A","bold":true},{"text":"]
+        ","italic":false,"color":"white","bold":false},{"text":"Hacha ","italic":false,"color":"white"},{"text":"M","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E4C43A","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E1C238","bold":true},{"text":"J","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#DEC036","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#DCBE34","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D9BC32","bold":true},{"text":"A","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D6BB31","bold":true},{"text":"D","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D3B92F","bold":true},{"text":"O
+        ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D1B72D","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#CBB329","bold":true}]}'
+      enchants:
+        minecraft:efficiency: 3
+        minecraft:unbreaking: 2
+hacha2:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_AXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"☁","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#8F3AE4","bold":true},{"text":"]
+        ","italic":false,"color":"white","bold":false},{"text":"Hacha ","italic":false,"color":"white"},{"text":"M","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#8F3AE4","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#8C38E2","bold":true},{"text":"J","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#8837DF","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#8535DD","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#8133DA","bold":true},{"text":"A","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#7E32D8","bold":true},{"text":"D","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#7B30D5","bold":true},{"text":"A
+        ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#772ED3","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#702BCE","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6D29CB","bold":true}]}'
+      enchants:
+        minecraft:efficiency: 4
+        minecraft:mending: 1
+        minecraft:unbreaking: 3

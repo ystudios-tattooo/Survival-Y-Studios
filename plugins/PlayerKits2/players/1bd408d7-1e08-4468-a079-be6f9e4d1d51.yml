@@ -1,0 +1,10 @@
+name: GhostDami
+kits:
+  Usuario:
+    cooldown: 1769140907177
+    one_time: false
+    bought: false
+  Centinela:
+    cooldown: 1769743467449
+    one_time: false
+    bought: false

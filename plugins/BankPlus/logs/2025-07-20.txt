@@ -1,0 +1,3 @@
+16:00:50 | .AdriDeveloper -> DEPOSIT - 5000.00 [bank] Bank before-after: [0.00 -> 5000.00] Vault before-after: [5ᴋ -> 0]
+17:07:10 | .AdriDeveloper -> INTEREST - 150.00 [bank] Bank before-after: [5000.00 -> 5150.00] Vault before-after: [0 -> 0]
+17:48:35 | BD_AdriDeveloper -> INTEREST - 154.50 [bank] Bank before-after: [5150.00 -> 5304.50] Vault before-after: [0 -> 0]

@@ -1,0 +1,2 @@
+08:46:17 | BD_AdriDeveloper -> INTEREST - 168.82 [bank] Bank before-after: [5627.53 -> 5796.35] Vault before-after: [298.5ᴋ -> 298.5ᴋ]
+08:57:25 | BD_AdriDeveloper -> INTEREST - 173.89 [bank] Bank before-after: [5796.35 -> 5970.24] Vault before-after: [298.5ᴋ -> 298.5ᴋ]

@@ -1,0 +1,149 @@
+# * Placeholders *
+# BankPlus messages support PlaceholderApi, and you can
+# use every type of placeholder inside the messages.
+
+# Enable the alert message when a message is missing in the file.
+Enable-Missing-Message-Alert: true
+
+# The main plugin prefix.
+Prefix: "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r "
+
+# You can use a message as single or multiple:
+# MessageIdentifier: "A single message"
+# MessageIdentifier:
+#   - "Multiple messages"
+#   - "in just one! :)"
+#
+# If you don't want a message to show put:
+# Message: ""
+
+# Plugin
+Personal-Bank:
+- "&e&m               [&r &eTu banco &e&m]               &r"
+- ""
+- " &8● &fᴅɪɴᴇʀᴏ ᴇɴ ᴇʟ ʙᴀɴᴄᴏ: &e$%amount_formatted%"
+- " &8● &fɴɪᴠᴇʟ ᴅᴇʟ ʙᴀɴᴄᴏ: &e%level%"
+- ""
+- "&7&o( ᴇsᴛᴀs sᴏɴ ʟᴀs ᴇsᴛᴀᴅɪsᴛɪᴄᴀs ᴅᴇ ᴛᴜ ʙᴀɴᴄᴏ )"
+Multiple-Personal-Bank: "%prefix%Tienes una cantidad total de &e$%amount_formatted% &7de dinero en el banco."
+Bank-Others:
+- "&e&m               [&r Banco de &e%player% &e&m]               &r"
+- ""
+- " &8● &fᴅɪɴᴇʀᴏ ᴇɴ ᴇʟ ʙᴀɴᴄᴏ: &e$%amount_formatted%"
+- " &8● &fɴɪᴠᴇʟ ᴅᴇʟ ʙᴀɴᴄᴏ: &e%level%"
+- ""
+- "&7&o( ᴇsᴛᴀs sᴏɴ ʟᴀs ᴇsᴛᴀᴅɪsᴛɪᴄᴀs ᴅᴇʟ ʙᴀɴᴄᴏ ᴅᴇ %player% )"
+Multiple-Bank-Others: "%prefix%&e¡%player% &fTiene una cantidad total de &e$%amount_formatted% &fde dinero en su banco!"
+Success-Withdraw: "%prefix%¡Retiraste satisfactoriamente &8-&c$%amount_formatted% &fde dinero! &8&o(%taxes_formatted% ᴘᴇʀᴅɪᴅᴏ ᴇɴ ɪᴍᴘᴜᴇsᴛᴏs)"
+Success-Deposit: "%prefix%¡Depositaste satisfactoriamente &8+&a$%amount_formatted% &fde dinero! &8&o(%taxes_formatted% ᴘᴇʀᴅɪᴅᴏ ᴇɴ ɪᴍᴘᴜᴇsᴛᴏs)"
+Set-Message: "%prefix%¡Haz colocado el saldo del banco de &e1%player% &fa &e$%amount_formatted%&7!"
+Add-Message: "%prefix%¡Haz agregado &8+&a%amount_formatted% &fde dinero al saldo bancario de &e%player%&f!"
+Remove-Message: "%prefix%¡Haz removido &8-&c$%amount_formatted% &fde dinero al saldo bancario de &e%player%&f!"
+Force-Open: "%prefix%¡Haz forzado satisfactoriamente a &e%player% &fa abrir su &e%bank% &fbanco!"
+Force-Upgrade: "%prefix%Successfully forced &f%player% &7to upgrade their &f%bank% &7bank!"
+Set-Level-Message: "%prefix%You have set &f%player%'s &7bank level to &f%level%&7!"
+Pay-Message: "%prefix%You have added &8+&a%amount_formatted% &7money &7to &f%player%'s &7bank balance!"
+Chat-Deposit: "%prefix%Escribe una cantidad en el chat para depositar, escribe '&ccancel&f' para cancelar."
+Chat-Withdraw: "%prefix%Escribe una cantidad en el chat para retirar, escribe '&ccancel&f' para cancelar."
+Chat-Time-Expired: "%prefix%&fEl tiempo para poner una cantidad a experiado."
+Payment-Sent: "%prefix%¡Enviaste satisfactoriamente a &e%player% &8-&c$%amount_formatted% &fde dinero!"
+Payment-Received: "%prefix%¡Haz recibido &8+&a%amount_formatted% &fde dinero de parte de &e%player%&f!"
+Interest-Time: "%prefix%Espera &e⌚%time% &fpara obtener los intereses."
+BankTop-Updated: "%prefix%Successfully updated the banktop!"
+Bank-Upgraded: "%prefix%¡Mejoraste el banco satisfactoriamente!"
+Debt-Money-Taken: "%prefix% El banco ha tomado &8-&c$%amount_formatted% &fdel dinero de tu banco para pagar tu debito, el cual ahora es de: &e%debt_formatted%"
+
+# Loans
+Loan-Request-Sent: "%prefix%Se ha enviado satisfactoriamente la solicitud de prestamo a &e%player%&f, esperando confirmación..."
+Loan-Request-Received:
+- ""
+- "&6&lsᴏʟɪᴄɪᴛᴜᴅᴇs ᴅᴇ ᴘʀᴇsᴛᴀᴍᴏ"
+- "&6| &f%player% &7ᴛᴇ ᴇsᴛᴀ ᴏғʀᴇᴄɪᴇɴᴅᴏ ᴜɴ ᴘʀᴇsᴛᴀᴍᴏ ᴅᴇ &e$%amount_formatted%&f ᴅᴇ ᴅɪɴᴇʀᴏ"
+- "&6| &a&n/ʙᴀɴᴋ ʟᴏᴀɴ ᴀᴄᴄᴇᴘᴛ&f ᴘᴀʀᴀ ᴀᴄᴇᴘᴛᴀʀ ᴏ &c&n/ʙᴀɴᴋ ʟᴏᴀɴ ᴅᴇɴʏ&f ᴘᴀʀᴀ ᴅᴇɴᴇɢᴀʀ."
+- "&6| &7ᴇʟ ᴅɪɴᴇʀᴏ sᴇʀᴀ ᴀᴜᴛᴏᴍᴀᴛɪᴄᴀᴍᴇɴᴛᴇ ᴘᴀɢᴀᴅᴏ ᴄᴏɴ ᴇʟ 3% ᴅᴇ ɪɴᴛᴇʀᴇs."
+- ""
+- "&f&o( ᴘᴀɢᴀ ᴛᴜ ᴘʀᴇsᴛᴀᴍᴏ ʟᴏ ᴀɴᴛᴇs ᴘᴏsɪʙʟᴇ. )"
+Loan-Give-Request-Received:
+- ""
+- "&6&lsᴏʟɪᴄɪᴛᴜᴅᴇs ᴅᴇ ᴘʀᴇsᴛᴀᴍᴏ"
+- "&6| &f%player% &7ᴛᴇ ᴇsᴛᴀ ᴏғʀᴇᴄɪᴇɴᴅᴏ ᴜɴ ᴘʀᴇsᴛᴀᴍᴏ ᴅᴇ &e$%amount_formatted%&7 ᴅᴇ ᴅɪɴᴇʀᴏ"
+- "&6| &a&n/ʙᴀɴᴋ ʟᴏᴀɴ ᴀᴄᴄᴇᴘᴛ&7 ᴘᴀʀᴀ ᴀᴄᴇᴘᴛᴀʀ ᴏ &c&n/ʙᴀɴᴋ ʟᴏᴀɴ ᴅᴇɴʏ&7 ᴘᴀʀᴀ ᴅᴇɴᴇɢᴀʀ."
+- "&6| &7ᴇʟ ᴅɪɴᴇʀᴏ sᴇʀᴀ ᴀᴜᴛᴏᴍᴀᴛɪᴄᴀᴍᴇɴᴛᴇ ᴘᴀɢᴀᴅᴏ ᴄᴏɴ ᴇʟ 3% ᴅᴇ ɪɴᴛᴇʀᴇs."
+- ""
+- "&7&o( ᴘᴀɢᴀ ᴛᴜ ᴘʀᴇsᴛᴀᴍᴏ ʟᴏ ᴀɴᴛᴇs ᴘᴏsɪʙʟᴇ. )"
+
+Received-Loan: "%prefix%Recibiste satisfactoriamente un prestamo por &e$%amount_formatted% &7de dinero de &f%player%&7."
+Received-Loan-Full: "%prefix%Recibiste satisfactoriamente un prestamo por &e$%amount_formatted% &fde dinero de &e%player%&f, pero mientras tu banco este lleno, &8+&2%extra_formatted% &fde dinero ha sido agregado a tu billetera."
+Received-Loan-Bank: "%prefix%Recibiste satisfactoriamente un prestamo por &8+&a$%amount_formatted% &fde dinero del banco ''&e%bank%&f''."
+Received-Loan-Full-Bank: "%prefix%Recibiste satisfactoriamente un prestamo por &e+&a$%amount_formatted% &fde dinero del banco &7''&e%bank%&f'', pero mientras tu banco este lleno, &e+&2%extra_formatted% &fde dinero ha sido agregado a tu billetera."
+Given-Loan: "%prefix%Haz enviado satisfactoriamente un prestamo a &e%player% &fpor &e$%amount_formatted% &fde dinero."
+Loan-Request-Sent-Denied: "%prefix%&f¡&e%player% &fha denegado tu solicitud de prestamo!"
+Loan-Request-Sent-Cancelled: "%prefix%Haz cancelado la solicitud de prestamo."
+Loan-Request-Received-Denied: "%prefix%Denegaste satisfactoriamente el prestamo de &e%player%'&f."
+Loan-Request-Received-Cancelled: "%prefix%&e%player% &fha cancelado la solicitud de prestamo."
+Loan-Payback: "%prefix%Has recibido &8+&a$%amount_formatted% &fde dinero del prestamo dado a &e%player%&f."
+Loan-Payback-Full: "%prefix%Haz recibido &8+&a%amount_formatted% &fdel prestamo dado a &e%player%&f, pero mientras tu banco este lleno, &e$%extra_formatted% &fde dinero ha sido agregado a tu billetera."
+Loan-Returned: "%prefix%Haz regresado &8+&a$%amount_formatted% &fde dinero a &e%player% &fpor su prestamo."
+Loan-Returned-Debt: "%prefix%No tienes suficiente dinero para pagarle a &e%player%&f, entonces ahora tienes una deuda por &e$%amount_formatted%&f."
+Loan-Returned-Bank: "%prefix%Haz devuelto &e%amount_formatted% &fde dinero a ''&e%bank%&f'' banco por tu prestamo."
+Loan-Returned-Debt-Bank: "%prefix%No tienes suficiente dinero para pagarle al banco ''&f%bank%&f'', entonces ahora tienes una deuda por &e$%amount_formatted%&f."
+
+# Titles
+Title-Custom-Transaction:
+  Enabled: false
+  Title-Deposit: "%prefix% &fType in &achat &fan, amount to &adeposit,10,40,10"
+  Title-Withdraw: "%prefix% &fType in &achat &fan, amount to &awithdraw,10,40,10"
+
+# Interest Messages
+Interest-Broadcast:
+  Enabled: true
+  Message: "%prefix%¡Haz ganado &8+&a$%amount_formatted% &fde dinero en intereses!"
+  Multi-Message: "%prefix%¡Haz ganado una cantidad total de &8+&a$%amount_formatted% dinero en intereses!"
+  No-Money: "%prefix%Recibiste &e$0&f por intereses."
+  Bank-Full: "%prefix%¡No puedes ganar mas dinero por los intereses porque tu banco esta lleno!"
+
+# Help Message
+Help-Message:
+- "&e&m               [&r &eBank &8| &fHelp &8(&e1&8/&61&8) &e&m]               &r"
+- " &r"
+- "&e/bank deposit &6<amount> &8- &7Deposit an amount of Money."
+- "&e/bank withdraw &6<amount> &8- &7Withdraw an amount of Money."
+- "&e/bank view &6<player> &8- &7View the balance of a player."
+- " &r"
+- "&e&m               [&r &eBank &8| &fHelp &8(&e1&8/&61&8) &e&m]               &r"
+
+# Errors
+Interest-Disabled: "%prefix%The interest is &c✘ &fDisabled &7by default!"
+BankTop-Disabled: "%prefix%The bank leadeboard is &c✘ &fDisabled&7 by default!"
+Specify-Number: "%prefix%Please specify a number."
+Specify-Player: "%prefix%Please specify a player."
+Specify-Bank: "%prefix%Please specify a bank."
+Specify-Action: "%prefix%Please specify an action!"
+Invalid-Number: "%prefix%Please choose a valid number."
+Invalid-Player: "%prefix%Please choose a valid player."
+Invalid-Bank: "%prefix%Please choose a valid bank."
+Invalid-Action: "%prefix%Please specify a valid action!"
+Invalid-Bank-Level: "%prefix%Please choose a valid bank level."
+Cannot-Deposit-Anymore: "%prefix%You can't deposit anymore money."
+Cannot-Use-Bank-Here: "%prefix%Sorry, the bank is disabled in this world."
+Cannot-Use-Negative-Number: "%prefix%You can't use a negative number."
+Bank-Full: "%prefix%The bank of &f%player%&7 is full."
+Bank-Empty: "%prefix%The bank of &f%player%&7 is empty."
+Cannot-Access-Bank: "%prefix%You can't access to this bank."
+Cannot-Access-Bank-Others: "%prefix%&f%player%&7 can't access to this bank."
+Bank-Max-Level: "%prefix%The bank is already at the max level."
+Minimum-Number: "%prefix%Please use an higher number for this action. &8&o( ᴍɪɴɪᴍᴜᴍ: 10 )"
+Not-Player: "%prefix%Jugador desconocido."
+Insufficient-Money: "%prefix%No tienes suficiente dinero."
+Insufficient-Items: "%prefix%You need at least &f%items%&7."
+Gui-Module-Disabled: "%prefix%The gui module is disabled!"
+Internal-Error: "%prefix%An internal error has occurred, try again later."
+Unknown-Command: "%prefix%Unknown Command."
+No-Permission: "%prefix%You don't have the permission."
+No-Loan-Requests: "%prefix%You haven't received any loan requests."
+No-Loan-Sent: "%prefix%You haven't sent any loan."
+Loan-Already-Sent: "%prefix%You have already sent a loan request."
+Cannot-Afford-Loan: "%prefix%You can't afford for this loan."
+Cannot-Afford-Loan-Others: "%prefix&f%player%&7 can't afford for this loan."
+No-Available-Banks: "%prefix% &cYou have no available banks."
+No-Available-Items: "%prefix% &cNo available items."

@@ -1,0 +1,23 @@
+enable: true
+slot: 44
+title: ''
+hidden: false
+sub-section: false
+display-item: false
+fill-item:
+  material: AIR
+nav-bar:
+  mode: INHERIT
+item:
+  material: LIGHT_BLUE_BANNER
+  displayname: '&8▸ &fTienda de &x&f&c&0&0&f&f&lB&x&c&a&2&c&f&8&lA&x&9&7&5&8&f&2&lNN&x&6&5&8&3&e&b&lE&x&3&2&a&f&e&5&lR&x&0&0&d&b&d&e&lS'
+  lore:
+  - '&8Tienda'
+  - ''
+  - ' &7Encuentra una gran variedad '
+  - ' &7de &x&f&c&0&0&f&f&nb&x&d&2&2&5&f&a&na&x&a&8&4&9&f&4&nn&x&7&e&6&e&e&f&nn&x&5&4&9&2&e&9&ne&x&2&a&b&7&e&4&nr&x&0&0&d&b&d&e&ns&r &7para decorar'  
+  - ''
+  - '&8► &fItems &x&f&c&0&0&f&f1&x&0&0&d&b&d&e6'
+  - ''
+  - '&e🖱 Clickea para ver'  
+  name: '&0Tienda de &x&f&c&0&0&f&f&lB&x&c&a&2&c&f&8&lA&x&9&7&5&8&f&2&lNN&x&6&5&8&3&e&b&lE&x&3&2&a&f&e&5&lR&x&0&0&d&b&d&e&lS &6⚡ &0(%page%/1)'

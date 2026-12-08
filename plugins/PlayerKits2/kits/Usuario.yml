@@ -1,0 +1,158 @@
+cooldown: 900
+one_time: false
+auto_armor: false
+permission_required: false
+clear_inventory: false
+save_original_items: true
+allow_placeholders_on_original_items: false
+items:
+  '1':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: CHAINMAIL_HELMET
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"⭐","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#A4A4A4","bold":true},{"text":"]
+          ","italic":false,"color":"white","bold":false},{"text":"Casco ","italic":false,"color":"white"},{"text":"U","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#C4C4C4","bold":true},{"text":"S","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#BFBFBF","bold":true},{"text":"U","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B9B9B9","bold":true},{"text":"A","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B4B4B4","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#AFAFAF","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#A9A9A9","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#A4A4A4","bold":true}]}'
+  '2':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: CHAINMAIL_CHESTPLATE
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"⭐","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#A4A4A4","bold":true},{"text":"]
+          ","italic":false,"color":"white","bold":false},{"text":"Pechera ","italic":false,"color":"white"},{"text":"U","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#C4C4C4","bold":true},{"text":"S","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#BFBFBF","bold":true},{"text":"U","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B9B9B9","bold":true},{"text":"A","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B4B4B4","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#AFAFAF","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#A9A9A9","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#A4A4A4","bold":true}]}'
+  '3':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: CHAINMAIL_LEGGINGS
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"⭐","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#A4A4A4","bold":true},{"text":"]
+          ","italic":false,"color":"white","bold":false},{"text":"Pantalón ","italic":false,"color":"white"},{"text":"U","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#C4C4C4","bold":true},{"text":"S","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#BFBFBF","bold":true},{"text":"U","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B9B9B9","bold":true},{"text":"A","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B4B4B4","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#AFAFAF","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#A9A9A9","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#A4A4A4","bold":true}]}'
+  '4':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: CHAINMAIL_BOOTS
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"⭐","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#A4A4A4","bold":true},{"text":"]
+          ","italic":false,"color":"white","bold":false},{"text":"Botas ","italic":false,"color":"white"},{"text":"U","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#C4C4C4","bold":true},{"text":"S","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#BFBFBF","bold":true},{"text":"U","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B9B9B9","bold":true},{"text":"A","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B4B4B4","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#AFAFAF","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#A9A9A9","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#A4A4A4","bold":true}]}'
+  '5':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: STONE_SWORD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"⭐","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#A4A4A4","bold":true},{"text":"]
+          ","italic":false,"color":"white","bold":false},{"text":"Espada ","italic":false,"color":"white"},{"text":"U","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#C4C4C4","bold":true},{"text":"S","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#BFBFBF","bold":true},{"text":"U","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B9B9B9","bold":true},{"text":"A","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B4B4B4","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#AFAFAF","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#A9A9A9","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#A4A4A4","bold":true}]}'
+        enchants:
+          minecraft:sharpness: 1
+  '6':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: WOODEN_PICKAXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"⭐","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#A4A4A4","bold":true},{"text":"]
+          ","italic":false,"color":"white","bold":false},{"text":"Pico ","italic":false,"color":"white"},{"text":"U","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#C4C4C4","bold":true},{"text":"S","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#BFBFBF","bold":true},{"text":"U","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B9B9B9","bold":true},{"text":"A","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B4B4B4","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#AFAFAF","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#A9A9A9","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#A4A4A4","bold":true}]}'
+  '7':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: WOODEN_AXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"⭐","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#A4A4A4","bold":true},{"text":"]
+          ","italic":false,"color":"white","bold":false},{"text":"Hacha ","italic":false,"color":"white"},{"text":"U","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#C4C4C4","bold":true},{"text":"S","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#BFBFBF","bold":true},{"text":"U","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B9B9B9","bold":true},{"text":"A","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B4B4B4","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#AFAFAF","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#A9A9A9","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#A4A4A4","bold":true}]}'
+  '8':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: WOODEN_SHOVEL
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"⭐","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#A4A4A4","bold":true},{"text":"]
+          ","italic":false,"color":"white","bold":false},{"text":"Pala ","italic":false,"color":"white"},{"text":"U","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#C4C4C4","bold":true},{"text":"S","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#BFBFBF","bold":true},{"text":"U","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B9B9B9","bold":true},{"text":"A","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B4B4B4","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#AFAFAF","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#A9A9A9","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#A4A4A4","bold":true}]}'
+  '9':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: FISHING_ROD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"⭐","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#A4A4A4","bold":true},{"text":"]
+          ","italic":false,"color":"white","bold":false},{"text":"Caña ","italic":false,"color":"white"},{"text":"U","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#C4C4C4","bold":true},{"text":"S","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#BFBFBF","bold":true},{"text":"U","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B9B9B9","bold":true},{"text":"A","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B4B4B4","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#AFAFAF","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#A9A9A9","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#A4A4A4","bold":true}]}'
+  '10':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: COOKED_PORKCHOP
+      amount: 8
+actions:
+  claim:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;2'
+      execute_before_items: false
+      count_as_item: false
+  error:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;0.1'
+      execute_before_items: false
+      count_as_item: false
+display:
+  default:
+    id: GRAY_CANDLE
+    name: '&fEquipamiento &8» &7&lUSUARIO'
+    amount: 1
+    lore:
+    - '&8Equipamiento Gratis'
+    - ''
+    - '&7| &7&lINFORMACIÓN'
+    - ''
+    - ' &f10 &7Objetos'
+    - ' &fReclamable: &75 Minutos'
+    - ' &fEstado: &7✔ Disponible.'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  no_permission:
+    id: RED_CANDLE
+    name: '&fEquipamiento &8» &7&lUSUARIO'
+    amount: 1
+    lore:
+    - '&8Equipamiento Gratis'
+    - ''
+    - '&7| &7&lINFORMACIÓN'
+    - ''
+    - ' &f10 &7Objetos'
+    - ' &fReclamable: &75 Minutos'
+    - ' &fEstado: &7❌ Sin Permisos.'
+  cooldown:
+    id: YELLOW_CANDLE
+    name: '&fEquipamiento &8» &7&lUSUARIO'
+    amount: 1
+    lore:
+    - '&8Equipamiento Gratis'
+    - ''
+    - '&7| &7&lINFORMACIÓN'
+    - ''
+    - ' &f10 &7Objetos'
+    - ' &fReclamable: &75 Minutos'
+    - ' &fEstado: &7❌ %time%.'
+    item_flags:
+    - HIDE_ATTRIBUTES

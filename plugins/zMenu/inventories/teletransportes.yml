@@ -1,0 +1,168 @@
+name: '        &8☠ &8Menú de &lWarps &r&8☠'
+size: 45
+items:
+  '0':
+    item:
+      material: BLACK_STAINED_GLASS_PANE
+      name: '&f'
+    slots:
+    - 0-8
+    - 9-10
+    - 16-19
+    - 25-26
+    - 27-35
+    - 36-39
+    - 40-45
+  'warp-comida':
+      slot: 11
+      commands:
+      - essentials:warps comida %player%
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGU0ODAzOWUxOTZkMDNjZWZmNjJmZTk3Njg0ZTcxMmY4ZDMxYjZlN2IxYTZjYjFjOTU1YTg2NzU1Yjg0N2IxNyJ9fX0='
+        name: '&fWarp &8» #FFF34B&lC#DDD463&lO#DDD463&lM#DDD463&lI#FFF34B&lD#FFF34B&lA'
+        lore:
+          - '&8Acceso directo'
+          - ''
+          - ' &fAl interactuar con este icono'
+          - ' &fserás teletransportado a una'
+          - ' &fzona para recolectar comida.'
+          - ' '
+          - '#DDD463¡Clic para acceder!'
+  'warp-afk':
+      slot: 12
+      consoleCommands:
+      - essentials:warps Afk %player%
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjM0MjY2YzEyYmZmMmQxOGQ2Y2QwOTI4ZGYzZWQ5NTM5YjliOGE2NWMzNDJiZjlmZDVlNGE3ZmJmNDY2NjcxMiJ9fX0='
+        name: '&fWarp &8» #63DD8E&lA#4DCD7A&lF#63DD8E&lK'
+        lore:
+          - '&8Acceso directo'
+          - ''
+          - ' &fAl interactuar con este icono'
+          - ' &fserás llevado a una zona donde'
+          - ' &fpodrás quedarte afk y recibir'
+          - ' &frecompensas de forma gratis.'
+          - ' '
+          - '#4DCD7A¡Clickea para ir!'
+  'warp-cajas':
+      slot: 13
+      consoleCommands:
+      - essentials:warps Cajas %player%
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDliMjk4M2MwMWI4ZGE3ZGMxYzBmMTJkMDJjNGFiMjBjZDhlNjg3NWU4ZGY2OWVhZTJhODY3YmFlZTYyMzZkNCJ9fX0='
+        name: '&fWarp &8» #4DBDCD&lC#42AAB8&lA#42AAB8&lJ#4DBDCD&lA#4DBDCD&lS'
+        lore:
+          - '&8Acceso directo'
+          - ''
+          - ' &fAl interactuar con este icono'
+          - ' &fserás teletransportado a una'
+          - ' &fzona donde podrás abrir cajas.'
+          - ' '
+          - '#42AAB8¡Clickea para ir!'
+  'warp-spawn':
+      slot: 14
+      consoleCommands:
+      - essentials:warps Spawn %player%
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDcwNmIwNWQyZWVlNjU0NDAxNWM4YTY0M2NhNWQzNTcyZjNkOTAwM2M5ZDA4NDJhYjUxNzMyNTgyYmQ4ZDhlOSJ9fX0='
+        name: '&fWarp &8» #682AFC&lS#8E61F8&lP#8E61F8&lA#682AFC&lW#682AFC&lN'
+        lore:
+          - '&8Acceso directo'
+          - ''
+          - ' &fAl interactuar con este icono'
+          - ' &fserás teletransportado'
+          - ' &fal spawn principal del servidor.'
+          - ' '
+          - '#8E61F8¡Clickea para ir!'
+  'warp-pvp':
+      slot: 15
+      consoleCommands:
+      - essentials:warps Pvp %player%
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWRkYmQwYmI5NjIyY2UxMjRkYWJiNmJhM2JhYTlhOWVhNzE0MzBmODcwZmVjMTViM2VhODFmMTk2MWE0MTJiMiJ9fX0='
+        name: '&fWarp &8» #D761F8&lP#AA4BC4&lV#D761F8&lP'
+        lore:
+          - '&8Acceso directo'
+          - ''
+          - ' &fAl interactuar con este icono'
+          - ' &fserás teletransportado'
+          - ' &fal warp pvp.'
+          - ' '
+          - '#AA4BC4¡Clickea para ir!'
+  'koths':
+      slot: 20
+      commands:
+      - warp KothEnd
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODg5YTc3ZDJkOWFiMGE2NDhjMGU4NjAyNzZlOWZlZDA1YTFmNDU3NTE1NjQ2NDIyNTU5MDI0NGU2MjMwNzE3ZiJ9fX0='
+        name: '&fWarp &8» #D44B4B&lK#CF2E2E&lO#CF2E2E&lT#D44B4B&lH#D44B4B&lS'
+        lore:
+          - '&8Acceso directo'
+          - ''
+          - ' &fAl interactuar con este icono'
+          - ' &fse te despliegará'
+          - ' &fun menú de selección'
+          - ' &fde koths.'
+          - ' '
+          - '#CF2E2E¡Clickea para ir!'
+  'pesca':
+      slot: 21
+      consoleCommands:
+      - essentials:warps Pesca %player%
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWU0MjFmODM1ODljYTUxYzBiYjYxNDI4ZGQxMjNhNjIwZmY5NDhhMGE2M2ZmZGQ1YzNlZDVmNDE1NWFjZTYwOCJ9fX0='
+        name: '&fWarp &8» #30A9FC&lP#7CB9E3&lE#7CB9E3&lS#30A9FC&lC#30A9FC&lA'
+        lore:
+          - '&8Acceso directo'
+          - ''
+          - ' &fAl interactuar con este icono'
+          - ' &fserás teletransportado'
+          - ' &fal warp pesca.'
+          - ' '
+          - '#7CB9E3¡Clickea para ir!'
+  'warp-tops':
+      slot: 22
+      consoleCommands:
+      - essentials:warps Tops %player%
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjYxNjdiZWQ4ZmNhODVkMjkxOTgxMjFmNDRmMzAxZDBmNWFmYTBiODM2MDhjOTkyYzY3NTlmYTQwMjUwYTRjOCJ9fX0='
+        name: '&fWarp &8» #FFEF68&lT#FAE640&lO#FAE640&lP#FFEF68&lS'
+        lore:
+          - '&8Acceso directo'
+          - ''
+          - ' &fAl interactuar con este icono'
+          - ' &fserás teletransportado al warp'
+          - ' &ftops donde podrás ver las estadísticas'
+          - ' &fde otros jugadores.'
+          - ' '
+          - '#FAE640¡Clickea para ir!'
+  'warp-minapvp':
+      slot: 23
+      commands:
+      - minas
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTgyODUyMmU4NjgwYzU1YjJmZTViOWJjZmM4YWQwNmUzMzIzZjk3ODNkODM1MWNhNTBlZGViNDMxZTYzMTkwZiJ9fX0='
+        name: '&fWarp &8» #40FA72&lM#4ACA6C&lI#4ACA6C&lN#40FA72&lA#40FA72&lS'
+        lore:
+          - '&8Acceso directo'
+          - ''
+          - ' &fAl interactuar con este icono'
+          - ' &fabrirás el menú'
+          - ' &fde minas..'
+          - ' '
+          - '#4ACA6C¡Clickea para ir!'
+  'warp-intercambios':
+      slot: 24
+      consoleCommands:
+      - essentials:warps Intercambios %player%
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjRhMmFmMjYxMDFmNDRmMTE2YWY5MzM3NzRjMDQ3NGI3NjcxODJlNmNhM2Y4ZmRmMTc2NDFlY2YwMmI2YTE4ZCJ9fX0='
+        name: '&fWarp &8» #FF8BDB&lI#F980D3&lN#F275CC&lT#EC6AC4&lE#EC6AC4&lR#EC6AC4&lC#EC6AC4&lA#FF8BDB&lM#FF8BDB&lB#FF8BDB&lI#FF8BDB&lO#FF8BDB&lS'
+        lore:
+          - '&8Acceso directo'
+          - ''
+          - ' &fAl interactuar con este icono'
+          - ' &fserás teletransportado'
+          - ' &fal warp intercambios.'
+          - ' '
+          - '#EC6AC4¡Clickea para ir!'

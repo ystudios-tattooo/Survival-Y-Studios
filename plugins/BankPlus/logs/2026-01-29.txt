@@ -1,0 +1,2 @@
+18:07:59 | eladrix_011 -> INTEREST - 880000.00 [bank] Bank before-after: [8000000.00 -> 8000000.00] Vault before-after: [1.31ᴍ -> 1.31ᴍ]
+21:37:59 | eladrix_011 -> INTEREST - 880000.00 [bank] Bank before-after: [8000000.00 -> 8000000.00] Vault before-after: [1.31ᴍ -> 1.31ᴍ]

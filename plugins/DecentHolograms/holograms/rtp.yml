@@ -1,0 +1,22 @@
+location: hub:11.549:102.000:51.045
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&a&lRANDOM TP'
+    height: 0.3
+  - content: '&7'
+    height: 0.3
+  - content: '&fSalta al portal y serás'
+    height: 0.3
+  - content: '&fteletrasportado al mundo de &asurvival&f.'
+    height: 0.3
+  - content: '&7'
+    height: 0.3
+  - content: '&a¡Disfruta del servidor!'
+    height: 0.3
+  actions: {}

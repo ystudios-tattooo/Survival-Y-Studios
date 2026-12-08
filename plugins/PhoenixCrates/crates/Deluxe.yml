@@ -1,0 +1,811 @@
+enabled: true
+identifier: Deluxe
+display-name: Deluxe
+block-material: PURPLE_STAINED_GLASS
+engine: VANILLA_BLOCK
+open-money-cost: 0.0
+open-cooldown: 0
+simultaneous-openings: true
+preview-item: false
+permission:
+  required: false
+  permission: phoenixcrates.crate.Deluxe
+animation:
+  idle-effects: []
+  opening-animations:
+    '0':
+    - DEFAULT;{}
+    - NONE;{}
+    - DEFAULT;{#ffffff}
+hologram:
+  lines:
+  - '&d&lCRATE DELUXE'
+  - ''
+  - '&f¡Haga clic &dder &fpara abrir!'
+  - '&f¡Haga clic &dizq &fpara obtener una vista previa!'
+  - ''
+  - '&#C4B5FDhttps://discord.gg/6mB5MqmEz4'
+  offset: 0.0
+menus:
+  preview: default_rewards_preview
+  selective-reward: default_select_reward
+key:
+  enabled: true
+  virtual: false
+  glow: true
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: TRIPWIRE_HOOK
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '&fLlave &8»&r &5&lDELUXE'
+broadcast:
+  message: '&ePlayer &a%player% &ejust got &6"%reward%" &ereward from the crate &6%crate%&e!'
+max-win-rewards: 0
+rewards-mode: RANDOM
+current-milestone: NOTSET
+milestones: {}
+reroll:
+  enabled: false
+  free-rolls: 0
+  groups:
+    '0':
+      namespace: common
+      rerolls: 3
+    '1':
+      namespace: rare
+      rerolls: 5
+    '2':
+      namespace: legendary
+      rerolls: 10
+extra-settings:
+  animation:
+    display-item-position:
+      x: 0.0
+      y: 2.0
+      z: 0.0
+rewards:
+  '0':
+    identifier: reward_1766809775402
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: DIAMOND_HELMET
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"🔥","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6D3AE4","bold":false},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Casco ","italic":false,"color":"white"},{"text":"D","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6D3AE4","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6C37DF","bold":true},{"text":"L","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6C33DA","bold":true},{"text":"U","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6B30D5","bold":true},{"text":"X","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6B2CD0","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6A29CB","bold":true}]}'
+        enchants:
+          minecraft:mending: 1
+          minecraft:protection: 5
+          minecraft:unbreaking: 4
+    win-items:
+    - ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: DIAMOND_HELMET
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"🔥","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6D3AE4","bold":false},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Casco ","italic":false,"color":"white"},{"text":"D","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6D3AE4","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6C37DF","bold":true},{"text":"L","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6C33DA","bold":true},{"text":"U","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6B30D5","bold":true},{"text":"X","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6B2CD0","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6A29CB","bold":true}]}'
+        enchants:
+          minecraft:mending: 1
+          minecraft:protection: 5
+          minecraft:unbreaking: 4
+    win-commands: []
+    win-limits: -1
+    percentage: 100.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+  '1':
+    identifier: reward_1766809775404
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: NETHERITE_CHESTPLATE
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"🔥","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6D3AE4","bold":false},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Pechera ","italic":false,"color":"white"},{"text":"D","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6D3AE4","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6C37DF","bold":true},{"text":"L","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6C33DA","bold":true},{"text":"U","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6B30D5","bold":true},{"text":"X","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6B2CD0","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6A29CB","bold":true}]}'
+        enchants:
+          minecraft:fire_protection: 1
+          minecraft:mending: 1
+          minecraft:protection: 5
+          minecraft:unbreaking: 4
+    win-items:
+    - ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: NETHERITE_CHESTPLATE
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"🔥","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6D3AE4","bold":false},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Pechera ","italic":false,"color":"white"},{"text":"D","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6D3AE4","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6C37DF","bold":true},{"text":"L","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6C33DA","bold":true},{"text":"U","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6B30D5","bold":true},{"text":"X","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6B2CD0","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6A29CB","bold":true}]}'
+        enchants:
+          minecraft:fire_protection: 1
+          minecraft:mending: 1
+          minecraft:protection: 5
+          minecraft:unbreaking: 4
+    win-commands: []
+    win-limits: -1
+    percentage: 100.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+  '2':
+    identifier: reward_1766809775408
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: DIAMOND_LEGGINGS
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"🔥","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6D3AE4","bold":false},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Pantalón ","italic":false,"color":"white"},{"text":"D","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6D3AE4","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6C37DF","bold":true},{"text":"L","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6C33DA","bold":true},{"text":"U","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6B30D5","bold":true},{"text":"X","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6B2CD0","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6A29CB","bold":true}]}'
+        enchants:
+          minecraft:mending: 1
+          minecraft:protection: 5
+          minecraft:unbreaking: 4
+    win-items:
+    - ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: DIAMOND_LEGGINGS
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"🔥","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6D3AE4","bold":false},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Pantalón ","italic":false,"color":"white"},{"text":"D","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6D3AE4","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6C37DF","bold":true},{"text":"L","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6C33DA","bold":true},{"text":"U","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6B30D5","bold":true},{"text":"X","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6B2CD0","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6A29CB","bold":true}]}'
+        enchants:
+          minecraft:mending: 1
+          minecraft:protection: 5
+          minecraft:unbreaking: 4
+    win-commands: []
+    win-limits: -1
+    percentage: 100.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+  '3':
+    identifier: reward_1766809775410
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: NETHERITE_BOOTS
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"🔥","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6D3AE4","bold":false},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Botas ","italic":false,"color":"white"},{"text":"D","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6D3AE4","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6C37DF","bold":true},{"text":"L","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6C33DA","bold":true},{"text":"U","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6B30D5","bold":true},{"text":"X","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6B2CD0","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6A29CB","bold":true}]}'
+        enchants:
+          minecraft:feather_falling: 1
+          minecraft:mending: 1
+          minecraft:protection: 5
+          minecraft:unbreaking: 4
+    win-items:
+    - ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: NETHERITE_BOOTS
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"🔥","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6D3AE4","bold":false},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Botas ","italic":false,"color":"white"},{"text":"D","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6D3AE4","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6C37DF","bold":true},{"text":"L","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6C33DA","bold":true},{"text":"U","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6B30D5","bold":true},{"text":"X","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6B2CD0","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6A29CB","bold":true}]}'
+        enchants:
+          minecraft:feather_falling: 1
+          minecraft:mending: 1
+          minecraft:protection: 5
+          minecraft:unbreaking: 4
+    win-commands: []
+    win-limits: -1
+    percentage: 100.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+  '4':
+    identifier: reward_1766809775412
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: NETHERITE_SWORD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"🔥","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6D3AE4","bold":false},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Espada ","italic":false,"color":"white"},{"text":"D","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6D3AE4","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6C37DF","bold":true},{"text":"L","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6C33DA","bold":true},{"text":"U","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6B30D5","bold":true},{"text":"X","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6B2CD0","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6A29CB","bold":true}]}'
+        enchants:
+          minecraft:fire_aspect: 1
+          minecraft:mending: 1
+          minecraft:sharpness: 5
+          minecraft:unbreaking: 4
+    win-items:
+    - ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: NETHERITE_SWORD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"🔥","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6D3AE4","bold":false},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Espada ","italic":false,"color":"white"},{"text":"D","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6D3AE4","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6C37DF","bold":true},{"text":"L","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6C33DA","bold":true},{"text":"U","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6B30D5","bold":true},{"text":"X","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6B2CD0","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6A29CB","bold":true}]}'
+        enchants:
+          minecraft:fire_aspect: 1
+          minecraft:mending: 1
+          minecraft:sharpness: 5
+          minecraft:unbreaking: 4
+    win-commands: []
+    win-limits: -1
+    percentage: 100.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+  '5':
+    identifier: reward_1766809775414
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: DIAMOND_PICKAXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"🔥","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6D3AE4","bold":false},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Pico ","italic":false,"color":"white"},{"text":"D","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6D3AE4","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6C37DF","bold":true},{"text":"L","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6C33DA","bold":true},{"text":"U","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6B30D5","bold":true},{"text":"X","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6B2CD0","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6A29CB","bold":true}]}'
+        enchants:
+          minecraft:efficiency: 5
+          minecraft:fortune: 3
+          minecraft:mending: 1
+          minecraft:unbreaking: 4
+    win-items:
+    - ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: DIAMOND_PICKAXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"🔥","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6D3AE4","bold":false},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Pico ","italic":false,"color":"white"},{"text":"D","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6D3AE4","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6C37DF","bold":true},{"text":"L","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6C33DA","bold":true},{"text":"U","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6B30D5","bold":true},{"text":"X","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6B2CD0","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6A29CB","bold":true}]}'
+        enchants:
+          minecraft:efficiency: 5
+          minecraft:fortune: 3
+          minecraft:mending: 1
+          minecraft:unbreaking: 4
+    win-commands: []
+    win-limits: -1
+    percentage: 100.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+  '6':
+    identifier: reward_1766809775416
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: DIAMOND_AXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"🔥","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6D3AE4","bold":false},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Hacha ","italic":false,"color":"white"},{"text":"D","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6D3AE4","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6C37DF","bold":true},{"text":"L","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6C33DA","bold":true},{"text":"U","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6B30D5","bold":true},{"text":"X","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6B2CD0","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6A29CB","bold":true}]}'
+        enchants:
+          minecraft:mending: 1
+          minecraft:silk_touch: 1
+          minecraft:unbreaking: 4
+    win-items:
+    - ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: DIAMOND_AXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"[","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"🔥","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6D3AE4","bold":false},{"text":"]
+          ","italic":false,"color":"white"},{"text":"Hacha ","italic":false,"color":"white"},{"text":"D","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6D3AE4","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6C37DF","bold":true},{"text":"L","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6C33DA","bold":true},{"text":"U","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6B30D5","bold":true},{"text":"X","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6B2CD0","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#6A29CB","bold":true}]}'
+        enchants:
+          minecraft:mending: 1
+          minecraft:silk_touch: 1
+          minecraft:unbreaking: 4
+    win-commands: []
+    win-limits: -1
+    percentage: 100.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+  '7':
+    identifier: reward_1766809775418
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: SPECTRAL_ARROW
+      amount: 16
+    win-items:
+    - ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: SPECTRAL_ARROW
+      amount: 16
+    win-commands: []
+    win-limits: -1
+    percentage: 100.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+  '8':
+    identifier: reward_1766809775420
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: END_STONE_BRICKS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Proteción ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"»
+          ","italic":false,"color":"dark_gray"},{"text":"[","italic":false,"color":"white"},{"text":"44x44","italic":false,"color":"blue"},{"text":"]","italic":false,"color":"white"}]}'
+        lore:
+        - '{"text":"","extra":[" "]}'
+        - '{"text":"","extra":[" ",{"text":"Coloca esta protección en un terreno","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false}]}'
+        - '{"text":"","extra":[" ",{"text":"libre o disponible.","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false}]}'
+        - '{"text":"","extra":[" "]}'
+        - '{"text":"","extra":[{"text":"🏢 ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"yellow","bold":false},{"text":"Tamaño:
+          ","italic":false,"color":"white"},{"text":"44X44","italic":false,"color":"yellow"},{"text":".","italic":false,"color":"white"}]}'
+        - '{"text":"","extra":[{"text":"💲 ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"green","bold":false},{"text":"Precio:
+          ","italic":false,"color":"white"},{"text":"$45,000","italic":false,"color":"green"},{"text":".","italic":false,"color":"white"}]}'
+        - '{"text":"","extra":[" "]}'
+        PublicBukkitValues: |-
+          {
+              "protectionstones:ispsblock": 1b
+          }
+    win-items:
+    - ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: END_STONE_BRICKS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Proteción ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false},{"text":"»
+          ","italic":false,"color":"dark_gray"},{"text":"[","italic":false,"color":"white"},{"text":"44x44","italic":false,"color":"blue"},{"text":"]","italic":false,"color":"white"}]}'
+        lore:
+        - '{"text":"","extra":[" "]}'
+        - '{"text":"","extra":[" ",{"text":"Coloca esta protección en un terreno","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false}]}'
+        - '{"text":"","extra":[" ",{"text":"libre o disponible.","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false}]}'
+        - '{"text":"","extra":[" "]}'
+        - '{"text":"","extra":[{"text":"🏢 ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"yellow","bold":false},{"text":"Tamaño:
+          ","italic":false,"color":"white"},{"text":"44X44","italic":false,"color":"yellow"},{"text":".","italic":false,"color":"white"}]}'
+        - '{"text":"","extra":[{"text":"💲 ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"green","bold":false},{"text":"Precio:
+          ","italic":false,"color":"white"},{"text":"$45,000","italic":false,"color":"green"},{"text":".","italic":false,"color":"white"}]}'
+        - '{"text":"","extra":[" "]}'
+        PublicBukkitValues: |-
+          {
+              "protectionstones:ispsblock": 1b
+          }
+    win-commands: []
+    win-limits: -1
+    percentage: 100.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+  '9':
+    identifier: reward_1766809775422
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:fire_resistance
+        custom-effects: []
+    win-items:
+    - ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:fire_resistance
+        custom-effects: []
+    win-commands: []
+    win-limits: -1
+    percentage: 100.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+  '10':
+    identifier: reward_1766809775424
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:long_fire_resistance
+        custom-effects: []
+    win-items:
+    - ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:long_fire_resistance
+        custom-effects: []
+    win-commands: []
+    win-limits: -1
+    percentage: 100.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+  '11':
+    identifier: reward_1766809775426
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: ENCHANTED_GOLDEN_APPLE
+      amount: 8
+    win-items:
+    - ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: ENCHANTED_GOLDEN_APPLE
+      amount: 8
+    win-commands: []
+    win-limits: -1
+    percentage: 100.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+  '12':
+    identifier: reward_1766809775428
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: GOLDEN_APPLE
+      amount: 16
+    win-items:
+    - ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: GOLDEN_APPLE
+      amount: 16
+    win-commands: []
+    win-limits: -1
+    percentage: 100.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+  '13':
+    identifier: reward_1766809775430
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: DIAMOND
+      amount: 32
+    win-items:
+    - ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: DIAMOND
+      amount: 32
+    win-commands: []
+    win-limits: -1
+    percentage: 100.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+  '14':
+    identifier: reward_1766809775432
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: NETHERITE_INGOT
+      amount: 4
+    win-items:
+    - ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: NETHERITE_INGOT
+      amount: 4
+    win-commands: []
+    win-limits: -1
+    percentage: 100.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+  '15':
+    identifier: reward_1766809775434
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: ANCIENT_DEBRIS
+      amount: 8
+    win-items:
+    - ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: ANCIENT_DEBRIS
+      amount: 8
+    win-commands: []
+    win-limits: -1
+    percentage: 100.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+  '16':
+    identifier: reward_1766809775436
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: NETHERITE_SCRAP
+      amount: 16
+    win-items:
+    - ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: NETHERITE_SCRAP
+      amount: 16
+    win-commands: []
+    win-limits: -1
+    percentage: 100.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+  '17':
+    identifier: reward_1766809775438
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: WIND_CHARGE
+      amount: 16
+    win-items:
+    - ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: WIND_CHARGE
+      amount: 16
+    win-commands: []
+    win-limits: -1
+    percentage: 100.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []
+  '18':
+    identifier: reward_1766809775440
+    display-item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: ARROW
+      amount: 32
+    win-items:
+    - ==: org.bukkit.inventory.ItemStack
+      v: 3953
+      type: ARROW
+      amount: 32
+    win-commands: []
+    win-limits: -1
+    percentage: 100.0
+    broadcast: false
+    share-players-online: false
+    restricted-permissions: []
+    alternative-reward:
+      enabled: false
+      reward:
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3953
+          type: DIAMOND_PICKAXE
+        display-name: §aAlternative Item
+        virtual: false
+        broadcast: false
+        share-players-online: false
+        commands: []

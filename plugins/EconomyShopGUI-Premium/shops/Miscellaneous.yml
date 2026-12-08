@@ -1,0 +1,121 @@
+pages:
+  page1:
+    items:
+      '1':
+        material: black_stained_glass_pane
+      '2':
+        material: black_stained_glass_pane
+      '3':
+        material: black_stained_glass_pane
+      '4':
+        material: black_stained_glass_pane
+      '5':
+        material: black_stained_glass_pane
+      '6':
+        material: black_stained_glass_pane
+      '7':
+        material: black_stained_glass_pane
+      '8':
+        material: black_stained_glass_pane
+      '9':
+        material: black_stained_glass_pane
+      '10':
+        material: black_stained_glass_pane
+      '11':
+        material: WATER_BUCKET
+        buy: 2500
+      '12':
+        material: LAVA_BUCKET
+        buy: 2500
+      '13':
+        material: DIAMOND_HORSE_ARMOR
+        buy: 50000
+      '14':
+        material: GOLDEN_HORSE_ARMOR
+        buy: 40000
+      '15':
+        material: IRON_HORSE_ARMOR
+        buy: 30000
+      '16':
+        material: SADDLE
+        buy: 25000
+      '17':
+        material: NAME_TAG
+        buy: 15000
+      '18':
+        material: black_stained_glass_pane
+      '19':
+        material: black_stained_glass_pane
+      '20':
+        material: CLOCK
+        buy: 2500
+      '21':
+        material: COMPASS
+        buy: 500
+      '22':
+        material: ECHO_SHARD
+        buy: 66
+      '23':
+        material: BOOK
+        buy: 87.50
+      '24':
+        material: OAK_BOAT
+        buy: 250
+      '25':
+        material: DARK_OAK_BOAT
+        buy: 250
+      '26':
+        material: BIRCH_BOAT
+        buy: 250
+      '27':
+        material: black_stained_glass_pane
+      '28':
+        material: black_stained_glass_pane
+      '29':
+        material: JUNGLE_BOAT
+        buy: 250
+      '30':
+        material: SPRUCE_BOAT
+        buy: 250
+      '31':
+        material: ACACIA_BOAT
+        buy: 250
+      '32':
+        material: CHERRY_BOAT
+        buy: 250
+      '33':
+        material: BEACON
+        buy: 100000
+      '34':
+        material: PUFFERFISH_BUCKET
+        buy: 2500
+      '35':
+        material: SALMON_BUCKET
+        buy: 2500
+      '36':
+        material: black_stained_glass_pane
+      '37':
+        material: black_stained_glass_pane
+      '38':
+        material: COD_BUCKET
+        buy: 2500
+      '39':
+        material: TROPICAL_FISH_BUCKET
+        buy: 2500
+      '40':
+        material: TADPOLE_BUCKET
+        buy: 2500
+      '41':
+        material: END_ROD
+        buy: 1800
+      '42':
+        material: RECOVERY_COMPASS
+        buy: 600
+      '43':
+        material: SPYGLASS
+        buy: 500
+      '44':
+        material: GLOW_ITEM_FRAME
+        buy: 121
+      '45':
+        material: black_stained_glass_pane

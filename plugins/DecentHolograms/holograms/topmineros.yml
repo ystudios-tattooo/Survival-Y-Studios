@@ -1,0 +1,25 @@
+location: hub:26.561:104.500:41.521
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&6&lTOP MINEROS'
+  - content: ''
+  - content: '&6#1.  &f| &f%ajlb_lb_statistic_mine_block_1_alltime_name% &f- &6%ajlb_lb_statistic_mine_block_1_alltime_value% ⛏'
+  - content: '&6#2.  &f| &f%ajlb_lb_statistic_mine_block_2_alltime_name% &f- &6%ajlb_lb_statistic_mine_block_2_alltime_value% ⛏'
+  - content: '&6#3.  &f| &f%ajlb_lb_statistic_mine_block_3_alltime_name% &f- &6%ajlb_lb_statistic_mine_block_3_alltime_value% ⛏'
+  - content: '&6#4.  &f| &f%ajlb_lb_statistic_mine_block_4_alltime_name% &f- &6%ajlb_lb_statistic_mine_block_4_alltime_value% ⛏'
+  - content: '&6#5.  &f| &f%ajlb_lb_statistic_mine_block_5_alltime_name% &f- &6%ajlb_lb_statistic_mine_block_5_alltime_value% ⛏'
+  - content: '&6#6. &f| &f%ajlb_lb_statistic_mine_block_6_alltime_name% &f- &6%ajlb_lb_statistic_mine_block_6_alltime_value% ⛏'
+  - content: '&6#7. &f| &f%ajlb_lb_statistic_mine_block_7_alltime_name% &f- &6%ajlb_lb_statistic_mine_block_7_alltime_value% ⛏'
+  - content: '&6#8. &f| &f%ajlb_lb_statistic_mine_block_8_alltime_name% &f- &6%ajlb_lb_statistic_mine_block_8_alltime_value% ⛏'
+  - content: '&6#9. &f| &f%ajlb_lb_statistic_mine_block_9_alltime_name% &f- &6%ajlb_lb_statistic_mine_block_9_alltime_value% ⛏'
+  - content: '&6#10. &f| &f%ajlb_lb_statistic_mine_block_10_alltime_name% &f- &6%ajlb_lb_statistic_mine_block_10_alltime_value% ⛏'
+  - content: ''
+  - content: '&6#%ajlb_position_statistic_mine_block_alltime% &f| &f%player_name% &f- &6%ajlb_value_statistic_mine_block_alltime% ⛏'
+    height: 0.3
+  actions: {}

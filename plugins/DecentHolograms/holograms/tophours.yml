@@ -1,0 +1,49 @@
+location: hub:43.598:104.500:38.577
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&b&lTOP HORAS'
+    height: 0.3
+  - content: ''
+    height: 0.3
+  - content: '&b#1. &f| &f%ajlb_lb_statistic_hours_played_1_alltime_name% &f- &b%ajlb_lb_statistic_hours_played_1_alltime_value%
+      ⌚'
+    height: 0.3
+  - content: '&b#2. &f| &f%ajlb_lb_statistic_hours_played_2_alltime_name% &f- &b%ajlb_lb_statistic_hours_played_2_alltime_value%
+      ⌚'
+    height: 0.3
+  - content: '&b#3. &f| &f%ajlb_lb_statistic_hours_played_3_alltime_name% &f- &b%ajlb_lb_statistic_hours_played_3_alltime_value%
+      ⌚'
+    height: 0.3
+  - content: '&b#4. &f| &f%ajlb_lb_statistic_hours_played_4_alltime_name% &f- &b%ajlb_lb_statistic_hours_played_4_alltime_value%
+      ⌚'
+    height: 0.3
+  - content: '&b#5. &f| &f%ajlb_lb_statistic_hours_played_5_alltime_name% &f- &b%ajlb_lb_statistic_hours_played_5_alltime_value%
+      ⌚'
+    height: 0.3
+  - content: '&b#6. &f| &f%ajlb_lb_statistic_hours_played_6_alltime_name% &f- &b%ajlb_lb_statistic_hours_played_6_alltime_value%
+      ⌚'
+    height: 0.3
+  - content: '&b#7. &f| &f%ajlb_lb_statistic_hours_played_7_alltime_name% &f- &b%ajlb_lb_statistic_hours_played_7_alltime_value%
+      ⌚'
+    height: 0.3
+  - content: '&b#8. &f| &f%ajlb_lb_statistic_hours_played_8_alltime_name% &f- &b%ajlb_lb_statistic_hours_played_8_alltime_value%
+      ⌚'
+    height: 0.3
+  - content: '&b#9. &f| &f%ajlb_lb_statistic_hours_played_9_alltime_name% &f- &b%ajlb_lb_statistic_hours_played_9_alltime_value%
+      ⌚'
+    height: 0.3
+  - content: '&b#10. &f| &f%ajlb_lb_statistic_hours_played_10_alltime_name% &f- &b%ajlb_lb_statistic_hours_played_10_alltime_value%
+      ⌚'
+    height: 0.3
+  - content: ''
+    height: 0.3
+  - content: '&b#%ajlb_position_statistic_hours_played_alltime% &f| &f%player_name%
+      &f- &b%ajlb_value_statistic_hours_played_alltime% ⌚'
+    height: 0.3
+  actions: {}

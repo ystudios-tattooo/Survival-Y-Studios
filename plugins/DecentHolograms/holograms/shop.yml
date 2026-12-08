@@ -1,0 +1,19 @@
+location: hub:-13.580:103.700:30.450
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&f[#C18830⛃&f] #EAA740&lM#E3A23D&lE#DC9D3B&lR#D69838&lC#CF9235&lA#C88D33&lD#C18830&lO
+      #C18830&lD#C18830&lE#C18830&lL #C18830&lS#C18830&lE#C88D33&lR#CF9235&lV#D69838&lI#DC9D3B&lD#E3A23D&lO#EAA740&lR'
+    height: 0.3
+  - content: '&f'
+    height: 0.3
+  - content: '&fEn este menú podrás comprar'
+    height: 0.3
+  - content: '&fdiferentes items de Minecraft'
+    height: 0.3
+  actions: {}

@@ -1,0 +1,22 @@
+# messages
+reload-config: "#82c2ff&lHABILIDADES &f» &fConfiguración recargada"
+cooldown-message: "#82c2ff&lHABILIDADES &f» Debes esperar {time} segundo(s) & antes de volver a usar este elemento."
+get-ability: "#82c2ff&lHABILIDADES &f» ¡Has recibido &f{cantidad} artículo(s) {item}!"
+get-all-abilitys: "#82c2ff&lHABILIDADES &f» ¡Has recibido todos los artículos!"
+ability-activated: "#82c2ff&lHABILIDADES &f» El artículo {item} ha sido activado."
+region-blocked: "#82c2ff&lHABILIDADES &f» No puedes usar el artículo {item} &fen esta región."
+
+# Block messages when trying to use the ability
+place-blocked: "#82c2ff&lHABILIDADES &f» No puedes colocar el artículo {item}."
+break-blocked: "#82c2ff&lHABILIDADES &f» No puedes romper bloques con el objeto {item} &cin en la mano."
+attack-blocked: "#82c2ff&lHABILIDADES &f» No puedes atacar a alguien con este objeto {item}&f."
+
+# messages of Revolver
+rv-title: "&f¡Tu barra de acceso rápido ha sido revolvida!"
+rv-subtitle: "&f¡Domina el caos!"
+
+# messages of Webdel
+wb-message: "#82c2ff&lHABILIDADES &f» &fHas eliminado &ftelarañas"
+
+# messages of Webtrap
+wt-message: "#82c2ff&lHABILIDADES &f» &fHas atrapado a un jugador en telerañas"

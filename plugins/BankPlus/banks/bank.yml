@@ -1,0 +1,391 @@
+# If you want to know more about bank guis: https://github.com/Pulsih/BankPlus/wiki/Bank-Config
+Title: '       &8☠ &8Menú del &lBanco &r&8☠'
+Lines: 6
+Update-Delay: 10 #In ticks, put 0 to disable
+Filler:
+  Enabled: false
+  Material: "LIGHT_GRAY_STAINED_GLASS_PANE"
+  Glowing: false
+
+# If the settings are not specified and the multiple
+# bank module is enabled, the plugin will use the
+# default item format to show the bank.
+Settings:
+  Permission: "bankplus.use"
+  BanksGuiItem:
+    Available:
+      Material: "HEAD-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjYzMDI5Y2M4MTY3ODk3ZTY1MzVhM2M1NzM0YmJhYmFmZjE4OGQwOTA1ZjlkOTM1M2FmYWM2MmEwNmRhZGY4NiJ9fX0="
+      Displayname: "&c&lTU INFORMACION"
+      Lore:
+        - "&8&nɪɴғᴏʀᴍᴀᴄɪᴏɴ"
+        - ""
+        - " &e| &fᴄᴀᴘᴀᴄɪᴅᴀᴅ: &e$%bankplus_capacity{bank}%"
+        - " &e| &fnivelʟ: &e%bankplus_level{bank}%"
+        - " &e| &fᴅɪɴᴇʀᴏ: &e$%bankplus_balance_formatted{bank}%"
+        - ""
+        - "&6| &fᴇsᴛᴀᴅᴏ: %changeoutput_equals_input:{luckperms_has_permission_bankplus.use}_matcher:yes_ifmatch:&a✔ &a[ᴅᴇsʙʟᴏǫᴜᴇᴀᴅᴏ]_else:&c✘ &c[ʙʟᴏǫᴜᴇᴀᴅᴏ]%"
+        - ""
+      Glowing: false
+    Unavailable:
+      Material: "HEAD-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODM3MzUxNWFhOWI2MDUzN2QwYTQ2ZmE2NjkxMmY5OTk4NjViYjk1Y2ViMDJkN2M1ZTI3MjVkNDE0ZGRiNDlkIn19fQ=="
+      Displayname: "&4&lTU BANCO"
+      Lore:
+        - "&8&nɪɴғᴏʀᴍᴀᴄɪᴏɴ"
+        - ""
+        - " &e| &fᴄᴀᴘᴀᴄɪᴅᴀᴅ: &e$%bankplus_capacity{bank}%"
+        - " &e| &fnivelʟ: &e%bankplus_level{bank}%"
+        - " &e| &fᴅɪɴᴇʀᴏ: &e$%bankplus_balance_formatted{bank}%"
+        - ""
+        - "&6| &fᴇsᴛᴀᴅᴏ: %changeoutput_equals_input:{luckperms_has_permission_bankplus.use}_matcher:yes_ifmatch:&a✔ &a[ᴅᴇsʙʟᴏǫᴜᴇᴀᴅᴏ]_else:&c✘ &c[ʙʟᴏǫᴜᴇᴀᴅᴏ]%"
+        - ""
+      Glowing: false
+
+# These are the bank upgrades, you can upgrade a bank
+# by running the command /bank upgrade <bank> or by
+# using the action in the gui "Upgrade".
+#
+# If the Upgrades section isn't specified, the bank will
+# have no upgrades and will use the default values set
+# in the config.yml
+Levels:
+  # This must be a number an indicates the bank level.
+  1: # 1 Is the default level, it can't be lower than 1.
+    Capacity: "250000"
+    Interest: "1.5%"
+    Offline-Interest: "1%"
+  2:
+    Cost: "250000"
+    Capacity: "500000"
+    Interest: "3%"
+    Offline-Interest: "1.5%"
+  3:
+    Cost: "500000"
+    Capacity: "1000000"
+    Interest: "5%"
+    Offline-Interest: "3%"
+  4:
+    Cost: "1000000"
+    Capacity: "2000000"
+    Interest: "7%"
+    Offline-Interest: "4%"
+  5:
+    Cost: "2000000"
+    Capacity: "5000000"
+    Interest: "9%"
+    Offline-Interest: "5%"
+  6:
+    Cost: "4000000"
+    Capacity: "8000000"
+    Interest: "11%"
+    Offline-Interest: "7%"
+
+Items:
+  'BACKGROUND_BLACK_1':
+    Material: BLACK_STAINED_GLASS_PANE
+    Displayname: ' &r'
+    Slot: 1
+  'BACKGROUND_GRAY_1':
+    Material: GRAY_STAINED_GLASS_PANE
+    Displayname: ' &r'
+    Slot: 2
+  'BACKGROUND_GRAY_2':
+    Material: GRAY_STAINED_GLASS_PANE
+    Displayname: ' &r'
+    Slot: 3
+  'BACKGROUND_GRAY_3':
+    Material: GRAY_STAINED_GLASS_PANE
+    Displayname: ' &r'
+    Slot: 4
+  'BACKGROUND_GRAY_4':
+    Material: GRAY_STAINED_GLASS_PANE
+    Displayname: ' &r'
+    Slot: 5
+  'BACKGROUND_GRAY_5':
+    Material: GRAY_STAINED_GLASS_PANE
+    Displayname: ' &r'
+    Slot: 6
+  'BACKGROUND_GRAY_6':
+    Material: GRAY_STAINED_GLASS_PANE
+    Displayname: ' &r'
+    Slot: 7
+  'BACKGROUND_GRAY_7':
+    Material: GRAY_STAINED_GLASS_PANE
+    Displayname: ' &r'
+    Slot: 8
+  'BACKGROUND_BLACK_2':
+    Material: BLACK_STAINED_GLASS_PANE
+    Displayname: ' &r'
+    Slot: 9
+  'BACKGROUND_GRAY_8':
+    Material: GRAY_STAINED_GLASS_PANE
+    Displayname: ' &r'
+    Slot: 10
+  'BACKGROUND_GRAY_9':
+    Material: GRAY_STAINED_GLASS_PANE
+    Displayname: ' &r'
+    Slot: 18
+  'BACKGROUND_GRAY_10':
+    Material: GRAY_STAINED_GLASS_PANE
+    Displayname: ' &r'
+    Slot: 19
+  'BACKGROUND_GRAY_11':
+    Material: GRAY_STAINED_GLASS_PANE
+    Displayname: ' &r'
+    Slot: 27
+  'BACKGROUND_GRAY_12':
+    Material: GRAY_STAINED_GLASS_PANE
+    Displayname: ' &r'
+    Slot: 28
+  'BACKGROUND_GRAY_13':
+    Material: GRAY_STAINED_GLASS_PANE
+    Displayname: ' &r'
+    Slot: 36
+  'BACKGROUND_GRAY_14':
+    Material: GRAY_STAINED_GLASS_PANE
+    Displayname: ' &r'
+    Slot: 37
+  'BACKGROUND_GRAY_15':
+    Material: GRAY_STAINED_GLASS_PANE
+    Displayname: ' &r'
+    Slot: 45
+  'BACKGROUND_BLACK_3':
+    Material: BLACK_STAINED_GLASS_PANE
+    Displayname: ' &r'
+    Slot: 46
+  'BACKGROUND_BLACK_16':
+    Material: BLACK_STAINED_GLASS_PANE
+    Displayname: ' &r'
+    Slot: 47
+  'BACKGROUND_BLACK_17':
+    Material: BLACK_STAINED_GLASS_PANE
+    Displayname: ' &r'
+    Slot: 48
+  'BACKGROUND_BLACK_18':
+    Material: BLACK_STAINED_GLASS_PANE
+    Displayname: ' &r'
+    Slot: 49
+  'BACKGROUND_BLACK_19':
+    Material: BLACK_STAINED_GLASS_PANE
+    Displayname: ' &r'
+    Slot: 50
+  'BACKGROUND_BLACK_20':
+    Material: BLACK_STAINED_GLASS_PANE
+    Displayname: ' &r'
+    Slot: 51
+  'BACKGROUND_BLACK_21':
+    Material: BLACK_STAINED_GLASS_PANE
+    Displayname: ' &r'
+    Slot: 52
+  'BACKGROUND_BLACK_22':
+    Material: BLACK_STAINED_GLASS_PANE
+    Displayname: ' &r'
+    Slot: 53
+  'BACKGROUND_BLACK_4':
+    Material: BLACK_STAINED_GLASS_PANE
+    Displayname: ' &r'
+    Slot: 54
+  WithdrawButton1:
+    Material: "RED_STAINED_GLASS_PANE"
+    Amount: 1
+    Displayname: "&4Retirar $500"
+    Slot: 20
+    Lore:
+      - "&8&nʀᴇᴛɪʀᴏs"
+      - ""
+      - " &c| &fᴀᴄᴄɪᴏɴ: &cRetirar"
+      - " &c| &fᴄᴀɴᴛɪᴅᴀᴅ: &c$500"
+      - " &c| &fɪᴍᴘᴜᴇsᴛᴏs: &c%bankplus_calculate_withdraw_taxes_number_500%"
+      - ""
+      - "&e[ᴄʟɪᴄ ᴘᴀʀᴀ ʀᴇᴛɪʀᴀʀ]"
+    Actions:
+      - "[WITHDRAW] 500"
+  WithdrawButton2:
+    Material: "RED_STAINED_GLASS_PANE"
+    Amount: 32
+    Displayname: "&4Retirar el 50% de tu dinero"
+    Slot: 21
+    Lore:
+      - "&8&nʀᴇᴛɪʀᴏs"
+      - ""
+      - " &c| &fᴀᴄᴄɪᴏɴ: &cRetirar"
+      - " &c| &fᴄᴀɴᴛɪᴅᴀᴅ: &c50%"
+      - " &c| &fɪᴍᴘᴜᴇsᴛᴏs: &c%bankplus_calculate_withdraw_taxes_percentage_50%"
+      - ""
+      - "&e[ᴄʟɪᴄ ᴘᴀʀᴀ ʀᴇᴛɪʀᴀʀ]"
+    Actions:
+      - "[WITHDRAW] 50%"
+  WithdrawButton3:
+    Material: "RED_STAINED_GLASS"
+    Amount: 1
+    Slot: 22
+    Displayname: "&4Retirar el 100% de tu dinero"
+    Lore:
+      - "&8&nʀᴇᴛɪʀᴏs"
+      - ""
+      - " &c| &fᴀᴄᴄɪᴏɴ: &cRetirar"
+      - " &c| &fᴄᴀɴᴛɪᴅᴀᴅ: &c100%"
+      - " &c| &fɪᴍᴘᴜᴇsᴛᴏs: &c%bankplus_calculate_withdraw_taxes_percentage_100%"
+      - ""
+      - "&e[ᴄʟɪᴄ ᴘᴀʀᴀ ʀᴇᴛɪʀᴀʀ]"
+    Actions:
+      - "[WITHDRAW] 100%"
+  WithdrawButton5:
+    Material: "MANGROVE_SIGN"
+    Amount: 1
+    Slot: 30
+    Displayname: "&4&lRETIRA UNA CANTIDAD ESPECIFICA"
+    Lore:
+      - "&8&nʀᴇᴛɪʀᴏs"
+      - ""
+      - " &c| &fʀᴇᴛɪʀᴀ ᴜɴᴀ ᴄᴀɴᴛɪᴅᴀᴅ ᴘᴇʀsᴏɴᴀʟɪᴢᴀᴅᴀ ᴅᴇʟ"
+      - " &c| &fᴅɪɴᴇʀᴏ ᴅᴇ ᴛᴜ ʙᴀɴᴄᴏ ᴍᴇᴅɪᴀɴᴛᴇ ᴇʟ ᴄʜᴀᴛ."
+      - ""
+      - "&e[ᴄʟɪᴄ ᴘᴀʀᴀ ʀᴇᴛɪʀᴀʀ]"
+    Actions:
+      - "[WITHDRAW] CUSTOM"
+  Personal-Info:
+    Material: "HEAD-%PLAYER%"
+    Displayname: "&c&lTU INFORMACION"
+    Slot: 4
+    Lore:
+      - "&8&nɪɴғᴏʀᴍᴀᴄɪᴏɴ"
+      - ""
+      - " &e| &fsᴀʟᴅᴏ: &e$%bankplus_balance_formatted%"
+      - " &e| &fᴄᴀᴘᴀᴄɪᴅᴀᴅ: &6%bankplus_capacity_formatted%"
+      - ""
+      - "&c&lINTERESES"
+      - ""
+      - " &e| &7ᴇsᴘᴇʀᴀ &f⌚%bankplus_interest_cooldown% &7ᴘᴀʀᴀ"
+      - " &e| &7ᴏʙᴛᴇɴᴇʀ ɪɴᴛᴇʀᴇsᴇs ᴘᴏʀ ᴛᴜ ᴅɪɴᴇʀᴏ."
+      - ""
+      - " &6| &fᴅɪɴᴇʀᴏ ᴀᴘʀᴏxɪᴍᴀᴅᴏ ᴅᴇ ʟᴏs ɪɴᴛᴇʀᴇsᴇs: &f⌚%bankplus_next_interest_formatted%"
+      - " &6| &fᴄᴀɴᴛɪᴅᴀᴅ ᴅᴇ ɪɴᴛᴇʀᴇsᴇs: &e%bankplus_interest_rate%"
+      - " &6| &fᴄᴀɴᴛɪᴅᴀᴅ ᴅᴇ ɪɴᴛᴇʀᴇsᴇs ᴅᴇsᴄᴏɴᴇᴄᴛᴀᴅᴏ: &e%bankplus_offline_interest_rate%"
+      - ""
+      - "&7&o( %bankplus_withdraw_taxes% ɪᴍᴘᴜᴇsᴛᴏs ᴘᴏʀ ʀᴇᴛɪʀᴀʀ. )"
+
+  How-Does-It-Work:
+    Material: "HEAD-<eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzU3NDcwMTBkODRhYTU2NDgzYjc1ZjYyNDNkOTRmMzRjNTM0NjAzNTg0YjJjYzY4YTQ1YmYzNjU4NDAxMDVmZCJ9fX0=>"
+    Displayname: "&c&l¿QUE ES EL BANCO?"
+    Slot: 6
+    Lore:
+      - "&8&nɪɴғᴏʀᴍᴀᴄɪᴏɴ"
+      - ""
+      - " &c&lSOBRE EL BANCO "
+      - ""
+      - " &e| &7ᴇʟ ʙᴀɴᴄᴏ ᴇs ᴜɴᴀ ɪɴsᴛɪᴛᴜᴄɪᴏɴ ғɪɴᴀɴᴄɪᴇʀᴀ ǫᴜᴇ ᴛɪᴇɴᴇ"
+      - " &e| &7ʟɪᴄᴇɴᴄɪᴀ ᴘᴀʀᴀ ᴀᴄᴇᴘᴛᴀʀ ᴅᴇᴘósɪᴛᴏs ᴅᴇ ᴄᴜᴇɴᴛᴀs"
+      - " &e| &7ᴄᴏʀʀɪᴇɴᴛᴇs ʏ ᴅᴇ ᴀʜᴏʀʀᴏ ʏ ᴏᴛᴏʀɢᴀʀ ᴘʀésᴛᴀᴍᴏs."
+      - ""
+      - " &c&lINTERESES"
+      - ""
+      - " &6| &fᴍᴀɴᴛᴇɴ ᴛᴜ ᴅɪɴᴇʀᴏ ᴇɴ ᴇʟ ʙᴀɴᴄᴏ ʏ ᴛᴜ ᴅɪɴᴇʀᴏ"
+      - " &6| &fᴠᴀ ᴀᴜᴍᴇɴᴛᴀʀ ᴘᴏʀ ʟᴏs ɪɴᴛᴇʀᴇsᴇs ǫᴜᴇ ɢᴀɴᴇs"
+      - " &6| &fᴍɪᴇɴᴛʀᴀs ᴇsᴛᴇs ᴄᴏɴᴇᴄᴛᴀᴅᴏ ᴏ ᴅᴇsᴄᴏɴᴇᴄᴛᴀᴅᴏ."
+      - ""
+      - " &c&lMAS INFORMACIÓN SOBRE PRÉSTAMOS"
+      - ""
+      - " #eb7100| &fsᴜᴍᴀ ᴅᴇ ᴅɪɴᴇʀᴏ ǫᴜᴇ ᴜɴᴀ ᴏ ᴍᴀs ᴘᴇʀsᴏɴᴀs ᴘɪᴅᴇɴ"
+      - " #eb7100| &fᴘʀᴇsᴛᴀᴅᴏ ᴅᴇ ʙᴀɴᴄᴏs ᴜ ᴏᴛʀᴀs ᴇɴᴛɪᴅᴀᴅᴇs ғɪɴᴀɴᴄɪᴇʀᴀs"
+      - " #eb7100| &fᴘᴀʀᴀ ᴀᴅᴍɪɴɪsᴛʀᴀʀ ғɪɴᴀɴᴄɪᴇʀᴀᴍᴇɴᴛᴇ ᴇᴠᴇɴᴛᴏs"
+      - " #eb7100| &fᴘʟᴀɴɪғɪᴄᴀᴅᴏs ᴏ ɴᴏ ᴘʟᴀɴɪғɪᴄᴀᴅᴏs."
+      - ""
+      - " #eb7100| &fᴇɴ ᴇsᴇ ᴄᴀsᴏ, ᴇʟ ᴘʀᴇsᴛᴀᴅᴏʀ ɪɴᴄᴜʀʀᴇ ᴇɴ ᴜɴ ᴅᴇʙɪᴛᴏ,"
+      - " #eb7100| &fᴇʟ ᴄᴜᴀʟ ᴛɪᴇɴᴇ ǫᴜᴇ ᴘᴀɢᴀʀ ᴄᴏɴ ɪɴᴛᴇʀᴇsᴇs"
+      - " #eb7100| &fᴅᴜʀᴀɴᴛᴇ ᴜɴ ᴘᴇʀɪᴏᴅᴏ ᴅᴇ ᴛɪᴇᴍᴘᴏ."
+      - " #eb7100| &f/bank loan."
+      - ""
+
+  Upgrade:
+    Material: "HEAD-<eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzczZmQ4NjhmYTg3NjlmYjM5YjQwOTU3ZjIxYzJlMmQ3ZDNlMDAyODgxNzFmYzljNDY3NmI5NmRmODI0MGQ4OCJ9fX0=>"
+    Amount: 1
+    Slot: 32
+    Displayname: "&e&lMEJORAR TU BANCO"
+    Lore:
+      Default:
+        - "&8&nʙᴀɴᴄᴏ"
+        - ""
+        - " &e| &7ᴍᴇᴊᴏʀᴀʀ ᴛᴜ ʙᴀɴᴄᴏ ᴀʟ sɪɢᴜɪᴇɴᴛᴇ ɴɪᴠᴇʟ ᴀᴜᴍᴇɴᴛᴀʀᴀ"
+        - " &e| &7sᴜ ᴄᴀᴘᴀᴄɪᴅᴀᴅ ʏ ʟᴏs ɪɴᴛᴇʀᴇsᴇs ǫᴜᴇ ᴛᴇɴɢᴀs."
+        - ""
+        - " &6| &fɴɪᴠᴇʟ: &e%bankplus_level% &8→ &6%bankplus_next_level%"
+        - " &6| &fᴄᴏsᴛᴏ ᴅᴇ ʟᴀ ᴍᴇᴊᴏʀᴀ: &e$%bankplus_next_level_cost%"
+        - ""
+        - "&e&lSIGUIENTE MEJORA"
+        - ""
+        - " &e| &fᴄᴀᴘᴀᴄɪᴅᴀᴅ: &e%bankplus_next_level_capacity%"
+        - " &e| &fɪɴᴛᴇʀᴇsᴇs: &e%bankplus_next_level_interest_rate%"
+        - ""
+        - "&e[ᴄʟɪᴄ ᴘᴀʀᴀ ᴍᴇᴊᴏʀᴀʀ]"
+      6 :
+        - "&8&nʙᴀɴᴄᴏ"
+        - ""
+        - " &c| &7ᴇʟ ɴɪᴠᴇʟ ᴅᴇ ᴍᴇᴊᴏʀᴀs ᴅᴇ ᴛᴜ ʙᴀɴᴄᴏ"
+        - " &c| &7ʜᴀ ᴀʟᴄᴀɴᴢᴀᴅᴏ ᴇʟ ɴɪᴠᴇʟ ᴍᴀxɪᴍᴏ."
+        - ""
+        - "&e&lESTADISTICAS"
+        - ""
+        - " &e| &fɴɪᴠᴇʟ: &e%bankplus_level%"
+        - " &e| &fᴄᴀᴘᴀᴄɪᴅᴀᴅ: &e%bankplus_next_level_capacity%"
+        - " &e| &fɪɴᴛᴇʀᴇsᴇs: &e%bankplus_next_level_interest_rate%"
+        - ""
+    Actions:
+      - "[UPGRADE]"
+
+  DepositButton1:
+    Material: "LIME_STAINED_GLASS_PANE"
+    Amount: 1
+    Slot: 24
+    Displayname: "&aDepositar $500"
+    Lore:
+      - "&8&nᴅᴇᴘᴏsɪᴛᴏs"
+      - ""
+      - " &a| &fᴀᴄᴄɪᴏɴ: &aDepositar"
+      - " &a| &fᴄᴀɴᴛɪᴅᴀᴅ: &a$500"
+      - ""
+      - "&e[ᴄʟɪᴄ ᴘᴀʀᴀ ᴅᴇᴘᴏsɪᴛᴀʀ]"
+    Actions:
+      - "[DEPOSIT] 500"
+  DepositButton2:
+    Material: "LIME_STAINED_GLASS_PANE"
+    Amount: 32
+    Slot: 25
+    Displayname: "&aDepositar el 50% de tu dinero"
+    Lore:
+      - "&8&nᴅᴇᴘᴏsɪᴛᴏs"
+      - ""
+      - " &a| &fᴀᴄᴄɪᴏɴ: &aDepositar"
+      - " &a| &fᴄᴀɴᴛɪᴅᴀᴅ: &a50%"
+      - ""
+      - "&e[ᴄʟɪᴄ ᴘᴀʀᴀ ᴅᴇᴘᴏsɪᴛᴀʀ]"
+    Actions:
+      - "[DEPOSIT] 50%"
+  DepositButton3:
+    Material: "LIME_STAINED_GLASS"
+    Amount: 1
+    Slot: 26
+    Displayname: "&aDepositar el 100% de tu dinero"
+    Lore:
+      - "&8&nᴅᴇᴘᴏsɪᴛᴏs"
+      - ""
+      - " &a| &fᴀᴄᴄɪᴏɴ: &aDepositar"
+      - " &a| &fᴄᴀɴᴛɪᴅᴀᴅ: &a100%"
+      - ""
+      - "&e[ᴄʟɪᴄ ᴘᴀʀᴀ ᴅᴇᴘᴏsɪᴛᴀʀ]"
+    Actions:
+      - "[DEPOSIT] 100%"
+  DepositButton5:
+    Material: "BIRCH_SIGN"
+    Amount: 1
+    Slot: 34
+    Displayname: "&a&lDEPOSITAR UNA CANTIDAD ESPECIFICA"
+    Lore:
+      - "&8&nᴅᴇᴘᴏsɪᴛᴏs"
+      - ""
+      - " &a| &fᴅᴇᴘᴏsɪᴛᴀ ᴜɴᴀ ᴄᴀɴᴛɪᴅᴀᴅ ᴘᴇʀsᴏɴᴀʟɪᴢᴀᴅᴀ ᴅᴇ ᴛᴜ"
+      - " &a| &fᴅɪɴᴇʀᴏ ᴍᴇᴅɪᴀɴᴛᴇ ᴇʟ ᴄʜᴀᴛ."
+      - ""
+      - "&e[ᴄʟɪᴄ ᴘᴀʀᴀ ᴅᴇᴘᴏsɪᴛᴀʀ]"
+    Glowing: true
+    Actions:
+      - "[DEPOSIT] CUSTOM"

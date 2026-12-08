@@ -1,0 +1,54 @@
+name: '   &8☠ &8Guía de &lProtecciones &r&8☠'
+size: 45
+items:
+  '0':
+    item:
+      material: BLACK_STAINED_GLASS_PANE
+      name: '&f'
+    slots:
+    - 0-8
+    - 9-17
+    - 16-19
+    - 20-21
+    - 22-23
+    - 19-20
+    - 25-26
+    - 27-35
+    - 36-39
+    - 24-24
+    - 22-22
+    - 40-45
+  'prote-comandos':
+      slot: 19
+      messages:
+      - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &fAbriendo menú..."
+      consoleCommands:
+      - zmenu open zmenu:opcionguicommandprote %player%
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTMwMmZkMjIyMmM2YzExMmQ4NTk5MmUwOTQ3Nzc5MDZhM2NmZGM4NDg4OGIzOGNmOTYyNjg5YjExZTE1N2YxNyJ9fX0='
+        name: '&fGuía &8» #FFFB60&lC#F1ED64&lO#E2DF67&lM#E2DF67&lA#E2DF67&lN#FFFB60&lD#FFFB60&lO#FFFB60&lS'
+        lore:
+          - '&8Menú de Protección'
+          - ''
+          - ' &fAl interactuar con este icono'
+          - ' &fpodrás observar una lista de los comandos'
+          - ' &fmás fundamentales en una protección.'
+          - ''
+          - '#E2DF67¡Clickea para ver!'
+  'prote-tienda':
+      slot: 25
+      messages:
+      - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &fAbriendo menú..."
+      commands:
+      - protectionbuy
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWY2MmZiNTAwODhiNjVlOThmY2M5MWExODE2MjNlZjlhMGQ4MmM4OGZjMGUwZjdmNTdmZWVkZWEzNDg3MWFiNSJ9fX0='
+        name: '&fGuía &8» #FFFB60&lT#E2DF67&lI#E2DF67&lE#E2DF67&lN#FFFB60&lD#FFFB60&lA'
+        lore:
+          - '&8Menú de Tienda'
+          - ''
+          - ' &fAl interactuar con este icono'
+          - ' &fpodrás comprar'
+          - ' &fprotecciones.'
+          - ''
+          - '#E2DF67¡Clickea para ver!'

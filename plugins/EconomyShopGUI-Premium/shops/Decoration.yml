@@ -1,0 +1,1007 @@
+pages:
+  page1:
+    items:
+      '1':
+        material: black_stained_glass_pane
+      '2':
+        material: black_stained_glass_pane
+      '3':
+        material: black_stained_glass_pane
+      '4':
+        material: black_stained_glass_pane
+      '5':
+        material: black_stained_glass_pane
+      '6':
+        material: black_stained_glass_pane
+      '7':
+        material: black_stained_glass_pane
+      '8':
+        material: black_stained_glass_pane
+      '9':
+        material: black_stained_glass_pane
+      '10':
+        material: black_stained_glass_pane
+      '11':
+        material: NOTE_BLOCK
+        buy: 1250
+        sell: 38
+      '12':
+        material: FLOWER_POT
+        buy: 250
+        sell: 8
+      '13':
+        material: LADDER
+        buy: 150
+        sell: 5
+      '14':
+        material: NETHER_BRICK_FENCE
+        buy: 75
+        sell: 2
+      '15':
+        material: IRON_DOOR
+        buy: 3000
+        sell: 90
+      '16':
+        material: RED_BED
+        buy: 250
+        sell: 8
+      '17':
+        material: ITEM_FRAME
+        buy: 30
+        sell: 1
+      '18':
+        material: black_stained_glass_pane
+      '19':
+        material: black_stained_glass_pane
+      '20':
+        material: TORCH
+        buy: 12
+        sell: 0.6
+      '21':
+        material: IRON_BARS
+        buy: 125
+        sell: 4
+      '22':
+        material: SKELETON_SKULL
+        buy: 2500
+        sell: 75
+      '23':
+        material: ZOMBIE_HEAD
+        buy: 2500
+        sell: 75
+      '24':
+        material: FIREWORK_STAR
+        buy: 500
+        sell: 15
+      '25':
+        material: COCOA_BEANS
+        buy: 60
+        sell: 2
+      '26':
+        material: LAPIS_LAZULI
+        buy: 60
+        sell: 2
+      '27':
+        material: black_stained_glass_pane
+      '28':
+        material: black_stained_glass_pane
+      '29':
+        material: MAGENTA_CARPET
+        buy: 45
+        sell: 1
+      '30':
+        material: LIGHT_BLUE_CARPET
+        buy: 45
+        sell: 1
+      '31':
+        material: YELLOW_CARPET
+        buy: 45
+        sell: 1
+      '32':
+        material: LIME_CARPET
+        buy: 45
+        sell: 1
+      '33':
+        material: PINK_CARPET
+        buy: 45
+        sell: 1
+      '34':
+        material: GRAY_CARPET
+        buy: 45
+        sell: 1
+      '35':
+        material: LIGHT_GRAY_CARPET
+        buy: 45
+        sell: 1
+      '36':
+        material: black_stained_glass_pane
+      '37':
+        material: black_stained_glass_pane
+      '38':
+        material: BLUE_CARPET
+        buy: 45
+        sell: 1
+      '39':
+        material: BROWN_CARPET
+        buy: 45
+        sell: 1
+      '40':
+        material: GREEN_CARPET
+        buy: 45
+        sell: 1
+      '41':
+        material: RED_CARPET
+        buy: 45
+        sell: 1
+      '42':
+        material: BLACK_CARPET
+        buy: 45
+        sell: 1
+      '43':
+        material: BRICK_SLAB
+        buy: 75
+        sell: 2
+      '44':
+        material: OAK_LEAVES
+        buy: 30
+        sell: 1
+      '45':
+        material: black_stained_glass_pane
+  page2:
+    items:
+      '1':
+        material: black_stained_glass_pane
+      '2':
+        material: black_stained_glass_pane
+      '3':
+        material: black_stained_glass_pane
+      '4':
+        material: black_stained_glass_pane
+      '5':
+        material: black_stained_glass_pane
+      '6':
+        material: black_stained_glass_pane
+      '7':
+        material: black_stained_glass_pane
+      '8':
+        material: black_stained_glass_pane
+      '9':
+        material: black_stained_glass_pane
+      '10':
+        material: black_stained_glass_pane
+      '11':
+        material: SPRUCE_LEAVES
+        buy: 30
+        sell: 1
+      '12':
+        material: BIRCH_LEAVES
+        buy: 30
+        sell: 1
+      '13':
+        material: JUNGLE_LEAVES
+        buy: 30
+        sell: 1
+      '14':
+        material: ACACIA_LEAVES
+        buy: 30
+        sell: 1
+      '15':
+        material: DARK_OAK_LEAVES
+        buy: 40
+        sell: 1
+      '16':
+        material: MANGROVE_LEAVES
+        buy: 40
+        sell: 1
+      '17':
+        material: CHERRY_LEAVES
+        buy: 40
+        sell: 1
+      '18':
+        material: black_stained_glass_pane
+      '19':
+        material: black_stained_glass_pane
+      '20':
+        material: PALE_OAK_LEAVES
+        buy: 40
+        sell: 1
+      '21':
+        material: AZALEA_LEAVES
+        buy: 40
+        sell: 1
+      '22':
+        material: FLOWERING_AZALEA_LEAVES
+        buy: 50
+        sell: 2
+      '23':
+        material: GLASS
+        buy: 30
+        sell: 1
+      '24':
+        material: TINTED_GLASS
+        buy: 40
+        sell: 1
+      '25':
+        material: WHITE_STAINED_GLASS
+        buy: 50
+        sell: 2
+      '26':
+        material: LIGHT_GRAY_STAINED_GLASS
+        buy: 50
+        sell: 2
+      '27':
+        material: black_stained_glass_pane
+      '28':
+        material: black_stained_glass_pane
+      '29':
+        material: GRAY_STAINED_GLASS
+        buy: 50
+        sell: 2
+      '30':
+        material: BLACK_STAINED_GLASS
+        buy: 50
+        sell: 2
+      '31':
+        material: BROWN_STAINED_GLASS
+        buy: 50
+        sell: 2
+      '32':
+        material: RED_STAINED_GLASS
+        buy: 50
+        sell: 2
+      '33':
+        material: ORANGE_STAINED_GLASS
+        buy: 50
+        sell: 2
+      '34':
+        material: YELLOW_STAINED_GLASS
+        buy: 50
+        sell: 2
+      '35':
+        material: LIME_STAINED_GLASS
+        buy: 50
+        sell: 2
+      '36':
+        material: black_stained_glass_pane
+      '37':
+        material: black_stained_glass_pane
+      '38':
+        material: PINK_STAINED_GLASS
+        buy: 50
+        sell: 2
+      '39':
+        material: GREEN_STAINED_GLASS
+        buy: 50
+        sell: 2
+      '40':
+        material: CYAN_STAINED_GLASS
+        buy: 50
+        sell: 2
+      '41':
+        material: LIGHT_BLUE_STAINED_GLASS
+        buy: 50
+        sell: 2
+      '42':
+        material: BLUE_STAINED_GLASS
+        buy: 50
+        sell: 2
+      '43':
+        material: PURPLE_STAINED_GLASS
+        buy: 50
+        sell: 2
+      '44':
+        material: MAGENTA_STAINED_GLASS
+        buy: 50
+        sell: 2
+      '45':
+        material: black_stained_glass_pane
+  page3:
+    items:
+      '1':
+        material: black_stained_glass_pane
+      '2':
+        material: black_stained_glass_pane
+      '3':
+        material: black_stained_glass_pane
+      '4':
+        material: black_stained_glass_pane
+      '5':
+        material: black_stained_glass_pane
+      '6':
+        material: black_stained_glass_pane
+      '7':
+        material: black_stained_glass_pane
+      '8':
+        material: black_stained_glass_pane
+      '9':
+        material: black_stained_glass_pane
+      '10':
+        material: black_stained_glass_pane
+      '11':
+        material: GLASS_PANE
+        buy: 30
+        sell: 1
+      '12':
+        material: WHITE_STAINED_GLASS_PANE
+        buy: 40
+        sell: 1
+      '13':
+        material: LIGHT_GRAY_STAINED_GLASS_PANE
+        buy: 40
+        sell: 1
+      '14':
+        material: BROWN_STAINED_GLASS_PANE
+        buy: 40
+        sell: 1
+      '15':
+        material: RED_STAINED_GLASS_PANE
+        buy: 40
+        sell: 1
+      '16':
+        material: ORANGE_STAINED_GLASS_PANE
+        buy: 40
+        sell: 1
+      '17':
+        material: YELLOW_STAINED_GLASS_PANE
+        buy: 40
+        sell: 1
+      '18':
+        material: black_stained_glass_pane
+      '19':
+        material: black_stained_glass_pane
+      '20':
+        material: LIME_STAINED_GLASS_PANE
+        buy: 40
+        sell: 1
+      '21':
+        material: GREEN_STAINED_GLASS_PANE
+        buy: 40
+        sell: 1
+      '22':
+        material: MAGENTA_STAINED_GLASS_PANE
+        buy: 40
+        sell: 1
+      '23':
+        material: CYAN_STAINED_GLASS_PANE
+        buy: 40
+        sell: 1
+      '24':
+        material: LIGHT_BLUE_STAINED_GLASS_PANE
+        buy: 40
+        sell: 1
+      '25':
+        material: BLUE_STAINED_GLASS_PANE
+        buy: 40
+        sell: 1
+      '26':
+        material: PURPLE_STAINED_GLASS_PANE
+        buy: 40
+        sell: 1
+      '27':
+        material: black_stained_glass_pane
+      '28':
+        material: black_stained_glass_pane
+      '29':
+        material: PINK_STAINED_GLASS_PANE
+        buy: 40
+        sell: 1
+      '30':
+        material: OAK_HANGING_SIGN
+        buy: 75
+        sell: 2
+      '31':
+        material: SPRUCE_HANGING_SIGN
+        buy: 75
+        sell: 2
+      '32':
+        material: BIRCH_HANGING_SIGN
+        buy: 75
+        sell: 2
+      '33':
+        material: JUNGLE_HANGING_SIGN
+        buy: 75
+        sell: 2
+      '34':
+        material: ACACIA_HANGING_SIGN
+        buy: 75
+        sell: 2
+      '35':
+        material: DARK_OAK_HANGING_SIGN
+        buy: 100
+        sell: 3
+      '36':
+        material: black_stained_glass_pane
+      '37':
+        material: black_stained_glass_pane
+      '38':
+        material: MANGROVE_HANGING_SIGN
+        buy: 100
+        sell: 3
+      '39':
+        material: CHERRY_HANGING_SIGN
+        buy: 100
+        sell: 3
+      '40':
+        material: PALE_OAK_HANGING_SIGN
+        buy: 100
+        sell: 3
+      '41':
+        material: BAMBOO_HANGING_SIGN
+        buy: 100
+        sell: 3
+      '42':
+        material: CRIMSON_HANGING_SIGN
+        buy: 125
+        sell: 4
+      '43':
+        material: WARPED_HANGING_SIGN
+        buy: 125
+        sell: 4
+      '44':
+        material: CANDLE
+        buy: 60
+        sell: 2
+      '45':
+        material: black_stained_glass_pane
+  page4:
+    items:
+      '1':
+        material: black_stained_glass_pane
+      '2':
+        material: black_stained_glass_pane
+      '3':
+        material: black_stained_glass_pane
+      '4':
+        material: black_stained_glass_pane
+      '5':
+        material: black_stained_glass_pane
+      '6':
+        material: black_stained_glass_pane
+      '7':
+        material: black_stained_glass_pane
+      '8':
+        material: black_stained_glass_pane
+      '9':
+        material: black_stained_glass_pane
+      '10':
+        material: black_stained_glass_pane
+      '11':
+        material: WHITE_CANDLE
+        buy: 75
+        sell: 2
+      '12':
+        material: LIGHT_GRAY_CANDLE
+        buy: 75
+        sell: 2
+      '13':
+        material: GRAY_CANDLE
+        buy: 75
+        sell: 2
+      '14':
+        material: BLACK_CANDLE
+        buy: 75
+        sell: 2
+      '15':
+        material: BROWN_CANDLE
+        buy: 75
+        sell: 2
+      '16':
+        material: RED_CANDLE
+        buy: 75
+        sell: 2
+      '17':
+        material: ORANGE_CANDLE
+        buy: 75
+        sell: 2
+      '18':
+        material: black_stained_glass_pane
+      '19':
+        material: black_stained_glass_pane
+      '20':
+        material: YELLOW_CANDLE
+        buy: 75
+        sell: 2
+      '21':
+        material: LIME_CANDLE
+        buy: 75
+        sell: 2
+      '22':
+        material: GREEN_CANDLE
+        buy: 75
+        sell: 2
+      '23':
+        material: CYAN_CANDLE
+        buy: 75
+        sell: 2
+      '24':
+        material: LIGHT_BLUE_CANDLE
+        buy: 75
+        sell: 2
+      '25':
+        material: BLUE_CANDLE
+        buy: 75
+        sell: 2
+      '26':
+        material: PURPLE_CANDLE
+        buy: 75
+        sell: 2
+      '27':
+        material: black_stained_glass_pane
+      '28':
+        material: black_stained_glass_pane
+      '29':
+        material: MAGENTA_CANDLE
+        buy: 75
+        sell: 2
+      '30':
+        material: PINK_CANDLE
+        buy: 75
+        sell: 2
+      '31':
+        material: WHITE_BED
+        buy: 300
+        sell: 9
+      '32':
+        material: LIGHT_GRAY_BED
+        buy: 300
+        sell: 9
+      '33':
+        material: GRAY_BED
+        buy: 300
+        sell: 9
+      '34':
+        material: BLACK_BED
+        buy: 300
+        sell: 9
+      '35':
+        material: BROWN_BED
+        buy: 300
+        sell: 9
+      '36':
+        material: black_stained_glass_pane
+      '37':
+        material: black_stained_glass_pane
+      '38':
+        material: RED_BED
+        buy: 300
+        sell: 9
+      '39':
+        material: ORANGE_BED
+        buy: 300
+        sell: 9
+      '40':
+        material: YELLOW_BED
+        buy: 300
+        sell: 9
+      '41':
+        material: LIME_BED
+        buy: 300
+        sell: 9
+      '42':
+        material: GREEN_BED
+        buy: 300
+        sell: 9
+      '43':
+        material: CYAN_BED
+        buy: 300
+        sell: 9
+      '44':
+        material: LIGHT_BLUE_BED
+        buy: 300
+        sell: 9
+      '45':
+        material: black_stained_glass_pane
+  page5:
+    items:
+      '1':
+        material: black_stained_glass_pane
+      '2':
+        material: black_stained_glass_pane
+      '3':
+        material: black_stained_glass_pane
+      '4':
+        material: black_stained_glass_pane
+      '5':
+        material: black_stained_glass_pane
+      '6':
+        material: black_stained_glass_pane
+      '7':
+        material: black_stained_glass_pane
+      '8':
+        material: black_stained_glass_pane
+      '9':
+        material: black_stained_glass_pane
+      '10':
+        material: black_stained_glass_pane
+      '11':
+        material: BLUE_BED
+        buy: 300
+        sell: 9
+      '12':
+        material: PURPLE_BED
+        buy: 300
+        sell: 9
+      '13':
+        material: MAGENTA_BED
+        buy: 300
+        sell: 9
+      '14':
+        material: PINK_BED
+        buy: 300
+        sell: 9
+      '15':
+        material: SKELETON_SKULL
+        buy: 2500
+        sell: 75
+      '16':
+        material: ZOMBIE_HEAD
+        buy: 2500
+        sell: 75
+      '17':
+        material: CREEPER_HEAD
+        buy: 3000
+        sell: 90
+      '18':
+        material: black_stained_glass_pane
+      '19':
+        material: black_stained_glass_pane
+      '20':
+        material: PIGLIN_HEAD
+        buy: 3000
+        sell: 90
+      '21':
+        material: DRAGON_HEAD
+        buy: 5000
+        sell: 150
+      '22':
+        material: WHITE_DYE
+        buy: 50
+        sell: 2
+      '23':
+        material: LIGHT_GRAY_DYE
+        buy: 50
+        sell: 2
+      '24':
+        material: GRAY_DYE
+        buy: 50
+        sell: 2
+      '25':
+        material: BLACK_DYE
+        buy: 50
+        sell: 2
+      '26':
+        material: BROWN_DYE
+        buy: 50
+        sell: 2
+      '27':
+        material: black_stained_glass_pane
+      '28':
+        material: black_stained_glass_pane
+      '29':
+        material: RED_DYE
+        buy: 50
+        sell: 2
+      '30':
+        material: ORANGE_DYE
+        buy: 50
+        sell: 2
+      '31':
+        material: YELLOW_DYE
+        buy: 50
+        sell: 2
+      '32':
+        material: LIME_DYE
+        buy: 50
+        sell: 2
+      '33':
+        material: GREEN_DYE
+        buy: 50
+        sell: 2
+      '34':
+        material: CYAN_DYE
+        buy: 50
+        sell: 2
+      '35':
+        material: LIGHT_BLUE_DYE
+        buy: 50
+        sell: 2
+      '36':
+        material: black_stained_glass_pane
+      '37':
+        material: black_stained_glass_pane
+      '38':
+        material: BLUE_DYE
+        buy: 50
+        sell: 2
+      '39':
+        material: PURPLE_DYE
+        buy: 50
+        sell: 2
+      '40':
+        material: MAGENTA_DYE
+        buy: 50
+        sell: 2
+      '41':
+        material: PINK_DYE
+        buy: 50
+        sell: 2
+      '42':
+        material: WHITE_WOOL
+        buy: 100
+        sell: 3
+      '43':
+        material: LIGHT_GRAY_WOOL
+        buy: 100
+        sell: 3
+      '44':
+        material: GRAY_WOOL
+        buy: 100
+        sell: 3
+      '45':
+        material: black_stained_glass_pane
+  page6:
+    items:
+      '1':
+        material: black_stained_glass_pane
+      '2':
+        material: black_stained_glass_pane
+      '3':
+        material: black_stained_glass_pane
+      '4':
+        material: black_stained_glass_pane
+      '5':
+        material: black_stained_glass_pane
+      '6':
+        material: black_stained_glass_pane
+      '7':
+        material: black_stained_glass_pane
+      '8':
+        material: black_stained_glass_pane
+      '9':
+        material: black_stained_glass_pane
+      '10':
+        material: black_stained_glass_pane
+      '11':
+        material: BLACK_WOOL
+        buy: 100
+        sell: 3
+      '12':
+        material: BROWN_WOOL
+        buy: 100
+        sell: 3
+      '13':
+        material: RED_WOOL
+        buy: 100
+        sell: 3
+      '14':
+        material: ORANGE_WOOL
+        buy: 100
+        sell: 3
+      '15':
+        material: YELLOW_WOOL
+        buy: 100
+        sell: 3
+      '16':
+        material: LIME_WOOL
+        buy: 100
+        sell: 3
+      '17':
+        material: GREEN_WOOL
+        buy: 100
+        sell: 3
+      '18':
+        material: black_stained_glass_pane
+      '19':
+        material: black_stained_glass_pane
+      '20':
+        material: CYAN_WOOL
+        buy: 100
+        sell: 3
+      '21':
+        material: LIGHT_BLUE_WOOL
+        buy: 100
+        sell: 3
+      '22':
+        material: BLUE_WOOL
+        buy: 100
+        sell: 3
+      '23':
+        material: PURPLE_WOOL
+        buy: 100
+        sell: 3
+      '24':
+        material: MAGENTA_WOOL
+        buy: 100
+        sell: 3
+      '25':
+        material: PINK_WOOL
+        buy: 100
+        sell: 3
+      '26':
+        material: WHITE_TERRACOTTA
+        buy: 150
+        sell: 5
+      '27':
+        material: black_stained_glass_pane
+      '28':
+        material: black_stained_glass_pane
+      '29':
+        material: LIGHT_GRAY_TERRACOTTA
+        buy: 150
+        sell: 5
+      '30':
+        material: GRAY_TERRACOTTA
+        buy: 150
+        sell: 5
+      '31':
+        material: BLACK_TERRACOTTA
+        buy: 150
+        sell: 5
+      '32':
+        material: BROWN_TERRACOTTA
+        buy: 150
+        sell: 5
+      '33':
+        material: RED_TERRACOTTA
+        buy: 150
+        sell: 5
+      '34':
+        material: ORANGE_TERRACOTTA
+        buy: 150
+        sell: 5
+      '35':
+        material: YELLOW_TERRACOTTA
+        buy: 150
+        sell: 5
+      '36':
+        material: black_stained_glass_pane
+      '37':
+        material: black_stained_glass_pane
+      '38':
+        material: BLUE_TERRACOTTA
+        buy: 150
+        sell: 5
+      '39':
+        material: GREEN_TERRACOTTA
+        buy: 150
+        sell: 5
+      '40':
+        material: PURPLE_TERRACOTTA
+        buy: 150
+        sell: 5
+      '41':
+        material: LIME_TERRACOTTA
+        buy: 150
+        sell: 5
+      '42':
+        material: LIGHT_BLUE_TERRACOTTA
+        buy: 150
+        sell: 5
+      '43':
+        material: CYAN_TERRACOTTA
+        buy: 150
+        sell: 5
+      '44':
+        material: MAGENTA_TERRACOTTA
+        buy: 150
+        sell: 5
+      '45':
+        material: black_stained_glass_pane
+  page7:
+    items:
+      '1':
+        material: black_stained_glass_pane
+        buy: -1.0
+        sell: -1.0
+      '2':
+        material: black_stained_glass_pane
+        buy: -1.0
+        sell: -1.0
+      '3':
+        material: black_stained_glass_pane
+        buy: -1.0
+        sell: -1.0
+      '4':
+        material: black_stained_glass_pane
+        buy: -1.0
+        sell: -1.0
+      '5':
+        material: black_stained_glass_pane
+        buy: -1.0
+        sell: -1.0
+      '6':
+        material: black_stained_glass_pane
+        buy: -1.0
+        sell: -1.0
+      '7':
+        material: black_stained_glass_pane
+        buy: -1.0
+        sell: -1.0
+      '8':
+        material: black_stained_glass_pane
+        buy: -1.0
+        sell: -1.0
+      '9':
+        material: black_stained_glass_pane
+        buy: -1.0
+        sell: -1.0
+      '10':
+        material: black_stained_glass_pane
+        buy: -1.0
+        sell: -1.0
+      '11':
+        material: SPIRE_ARMOR_TRIM_SMITHING_TEMPLATE
+        buy: 250.0
+        sell: 5.0
+      '12':
+        material: EYE_ARMOR_TRIM_SMITHING_TEMPLATE
+        buy: 250.0
+        sell: 5.0
+      '13':
+        material: RIB_ARMOR_TRIM_SMITHING_TEMPLATE
+        buy: 250.0
+        sell: 5.0
+      '14':
+        material: SNOUT_ARMOR_TRIM_SMITHING_TEMPLATE
+        buy: 250.0
+        sell: 5.0
+      '15':
+        material: TIDE_ARMOR_TRIM_SMITHING_TEMPLATE
+        buy: 250.0
+        sell: 5.0
+      '16':
+        material: SILENCE_ARMOR_TRIM_SMITHING_TEMPLATE
+        buy: 250.0
+        sell: 5.0
+      '17':
+        material: WARD_ARMOR_TRIM_SMITHING_TEMPLATE
+        buy: 250.0
+        sell: 5.0
+      '18':
+        material: black_stained_glass_pane
+        buy: -1.0
+        sell: -1.0
+      '19':
+        material: black_stained_glass_pane
+        buy: -1.0
+        sell: -1.0
+      '20':
+        material: BOLT_ARMOR_TRIM_SMITHING_TEMPLATE
+        buy: 250.0
+        sell: 5.0
+      '21':
+        material: SENTRY_ARMOR_TRIM_SMITHING_TEMPLATE
+        buy: 250.0
+        sell: 5.0
+      '22':
+        material: VEX_ARMOR_TRIM_SMITHING_TEMPLATE
+        buy: 250.0
+        sell: 5.0
+      '23':
+        material: WILD_ARMOR_TRIM_SMITHING_TEMPLATE
+        buy: 250.0
+        sell: 5.0
+      '24':
+        material: COAST_ARMOR_TRIM_SMITHING_TEMPLATE
+        buy: 250.0
+        sell: 5.0
+      '25':
+        material: DUNE_ARMOR_TRIM_SMITHING_TEMPLATE
+        buy: 250.0
+        sell: 5.0
+      '26':
+        material: WAYFINDER_ARMOR_TRIM_SMITHING_TEMPLATE
+        buy: 250.0
+        sell: 5.0
+      '27':
+        material: black_stained_glass_pane
+        buy: -1.0
+        sell: -1.0
+      '28':
+        material: black_stained_glass_pane
+        buy: -1.0
+        sell: -1.0
+      '29':
+        material: SHAPER_ARMOR_TRIM_SMITHING_TEMPLATE
+        buy: 250.0
+        sell: 5.0

@@ -1,0 +1,7 @@
+17:29:13 | eladrix_011 -> INTEREST - 880000.00 [bank] Bank before-after: [8000000.00 -> 8000000.00] Vault before-after: [147.89ᴋ -> 147.89ᴋ]
+17:39:12 | eladrix_011 -> INTEREST - 880000.00 [bank] Bank before-after: [8000000.00 -> 8000000.00] Vault before-after: [147.89ᴋ -> 147.89ᴋ]
+17:49:13 | eladrix_011 -> INTEREST - 880000.00 [bank] Bank before-after: [8000000.00 -> 8000000.00] Vault before-after: [147.89ᴋ -> 147.89ᴋ]
+17:59:13 | eladrix_011 -> INTEREST - 880000.00 [bank] Bank before-after: [8000000.00 -> 8000000.00] Vault before-after: [147.89ᴋ -> 147.89ᴋ]
+20:19:13 | eladrix_011 -> INTEREST - 880000.00 [bank] Bank before-after: [8000000.00 -> 8000000.00] Vault before-after: [147.89ᴋ -> 147.89ᴋ]
+20:29:13 | eladrix_011 -> INTEREST - 880000.00 [bank] Bank before-after: [8000000.00 -> 8000000.00] Vault before-after: [139.89ᴋ -> 139.89ᴋ]
+22:59:14 | eladrix_011 -> INTEREST - 880000.00 [bank] Bank before-after: [8000000.00 -> 8000000.00] Vault before-after: [131.89ᴋ -> 131.89ᴋ]

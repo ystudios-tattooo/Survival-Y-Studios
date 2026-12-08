@@ -1,0 +1,22 @@
+location: pvp:18.455:183.000:-18.371
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&b&lWARP PVP'
+    height: 0.3
+  - content: '&f'
+    height: 0.3
+  - content: '&fAbajo podrás minar y hacer enfrentamientos'
+    height: 0.3
+  - content: '&fcontra otros jugadores.'
+    height: 0.3
+  - content: '&f'
+    height: 0.3
+  - content: '&a¡Tirate y explora!'
+    height: 0.3
+  actions: {}

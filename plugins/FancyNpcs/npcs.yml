@@ -1,0 +1,541 @@
+npcs:
+  dd2b93a0-b548-407e-ba95-da728d837a4e:
+    name: warps
+    creator: 00000000-0000-0000-0009-01fd6b2cedd0
+    displayName: '&#FFDC66¡&#F6D060C&#ECC45Al&#E3B855i&#D9AB4Fc &#C69343d&#C69343e&#C69343r&#C69343e&#C69343c&#C69343h&#C69343o
+      &#E3B855p&#F1CA5Da&#FFDC66r&#FFDC66a &#FFDC66a&#FFDC66b&#FFDC66r&#FFDC66i&#FFDC66r&#FFDC66!'
+    type: PLAYER
+    location:
+      world: hub
+      x: -1.4882040311962128
+      y: 99.0
+      z: 97.46666756196183
+      yaw: -142.82758
+      pitch: -0.4499722
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    skin:
+      mirrorSkin: false
+      identifier: Steven
+      variant: AUTO
+    actions:
+      RIGHT_CLICK:
+        '1':
+          action: player_command
+          value: warps
+  a3c5260e-4814-418b-8ba7-21663e52974f:
+    name: protes
+    creator: 00000000-0000-0000-0009-01fd6b2cedd0
+    displayName: '&#C6E95F¡&#C3E65BC&#BFE356l&#BCE052i&#B9DD4Ec &#B2D645d&#AED340e&#ABD03Cr&#ABD03Ce&#ABD03Cc&#ABD03Ch&#ABD03Co
+      &#ABD03Cp&#ABD03Ca&#ABD03Cr&#AED340a &#B5D949a&#B9DD4Eb&#BCE052r&#BFE356i&#C3E65Br&#C6E95F!'
+    type: PLAYER
+    location:
+      world: hub
+      x: 19.5
+      y: 100.0
+      z: 25.5
+      yaw: -179.2511
+      pitch: -2.8500001
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    skin:
+      mirrorSkin: false
+      identifier: FrenzySix
+      variant: AUTO
+    actions:
+      RIGHT_CLICK:
+        '1':
+          action: player_command
+          value: protecciones
+  40316677-2266-40ba-bb79-4f8f807037ab:
+    name: ah
+    creator: 00000000-0000-0000-0009-01fd6b2cedd0
+    displayName: '&#25A2EA¡&#259CE1C&#2596D8l&#2591CFi&#258BC5c &#257FB3d&#257FB3e&#257FB3r&#257FB3e&#257FB3c&#257FB3h&#257FB3o
+      &#2591CFp&#2599DCa&#25A2EAr&#25A2EAa &#25A2EAa&#25A2EAb&#25A2EAr&#25A2EAi&#25A2EAr&#25A2EA!'
+    type: PLAYER
+    location:
+      world: hub
+      x: 8.540689978159993
+      y: 99.0
+      z: 60.48633550420486
+      yaw: 159.14886
+      pitch: -3.4499733
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    skin:
+      mirrorSkin: false
+      identifier: Raxion
+      variant: AUTO
+    actions:
+      RIGHT_CLICK:
+        '1':
+          action: player_command
+          value: ah
+  36951947-efa0-42bc-b730-54a90e45f1c3:
+    name: menu
+    creator: 00000000-0000-0000-0009-01fd6b2cedd0
+    displayName: '&#EAFA52¡&#E4F353C&#DEED54l&#D8E654i&#D2DF55c &#C6D257d&#C0CB57e&#BAC558r&#B4BE59e&#B4BE59c&#B4BE59h&#B4BE59o
+      &#B4BE59p&#B4BE59a&#B4BE59r&#B4BE59a &#BAC558c&#C0CB57o&#C6D257m&#CCD956e&#D2DF55n&#D8E654z&#DEED54a&#E4F353r&#EAFA52!'
+    type: PLAYER
+    location:
+      world: hub
+      x: 9.5
+      y: 100.0
+      z: 35.5
+      yaw: -177.15118
+      pitch: -1.9500175
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    skin:
+      mirrorSkin: false
+      identifier: gen5glokk
+      variant: AUTO
+    actions:
+      RIGHT_CLICK:
+        '1':
+          action: player_command
+          value: menu
+  89f8b687-d5f1-4c58-acab-bd602087f504:
+    name: rewards
+    creator: 00000000-0000-0000-0009-01fd6b2cedd0
+    displayName: '&#FF31E9¡&#F431DFC&#E830D4l&#DD30CAi&#D12FC0c &#BA2EABd&#BA2EABe&#BA2EABr&#BA2EABe&#BA2EABc&#BA2EABh&#BA2EABo
+      &#DD30CAp&#EE30DAa&#FF31E9r&#FF31E9a &#FF31E9a&#FF31E9b&#FF31E9r&#FF31E9i&#FF31E9r&#FF31E9!'
+    type: PLAYER
+    location:
+      world: hub
+      x: 23.463108914169876
+      y: 99.0
+      z: 75.48611366106125
+      yaw: 130.92256
+      pitch: -3.1500053
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    skin:
+      mirrorSkin: false
+      identifier: FlyRider774
+      variant: AUTO
+    actions:
+      RIGHT_CLICK:
+        '1':
+          action: player_command
+          value: rewards
+  1c9b025c-9b08-4dba-805d-d4b5e0f17363:
+    name: playtime
+    creator: 00000000-0000-0000-0009-01fd6b2cedd0
+    displayName: '&#7D1FFF¡&#7F25FFC&#822BFEl&#8431FEi&#8737FEc &#8B42FDd&#8E48FCe&#904EFCr&#904EFCe&#904EFCc&#904EFCh&#904EFCo
+      &#904EFCp&#904EFCa&#904EFCr&#8E48FCa &#893CFDa&#8737FEb&#8431FEr&#822BFEi&#7F25FFr&#7D1FFF!'
+    type: PLAYER
+    location:
+      world: hub
+      x: -18.5
+      y: 100.0
+      z: 25.5
+      yaw: 178.64883
+      pitch: -1.2000092
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    skin:
+      mirrorSkin: false
+      variant: AUTO
+      identifier: YeironMC
+    actions:
+      RIGHT_CLICK:
+        '1':
+          action: player_command
+          value: play-time
+  a7f1a1fc-e646-4c76-b3c4-ec71abb56131:
+    name: guia
+    creator: 00000000-0000-0000-0009-01fd6b2cedd0
+    displayName: '&#4089D9¡&#3E86D4C&#3C82CFl&#3A7FCAi&#387BC5c &#3374BBd&#3171B6e&#2F6DB1r&#2D6AACe&#2D6AACc&#2C6AACh&#2C69ACo
+      &#2B69ACp&#2A69ACa&#2A68ACr&#2968ACa &#2C6CB1c&#2E6FB6o&#3173BBm&#3377C0e&#367AC5n&#387ECAz&#3B82CFa&#3D85D4r&#4089D9!'
+    type: PLAYER
+    location:
+      world: hub
+      x: -8.516057232851374
+      y: 100.0
+      z: 35.58194358477411
+      yaw: -179.7013
+      pitch: -1.9499617
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    skin:
+      mirrorSkin: false
+      identifier: Ocelotl5
+      variant: AUTO
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: guia
+  58832c38-d35b-4a51-93f1-a942d1656064:
+    name: shop
+    creator: 00000000-0000-0000-0009-01fd6b2cedd0
+    displayName: '&#EAA740¡&#E5A33EC&#E09F3Cl&#DB9B3Ai&#D69838c &#CB9034d&#C68C32e&#C18830r&#C18830e&#C18830c&#C18830h&#C18830o
+      &#C18830p&#C18830a&#C18830r&#C68C32a &#D09436a&#D69838b&#DB9B3Ar&#E09F3Ci&#E5A33Er&#EAA740!'
+    type: PLAYER
+    location:
+      world: hub
+      x: -13.5
+      y: 100.0
+      z: 30.5
+      yaw: -179.70142
+      pitch: 1.9500259
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    skin:
+      mirrorSkin: false
+      variant: AUTO
+      identifier: tw0bd
+    actions:
+      RIGHT_CLICK:
+        '1':
+          action: player_command
+          value: shop
+  397c8529-e9c6-4e1a-a494-796a7ba8de20:
+    name: rango
+    creator: 00000000-0000-0000-0009-01fd6b2cedd0
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: hub
+      x: -31.515172484886378
+      y: 98.0
+      z: 53.5497044000866
+      yaw: -64.97717
+      pitch: -2.5500124
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    skin:
+      mirrorSkin: true
+    actions:
+      ANY_CLICK:
+        '1':
+          action: message
+          value: '&#C4B5FD&lY&#A78BFA&lS&#8B5CF6&lT&#7C3AED&lU&#6D28D9&lD&#7C3AED&lI&#A78BFA&lO&#C4B5FD&lS
+            &8»&r https://discord.gg/6mB5MqmEz4'
+  5a83ae5c-9a16-461b-bd45-800ae942c7a7:
+    name: friends
+    creator: c6f75528-a126-32b7-bf9a-55d7e52d16ce
+    displayName: '&#2885EC¡&#287FE0C&#277AD5l&#2774C9i&#276FBEc &#2664A7d&#265E9Be&#265E9Br&#265E9Be&#265E9Bc&#265E9Bh&#265E9Bo
+      &#2768AFp&#2772C4a&#287BD8r&#2885ECa &#2885ECa&#2885ECg&#2885ECr&#2885ECe&#2885ECg&#2885ECa&#2885ECr&#2885EC!'
+    type: PLAYER
+    location:
+      world: hub
+      x: -47.37862456258339
+      y: 98.0
+      z: 63.388467629245966
+      yaw: -94.527405
+      pitch: -1.3500075
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    skin:
+      mirrorSkin: false
+      variant: AUTO
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: friends
+  39440e5b-54cf-4852-be01-5abbc509a81e:
+    name: kits
+    creator: 67d2cce2-6970-4a9b-9a8b-68fd8800438b
+    displayName: '&#E95FBF¡&#E45CBBC&#DF58B6l&#DA55B2i&#D552ADc &#CB4BA4d&#C647A0e&#C1449Br&#C1449Be&#C1449Bc&#C1449Bh&#C1449Bo
+      &#C1449Bp&#C1449Ba&#C1449Br&#C1479Ca &#C04C9Da&#C04F9Db&#BF519Er&#BF549Ei&#BE569Fr&#BE599F!'
+    type: PLAYER
+    location:
+      world: hub
+      x: 14.5
+      y: 100.0
+      z: 30.5
+      yaw: -178.42781
+      pitch: 0.29998815
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    skin:
+      mirrorSkin: false
+      identifier: Hwa_1001
+      variant: AUTO
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: kits
+  1389b064-80e8-4786-9c19-f2bdac06c0b5:
+    name: Clanes
+    creator: 67d2cce2-6970-4a9b-9a8b-68fd8800438b
+    displayName: '&#F6D237¡&#F2CF39C&#EECD3Cl&#EACA3Ei&#E7C841c &#DFC245d&#DBC048e&#D7BD4Ar&#D7BD4Ae&#D7BD4Ac&#D7BD4Ah&#D7BD4Ao
+      &#D7BD4Ap&#D7BD4Aa&#D7BD4Ar&#DBC048a &#E3C543a&#E7C841b&#EACA3Er&#EECD3Ci&#F2CF39r&#F6D237!'
+    type: PLAYER
+    location:
+      world: hub
+      x: 14.468765313467935
+      y: 99.0
+      z: 10.44069061294431
+      yaw: 43.191284
+      pitch: -7.9500175
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    skin:
+      mirrorSkin: false
+      variant: AUTO
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: clans
+  45f83dcb-61a0-4afd-970c-979129ba8ac7:
+    name: Tags
+    creator: 67d2cce2-6970-4a9b-9a8b-68fd8800438b
+    displayName: '&#FF0000¡&#FF1500C&#FF2900l&#FF3E00i&#FF5200c &#FF8510d&#FEA420e&#FEC230r&#FDE140e&#FDFF50c&#C4FF3Dh&#8CFE29o
+      &#1AFD02p&#15E134a&#10C466r&#0CA899a &#026FFDa&#284BFDb&#4F26FDr&#7502FDi&#7502FDr&#7502FD!'
+    type: PLAYER
+    location:
+      world: hub
+      x: -13.751914335433485
+      y: 99.0
+      z: 10.51273225835001
+      yaw: -48.158722
+      pitch: -1.6500201
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    skin:
+      mirrorSkin: false
+      identifier: zooma8924
+      variant: AUTO
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: tags
+  1c02d439-8022-47f1-9a56-09fe3d84c252:
+    name: Rankup
+    creator: 67d2cce2-6970-4a9b-9a8b-68fd8800438b
+    displayName: '&#FC1A1A¡C&#F32222li&#E92A2Ac &#E03232de&#E03232re&#E03232ch&#E03232o
+      &#EE2626pa&#FC1A1Ara&#FC1A1A a&#FC1A1Abr&#FC1A1Air&#FC1A1A!'
+    type: PLAYER
+    location:
+      world: hub
+      x: 0.5
+      y: 99.0
+      z: 42.5
+      yaw: -179.85112
+      pitch: -6.450015
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    skin:
+      mirrorSkin: false
+      identifier: p0datek_
+      variant: AUTO
+    actions:
+      ANY_CLICK:
+        '1':
+          action: message
+          value: '&#840AFF&lS&#8319EE&lO&#8228DC&lU&#8137CB&lL&#8137CB&lC&#8137CB&lR&#8228DC&lA&#8319EE&lF&#840AFF&lT
+            &8»&r Esta opción se encuentra en desarrollo.'
+  c8c8126c-4917-46ec-9757-2640d9b97c2a:
+    name: Trabajos
+    creator: 67d2cce2-6970-4a9b-9a8b-68fd8800438b
+    displayName: '&#91C4EE¡&#7DAFD9C&#699BC3l&#5586AEi&#5586AEc &#5586AEd&#5586AEe&#699BC3r&#7DAFD9e&#91C4EEc&#91C4EEh&#91C4EEo
+      &#91C4EEp&#91C4EEa&#91C4EEr&#91C4EEa &#91C4EEa&#91C4EEb&#91C4EEr&#91C4EEi&#91C4EEr&#91C4EE!'
+    type: PLAYER
+    location:
+      world: hub
+      x: 32.33013317978116
+      y: 98.0
+      z: 104.64107535056553
+      yaw: 134.84906
+      pitch: -3.6000144
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    skin:
+      mirrorSkin: false
+      identifier: ItsVortual
+      variant: AUTO
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: jobs
+  1fbed10d-66a2-40d0-9c41-72a2ac68ab6e:
+    name: fishsell
+    creator: 67d2cce2-6970-4a9b-9a8b-68fd8800438b
+    displayName: '&#25A2EA¡&#33A8EBC&#41AEECl&#50B4EEi&#5EB9EFc &#7AC5F1d&#7AC5F1e&#7AC5F1r&#7AC5F1e&#7AC5F1c&#7AC5F1h&#7AC5F1o
+      &#50B4EEp&#3AABECa&#25A2EAr&#25A2EAa &#25A2EAa&#25A2EAb&#25A2EAr&#25A2EAi&#25A2EAr&#25A2EA!'
+    type: PLAYER
+    location:
+      world: hub
+      x: -74.98738054569361
+      y: 100.0
+      z: 113.20970027730259
+      yaw: -51.794434
+      pitch: 0.14997986
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    skin:
+      mirrorSkin: false
+      identifier: DERCIARZ
+      variant: AUTO
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: pesca sellall
+  de9857ca-c7d3-4aef-96bb-08d3541bba73:
+    name: tiendacoins
+    creator: 67d2cce2-6970-4a9b-9a8b-68fd8800438b
+    displayName: '&#E1FF54¡&#DBF755C&#D5F055l&#CFE856i&#C8E157c &#BCD258d&#B6CA59e&#B6CA59r&#B6CA59e&#B6CA59c&#B6CA59h&#B6CA59o
+      &#C1D758p&#CCE557a&#D6F255r&#E1FF54a &#E1FF54c&#E1FF54o&#E1FF54m&#E1FF54p&#E1FF54r&#E1FF54a&#E1FF54r&#E1FF54!'
+    type: PLAYER
+    location:
+      world: pvp
+      x: -23.627150825710682
+      y: 101.0
+      z: -25.490629651769126
+      yaw: -90.272835
+      pitch: -1.6458855
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    skin:
+      mirrorSkin: false
+      variant: AUTO
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: coins

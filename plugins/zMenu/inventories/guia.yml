@@ -1,0 +1,97 @@
+name: '     &8☠ &8Guía del &lServidor &r&8☠'
+size: 45
+items:
+  '0':
+    item:
+      material: BLACK_STAINED_GLASS_PANE
+      name: '&f'
+    slots:
+    - 0-8
+    - 9-17
+    - 16-19
+    - 20-21
+    - 22-23
+    - 19-20
+    - 25-26
+    - 27-35
+    - 36-39
+    - 24-24
+    - 40-45
+  'info':
+      slot: 19
+      messages:
+      - "#C4B5FD&lY#A78BFA&lS#8B5CF6&lT#7C3AED&lU#6D28D9&lD#7C3AED&lI#A78BFA&lO#C4B5FD&lS &8»&r &fhttps://discord.gg/6mB5MqmEz4"
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmJiMzJhZTcxNDAwODRlYzAwMmJmOTRhYTMyYTA3NDA0YjQ5MmVmNGQ4YjllZjA3ZTE3ZmZhNmUzZmJmYzIwMCJ9fX0='
+        name: '&fGuía &8» #25A2EA&lI#45B2F1&lN#65C2F8&lF#85D2FF&lO#85D2FF&lR#85D2FF&lM#55BAF5&lA#25A2EA&lC#25A2EA&lI#25A2EA&lÓ#25A2EA&lN'
+        lore:
+          - '&8Menú de Guía'
+          - ''
+          - ' &fBienvenido(a) &#C4B5FD%player%&f a &#A78BFA&lYSTUDIOS'
+          - ' '
+          - '&7| &fVersión 1.21x'
+          - '&7| &fPvp Activo'
+          - ''
+          - '#85D2FF¡Clic para acceder al discord!'
+  'reglas':
+      slot: 21
+      messages:
+      - "#C4B5FD&lY#A78BFA&lS#8B5CF6&lT#7C3AED&lU#6D28D9&lD#7C3AED&lI#A78BFA&lO#C4B5FD&lS &8»&r Obtén más información en: &fhttps://discord.gg/6mB5MqmEz4"
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzJlYmJkYjE4ZDc0NzI4MWI1NDYyZjg1N2VlOTg0Njc1YTM5ZDVhMDI3NDQ0NmEyMmY2NjI2NGE1M2QyYjAzNCJ9fX0='
+        name: '&fGuiá &8» #25A2EA&lR#85D2FF&lE#85D2FF&lG#85D2FF&lL#25A2EA&lA#25A2EA&lS'
+        lore:
+          - '&8Menú de Guía'
+          - ''
+          - ' &fA continuación podrás observar'
+          - ' &fy leer las reglas básicas del servidor.'
+          - ' '
+          - '&7| &fProhibido usar hacks, autoclick, macros o cualquier programa que otorgue ventaja.'
+          - '&7| &fEstá prohibido ayudar o formar equipo para romper las reglas.'
+          - '&7| &fEl mal uso del chat (toxicidad, spam, flood, engaños o publicidad externa) será sancionado.'
+          - '&7| &fMensajes ofensivos, discriminatorios, políticos o contra usuarios/staff no están permitidos.'
+          - '&7| &fEvitar sanciones con multicuentas resultará en baneo de IP y sanción duplicada.'
+          - ''
+          - '&f¡El incumplimiento de estas normas será sancionado por el staff!'
+          - ''
+          - '#85D2FF¡Clic para acceder al discord!'
+  'economia':
+      slot: 23
+      messages:
+      - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r Pon a prueba tu creatividad y crea tu propia forma de ganar dinero."
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWZkMTA4MzgzZGZhNWIwMmU4NjYzNTYwOTU0MTUyMGU0ZTE1ODk1MmQ2OGMxYzhmOGYyMDBlYzdlODg2NDJkIn19fQ=='
+        name: '&fGuía &8» #25A2EA&lE#55BAF5&lC#85D2FF&lO#85D2FF&lN#85D2FF&lO#25A2EA&lM#25A2EA&lÍ#25A2EA&lA'
+        lore:
+          - '&8Menú de Guía'
+          - ''
+          - ' &fA continuación podrás observar'
+          - ' &fy leer trucos para obtener dinero.'
+          - ' '
+          - '&7| &fUsa &e/jobs&f y consigue trabajos.'
+          - '&7| &fTradea con otros jugadores.'
+          - '&7| &fUsa &e/ah&f y subasta tus objetos.'
+          - '&7| &fColoca cofres de venta y crea tiendas.'
+          - '&7| &fUsa &e/bank&f y haz crecer tu dinero.'
+          - ''
+          - '#85D2FF¡Clic para más!'
+  'comandos':
+      slot: 25
+      messages:
+      - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r ¡Existen millones de comandos que probar!"
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDBkNWE0ZWJhMTQwY2JiMzRkNDVlNDBkNjJkZDNmN2U2NTg0YjJhYjBiNDE1NWEwYmNjNjAzZDVkNzUwZjc5MyJ9fX0='
+        name: '&fGuía &8» #25A2EA&lC#55BAF5&lO#85D2FF&lM#85D2FF&lA#85D2FF&lN#25A2EA&lD#25A2EA&lO#25A2EA&lS'
+        lore:
+          - '&8Menú de Guía'
+          - ''
+          - ' &fA continuación podrás observar'
+          - ' &flos comandos más utiles del servidor.'
+          - ' '
+          - '&7| &fUsa el comando &e/menu&f (Abre el menú principal del servidor).'
+          - '&7| &fUsa el comando &e/warps&f (Abre el menú de teletransportes del servidor).'
+          - '&7| &fUsa el comando &e/guia&f (Abre el menú de guía principal del servidor).'
+          - '&7| &fUsa el comando &e/spawn&f (Hazte tp al spawn del servidor).'
+          - '&7| &fUsa el comando &e/proteccionesbuy&f (Informate sobre el funcionamiento de las piedras de protección).'
+          - ''
+          - '#85D2FF¡Clic y desarrolla tu creatividad sin límite!'

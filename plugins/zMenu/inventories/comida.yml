@@ -1,0 +1,270 @@
+name: '   &8☠ &8Intercambio de &lComida &r&8☠'
+size: 45
+items:
+  '0':
+    item:
+      material: BLACK_STAINED_GLASS_PANE
+      name: '&f'
+    slots:
+    - 0-8
+    - 9-10
+    - 16-19
+    - 19-20
+    - 25-26
+    - 27-35
+    - 36-39
+    - 22-22
+    - 24-24
+    - 14-14
+    - 12-12
+    - 40-45
+  'manzanaoro':
+    slot: 11
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "180"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 180"
+    - "give %player% golden_apple 4"
+    item:
+      material: GOLDEN_APPLE
+      name: "&fMANZANA DE &e&lORO (X4)"
+      lore: 
+      - "&8(Item Intercambio)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      -  " &fen el inventario."
+      -  ""
+      -  " &e&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e180 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: GOLDEN_APPLE
+        name: "&fMANZANA DE &e&lORO (X4)"
+        lore: 
+        - "&8(Item Intercambio)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        -  " &fen el inventario."
+        -  ""
+        -  " &e&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e180 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'manzanaoroencantada':
+    slot: 13
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "600"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 600"
+    - "give %player% enchanted_golden_apple 2"
+    item:
+      material: ENCHANTED_GOLDEN_APPLE
+      name: "&fMANZANA DE &e&lORO ENCANTADA (X2)"
+      lore: 
+      - "&8(Item Intercambio)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      -  " &fen el inventario."
+      -  ""
+      -  " &e&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e600 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: ENCHANTED_GOLDEN_APPLE
+        name: "&fMANZANA DE &e&lORO ENCANTADA (X2)"
+        lore: 
+        - "&8(Item Intercambio)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        -  " &fen el inventario."
+        -  ""
+        -  " &e&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e600 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'zanahoria':
+    slot: 15
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "78"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 78"
+    - "give %player% golden_carrot 6"
+    item:
+      material: GOLDEN_CARROT
+      name: "&fZANAHORIA DE &e&lORO (X6)"
+      lore: 
+      - "&8(Item Intercambio)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      -  " &fen el inventario."
+      -  ""
+      -  " &e&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e78 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: GOLDEN_CARROT
+        name: "&fZANAHORIA DE &e&lORO (X6)"
+        lore: 
+        - "&8(Item Intercambio)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        -  " &fen el inventario."
+        -  ""
+        -  " &e&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e78 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'filete':
+    slot: 21
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "40"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 40"
+    - "give %player% cooked_beef 4"
+    item:
+      material: COOKED_BEEF
+      name: "&fFILETE ASADO &e&l(X4)"
+      lore: 
+      - "&8(Item Intercambio)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      -  " &fen el inventario."
+      -  ""
+      -  " &e&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e40 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: COOKED_BEEF
+        name: "&fFILETE ASADO &e&l(X4)"
+        lore: 
+        - "&8(Item Intercambio)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        -  " &fen el inventario."
+        -  ""
+        -  " &e&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e40 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'chuleta':
+    slot: 23
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "40"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 40"
+    - "give %player% cooked_porkchop 4"
+    item:
+      material: COOKED_PORKCHOP
+      name: "&fCHULETA DE CERDO &e&l(X8)"
+      lore: 
+      - "&8(Item Intercambio)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      -  " &fen el inventario."
+      -  ""
+      -  " &e&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e40 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: COOKED_PORKCHOP
+        name: "&fCHULETA DE CERDO &e&l(X8)"
+        lore: 
+        - "&8(Item Intercambio)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        -  " &fen el inventario."
+        -  ""
+        -  " &e&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e40 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'volver':
+      slot: 36
+      consoleCommands:
+      - "zmenu open zmenu:tiendacoins %player%"
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWMxNDYwMGFjZTUwNjk1YzdjOWJjZjA5ZTQyYWZkOWY1M2M5ZTIwZGFhMTUyNGM5NWRiNDE5N2RkMzExNjQxMiJ9fX0='
+        name: '&fRegresar &8» #EA3131&lV#AC2929&lO#AC2929&lL#AC2929&lV#EA3131&lE#EA3131&lR'
+        lore:
+          - '&8Acceso directo'
+          - ''
+          - ' &fAl interactuar con este icono'
+          - ' &fse abrirá el menú'
+          - ' &fde teletransportes.'
+          - ' '
+          - '#AC2929¡Clic para abrir!'

@@ -1,0 +1,984 @@
+#Create as many tags as you want here.
+#Just make sure you FOLLOW the format.
+#Tags will appear in the same order.
+Tags:
+  Alemania:
+    Material: CUSTOM_HEAD
+    Custom-model-data: 0
+    Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWU3ODk5YjQ4MDY4NTg2OTdlMjgzZjA4NGQ5MTczZmU0ODc4ODY0NTM3NzQ2MjZiMjRiZDhjZmVjYzc3YjNmIn19fQ=="
+    Tag: "#212121&lɢ#FF3838&lᴇ#FFE55A&lʀ"
+    Displayname: "&7País: #212121A#602828l#a02e2ee#df3535m#ff513da#ff8247n#ffb450i#ffe55aa "
+    Permission: "none"
+    Price: 100000
+    Lore:
+      Locked:
+      - "&7"
+      - "&7 Tag: #212121&lɢ#FF3838&lᴇ#FFE55A&lʀ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000 ⛃ "
+      - "&7"
+      - "&#F2C7FB  ✎ &fEstado: &#FB3838Bloqueado ⚠"
+      - "&7"
+      Unlocked:
+      - "&7"
+      - "&7 Tag: #212121&lɢ#FF3838&lᴇ#FFE55A&lʀ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000 ⛃ "
+      - "&7"
+      - "&#AFFD7F  ✎ &fEstado: &#FBEE45Disponible ☁"
+      - "&7"
+      Selected:
+      - "&7"
+      - "&7 Tag: #212121&lɢ#FF3838&lᴇ#FFE55A&lʀ "
+      - ""
+      - "&#F2C7FB  ✎ &fEstado: &#5BFB1ASeleccionado ✔ &7"
+      - ""
+    No-permission-message: "#DE3A3A¡No tienes permisos para usar este tag! ✘"
+    Not-enough-money-message: "&f¡Necesitas &x&9&6&f&d&a&0$100.000 ⛃ &fpara comprar este tag!"
+  Andorra:
+    Material: CUSTOM_HEAD
+    Custom-model-data: 0
+    Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWE1OTgyMmZlZjUyYzRhOWJhOTYwZWZlMWQyZjZmNWZiN2Q3MGU1ZTgyNzkyZmM2NjhhMTZlMjk2ZjJjM2FmNCJ9fX0="
+    Tag: "#364AFF&lᴀɴ#FDF654&lᴅᴏ#FD243E&lʀʀᴀ"
+    Displayname: "&7País: #3b5affA#7c88cdn#bcb79ad#fde568o#fea451r#fe6339r#ff2222a "
+    Permission: "none"
+    Price: 100000
+    Lore:
+      Locked:
+      - "&7"
+      - "&7 Tag: #364AFF&lᴀɴ#FDF654&lᴅᴏ#FD243E&lʀʀᴀ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000 ⛃ "
+      - "&7"
+      - "&#F2C7FB  ✎ &fEstado: &#FB3838Bloqueado ⚠"
+      - "&7"
+      Unlocked:
+      - "&7"
+      - "&7 Tag: #364AFF&lᴀɴ#FDF654&lᴅᴏ#FD243E&lʀʀᴀ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000 ⛃ "
+      - "&7"
+      - "&#AFFD7F  ✎ &fEstado: &#FBEE45Disponible ☁"
+      - "&7"
+      Selected:
+      - "&7"
+      - "&7 Tag: #364AFF&lᴀɴ#FDF654&lᴅᴏ#FD243E&lʀʀᴀ "
+      - ""
+      - "&#F2C7FB  ✎ &fEstado: &#5BFB1ASeleccionado ✔ &7"
+      - ""
+    No-permission-message: "#DE3A3A¡No tienes permisos para usar este tag! ✘"
+    Not-enough-money-message: "&f¡Necesitas &x&9&6&f&d&a&0$100.000 ⛃ &fpara comprar este tag!"
+  Argentina:
+    Material: CUSTOM_HEAD
+    Custom-model-data: 0
+    Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjZkMDMzZGM1ZjY3NWFkNTFiYzA2YzdhMTk0OWMzNWExZDM3ZTQ4YTJlMWMyNzg5YzJjZjdkMzBlYzU4ZjMyYyJ9fX0="
+    Tag: "&x&7&d&c&8&f&f&lᴀ&f&lʀ&x&7&d&c&8&f&f&lɢ"
+    Displayname: "&7País: #78ffffA#99ffffr#bbfefeg#dcfefee#fdfdfdn#dcfefet#bbfefei#99ffffn#78ffffa "
+    Permission: "none"
+    Price: 100000
+    Lore:
+      Locked:
+      - "&7"
+      - "&7 Tag: &x&7&d&c&8&f&f&lᴀ&f&lʀ&x&7&d&c&8&f&f&lɢ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000 ⛃ "
+      - "&7"
+      - "&#F2C7FB  ✎ &fEstado: &#FB3838Bloqueado ⚠"
+      - "&7"
+      Unlocked:
+      - "&7"
+      - "&7 Tag: &x&7&d&c&8&f&f&lᴀ&f&lʀ&x&7&d&c&8&f&f&lɢ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000 ⛃ "
+      - "&7"
+      - "&#AFFD7F  ✎ &fEstado: &#FBEE45Disponible ☁"
+      - "&7"
+      Selected:
+      - "&7"
+      - "&7 Tag: &x&7&d&c&8&f&f&lᴀ&f&lʀ&x&7&d&c&8&f&f&lɢ "
+      - ""
+      - "&#F2C7FB  ✎ &fEstado: &#5BFB1ASeleccionado ✔ &7"
+      - ""
+    No-permission-message: "#DE3A3A¡No tienes permisos para usar este tag! ✘"
+    Not-enough-money-message: "&f¡Necesitas &x&9&6&f&d&a&0$100.000 ⛃ &fpara comprar este tag!"
+  Bolivia:
+    Material: CUSTOM_HEAD
+    Custom-model-data: 0
+    Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmQyYzlmOTg2MThjZDVmN2RiZjBjMWE1NGVlMDk0NzQ2NjJiNzEzYjVhYTI2NWM4NWVmYmZjNDY0MThlOTE1In19fQ=="
+    Tag: "&x&f&f&1&f&5&5&lʙ#FCFF69&lᴏ#6FCC43&lʟ"
+    Displayname: "&7País: #ff333fB#fb7750o#f8bb62l#f4ff73i#e3ff60v#d1ff4ei#c0ff3ba "
+    Permission: "none"
+    Price: 100000
+    Lore:
+      Locked:
+      - "&7"
+      - "&7 Tag: &x&f&f&1&f&5&5&lʙ#FCFF69&lᴏ#6FCC43&lʟ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000 ⛃ "
+      - "&7"
+      - "&#F2C7FB  ✎ &fEstado: &#FB3838Bloqueado ⚠"
+      - "&7"
+      Unlocked:
+      - "&7"
+      - "&7 Tag: &x&f&f&1&f&5&5&lʙ#FCFF69&lᴏ#6FCC43&lʟ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000 ⛃ "
+      - "&7"
+      - "&#AFFD7F  ✎ &fEstado: &#FBEE45Disponible ☁"
+      - "&7"
+      Selected:
+      - "&7"
+      - "&7 Tag: &x&f&f&1&f&5&5&lʙ#FCFF69&lᴏ#6FCC43&lʟ "
+      - ""
+      - "&#F2C7FB  ✎ &fEstado: &#5BFB1ASeleccionado ✔ &7"
+      - ""
+    No-permission-message: "#DE3A3A¡No tienes permisos para usar este tag! ✘"
+    Not-enough-money-message: "&f¡Necesitas &x&9&6&f&d&a&0$100.000 ⛃ &fpara comprar este tag!"
+  Brasil:
+    Material: CUSTOM_HEAD
+    Custom-model-data: 0
+    Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWE0NjQ3NWQ1ZGNjODE1ZjZjNWYyODU5ZWRiYjEwNjExZjNlODYxYzBlYjE0ZjA4ODE2MWIzYzBjY2IyYjBkOSJ9fX0="
+    Tag: "&x&4&9&9&b&2&2&lʙ&x&3&9&3&6&e&0&lʀ&x&f&f&e&5&5&e&lᴀ"
+    Displayname: "&7País: #c0ff3bB#d5ff51r#eaff68a#eaff68s#d5ff51i#c0ff3bl "
+    Permission: "none"
+    Price: 100000
+    Lore:
+      Locked:
+      - "&7"
+      - "&7 Tag: &x&4&9&9&b&2&2&lʙ&x&3&9&3&6&e&0&lʀ&x&f&f&e&5&5&e&lᴀ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000 ⛃ "
+      - "&7"
+      - "&#F2C7FB  ✎ &fEstado: &#FB3838Bloqueado ⚠"
+      - "&7"
+      Unlocked:
+      - "&7"
+      - "&7 Tag: &x&4&9&9&b&2&2&lʙ&x&3&9&3&6&e&0&lʀ&x&f&f&e&5&5&e&lᴀ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000 ⛃ "
+      - "&7"
+      - "&#AFFD7F  ✎ &fEstado: &#FBEE45Disponible ☁"
+      - "&7"
+      Selected:
+      - "&7"
+      - "&7 Tag: &x&4&9&9&b&2&2&lʙ&x&3&9&3&6&e&0&lʀ&x&f&f&e&5&5&e&lᴀ "
+      - ""
+      - "&#F2C7FB  ✎ &fEstado: &#5BFB1ASeleccionado ✔ &7"
+      - ""
+    No-permission-message: "#DE3A3A¡No tienes permisos para usar este tag! ✘"
+    Not-enough-money-message: "&f¡Necesitas &x&9&6&f&d&a&0$100.000 ⛃ &fpara comprar este tag!"
+  Canada:
+    Material: CUSTOM_HEAD
+    Custom-model-data: 0
+    Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjI0MWE2OTdmNmRmYjFjNTdjZGEzMjdiYWE2NzMyYTc4MjhjMzk4YmU0ZWJmZGJkMTY2YzIzMmJjYWUyYiJ9fX0="
+    Tag: "#FF3838&lᴄ&f&lᴀ#FF3838&lɴ"
+    Displayname: "&7País: #ff3838C#ff8888a#ffd7d7n#ffd7d7a#ff8888d#ff3838á "
+    Permission: "none"
+    Price: 100000
+    Lore:
+      Locked:
+      - "&7"
+      - "&7 Tag: #FF3838&lᴄ&f&lᴀ#FF3838&lɴ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000 ⛃ "
+      - "&7"
+      - "&#F2C7FB  ✎ &fEstado: &#FB3838Bloqueado ⚠"
+      - "&7"
+      Unlocked:
+      - "&7"
+      - "&7 Tag: #FF3838&lᴄ&f&lᴀ#FF3838&lɴ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000 ⛃ "
+      - "&7"
+      - "&#AFFD7F  ✎ &fEstado: &#FBEE45Disponible ☁"
+      - "&7"
+      Selected:
+      - "&7"
+      - "&7 Tag: #FF3838&lᴄ&f&lᴀ#FF3838&lɴ "
+      - ""
+      - "&#F2C7FB  ✎ &fEstado: &#5BFB1ASeleccionado ✔ &7"
+      - ""
+    No-permission-message: "#DE3A3A¡No tienes permisos para usar este tag! ✘"
+    Not-enough-money-message: "&f¡Necesitas &x&9&6&f&d&a&0$100.000 ⛃ &fpara comprar este tag!"
+  Chile:
+    Material: CUSTOM_HEAD
+    Custom-model-data: 0
+    Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTAzNTk0YzBjMTE2YjA1ZDc1NjA2MGEyMjM5ODM3NzQ3ODg4NzMyMjY5MzVkOTYyNzExYmMzZTI1ODQ2ZGM2YiJ9fX0="
+    Tag: "&#4351cc&lᴄ&#99a5e5&lʜ&#eef9fd&lɪ&#f78c9c&lʟ&#ff1f3a&lᴇ"
+    Displayname: "&7País: #5e65ffC#afb2ffh#ffffffi#ffaaafl#ff555fe "
+    Permission: "none"
+    Price: 100000
+    Lore:
+      Locked:
+      - "&7"
+      - "&7 Tag: &#4351cc&lᴄ&#99a5e5&lʜ&#eef9fd&lɪ&#f78c9c&lʟ&#ff1f3a&lᴇ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000 ⛃ "
+      - "&7"
+      - "&#F2C7FB  ✎ &fEstado: &#FB3838Bloqueado ⚠"
+      - "&7"
+      Unlocked:
+      - "&7"
+      - "&7 Tag: &#4351cc&lᴄ&#99a5e5&lʜ&#eef9fd&lɪ&#f78c9c&lʟ&#ff1f3a&lᴇ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000 ⛃ "
+      - "&7"
+      - "&#AFFD7F  ✎ &fEstado: &#FBEE45Disponible ☁"
+      - "&7"
+      Selected:
+      - "&7"
+      - "&7 Tag: &#4351cc&lᴄ&#99a5e5&lʜ&#eef9fd&lɪ&#f78c9c&lʟ&#ff1f3a&lᴇ "
+      - ""
+      - "&#F2C7FB  ✎ &fEstado: &#5BFB1ASeleccionado ✔ &7"
+      - ""
+    No-permission-message: "#DE3A3A¡No tienes permisos para usar este tag! ✘"
+    Not-enough-money-message: "&f¡Necesitas &x&9&6&f&d&a&0$100.000 ⛃ &fpara comprar este tag!"
+  Colombia:
+    Material: CUSTOM_HEAD
+    Custom-model-data: 0
+    Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzcyMTIwYjlmZTc3ZDc3MGIyNTRiMzljN2JlOWIxY2VjY2VmNmFkZmU3YTVjYzY4OWFiMWZkMjNlM2MifX19"
+    Tag: "#FFEC41&lᴄ#4351CC&lᴏ#FF1F3A&lʟ"
+    Displayname: "&7País: #ffe86eC#d1c397o#a39dc1l#7578eao#7561e5m#a35ab2b#d1527ei#ff4b4ba "
+    Permission: "none"
+    Price: 100000
+    Lore:
+      Locked:
+      - "&7"
+      - "&7 Tag: #FFEC41&lᴄ#4351CC&lᴏ#FF1F3A&lʟ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000 ⛃ "
+      - "&7"
+      - "&#F2C7FB  ✎ &fEstado: &#FB3838Bloqueado ⚠"
+      - "&7"
+      Unlocked:
+      - "&7"
+      - "&7 Tag: #FFEC41&lᴄ#4351CC&lᴏ#FF1F3A&lʟ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000 ⛃ "
+      - "&7"
+      - "&#AFFD7F  ✎ &fEstado: &#FBEE45Disponible ☁"
+      - "&7"
+      Selected:
+      - "&7"
+      - "&7 Tag: #FFEC41&lᴄ#4351CC&lᴏ#FF1F3A&lʟ "
+      - ""
+      - "&#F2C7FB  ✎ &fEstado: &#5BFB1ASeleccionado ✔ &7"
+      - ""
+    No-permission-message: "#DE3A3A¡No tienes permisos para usar este tag! ✘"
+    Not-enough-money-message: "&f¡Necesitas &x&9&6&f&d&a&0$100.000 ⛃ &fpara comprar este tag!"
+  Costa_rica:
+    Material: CUSTOM_HEAD
+    Custom-model-data: 0
+    Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzkxNGVmNTI0MmRkMzRiZWJhZjlkZTVjZjE5OWViODg1NGZjZmY0ZjdjNTg2OWQyMzgyMzMxZDQwYjVlZWE3NCJ9fX0="
+    Tag: "#364AFF&lᴄ&f&lʀ#FD243E&lᴄ"
+    Displayname: "&7País: #4f6bffC#7b90ffo#a7b5ffs#d3dafft#ffffffa #ffcfd5R#ffa0abi#ff7081c#ff4057a "
+    Permission: "none"
+    Price: 100000
+    Lore:
+      Locked:
+      - "&7"
+      - "&7 Tag: #364AFF&lᴄ&f&lʀ#FD243E&lᴄ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000 ⛃ "
+      - "&7"
+      - "&#F2C7FB  ✎ &fEstado: &#FB3838Bloqueado ⚠"
+      - "&7"
+      Unlocked:
+      - "&7"
+      - "&7 Tag: #364AFF&lᴄ&f&lʀ#FD243E&lᴄ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000 ⛃ "
+      - "&7"
+      - "&#AFFD7F  ✎ &fEstado: &#FBEE45Disponible ☁"
+      - "&7"
+      Selected:
+      - "&7"
+      - "&7 Tag: #364AFF&lᴄ&f&lʀ#FD243E&lᴄ "
+      - ""
+      - "&#F2C7FB  ✎ &fEstado: &#5BFB1ASeleccionado ✔ &7"
+      - ""
+    No-permission-message: "#DE3A3A¡No tienes permisos para usar este tag! ✘"
+    Not-enough-money-message: "&f¡Necesitas &x&9&6&f&d&a&0$100.000 ⛃ &fpara comprar este tag!"
+  Ecuador:
+    Material: CUSTOM_HEAD
+    Custom-model-data: 0
+    Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzI4NjliNTVhNDAxYzg3ZmI5M2MzNmEyZDJlNzRlYTRkZDcyMjU0MmFiMGZjM2MwZGJmOTUxMTc3MzI1MTQ1NSJ9fX0="
+    Tag: "#FFEC41&lᴇ#4351CC&lᴄ#FF1F3A&lᴜ"
+    Displayname: "&7País: #ffe86eE#c9bc9ec#9491cfu#5e65ffa#945cc3d#c95487o#ff4b4br "
+    Permission: "none"
+    Price: 100000
+    Lore:
+      Locked:
+      - "&7"
+      - "&7 Tag: #FFEC41&lᴇ#4351CC&lᴄ#FF1F3A&lᴜ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000 ⛃ "
+      - "&7"
+      - "&#F2C7FB  ✎ &fEstado: &#FB3838Bloqueado ⚠"
+      - "&7"
+      Unlocked:
+      - "&7"
+      - "&7 Tag: #FFEC41&lᴇ#4351CC&lᴄ#FF1F3A&lᴜ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000 ⛃ "
+      - "&7"
+      - "&#AFFD7F  ✎ &fEstado: &#FBEE45Disponible ☁"
+      - "&7"
+      Selected:
+      - "&7"
+      - "&7 Tag: #FFEC41&lᴇ#4351CC&lᴄ#FF1F3A&lᴜ "
+      - ""
+      - "&#F2C7FB  ✎ &fEstado: &#5BFB1ASeleccionado ✔ &7"
+      - ""
+    No-permission-message: "#DE3A3A¡No tienes permisos para usar este tag! ✘"
+    Not-enough-money-message: "&f¡Necesitas &x&9&6&f&d&a&0$100.000 ⛃ &fpara comprar este tag!"
+  El_salvador:
+    Material: CUSTOM_HEAD
+    Custom-model-data: 0
+    Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDk3ZmQ2MDgyMTAzNzA0ZGMzYzIwNWQyYmM1NTZlOTdhYmVhOGRlMWQ2MTk5NDRmMDhkMGJiY2FmYWVjZjEwYyJ9fX0="
+    Tag: "#82DAFF&ls&f&lʟ#82DAFF&lᴠ"
+    Displayname: "&7País: #82daffE#9ee2ffl #baeaffS#d5f3ffa#f1fbffl#f1fbffv#d5f3ffa#baeaffd#9ee2ffo#82daffr "
+    Permission: "none"
+    Price: 100000
+    Lore:
+      Locked:
+      - "&7"
+      - "&7 Tag: #82DAFF&ls&f&lʟ#82DAFF&lᴠ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000 ⛃ "
+      - "&7"
+      - "&#F2C7FB  ✎ &fEstado: &#FB3838Bloqueado ⚠"
+      - "&7"
+      Unlocked:
+      - "&7"
+      - "&7 Tag: #82DAFF&ls&f&lʟ#82DAFF&lᴠ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000 ⛃ "
+      - "&7"
+      - "&#AFFD7F  ✎ &fEstado: &#FBEE45Disponible ☁"
+      - "&7"
+      Selected:
+      - "&7"
+      - "&7 Tag: #82DAFF&ls&f&lʟ#82DAFF&lᴠ "
+      - ""
+      - "&#F2C7FB  ✎ &fEstado: &#5BFB1ASeleccionado ✔ &7"
+      - ""
+    No-permission-message: "#DE3A3A¡No tienes permisos para usar este tag! ✘"
+    Not-enough-money-message: "&f¡Necesitas &x&9&6&f&d&a&0$100.000 ⛃ &fpara comprar este tag!"  
+  España:
+    Material: CUSTOM_HEAD
+    Custom-model-data: 0
+    Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzJiZDQ1MjE5ODMzMDllMGFkNzZjMWVlMjk4NzQyODc5NTdlYzNkOTZmOGQ4ODkzMjRkYThjODg3ZTQ4NWVhOCJ9fX0="
+    Tag: "&c&lᴇ&e&ls&c&lᴘ"
+    Displayname: "&7País: #ff4438E#ff894es#ffce63p#ffce63a#ff894eñ#ff4438a "
+    Permission: "none"
+    Price: 100000
+    Lore:
+      Locked:
+      - "&7"
+      - "&7 Tag: &c&lᴇ&e&ls&c&lᴘ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000 ⛃ "
+      - "&7"
+      - "&#F2C7FB  ✎ &fEstado: &#FB3838Bloqueado ⚠"
+      - "&7"
+      Unlocked:
+      - "&7"
+      - "&7 Tag: &c&lᴇ&e&ls&c&lᴘ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000 ⛃ "
+      - "&7"
+      - "&#AFFD7F  ✎ &fEstado: &#FBEE45Disponible ☁"
+      - "&7"
+      Selected:
+      - "&7"
+      - "&7 Tag: &c&lᴇ&e&ls&c&lᴘ "
+      - ""
+      - "&#F2C7FB  ✎ &fEstado: &#5BFB1ASeleccionado ✔ &7"
+      - ""
+    No-permission-message: "#DE3A3A¡No tienes permisos para usar este tag! ✘"
+    Not-enough-money-message: "&f¡Necesitas &x&9&6&f&d&a&0$100.000 ⛃ &fpara comprar este tag!"
+  Estados_unidos:
+    Material: CUSTOM_HEAD
+    Custom-model-data: 0
+    Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODM3ZmM4NDFhZDIwNjA4ZTc2MWQ0MTMxOTEyM2NkYjU1ODU2YTBlYmMzODA0NzAzODU2ZTVkODZhMTM1MzQ1In19fQ=="
+    Tag: "#4351CC&lᴜ&f&ls#CC333C&lᴀ"
+    Displayname: "&7País: #4f6bffE#6c84ffs#8a9cfft#a7b5ffa#c4ceffd#e2e6ffo#ffffffs #ffdfe3U#ffbfc7n#ffa0abi#ff808fd#ff6073o#ff4057s "
+    Permission: "none"
+    Price: 100000
+    Lore:
+      Locked:
+      - "&7"
+      - "&7 Tag: #4351CC&lᴜ&f&ls#CC333C&lᴀ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000 ⛃ "
+      - "&7"
+      - "&#F2C7FB  ✎ &fEstado: &#FB3838Bloqueado ⚠"
+      - "&7"
+      Unlocked:
+      - "&7"
+      - "&7 Tag: #4351CC&lᴜ&f&ls#CC333C&lᴀ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000 ⛃ "
+      - "&7"
+      - "&#AFFD7F  ✎ &fEstado: &#FBEE45Disponible ☁"
+      - "&7"
+      Selected:
+      - "&7"
+      - "&7 Tag: #4351CC&lᴜ&f&ls#CC333C&lᴀ "
+      - ""
+      - "&#F2C7FB  ✎ &fEstado: &#5BFB1ASeleccionado ✔ &7"
+      - ""
+    No-permission-message: "#DE3A3A¡No tienes permisos para usar este tag! ✘"
+    Not-enough-money-message: "&f¡Necesitas &x&9&6&f&d&a&0$100.000 ⛃ &fpara comprar este tag!"
+  Francia:
+    Material: CUSTOM_HEAD
+    Custom-model-data: 0
+    Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTEyNjlhMDY3ZWUzN2U2MzYzNWNhMWU3MjNiNjc2ZjEzOWRjMmRiZGRmZjk2YmJmZWY5OWQ4YjM1Yzk5NmJjIn19fQ=="
+    Tag: "#3840FF&lғ&f&lʀ#FF3838&lᴀ"
+    Displayname: "&7País: #3840ffF#7a80ffr#bdbfffa#ffffffn#ffbdbdc#ff7a7ai#ff3838a "
+    Permission: "none"
+    Price: 100000
+    Lore:
+      Locked:
+      - "&7"
+      - "&7 Tag: #3840FF&lғ&f&lʀ#FF3838&lᴀ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000.000 ⛃ "
+      - "&7"
+      - "&#F2C7FB  ✎ &fEstado: &#FB3838Bloqueado ⚠"
+      - "&7"
+      Unlocked:
+      - "&7"
+      - "&7 Tag: #3840FF&lғ&f&lʀ#FF3838&lᴀ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000.000 ⛃ "
+      - "&7"
+      - "&#AFFD7F  ✎ &fEstado: &#FBEE45Disponible ☁"
+      - "&7"
+      Selected:
+      - "&7"
+      - "&7 Tag: #3840FF&lғ&f&lʀ#FF3838&lᴀ "
+      - ""
+      - "&#F2C7FB  ✎ &fEstado: &#5BFB1ASeleccionado ✔ &7"
+      - ""
+    No-permission-message: "#DE3A3A¡No tienes permisos para usar este tag! ✘"
+    Not-enough-money-message: "&f¡Necesitas &x&9&6&f&d&a&0$100.000.000 ⛃ &fpara comprar este tag!"  
+  Guatemala:
+    Material: CUSTOM_HEAD
+    Custom-model-data: 0
+    Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjA4YTY5MTc2N2NmZjY0NTM1OTg2MTM0MGNiODYwY2JhN2M0OTgwNDIyMDQ1NzlmOTZkMDY1YmNlYmRmY2U5NCJ9fX0="
+    Tag: "#4CCCBD&lɢ&f&lᴜ#4CCCBD&lᴛ"
+    Displayname: "&7País: #6effcbG#92ffd8u#b7ffe5a#dbfff2t#ffffffe#dbfff2m#b7ffe5a#92ffd8l#6effcba "
+    Permission: "none"
+    Price: 100000
+    Lore:
+      Locked:
+      - "&7"
+      - "&7 Tag: #4CCCBD&lɢ&f&lᴜ#4CCCBD&lᴛ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000.000 ⛃ "
+      - "&7"
+      - "&#F2C7FB  ✎ &fEstado: &#FB3838Bloqueado ⚠"
+      - "&7"
+      Unlocked:
+      - "&7"
+      - "&7 Tag: #4CCCBD&lɢ&f&lᴜ#4CCCBD&lᴛ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000.000 ⛃ "
+      - "&7"
+      - "&#AFFD7F  ✎ &fEstado: &#FBEE45Disponible ☁"
+      - "&7"
+      Selected:
+      - "&7"
+      - "&7 Tag: #4CCCBD&lɢ&f&lᴜ#4CCCBD&lᴛ "
+      - ""
+      - "&#F2C7FB  ✎ &fEstado: &#5BFB1ASeleccionado ✔ &7"
+      - ""
+    No-permission-message: "#DE3A3A¡No tienes permisos para usar este tag! ✘"
+    Not-enough-money-message: "&f¡Necesitas &x&9&6&f&d&a&0$100.000.000 ⛃ &fpara comprar este tag!"
+  Honduras:
+    Material: CUSTOM_HEAD
+    Custom-model-data: 0
+    Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWE3ZjVjY2VjNzU3ODgxZGNjNjZmZmE3NzU1NzE0MDRjNmU1ODUyYmE5MGRjNzY3MmYyZjVhODkzZTc2OGVhYyJ9fX0="
+    Tag: "#5260D9&lʜ&f&lᴏ#5260D9&lɴ"
+    Displayname: "&7País: #6993ffH#94b2ffo#bfd1ffn#eaf0ffd#eaf0ffu#bfd1ffr#94b2ffa#6993ffs "
+    Permission: "none"
+    Price: 100000
+    Lore:
+      Locked:
+      - "&7"
+      - "&7 Tag: #5260D9&lʜ&f&lᴏ#5260D9&lɴ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000.000 ⛃ "
+      - "&7"
+      - "&#F2C7FB  ✎ &fEstado: &#FB3838Bloqueado ⚠"
+      - "&7"
+      Unlocked:
+      - "&7"
+      - "&7 Tag: #5260D9&lʜ&f&lᴏ#5260D9&lɴ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000.000 ⛃ "
+      - "&7"
+      - "&#AFFD7F  ✎ &fEstado: &#FBEE45Disponible ☁"
+      - "&7"
+      Selected:
+      - "&7"
+      - "&7 Tag: #5260D9&lʜ&f&lᴏ#5260D9&lɴ "
+      - ""
+      - "&#F2C7FB  ✎ &fEstado: &#5BFB1ASeleccionado ✔ &7"
+      - ""
+    No-permission-message: "&c¡No tienes permisos para usar este tag!"
+    Not-enough-money-message: "&c¡Necesitas &a1 BILLÓN &cpara comprar este TAG!"  
+  Inglaterra:
+    Material: CUSTOM_HEAD
+    Custom-model-data: 0
+    Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmVlNWM4NTBhZmJiN2Q4ODQzMjY1YTE0NjIxMWFjOWM2MTVmNzMzZGNjNWE4ZTIxOTBlNWMyNDdkZWEzMiJ9fX0="
+    Tag: "&f&lɪ#FF3838&lɴ&f&lɢ"
+    Displayname: "&7País: #ffffffI#ffd3d3n#ffa7a7g#ff7a7al#ff4e4ea#ff4e4et#ff7a7ae#ffa7a7r#ffd3d3r#ffffffa "
+    Permission: "none"
+    Price: 100000
+    Lore:
+      Locked:
+      - "&7"
+      - "&7 Tag: &f&lɪ#FF3838&lɴ&f&lɢ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000.000 ⛃ "
+      - "&7"
+      - "&#F2C7FB  ✎ &fEstado: &#FB3838Bloqueado ⚠"
+      - "&7"
+      Unlocked:
+      - "&7"
+      - "&7 Tag: &f&lɪ#FF3838&lɴ&f&lɢ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000.000 ⛃ "
+      - "&7"
+      - "&#AFFD7F  ✎ &fEstado: &#FBEE45Disponible ☁"
+      - "&7"
+      Selected:
+      - "&7"
+      - "&7 Tag: &f&lɪ#FF3838&lɴ&f&lɢ "
+      - ""
+      - "&#F2C7FB  ✎ &fEstado: &#5BFB1ASeleccionado ✔ &7"
+      - ""
+    No-permission-message: "&c¡No tienes permisos para usar este tag!"
+    Not-enough-money-message: "&c¡Necesitas &a1 BILLÓN &cpara comprar este TAG!"      
+  Italia:
+    Material: CUSTOM_HEAD
+    Custom-model-data: 0
+    Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODVjZTg5MjIzZmE0MmZlMDZhZDY1ZDhkNDRjYTQxMmFlODk5YzgzMTMwOWQ2ODkyNGRmZTBkMTQyZmRiZWVhNCJ9fX0="
+    Tag: "#92FF4F&lɪ&f&lᴛ#FF3838&lᴀ"
+    Displayname: "&7País: #92ff4fI#beff95t#e9ffdca#ffd7d7l#ff8888i#ff3838a "
+    Permission: "none"
+    Price: 100000
+    Lore:
+      Locked:
+      - "&7"
+      - "&7 Tag: #92FF4F&lɪ&f&lᴛ#FF3838&lᴀ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000.000 ⛃ "
+      - "&7"
+      - "&#F2C7FB  ✎ &fEstado: &#FB3838Bloqueado ⚠"
+      - "&7"
+      Unlocked:
+      - "&7"
+      - "&7 Tag: #92FF4F&lɪ&f&lᴛ#FF3838&lᴀ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000.000 ⛃ "
+      - "&7"
+      - "&#AFFD7F  ✎ &fEstado: &#FBEE45Disponible ☁"
+      - "&7"
+      Selected:
+      - "&7"
+      - "&7 Tag: #92FF4F&lɪ&f&lᴛ#FF3838&lᴀ "
+      - ""
+      - "&#F2C7FB  ✎ &fEstado: &#5BFB1ASeleccionado ✔ &7"
+      - ""
+    No-permission-message: "&c¡No tienes permisos para usar este tag!"
+    Not-enough-money-message: "&c¡Necesitas &a1 BILLÓN &cpara comprar este TAG!"    
+  Jamaica:
+    Material: CUSTOM_HEAD
+    Custom-model-data: 0
+    Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjNhMTdlYTNhZTIzNTY0NDE1YzdhNzBiNDQ3YzA1NGJkNzVkM2NjODY2MmFjM2ZlZTg2OThiNTQwYjJiNjU4NCJ9fX0="
+    Tag: "#A6FF4D&lᴊ#FFE55C&lᴀ#252525&lᴍ"
+    Displayname: "&7País: #a6ff4dJ#c4f652a#e1ee57m#ffe55ca#b6a54ai#6e6537c#252525a "
+    Permission: "none"
+    Price: 100000
+    Lore:
+      Locked:
+      - "&7"
+      - "&7 Tag: #A6FF4D&lᴊ#FFE55C&lᴀ#252525&lᴍ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000.000 ⛃ "
+      - "&7"
+      - "&#F2C7FB  ✎ &fEstado: &#FB3838Bloqueado ⚠"
+      - "&7"
+      Unlocked:
+      - "&7"
+      - "&7 Tag: #A6FF4D&lᴊ#FFE55C&lᴀ#252525&lᴍ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000.000 ⛃ "
+      - "&7"
+      - "&#AFFD7F  ✎ &fEstado: &#FBEE45Disponible ☁"
+      - "&7"
+      Selected:
+      - "&7"
+      - "&7 Tag: #A6FF4D&lᴊ#FFE55C&lᴀ#252525&lᴍ "
+      - ""
+      - "&#F2C7FB  ✎ &fEstado: &#5BFB1ASeleccionado ✔ &7"
+      - ""
+    No-permission-message: "&c¡No tienes permisos para usar este tag!"
+    Not-enough-money-message: "&c¡Necesitas &a1 BILLÓN &cpara comprar este TAG!"  
+  Mexico:
+    Material: CUSTOM_HEAD
+    Custom-model-data: 0
+    Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2E5NzFiZmNmMzNiNDM5ODIxYjRlNWYwYzg2Y2Q2MTQzNWNkM2UwYzgxOWUzNWRkOTc3NGVmMDM5OWYxMzJiIn19fQ=="
+    Tag: "#89D959&lᴍ&f&lᴇ#FF3D3D&lx"
+    Displayname: "&7País: #b8ff5eM#d4ff9eé#f1ffdfx#ffdae3i#ff91acc#ff4874o "
+    Permission: "none"
+    Price: 100000
+    Lore:
+      Locked:
+      - "&7"
+      - "&7 Tag: #89D959&lᴍ&f&lᴇ#FF3D3D&lx "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000.000 ⛃ "
+      - "&7"
+      - "&#F2C7FB  ✎ &fEstado: &#FB3838Bloqueado ⚠"
+      - "&7"
+      Unlocked:
+      - "&7"
+      - "&7 Tag: #89D959&lᴍ&f&lᴇ#FF3D3D&lx "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000.000 ⛃ "
+      - "&7"
+      - "&#AFFD7F  ✎ &fEstado: &#FBEE45Disponible ☁"
+      - "&7"
+      Selected:
+      - "&7"
+      - "&7 Tag: #89D959&lᴍ&f&lᴇ#FF3D3D&lx "
+      - ""
+      - "&#F2C7FB  ✎ &fEstado: &#5BFB1ASeleccionado ✔ &7"
+      - ""
+    No-permission-message: "#DE3A3A¡No tienes permisos para usar este tag! ✘"
+    Not-enough-money-message: "&f¡Necesitas &x&9&6&f&d&a&0$100.000.000 ⛃ &fpara comprar este tag!"
+  nicaragua:
+    Material: CUSTOM_HEAD
+    Custom-model-data: 0
+    Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGZmOWI5MGJmM2RmOTFhNDdjNzgyMTVhYWUxZDA3ZDU4OTk5YWEyMjlhMjU2M2VjM2UyODc1M2M0N2RmMTMwOSJ9fX0="
+    Tag: "#26A68F&lɴ&f&lɪ#26A68F&lᴄ"
+    Displayname: "&7País: #6effcbN#92ffd8i#b7ffe5c#dbfff2a#ffffffr#dbfff2a#b7ffe5g#92ffd8u#6effcba "
+    Permission: "none"
+    Price: 100000
+    Lore:
+      Locked:
+      - "&7"
+      - "&7 Tag: #26A68F&lɴ&f&lɪ#26A68F&lᴄ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000.000 ⛃ "
+      - "&7"
+      - "&#F2C7FB  ✎ &fEstado: &#FB3838Bloqueado ⚠"
+      - "&7"
+      Unlocked:
+      - "&7"
+      - "&7 Tag: #26A68F&lɴ&f&lɪ#26A68F&lᴄ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000.000 ⛃ "
+      - "&7"
+      - "&#AFFD7F  ✎ &fEstado: &#FBEE45Disponible ☁"
+      - "&7"
+      Selected:
+      - "&7"
+      - "&7 Tag: #26A68F&lɴ&f&lɪ#26A68F&lᴄ "
+      - ""
+      - "&#F2C7FB  ✎ &fEstado: &#5BFB1ASeleccionado ✔ &7"
+      - ""
+    No-permission-message: "#DE3A3A¡No tienes permisos para usar este tag! ✘"
+    Not-enough-money-message: "&f¡Necesitas &x&9&6&f&d&a&0$100.000.000 ⛃ &fpara comprar este tag!"
+  panama:
+    Material: CUSTOM_HEAD
+    Custom-model-data: 0
+    Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjRiOGRhODNhODVmMTFlYjc0ZTc2MDg0YTZkNjQwODRhM2RkNWRhY2FhM2E5NzIxZTNhZjJjYWQ4OGVlZjcifX19"
+    Tag: "&#eef9fd&lᴘ&#f4a4b1&lᴀ&#fa4f64&lɴ&#dc3065&lᴀ&#9b49b2&lᴍ&#5a61ff&lᴀ"
+    Displayname: "&7País: #ffffffP#ffb3bca#ff6679n#df4579a#9e50bcm#5d5affá "
+    Permission: "none"
+    Price: 100000
+    Lore:
+      Locked:
+      - "&7"
+      - "&7 Tag: &#eef9fd&lᴘ&#f4a4b1&lᴀ&#fa4f64&lɴ&#dc3065&lᴀ&#9b49b2&lᴍ&#5a61ff&lᴀ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000.000 ⛃ "
+      - "&7"
+      - "&#F2C7FB  ✎ &fEstado: &#FB3838Bloqueado ⚠"
+      - "&7"
+      Unlocked:
+      - "&7"
+      - "&7 Tag: &#eef9fd&lᴘ&#f4a4b1&lᴀ&#fa4f64&lɴ&#dc3065&lᴀ&#9b49b2&lᴍ&#5a61ff&lᴀ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000.000 ⛃ "
+      - "&7"
+      - "&#AFFD7F  ✎ &fEstado: &#FBEE45Disponible ☁"
+      - "&7"
+      Selected:
+      - "&7"
+      - "&7 Tag: &#eef9fd&lᴘ&#f4a4b1&lᴀ&#fa4f64&lɴ&#dc3065&lᴀ&#9b49b2&lᴍ&#5a61ff&lᴀ "
+      - ""
+      - "&#F2C7FB  ✎ &fEstado: &#5BFB1ASeleccionado ✔ &7"
+      - ""
+    No-permission-message: "#DE3A3A¡No tienes permisos para usar este tag! ✘"
+    Not-enough-money-message: "&f¡Necesitas &x&9&6&f&d&a&0$100.000.000 ⛃ &fpara comprar este tag!"
+  paraguay:
+    Material: CUSTOM_HEAD
+    Custom-model-data: 0
+    Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODE3OGRlNjkxYjUwOGQ2MjQ5MTA5ZmM1NGFmNmZiYTQ5YmFhODM3N2FkMzcwNjEyZWQ2MTdkNzdkZDZhZDU4OCJ9fX0="
+    Tag: "#FF333F&lᴘ&f&lʀ#563BFF&lʏ"
+    Displayname: "&7País: #ff4057P#ff7787a#ffadb7r#ffe4e7a#e8e7ffg#bab8ffu#8b89ffa#5d5affy "
+    Permission: "none"
+    Price: 100000
+    Lore:
+      Locked:
+      - "&7"
+      - "&7 Tag: #FF333F&lᴘ&f&lʀ#563BFF&lʏ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000.000 ⛃ "
+      - "&7"
+      - "&#F2C7FB  ✎ &fEstado: &#FB3838Bloqueado ⚠"
+      - "&7"
+      Unlocked:
+      - "&7"
+      - "&7 Tag: #FF333F&lᴘ&f&lʀ#563BFF&lʏ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000.000 ⛃ "
+      - "&7"
+      - "&#AFFD7F  ✎ &fEstado: &#FBEE45Disponible ☁"
+      - "&7"
+      Selected:
+      - "&7"
+      - "&7 Tag: #FF333F&lᴘ&f&lʀ#563BFF&lʏ "
+      - ""
+      - "&#F2C7FB  ✎ &fEstado: &#5BFB1ASeleccionado ✔ &7"
+      - ""
+    No-permission-message: "#DE3A3A¡No tienes permisos para usar este tag! ✘"
+    Not-enough-money-message: "&f¡Necesitas &x&9&6&f&d&a&0$100.000.000 ⛃ &fpara comprar este tag!"
+  peru:
+    Material: CUSTOM_HEAD
+    Custom-model-data: 0
+    Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjRkMDNiZDQ0MTBiYWJkYzY4MjQ5M2IzYzJiYmEyNmU3MzBlNmJjNjU4ZDM4ODhlNzliZjcxMmY4NTMifX19"
+    Tag: "#FF2B2B&lᴘ&f&lᴇ#FF2B2B&lʀ"
+    Displayname: "&7País: #ff4057P#ffbfc7e#ffbfc7r#ff4057ú "
+    Permission: "none"
+    Price: 100000
+    Lore:
+      Locked:
+      - "&7"
+      - "&7 Tag: #FF2B2B&lᴘ&f&lᴇ#FF2B2B&lʀ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000.000 ⛃ "
+      - "&7"
+      - "&#F2C7FB  ✎ &fEstado: &#FB3838Bloqueado ⚠"
+      - "&7"
+      Unlocked:
+      - "&7"
+      - "&7 Tag: #FF2B2B&lᴘ&f&lᴇ#FF2B2B&lʀ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000.000 ⛃ "
+      - "&7"
+      - "&#AFFD7F  ✎ &fEstado: &#FBEE45Disponible ☁"
+      - "&7"
+      Selected:
+      - "&7"
+      - "&7 Tag: #FF2B2B&lᴘ&f&lᴇ#FF2B2B&lʀ "
+      - ""
+      - "&#F2C7FB  ✎ &fEstado: &#5BFB1ASeleccionado ✔ &7"
+      - ""
+    No-permission-message: "#DE3A3A¡No tienes permisos para usar este tag! ✘"
+    Not-enough-money-message: "&f¡Necesitas &x&9&6&f&d&a&0$100.000.000 ⛃ &fpara comprar este tag!"
+  portugal:
+    Material: CUSTOM_HEAD
+    Custom-model-data: 0
+    Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWJkNTFmNDY5M2FmMTc0ZTZmZTE5NzkyMzNkMjNhNDBiYjk4NzM5OGUzODkxNjY1ZmFmZDJiYTU2N2I1YTUzYSJ9fX0="
+    Tag: "#FF3838&lᴘ#ABFF57&lᴏ#FFE143&lʀ"
+    Displayname: "&7País: #ff3838P#e77141o#cfaa4ar#b7e353t#b7fb54u#cff24eg#e7ea49a#ffe143l "
+    Permission: "none"
+    Price: 100000
+    Lore:
+      Locked:
+      - "&7"
+      - "&7 Tag: #FF3838&lᴘ#ABFF57&lᴏ#FFE143&lʀ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000.000 ⛃ "
+      - "&7"
+      - "&#F2C7FB  ✎ &fEstado: &#FB3838Bloqueado ⚠"
+      - "&7"
+      Unlocked:
+      - "&7"
+      - "&7 Tag: #FF3838&lᴘ#ABFF57&lᴏ#FFE143&lʀ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000.000 ⛃ "
+      - "&7"
+      - "&#AFFD7F  ✎ &fEstado: &#FBEE45Disponible ☁"
+      - "&7"
+      Selected:
+      - "&7"
+      - "&7 Tag: #FF3838&lᴘ#ABFF57&lᴏ#FFE143&lʀ "
+      - ""
+      - "&#F2C7FB  ✎ &fEstado: &#5BFB1ASeleccionado ✔ &7"
+      - ""
+    No-permission-message: "#DE3A3A¡No tienes permisos para usar este tag! ✘"
+    Not-enough-money-message: "&f¡Necesitas &x&9&6&f&d&a&0$100.000.000 ⛃ &fpara comprar este tag!"  
+  rd:
+    Material: CUSTOM_HEAD
+    Custom-model-data: 0
+    Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWExODYwZGZjM2Q4YjczMDcxOTg5ODkzZGE1ZjZjZWI2MWRiOGJkZjUxN2JiZjczZTlhYzM2ZTllMTgyMTM1YiJ9fX0="
+    Tag: "#5C62FF&lʀ#FF475D&lᴅ"
+    Displayname: "&7País: #4f6bffR#637bffé#768cffp#8a9cffu#9dadffb#b1bdffl#c4ceffi#d8deffc#ebefffa #ffffffD#ffeaeco#ffd5dam#ffbfc7i#ffaab4n#ff95a2i#ff808fc#ff6a7ca#ff556an#ff4057a "
+    Permission: "none"
+    Price: 100000
+    Lore:
+      Locked:
+      - "&7"
+      - "&7 Tag: #5C62FF&lʀ#FF475D&lᴅ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000.000 ⛃ "
+      - "&7"
+      - "&#F2C7FB  ✎ &fEstado: &#FB3838Bloqueado ⚠"
+      - "&7"
+      Unlocked:
+      - "&7"
+      - "&7 Tag: #5C62FF&lʀ#FF475D&lᴅ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000.000 ⛃ "
+      - "&7"
+      - "&#AFFD7F  ✎ &fEstado: &#FBEE45Disponible ☁"
+      - "&7"
+      Selected:
+      - "&7"
+      - "&7 Tag: #5C62FF&lʀ#FF475D&lᴅ "
+      - ""
+      - "&#F2C7FB  ✎ &fEstado: &#5BFB1ASeleccionado ✔ &7"
+      - ""
+    No-permission-message: "#DE3A3A¡No tienes permisos para usar este tag! ✘"
+    Not-enough-money-message: "&f¡Necesitas &x&9&6&f&d&a&0$100.000.000 ⛃ &fpara comprar este tag!"
+  uruguay:
+    Material: CUSTOM_HEAD
+    Custom-model-data: 0
+    Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjg0NDA1OTdjNGJjMmFhZDYwMGE1NDYwNGRjN2IxZmI3NzEzNDNlMDIyZTZhMmUwMjJmOTBlNDBjYzI1ZjlmOCJ9fX0="
+    Tag: "#428EFF&lᴜ&f&lʀ#428EFF&lᴜ"
+    Displayname: "&7País: #79e7ffU#a6efffr#d2f7ffu#ffffffg#d2f7ffu#a6efffa#79e7ffy "
+    Permission: "none"
+    Price: 100000
+    Lore:
+      Locked:
+      - "&7"
+      - "&7 Tag: #428EFF&lᴜ&f&lʀ#428EFF&lᴜ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000.000 ⛃ "
+      - "&7"
+      - "&#F2C7FB  ✎ &fEstado: &#FB3838Bloqueado ⚠"
+      - "&7"
+      Unlocked:
+      - "&7"
+      - "&7 Tag: #428EFF&lᴜ&f&lʀ#428EFF&lᴜ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000.000 ⛃ "
+      - "&7"
+      - "&#AFFD7F  ✎ &fEstado: &#FBEE45Disponible ☁"
+      - "&7"
+      Selected:
+      - "&7"
+      - "&7 Tag: #428EFF&lᴜ&f&lʀ#428EFF&lᴜ "
+      - ""
+      - "&#F2C7FB  ✎ &fEstado: &#5BFB1ASeleccionado ✔ &7"
+      - ""
+    No-permission-message: "#DE3A3A¡No tienes permisos para usar este tag! ✘"
+    Not-enough-money-message: "&f¡Necesitas &x&9&6&f&d&a&0$100.000.000 ⛃ &fpara comprar este tag!"
+  venezuela:
+    Material: CUSTOM_HEAD
+    Custom-model-data: 0
+    Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTMwMzMwNDliYWFlMTE4Nzc0MDZkYTQwYmQwNTE3Y2JmYjJiMzdhMjM5OGJlM2JkYTQ5OTViNjFmZmVhYTI0MyJ9fX0="
+    Tag: "#FFEC41&lᴠ#4351CC&lᴇ#FF1F3A&lᴢ"
+    Displayname: "&7País: #ffe86eV#d7c792e#afa7b7n#8686dbe#5e65ffz#865fd2u#af58a5e#d75278l#ff4b4ba "
+    Permission: "none"
+    Price: 100000
+    Lore:
+      Locked:
+      - "&7"
+      - "&7 Tag: #FFEC41&lᴠ#4351CC&lᴇ#FF1F3A&lᴢ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000.000 ⛃ "
+      - "&7"
+      - "&#F2C7FB  ✎ &fEstado: &#FB3838Bloqueado ⚠"
+      - "&7"
+      Unlocked:
+      - "&7"
+      - "&7 Tag: #FFEC41&lᴠ#4351CC&lᴇ#FF1F3A&lᴢ "
+      - "&7"
+      - "&#FBEE45 ☃ Requisitos:"
+      - "&7 ► &fObtener: &x&9&6&f&d&a&0$100.000.000 ⛃ "
+      - "&7"
+      - "&#AFFD7F  ✎ &fEstado: &#FBEE45Disponible ☁"
+      - "&7"
+      Selected:
+      - "&7"
+      - "&7 Tag: #FFEC41&lᴠ#4351CC&lᴇ#FF1F3A&lᴢ "
+      - ""
+      - "&#F2C7FB  ✎ &fEstado: &#5BFB1ASeleccionado ✔ &7"
+      - ""
+    No-permission-message: "#DE3A3A¡No tienes permisos para usar este tag! ✘"
+    Not-enough-money-message: "&f¡Necesitas &x&9&6&f&d&a&0$100.000.000 ⛃ &fpara comprar este tag!"

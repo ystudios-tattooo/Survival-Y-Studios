@@ -1,0 +1,23 @@
+enable: true
+slot: 15
+title: ''
+hidden: false
+sub-section: false
+display-item: false
+fill-item:
+  material: AIR
+nav-bar:
+  mode: INHERIT
+item:
+  material: REDSTONE_BLOCK
+  displayname: '&8▸ &fTienda de &c&lREDSTONE'
+  lore:
+  - '&8Tienda'
+  - ''
+  - ' &7Encuentra una gran variedad '
+  - ' &7de mecanismos de &c&nredstone'  
+  - ''
+  - '&8► &fItems &c18'
+  - ''
+  - '&e🖱 Clickea para ver'  
+  name: '&0Tienda de &c&lREDSTONE &6⚡ &0(%page%/1)'

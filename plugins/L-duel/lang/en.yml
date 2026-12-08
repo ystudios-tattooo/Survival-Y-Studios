@@ -1,0 +1,156 @@
+# Archivo de idioma español para el plugin de Duelos
+
+# Mensajes generales
+prefix: "&a&lDUELOS &8»&r "
+no-permission: "Comando desconocido."
+player-not-found: "El jugador &e{0}&f no fue encontrado."
+command-only-player: "Este comando solo puede ser usado por jugadores."
+duel-self-challenge: "No puedes retarte a duelo a ti mismo."
+
+# Mensajes del comando /duel
+duel-command-usage: "Usa &e/duel &f[accept|deny|help] o &e/duel &f<jugador> para solicitar un duelo."
+duel-help-title: "&6&lCOMANDOS DE DUELO:"
+duel-help-1: "Usa &e/duel &8»&r para abrir el menú."
+duel-help-2: "Usa &e/duel accept &8»&r para aceptar un duelo."
+duel-help-3: "Usa &e/duel deny &8»&r para rechazar un duelo."
+duel-help-4: "Usa &e/duel help &8»&r para recibir información."
+duel-help-5: "Usa &e/duel <jugador> &8»&r para enviar una solicitud de duelo."
+duel-help-6: "Usa &e/duel stats <jugador> &8»&r para ver las estadísticas del jugador."
+
+# Mensajes del menú de duelo
+duel-menu-title: "Menú de Duelos"
+duel-menu-join-queue: "&aEntrar a la cola de duelos"
+duel-menu-leave-queue: "&cSalir de la cola de duelos"
+duel-menu-stats: "&fTus estadísticas"
+duel-menu-active-duels: "Duelos activos: &e{0}&f."
+
+# Mensajes de la cola
+queue-joined: "Has entrado a la cola de &eduelo&f."
+queue-left: "Has salido de la cola de &eduelo&f."
+already-in-queue: "Ya te encuentras en la cola de &eduelo&f."
+not-in-queue: "No estás en ninguna cola de &eduelo&f."
+
+# Mensajes de solicitud de duelo
+duel-request-sent: "Solicitud de duelo enviada a &e{0}&f."
+duel-request-received: "¡&e{0} &fquiere retarte a un duelo! &8(&a/duel accept &8o &c/duel deny&7)"
+duel-request-expired: "La solicitud de duelo de &e{0} &fha expirado."
+duel-request-accepted: "¡Has aceptado la solicitud de duelo de &e{0}&f!"
+duel-request-accepted-target: "&e{0} &fha aceptado tu solicitud de duelo!"
+duel-request-denied: "Has rechazado la solicitud de duelo de &e{0}&f."
+duel-request-denied-target: "&e{0} &fha rechazado tu solicitud de duelo."
+
+# Mensajes de inicio del duelo
+duel-starting: "¡El duelo contra &e{0} &festá comenzando!"
+duel-countdown: "¡El duelo empieza en &e{0} &fsegundos!"
+duel-started: "&2&l¡DUELO! &f¡A luchar!"
+duel-timeout: "&e&l¡TIEMPO AGOTADO! &f¡El duelo terminó en empate por límite de tiempo!"
+
+# Mensajes de finalización del duelo
+duel-won: "&2&l¡VICTORIA! &eHas &fderrotado a &e{0}&f."
+duel-lost: "&c&l¡DERROTA! &fHas &fsido derrotado por &e{0}&f."
+duel-tie: "&e&l¡EMPATE! &fEl duelo terminó en empate."
+
+# Mensajes de recolección de objetos
+item-collection-period: "&eTienes &e{0} &fsegundos para recoger los objetos. Luego serás teleportado."
+item-collection-restricted: "&eSolo puedes recoger objetos durante este período. Otras interacciones están deshabilitadas."
+teleport-after-duel: "&eEl tiempo de recolección ha terminado. Teletransportándote al spawn..."
+
+# Mensajes del comando /draw
+draw-request-sent: "Has solicitado un empate. Esperando a que tu oponente acepte..."
+draw-request-received: "Tu oponente ha solicitado un empate. Usa &e/draw &fpara aceptar."
+draw-agreed: "¡Empate aceptado! El duelo terminará en empate."
+draw-not-in-duel: "¡No estás en un duelo!"
+draw-opponent-offline: "¡Tu oponente ya no está conectado!"
+
+# Mensajes de límites de la arena
+arena-block-place-restricted: "¡No puedes colocar bloques fuera de la arena!"
+arena-block-break-restricted: "¡No puedes romper bloques fuera de la arena!"
+arena-command-restricted: "¡No puedes usar comandos durante un duelo!"
+arena-movement-restricted: "Acción desconocida."
+arena-inventory-restricted: "¡No puedes interactuar con tu inventario durante un duelo!"
+
+# Mensajes al salir un jugador
+player-left-during-duel: "&f¡&e{0} &fsalió del juego durante el duelo!"
+player-won-by-default: "&2&l¡VICTORIA! ¡Has ganado porque tu oponente salió del juego!"
+
+# Mensajes de estadísticas
+stats-title: "&6&lESTADÍSTICAS DE DUELO DE &e&l{0}&r."
+stats-total: "Duelos totales: &e{0}"
+stats-won: "Ganados: &e{0}"
+stats-lost: "Perdidos: &e{0}"
+stats-ratio: "Ratio de victorias: &e{0}%"
+
+# Mensajes de arena
+arena-not-ready: "¡La arena no está lista!"
+arena-no-available: "¡No hay arenas disponibles!"
+
+# Mensajes de administración
+admin-reload: "&a¡Configuración recargada!"
+admin-arena-created: "&a¡Arena &e{0} &ac creada!"
+admin-arena-deleted: "&c¡Arena &e{0} &celiminada!"
+admin-arena-list: "&6Arenas disponibles: &e{0}"
+admin-duel-already-in: "&c¡Ya estás en un duelo!"
+admin-duel-no-pending: "&cNo tienes solicitudes de duelo pendientes."
+admin-usage-main: "&cUso: /duel admin <arena|spectate|watch|forcestop|reload|setspawn> [args...]"
+admin-replay-not-available: "&cEl sistema de repeticiones no está disponible."
+admin-unknown-command: "&cComando de administrador desconocido. Usa /duel help."
+admin-usage-arena: "&cUso: /duel admin arena <create|delete|list|setspawn1|setspawn2|save|watch> [args...]"
+admin-usage-arena-create: "&cUso: /duel admin arena create <nombre>"
+admin-wand-required: "&c¡Debes seleccionar dos posiciones con la vara de duelos primero! Usa /duelwand."
+admin-temp-arena-created: "&a¡Arena temporal '{0}' creada correctamente!"
+admin-set-spawn-instructions: "&eAhora establece los puntos de aparición usando:"
+admin-set-spawn1-instruction: "&e  /duel admin arena setspawn1 {0}"
+admin-set-spawn2-instruction: "&e  /duel admin arena setspawn2 {0}"
+admin-save-instructions: "&eLuego guarda la arena cuando esté lista:"
+admin-save-instruction: "&e  /duel admin arena save {0}"
+admin-arena-exists: "&c¡Ya existe una arena con ese nombre!"
+admin-arena-not-found: "&cArena no encontrada: {0}"
+admin-usage-arena-delete: "&cUso: /duel admin arena delete <nombre>"
+admin-temp-arena-not-found: "&cArena temporal no encontrada: {0}"
+admin-spawn1-set: "&aPunto de aparición 1 establecido para la arena '{0}'. Ubicación: {1},{2},{3}"
+admin-spawn1-failed: "&cError al establecer el punto de aparición 1 para la arena '{0}'"
+admin-usage-setspawn1: "&cUso: /duel admin arena setspawn1 <arena>"
+admin-spawn2-set: "&aPunto de aparición 2 establecido para la arena '{0}'. Ubicación: {1},{2},{3}"
+admin-spawn2-failed: "&cError al establecer el punto de aparición 2 para la arena '{0}'"
+admin-usage-setspawn2: "&cUso: /duel admin arena setspawn2 <arena>"
+admin-usage-save: "&cUso: /duel admin arena save <arena>"
+admin-save-missing-info: "&cNo se puede guardar la arena '{0}' - falta información requerida:"
+admin-boundaries-not-set: "&c  - Límites de la arena no definidos"
+admin-spawn1-not-set: "&c  - Punto de aparición 1 no definido (/duel admin arena setspawn1 {0})"
+admin-spawn2-not-set: "&c  - Punto de aparición 2 no definido (/duel admin arena setspawn2 {0})"
+admin-arena-saved: "&a¡Arena '{0}' guardada correctamente y ahora está activa!"
+admin-arena-save-failed: "&cError al guardar la arena '{0}'"
+admin-usage-watch: "&cUso: /duel admin arena watch <arena>"
+admin-arena-not-in-use: "&cEsa arena no está en uso actualmente."
+admin-watching-arena: "&aAhora estás observando la arena '{0}'."
+admin-unknown-arena-command: "&cComando de arena desconocido."
+admin-usage-spectate: "&cUso: /duel admin spectate <jugador>"
+admin-player-not-in-duel: "&cEse jugador no está en un duelo."
+admin-spectating-player: "&aAhora estás espectando el duelo de {0}."
+admin-usage-watch-arena: "&cUso: /duel admin watch <arena>"
+admin-config-reloaded: "&a¡Configuración y archivos de idioma recargados correctamente!"
+admin-spawn-set: "&a¡Spawn global establecido en tu ubicación actual!"
+admin-spawn-location: "&eMundo: {0} X: {1} Y: {2} Z: {3}"
+admin-usage-forcestop: "&cUso: /duel admin forcestop <arena>"
+admin-duel-stopped: "&aEl duelo en la arena {0} ha sido detenido forzosamente."
+
+# Mensajes del sistema de repeticiones
+replay-list-header: "&6--- Repeticiones de Duelos ---"
+replay-list-entry: "&e- {0}"
+replay-list-footer: "&6---------------------------"
+replay-not-found: "&cRepetición no encontrada: {0}"
+replay-starting: "&aIniciando repetición: {0}"
+replay-info: "&eJugadores: {0} vs {1}"
+replay-winner: "&eGanador: {0}"
+replay-duration: "&eDuración: {0} segundos"
+replay-playback-not-implemented: "&cLa reproducción de repeticiones aún no está implementada."
+replay-deleted: "&aRepetición eliminada: {0}"
+replay-none-available: "&cNo hay repeticiones disponibles."
+replay-already-playing: "&c¡Ya hay una repetición en reproducción!"
+replay-start: "&aIniciando repetición del duelo entre {player1} y {player2}"
+replay-player-damage: "&c{player} recibió daño: {message}"
+replay-player-death: "&4¡{player} murió!"
+replay-chat-message: "&f[{player}] {message}"
+replay-command-use: "&7{player} usó el comando: {command}"
+replay-end-winner: "&6Repetición finalizada. Ganador: {winner}"
+replay-end-draw: "&6La repetición terminó en empate."

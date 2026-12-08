@@ -1,0 +1,19 @@
+location: hub:-75.033:103.700:113.148
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&f[#3394FF🐟&f] #6FAEF3&lS#60A8F6&lI#51A1F9&lS#429BFC&lT#3394FF&lE#3394FF&lM#3394FF&lA
+      #3394FF&lD#51A1F9&lE #6FAEF3&lP#6FAEF3&lE#6FAEF3&lS#6FAEF3&lC#6FAEF3&lA'
+    height: 0.3
+  - content: ''
+    height: 0.3
+  - content: Todos los pescados que consigas aquí
+    height: 0.3
+  - content: 'podrás venderlos en #6FAEF3/pesca sellall&f.'
+    height: 0.3
+  actions: {}

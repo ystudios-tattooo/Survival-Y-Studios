@@ -1,0 +1,4 @@
+vault1:
+  '0': '{"==":"org.bukkit.inventory.ItemStack","type":"NETHERITE_PICKAXE","v":3953,"meta":{"==":"ItemMeta","meta-type":"UNSPECIFIC","enchants":{"minecraft:efficiency":10},"Damage":1163,"display-name":"{\"text\":\"\",\"extra\":[{\"text\":\"[\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"white\",\"bold\":false},{\"text\":\"☁\",\"italic\":false,\"color\":\"dark_green\",\"bold\":true},{\"text\":\"]
+    Pico \",\"italic\":false,\"color\":\"white\",\"bold\":false},{\"text\":\"MEJORADO
+    4\",\"italic\":false,\"color\":\"dark_green\",\"bold\":true}]}"}}'

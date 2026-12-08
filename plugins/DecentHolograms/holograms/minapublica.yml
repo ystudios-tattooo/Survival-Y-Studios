@@ -1,0 +1,25 @@
+location: pvp:-4.462:104.000:-25.604
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&f[#76C35C⛏&f] #6BFD39&lM#6EEF42&lI#71E04B&lN#73D253&lA #76C35C&lP#76C35C&lÚ#76C35C&lB#73D253&lL#71E04B&lI#6EEF42&lC#6BFD39&lA'
+    height: 0.3
+  - content: ''
+    height: 0.3
+  - content: 'Consigue minerales en esta'
+    height: 0.3
+  - content: 'mina pública pero con el'
+    height: 0.3
+  - content: 'riesgo de perder las cosas.'
+    height: 0.3
+  - content: ''
+    height: 0.3
+  - content: 'Bloques minados: &e%catamines_minedblocks_minapvp%'
+  - content: 'Se reinicia en: &e%catamines_remainingseconds_minapvp%'
+    height: 0.3
+  actions: {}

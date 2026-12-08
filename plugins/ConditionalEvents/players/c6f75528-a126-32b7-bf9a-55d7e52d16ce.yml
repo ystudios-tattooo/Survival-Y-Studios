@@ -1,0 +1,5 @@
+name: eladrix_011
+events:
+  comando_directos:
+    one_time: false
+    cooldown: 1769453559470

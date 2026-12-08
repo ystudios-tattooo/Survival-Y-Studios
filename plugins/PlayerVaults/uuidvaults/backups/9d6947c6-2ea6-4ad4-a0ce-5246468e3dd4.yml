@@ -1,0 +1,88 @@
+vault1:
+  '0': '{"==":"org.bukkit.inventory.ItemStack","amount":12,"type":"LAPIS_LAZULI","v":3953}'
+  '1': '{"==":"org.bukkit.inventory.ItemStack","amount":22,"type":"REDSTONE","v":3953}'
+  '5': '{"type":"PURPLE_SHULKER_BOX","==":"org.bukkit.inventory.ItemStack","v":3953}'
+  '6': '{"type":"PURPLE_SHULKER_BOX","==":"org.bukkit.inventory.ItemStack","v":3953}'
+  '7': '{"type":"PURPLE_SHULKER_BOX","==":"org.bukkit.inventory.ItemStack","v":3953}'
+  '8': '{"==":"org.bukkit.inventory.ItemStack","amount":64,"type":"COBBLESTONE","v":3953}'
+  '14': '{"==":"org.bukkit.inventory.ItemStack","amount":42,"type":"DIRT","v":3953}'
+  '15': '{"==":"org.bukkit.inventory.ItemStack","amount":11,"type":"ARROW","v":3953}'
+  '16': '{"type":"WHEAT_SEEDS","==":"org.bukkit.inventory.ItemStack","v":3953}'
+  '18': '{"type":"OXEYE_DAISY","==":"org.bukkit.inventory.ItemStack","v":3953}'
+  '19': '{"==":"org.bukkit.inventory.ItemStack","amount":2,"type":"COAL","v":3953}'
+  '20': '{"==":"org.bukkit.inventory.ItemStack","amount":43,"type":"FIREWORK_ROCKET","v":3953}'
+  '21': '{"==":"org.bukkit.inventory.ItemStack","amount":3,"type":"OAK_SIGN","v":3953}'
+  '22': '{"type":"CHEST","==":"org.bukkit.inventory.ItemStack","v":3953}'
+  '23': '{"==":"org.bukkit.inventory.ItemStack","amount":7,"type":"ROTTEN_FLESH","v":3953}'
+  '24': '{"type":"GRASS_BLOCK","==":"org.bukkit.inventory.ItemStack","v":3953}'
+  '25': '{"==":"org.bukkit.inventory.ItemStack","amount":9,"type":"BONE","v":3953}'
+  '26': '{"==":"org.bukkit.inventory.ItemStack","type":"CROSSBOW","v":3953,"meta":{"==":"ItemMeta","meta-type":"CROSSBOW","enchants":{"minecraft:quick_charge":4,"minecraft:mending":1,"minecraft:piercing":5,"minecraft:unbreaking":6},"Damage":2}}'
+  '27': '{"==":"org.bukkit.inventory.ItemStack","type":"REDSTONE_BLOCK","v":3953,"meta":{"==":"ItemMeta","meta-type":"UNSPECIFIC","enchants":{"minecraft:unbreaking":10},"ItemFlags":["HIDE_ENCHANTS","HIDE_ADDITIONAL_TOOLTIP"],"lore":["{\"text\":\"\",\"extra\":[{\"text\":\"Item
+    especial\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"dark_gray\",\"bold\":false}]}","\"\"","{\"text\":\"\",\"extra\":[\"
+    \",{\"text\":\"Este bloque se consigue\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"white\",\"bold\":false}]}","{\"text\":\"\",\"extra\":[\"
+    \",{\"text\":\"matando a jugadores.\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"white\",\"bold\":false}]}","\"\"","{\"text\":\"\",\"extra\":[\"
+    \",{\"text\":\"Úsalo en \/intercambios.\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"white\",\"bold\":false}]}"],"display-name":"{\"text\":\"\",\"extra\":[{\"text\":\"[\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"white\",\"bold\":false},{\"text\":\"⭐\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#B82353\",\"bold\":true},{\"text\":\"]
+    \",\"italic\":false,\"color\":\"white\",\"bold\":false},{\"text\":\"Bloque Especial
+    \",\"italic\":false,\"color\":\"white\"},{\"text\":\"K\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#CB5F8B\",\"bold\":true},{\"text\":\"I\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#C54B78\",\"bold\":true},{\"text\":\"L\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#BE3766\",\"bold\":true},{\"text\":\"L\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#B82353\",\"bold\":true}]}"}}'
+  '28': '{"==":"org.bukkit.inventory.ItemStack","type":"WAXED_EXPOSED_COPPER_BULB","v":3953,"meta":{"==":"ItemMeta","meta-type":"UNSPECIFIC","PublicBukkitValues":"{\n    \"protectionstones:ispsblock\":
+    1b\n}","lore":["{\"text\":\"\",\"extra\":[\" \"]}","{\"text\":\"\",\"extra\":[\"
+    \",{\"text\":\"Coloca esta protección en un terreno\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"white\",\"bold\":false}]}","{\"text\":\"\",\"extra\":[\"
+    \",{\"text\":\"libre o disponible.\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"white\",\"bold\":false}]}","{\"text\":\"\",\"extra\":[\"
+    \"]}","{\"text\":\"\",\"extra\":[{\"text\":\"🏢 \",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"yellow\",\"bold\":false},{\"text\":\"Tamaño:
+    \",\"italic\":false,\"color\":\"white\"},{\"text\":\"10X10\",\"italic\":false,\"color\":\"yellow\"},{\"text\":\".\",\"italic\":false,\"color\":\"white\"}]}","{\"text\":\"\",\"extra\":[{\"text\":\"💲
+    \",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"green\",\"bold\":false},{\"text\":\"Precio:
+    \",\"italic\":false,\"color\":\"white\"},{\"text\":\"$8,500\",\"italic\":false,\"color\":\"green\"},{\"text\":\".\",\"italic\":false,\"color\":\"white\"}]}","{\"text\":\"\",\"extra\":[\"
+    \"]}"],"display-name":"{\"text\":\"\",\"extra\":[{\"text\":\"Proteción \",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"white\",\"bold\":false},{\"text\":\"»
+    \",\"italic\":false,\"color\":\"dark_gray\"},{\"text\":\"[\",\"italic\":false,\"color\":\"white\"},{\"text\":\"10X10\",\"italic\":false,\"color\":\"red\"},{\"text\":\"]\",\"italic\":false,\"color\":\"white\"}]}"}}'
+  '36': '{"==":"org.bukkit.inventory.ItemStack","amount":10,"type":"PISTON","v":3953}'
+  '37': '{"==":"org.bukkit.inventory.ItemStack","type":"FLINT_AND_STEEL","v":3953,"meta":{"Damage":2,"==":"ItemMeta","meta-type":"UNSPECIFIC"}}'
+  '41': '{"type":"PURPLE_SHULKER_BOX","==":"org.bukkit.inventory.ItemStack","v":3953}'
+  '45': '{"==":"org.bukkit.inventory.ItemStack","amount":23,"type":"PHANTOM_MEMBRANE","v":3953}'
+vault2:
+  '0': '{"==":"org.bukkit.inventory.ItemStack","amount":16,"type":"ENDER_PEARL","v":3953}'
+  '1': '{"==":"org.bukkit.inventory.ItemStack","amount":16,"type":"ENDER_PEARL","v":3953}'
+  '2': '{"==":"org.bukkit.inventory.ItemStack","amount":16,"type":"ENDER_PEARL","v":3953}'
+  '3': '{"==":"org.bukkit.inventory.ItemStack","amount":16,"type":"ENDER_PEARL","v":3953}'
+  '4': '{"==":"org.bukkit.inventory.ItemStack","amount":20,"type":"DIAMOND","v":3953}'
+  '5': '{"==":"org.bukkit.inventory.ItemStack","amount":16,"type":"ENDER_PEARL","v":3953}'
+  '6': '{"==":"org.bukkit.inventory.ItemStack","amount":16,"type":"ENDER_PEARL","v":3953}'
+  '7': '{"==":"org.bukkit.inventory.ItemStack","amount":5,"type":"COAL","v":3953}'
+  '8': '{"==":"org.bukkit.inventory.ItemStack","amount":64,"type":"RAW_COPPER","v":3953}'
+  '9': '{"==":"org.bukkit.inventory.ItemStack","type":"DIAMOND_SWORD","v":3953,"meta":{"==":"ItemMeta","meta-type":"UNSPECIFIC","Damage":14,"display-name":"{\"text\":\"\",\"extra\":[{\"text\":\"[\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"white\",\"bold\":false},{\"text\":\"🔥\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#B0B0B0\",\"bold\":false},{\"text\":\"]
+    \",\"italic\":false,\"color\":\"white\"},{\"text\":\"Espada \",\"italic\":false,\"color\":\"white\"},{\"text\":\"V\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#B0B0B0\",\"bold\":true},{\"text\":\"O\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#A8A8A8\",\"bold\":true},{\"text\":\"T\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#A1A1A1\",\"bold\":true},{\"text\":\"E\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#999999\",\"bold\":true}]}"}}'
+  '10': '{"==":"org.bukkit.inventory.ItemStack","amount":8,"type":"BONE","v":3953}'
+  '11': '{"==":"org.bukkit.inventory.ItemStack","type":"SHIELD","v":3953,"meta":{"==":"ItemMeta","meta-type":"SHIELD","Damage":152,"display-name":"{\"text\":\"\",\"extra\":[{\"text\":\"[\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"white\",\"bold\":false},{\"text\":\"🔥\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#B0B0B0\",\"bold\":false},{\"text\":\"]
+    \",\"italic\":false,\"color\":\"white\"},{\"text\":\"Escudo \",\"italic\":false,\"color\":\"white\"},{\"text\":\"V\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#B0B0B0\",\"bold\":true},{\"text\":\"O\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#A8A8A8\",\"bold\":true},{\"text\":\"T\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#A1A1A1\",\"bold\":true},{\"text\":\"E\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#999999\",\"bold\":true}]}"}}'
+  '12': '{"==":"org.bukkit.inventory.ItemStack","amount":5,"type":"ROTTEN_FLESH","v":3953}'
+  '13': '{"==":"org.bukkit.inventory.ItemStack","amount":4,"type":"SPIDER_EYE","v":3953}'
+  '14': '{"type":"WHEAT_SEEDS","==":"org.bukkit.inventory.ItemStack","v":3953}'
+  '15': '{"==":"org.bukkit.inventory.ItemStack","amount":8,"type":"ARROW","v":3953}'
+  '16': '{"==":"org.bukkit.inventory.ItemStack","amount":5,"type":"STRING","v":3953}'
+  '17': '{"==":"org.bukkit.inventory.ItemStack","amount":64,"type":"STICK","v":3953}'
+  '18': '{"==":"org.bukkit.inventory.ItemStack","amount":2,"type":"BOOK","v":3953,"meta":{"==":"ItemMeta","meta-type":"UNSPECIFIC","PublicBukkitValues":"{\n    \"itemtag:actions\":
+    \"commandasop%%:%%-pineb375f5ba759e1b3898dac92595f374ed830901a929d382f1da6193be16a96ee
+    p give %player% 1\"\n}","lore":["{\"text\":\"\",\"extra\":[{\"text\":\"(Reclamar
+    Coins)\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"dark_gray\",\"bold\":false}]}","\"\"","{\"text\":\"\",\"extra\":[\"
+    \",{\"text\":\"Da clic a este\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"white\",\"bold\":false}]}","{\"text\":\"\",\"extra\":[\"
+    \",{\"text\":\"item para reclamar\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"white\",\"bold\":false}]}","{\"text\":\"\",\"extra\":[{\"text\":\"
+    \",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"bold\":false},{\"text\":\"las
+    coins.\",\"italic\":false,\"color\":\"white\"}]}"],"display-name":"{\"text\":\"\",\"extra\":[{\"text\":\"Libro
+    \",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"white\",\"bold\":false},{\"text\":\"»\",\"italic\":false,\"color\":\"dark_gray\"},{\"text\":\"
+    \",\"italic\":false},{\"text\":\"C\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#E1FF54\",\"bold\":true},{\"text\":\"O\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#B6CA59\",\"bold\":true},{\"text\":\"I\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#B6CA59\",\"bold\":true},{\"text\":\"N\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#E1FF54\",\"bold\":true},{\"text\":\"S\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#E1FF54\",\"bold\":true}]}"}}'
+  '19': '{"==":"org.bukkit.inventory.ItemStack","amount":64,"type":"RAW_COPPER","v":3953}'
+  '25': '{"type":"ENDER_PEARL","==":"org.bukkit.inventory.ItemStack","v":3953}'
+  '26': '{"==":"org.bukkit.inventory.ItemStack","amount":16,"type":"ENDER_PEARL","v":3953}'
+  '27': '{"==":"org.bukkit.inventory.ItemStack","amount":56,"type":"SILENCE_ARMOR_TRIM_SMITHING_TEMPLATE","v":3953}'
+  '36': '{"==":"org.bukkit.inventory.ItemStack","type":"IRON_CHESTPLATE","v":3953,"meta":{"==":"ItemMeta","meta-type":"ARMOR","enchants":{"minecraft:protection":2},"display-name":"{\"text\":\"\",\"extra\":[{\"text\":\"[\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"white\",\"bold\":false},{\"text\":\"🔥\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#B0B0B0\",\"bold\":false},{\"text\":\"]
+    \",\"italic\":false,\"color\":\"white\"},{\"text\":\"Pechera \",\"italic\":false,\"color\":\"white\"},{\"text\":\"V\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#B0B0B0\",\"bold\":true},{\"text\":\"O\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#A8A8A8\",\"bold\":true},{\"text\":\"T\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#A1A1A1\",\"bold\":true},{\"text\":\"E\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#999999\",\"bold\":true}]}"}}'
+  '37': '{"==":"org.bukkit.inventory.ItemStack","type":"IRON_BOOTS","v":3953,"meta":{"==":"ItemMeta","meta-type":"ARMOR","enchants":{"minecraft:protection":2},"display-name":"{\"text\":\"\",\"extra\":[{\"text\":\"[\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"white\",\"bold\":false},{\"text\":\"🔥\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#B0B0B0\",\"bold\":false},{\"text\":\"]
+    \",\"italic\":false,\"color\":\"white\"},{\"text\":\"Botas \",\"italic\":false,\"color\":\"white\"},{\"text\":\"V\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#B0B0B0\",\"bold\":true},{\"text\":\"O\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#A8A8A8\",\"bold\":true},{\"text\":\"T\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#A1A1A1\",\"bold\":true},{\"text\":\"E\",\"obfuscated\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"color\":\"#999999\",\"bold\":true}]}"}}'
+  '41': '{"==":"org.bukkit.inventory.ItemStack","amount":3,"type":"COOKED_PORKCHOP","v":3953}'
+  '42': '{"type":"STONE_BUTTON","==":"org.bukkit.inventory.ItemStack","v":3953}'
+  '45': '{"==":"org.bukkit.inventory.ItemStack","amount":13,"type":"IRON_INGOT","v":3953}'
+  '46': '{"==":"org.bukkit.inventory.ItemStack","amount":64,"type":"COAL","v":3953}'
+  '47': '{"==":"org.bukkit.inventory.ItemStack","amount":14,"type":"GOLD_INGOT","v":3953}'
+  '48': '{"==":"org.bukkit.inventory.ItemStack","amount":15,"type":"COPPER_INGOT","v":3953}'
+  '50': '{"==":"org.bukkit.inventory.ItemStack","type":"ENCHANTED_BOOK","v":3953,"meta":{"==":"ItemMeta","meta-type":"ENCHANTED","stored-enchants":{"minecraft:smite":1}}}'
+  '52': '{"==":"org.bukkit.inventory.ItemStack","type":"SHULKER_BOX","v":3953,"meta":{"==":"ItemMeta","meta-type":"TILE_ENTITY","internal":"H4sIAAAAAAAA\/1XMMQ7CMBAEwJUTJHBLgej4QD5AxU8s4xzEwr6znKPg9xgaK92uVrMWsDjdk4TXRKxRP1OQXIRbWQ845sgUqn\/oNQirb61aAGbAuCbRFpsfo1Lew8QZ5w6YdKHaJve\/H7AL8uYfuQHdm42\/dE8cFs9Ks3tKmomdLyXR9gb4Au9EmFXBAAAA","blockMaterial":"SHULKER_BOX"}}'
+  '53': '{"==":"org.bukkit.inventory.ItemStack","type":"LIGHT_BLUE_SHULKER_BOX","v":3953,"meta":{"==":"ItemMeta","meta-type":"TILE_ENTITY","internal":"H4sIAAAAAAAA\/42Quw7CMAxFTR8IuiEGJEBiYO4PMPEnVZqaErWJq8ZQwdeTsqQZKth8JZ+ja2cAGezKlmSTo2HFr1yS7si4YNew1cqg7MWNL5IMC5f6DACWMSS2JXaj4xPFqFcQqQo2HrCdGNx6DKmkhxlXrwCeWwTc2XOD4jv2hW2wRSZTfD0F1vWcKQpMe296ky4V\/hbEgeA0uVk8R1xVY59fliSwHCeP+PuSNFAcJkV6xG6+BMAHV91hLsgBAAA=","blockMaterial":"LIGHT_BLUE_SHULKER_BOX"}}'

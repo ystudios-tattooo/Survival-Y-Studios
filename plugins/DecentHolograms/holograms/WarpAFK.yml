@@ -1,0 +1,28 @@
+location: hub:-33.523:101.000:29.566
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&f[#B78853☀&f] #FFA643&lZ#DB974B&lO#B78853&lN#B78853&lA #FFA643&lA#FFA643&lF#FFA643&lK'
+    height: 0.3
+  - content: '&7'
+    height: 0.3
+  - content: '&f¡Bienvenido a la #B78853&lZONA AFK&r &faquí'
+    height: 0.3
+  - content: '&frecibirás recompensas por estar #FB613F&nmedia hora&r &fafk&7.'
+    height: 0.3
+  - content: '&7'
+    height: 0.3
+  - content: '#B78853&lRECOMPENSAS:'
+    height: 0.3
+  - content: '&7'
+    height: 0.3
+  - content: '#FBE46C+$1.000 &fde dinero'
+    height: 0.3
+  - content: '#FBE46C+1 &fvote'
+    height: 0.3
+  actions: {}

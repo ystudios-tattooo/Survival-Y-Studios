@@ -1,0 +1,22 @@
+name: sifonario
+kits:
+  Usuario:
+    cooldown: 1766937907148
+    one_time: false
+    bought: false
+  Nexus:
+    cooldown: 1768385720290
+    one_time: false
+    bought: false
+  Inferno:
+    cooldown: 1768385746499
+    one_time: false
+    bought: false
+  Titán:
+    cooldown: 1768385769875
+    one_time: false
+    bought: false
+  Centinela:
+    cooldown: 1768385792469
+    one_time: false
+    bought: false

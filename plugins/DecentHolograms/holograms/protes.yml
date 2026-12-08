@@ -1,0 +1,19 @@
+location: hub:19.500:103.700:25.376
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&f[#ABD03C✎&f] #C6E95F&lD#C1E458&lE#BBDF51&lS#B6DA4A&lA#B0D543&lRR#ABD03C&lO#ABD03C&lL#ABD03C&lL#ABD03C&lA
+      #ABD03C&lT#ABD03C&lU #B4D848&lH#B9DD4E&lO#BDE153&lG#C2E559&lA#C6E95F&lR'
+    height: 0.3
+  - content: '&f'
+    height: 0.3
+  - content: '&fEn este menú encontrarás'
+    height: 0.3
+  - content: '&flas protecciones del servidor'
+    height: 0.3
+  actions: {}

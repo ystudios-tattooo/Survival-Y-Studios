@@ -1,0 +1,42 @@
+name: BD_zNico5588
+kits:
+  Usuario:
+    cooldown: 1767308456233
+    one_time: false
+    bought: false
+  Soul:
+    cooldown: 1769194728968
+    one_time: false
+    bought: false
+  Centinela:
+    cooldown: 1768576991914
+    one_time: false
+    bought: false
+  Inferno:
+    cooldown: 1768579224678
+    one_time: false
+    bought: false
+  Minero:
+    cooldown: 1769911637924
+    one_time: false
+    bought: false
+  Soul+:
+    cooldown: 1769911835824
+    one_time: false
+    bought: false
+  Obrero:
+    cooldown: 1769799629443
+    one_time: false
+    bought: false
+  Granjero:
+    cooldown: 1769799665140
+    one_time: false
+    bought: false
+  Nexus:
+    cooldown: 1769194796388
+    one_time: false
+    bought: false
+  Titán:
+    cooldown: 1768579279531
+    one_time: false
+    bought: false

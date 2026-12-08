@@ -1,0 +1,10 @@
+name: TrexTxd
+kits:
+  Usuario:
+    cooldown: 1769105473434
+    one_time: false
+    bought: false
+  Centinela:
+    cooldown: 1769709697109
+    one_time: false
+    bought: false

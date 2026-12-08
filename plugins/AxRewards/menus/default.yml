@@ -1,0 +1,472 @@
+# DOCUMENTATION: https://docs.artillex-studios.com/axrewards.html
+# ITEM BUILDER: https://docs.artillex-studios.com/item-builder.html
+
+# ----- SETTINGS -----
+
+title: "   &8☠ &8Recompensas &lDiarias &r&8☠"
+# a gui can only have 1-6 rows
+rows: 4
+# valid values: CHEST, WORKBENCH, HOPPER, DISPENSER, BREWING
+type: CHEST
+
+open-commands:
+  - "recompensas"
+  - "rewards"
+
+# ----- ITEMS -----
+banner:
+  slot: 27
+  material: "CREEPER_BANNER_PATTERN"
+  name: ""
+1:
+  slot: 1
+  material: "BLACK_STAINED_GLASS_PANE"
+  name: ""
+0:
+  slot: 0
+  material: "BLACK_STAINED_GLASS_PANE"
+  name: ""
+2:
+  slot: 2
+  material: "BLACK_STAINED_GLASS_PANE"
+  name: ""
+3:
+  slot: 3
+  material: "BLACK_STAINED_GLASS_PANE"
+  name: ""
+4:
+  slot: 4
+  material: "BLACK_STAINED_GLASS_PANE"
+  name: ""
+5:
+  slot: 5
+  material: "BLACK_STAINED_GLASS_PANE"
+  name: ""
+6:
+  slot: 6
+  material: "BLACK_STAINED_GLASS_PANE"
+  name: ""
+7:
+  slot: 7
+  material: "BLACK_STAINED_GLASS_PANE"
+  name: ""
+8:
+  slot: 8
+  material: "BLACK_STAINED_GLASS_PANE"
+  name: ""
+9:
+  slot: 9
+  material: "BLACK_STAINED_GLASS_PANE"
+  name: ""
+17:
+  slot: 17
+  material: "BLACK_STAINED_GLASS_PANE"
+  name: ""
+18:
+  slot: 18
+  material: "BLACK_STAINED_GLASS_PANE"
+  name: ""
+26:
+  slot: 26
+  material: "BLACK_STAINED_GLASS_PANE"
+  name: ""
+27:
+  slot: 27
+  material: "BLACK_STAINED_GLASS_PANE"
+  name: ""
+28:
+  slot: 28
+  material: "BLACK_STAINED_GLASS_PANE"
+  name: ""
+29:
+  slot: 29
+  material: "BLACK_STAINED_GLASS_PANE"
+  name: ""
+30:
+  slot: 30
+  material: "BLACK_STAINED_GLASS_PANE"
+  name: ""
+30:
+  slot: 30
+  material: "BLACK_STAINED_GLASS_PANE"
+  name: ""
+31:
+  slot: 31
+  material: "BLACK_STAINED_GLASS_PANE"
+  name: ""
+32:
+  slot: 32
+  material: "BLACK_STAINED_GLASS_PANE"
+  name: ""
+33:
+  slot: 33
+  material: "BLACK_STAINED_GLASS_PANE"
+  name: ""
+34:
+  slot: 34
+  material: "BLACK_STAINED_GLASS_PANE"
+  name: ""
+35:
+  slot: 35
+  material: "BLACK_STAINED_GLASS_PANE"
+  name: ""
+
+diaria:
+  slot: 12
+  # in seconds
+  # you can set it to -1 for it to never automatically refresh
+  cooldown: 86400
+  # you can create as many item/command rewards as you would like!
+  # these will be run/given when a player claims this reward
+  claim-commands:
+    - "eco give %player% 500"
+    - "xp give %player% 5"
+  claimable:
+    material: "LIGHT_GRAY_CANDLE"
+    name: "&f[&7🔥&f] &fRecompensa &7&lUSER"
+    lore:
+      - " "
+      - " &fAl reclamar esta"
+      - " &frecompensa recibes:"
+      - ""
+      - " &fDinero&7: &e$500"
+      - " &fCinco de experiencia."
+      - " "
+  unclaimable:
+    material: "LIGHT_GRAY_CANDLE"
+    name: "&f[&7🔥&f] &fRecompensa &7&lUSER"
+    lore:
+      - " "
+      - " &fAl reclamar esta"
+      - " &frecompensa recibes:"
+      - ""
+      - " &fDinero&7: &e$500"
+      - " &fCinco de experiencia."
+      - " "
+      - " &fCooldown: &e%time%"
+      - " "
+semanal:
+  slot: 13
+  # in seconds
+  # you can set it to -1 for it to never automatically refresh
+  cooldown: 604800
+  # you can create as many item/command rewards as you would like!
+  # these will be run/given when a player claims this reward
+  claim-commands:
+    - "eco give %player% 2000"
+    - "xp give %player% 10"
+    - "give %player% golden_apple 2"
+  claimable:
+    material: "LIGHT_BLUE_CANDLE"
+    name: "&f[&#00A2FF🔥&f] &fRecompensa &#00A2FF&lS&#00A2FF&lE&#00A2FF&lM&#00A2FF&lA&#00A2FF&lN&#00A2FF&lA&#00A2FF&lL"
+    lore:
+      - " "
+      - " &fAl reclamar esta"
+      - " &frecompensa recibes:"
+      - ""
+      - " &fDinero&7: &e$2,000"
+      - " &fDiez de experiencia."
+      - " &fDos manzanas de oro."
+      - " "
+  unclaimable:
+    material: "LIGHT_BLUE_CANDLE"
+    name: "&f[&#00A2FF🔥&f] &fRecompensa &#00A2FF&lS&#00A2FF&lE&#00A2FF&lM&#00A2FF&lA&#00A2FF&lN&#00A2FF&lA&#00A2FF&lL"
+    lore:
+      - " "
+      - " &fAl reclamar esta"
+      - " &frecompensa recibes:"
+      - ""
+      - " &fDinero&7: &e$2,000"
+      - " &fDiez de experiencia."
+      - " &fDos manzanas de oro."
+      - " "
+      - " &fCooldown: &e%time%"
+      - " "
+mensual:
+  slot: 14
+  # in seconds
+  # you can set it to -1 for it to never automatically refresh
+  cooldown: 2419200
+  # you can create as many item/command rewards as you would like!
+  # these will be run/given when a player claims this reward
+  claim-commands:
+    - "eco give %player% 5000"
+    - "xp give %player% 20"
+    - "give %player% golden_apple 4"
+    - "give %player% enchanted_golden_apple 2"
+  claimable:
+    material: "YELLOW_CANDLE"
+    name: "&f[&#F1FF00🔥&f] &fRecompensa &#F1FF00&lM&#F1FF00&lE&#F1FF00&lN&#F1FF00&lS&#F1FF00&lU&#F1FF00&lA&#F1FF00&lL"
+    lore:
+      - " "
+      - " &fAl reclamar esta"
+      - " &frecompensa recibes:"
+      - ""
+      - " &fDinero&7: &e$5,000"
+      - " &fQuince de experiencia."
+      - " &fCuatro manzanas de oro."
+      - " &fDos manzanas encantadas."
+      - " "
+  unclaimable:
+    material: "YELLOW_CANDLE"
+    name: "&f[&#F1FF00🔥&f] &fRecompensa &#F1FF00&lM&#F1FF00&lE&#F1FF00&lN&#F1FF00&lS&#F1FF00&lU&#F1FF00&lA&#F1FF00&lL"
+    lore:
+      - " "
+      - " &fAl reclamar esta"
+      - " &frecompensa recibes:"
+      - ""
+      - " &fDinero&7: &e$5,000"
+      - " &fQuince de experiencia."
+      - " &fCuatro manzanas de oro."
+      - " &fDos manzanas encantadas."
+      - " "
+      - " &fCooldown: &e%time%"
+      - " "
+
+centinela:
+  slot: 20
+  # in seconds
+  # you can set it to -1 for it to never automatically refresh
+  cooldown: 86400
+  # you can create as many item/command rewards as you would like!
+  # these will be run/given when a player claims this reward
+  permission: reward.centinela
+  claim-commands:
+    - "eco give %player% 6000"
+    - "give %player% golden_apple 5"
+  claimable:
+    material: "ORANGE_CANDLE"
+    name: "&f[&#22FF00🔥&f] &fRecompensa &6&lCENTINELA"
+    lore:
+      - " "
+      - " &fAl reclamar esta"
+      - " &frecompensa recibes:"
+      - ""
+      - " &fDinero&7: &e$6,000"
+      - " &fCinco manzanas de oro."
+      - " "
+  unclaimable:
+    material: "ORANGE_CANDLE"
+    name: "&f[&#22FF00🔥&f] &fRecompensa &6&lCENTINELA"
+    lore:
+      - " "
+      - " &fAl reclamar esta"
+      - " &frecompensa recibes:"
+      - ""
+      - " &fDinero&7: &e$6,000"
+      - " &fCinco manzanas de oro."
+      - " "
+      - " &fCooldown: &e%time%"
+      - " "
+  no-permission:
+    material: "ORANGE_CANDLE"
+    name: "&f[&#22FF00🔥&f] &fRecompensa &6&lCENTINELA"
+    lore:
+      - " "
+      - " &fAl reclamar esta"
+      - " &frecompensa recibes:"
+      - ""
+      - " &fDinero&7: &e$6,000"
+      - " &fCinco manzanas de oro."
+      - " "
+      - "&8| &fPermiso requerido &a✔"
+      
+titan:
+  slot: 21
+  # in seconds
+  # you can set it to -1 for it to never automatically refresh
+  cooldown: 86400
+  # you can create as many item/command rewards as you would like!
+  # these will be run/given when a player claims this reward
+  permission: reward.titan
+  claim-commands:
+    - "eco give %player% 8000"
+    - "give %player% enchanted_golden_apple 3"
+    - "crate giveKey Raro %player%"
+  claimable:
+    material: "LIGHT_BLUE_CANDLE"
+    name: "&f[&#00B7FF🔥&f] &fRecompensa &b&lTITAN"
+    lore:
+      - " "
+      - " &fAl reclamar esta"
+      - " &frecompensa recibes:"
+      - ""
+      - " &fDinero&7: &e$8,000"
+      - " &fTres manzanas encantadas."
+      - " &fUna key rara."
+      - " "
+  unclaimable:
+    material: "LIGHT_BLUE_CANDLE"
+    name: "&f[&#00B7FF🔥&f] &fRecompensa &b&lTITAN"
+    lore:
+      - " "
+      - " &fAl reclamar esta"
+      - " &frecompensa recibes:"
+      - ""
+      - " &fDinero&7: &e$8,000"
+      - " &fTres manzanas encantadas."
+      - " &fUna key rara."
+      - " "
+      - " &fCooldown: &e%time%"
+      - " "
+  no-permission:
+    material: "LIGHT_BLUE_CANDLE"
+    name: "&f[&#00B7FF🔥&f] &fRecompensa &b&lTITAN"
+    lore:
+      - " "
+      - " &fAl reclamar esta"
+      - " &frecompensa recibes:"
+      - ""
+      - " &fDinero&7: &e$8,000"
+      - " &fTres manzanas encantadas."
+      - " &fUna key rara."
+      - " "
+      - "&8| &fPermiso requerido &a✔"
+      
+inferno:
+  slot: 22
+  # in seconds
+  # you can set it to -1 for it to never automatically refresh
+  cooldown: 86400
+  # you can create as many item/command rewards as you would like!
+  # these will be run/given when a player claims this reward
+  permission: reward.inferno
+  claim-commands:
+    - "eco give %player% 9000"
+    - "crates giveKey Deluxe %player%"
+  claimable:
+    material: "RED_CANDLE"
+    name: "&f[&#D07926🔥&f] &fRecompensa &c&lINFERNO"
+    lore:
+      - " "
+      - " &fAl reclamar esta"
+      - " &frecompensa recibes:"
+      - ""
+      - " &fDinero&7: &e$9,000"
+      - " &fUna key deluxe."
+      - " "
+  unclaimable:
+    material: "RED_CANDLE"
+    name: "&f[&#D07926🔥&f] &fRecompensa &c&lINFERNO"
+    lore:
+      - " "
+      - " &fAl reclamar esta"
+      - " &frecompensa recibes:"
+      - ""
+      - " &fDinero&7: &e$9,000"
+      - " &fUna key deluxe."
+      - " "
+      - " &fCooldown: &e%time%"
+      - " "
+  no-permission:
+    material: "RED_CANDLE"
+    name: "&f[&#D07926🔥&f] &fRecompensa &c&lINFERNO"
+    lore:
+      - " "
+      - " &fAl reclamar esta"
+      - " &frecompensa recibes:"
+      - ""
+      - " &fDinero&7: &e$9,000"
+      - " &fUna key deluxe."
+      - " "
+      - "&8| &fPermiso requerido &a✔"
+      
+nexus:
+  slot: 23
+  # in seconds
+  # you can set it to -1 for it to never automatically refresh
+  cooldown: 86400
+  # you can create as many item/command rewards as you would like!
+  # these will be run/given when a player claims this reward
+  permission: reward.nexus
+  claim-commands:
+    - "eco give %player% 10000"
+    - "crates giveKey Deluxe %player% 2"
+  claimable:
+    material: "MAGENTA_CANDLE"
+    name: "&f[&#FF003E🔥&f] &fRecompensa &4&lNEXUS"
+    lore:
+      - " "
+      - " &fAl reclamar esta"
+      - " &frecompensa recibes:"
+      - ""
+      - " &fDinero&7: &e$10,000"
+      - " &fDos key deluxe."
+      - " "
+  unclaimable:
+    material: "MAGENTA_CANDLE"
+    name: "&f[&#FF003E🔥&f] &fRecompensa &4&lNEXUS"
+    lore:
+      - " "
+      - " &fAl reclamar esta"
+      - " &frecompensa recibes:"
+      - ""
+      - " &fDinero&7: &e$10,000"
+      - " &fDos key deluxe."
+      - " "
+      - " &fCooldown: &e%time%"
+      - " "
+  no-permission:
+    material: "MAGENTA_CANDLE"
+    name: "&f[&#FF003E🔥&f] &fRecompensa &4&lNEXUS"
+    lore:
+      - " "
+      - " &fAl reclamar esta"
+      - " &frecompensa recibes:"
+      - ""
+      - " &fDinero&7: &e$10,000"
+      - " &fDos key deluxe."
+      - " "
+      - "&8| &fPermiso requerido &a✔"
+      
+soul:
+  slot: 24
+  # in seconds
+  # you can set it to -1 for it to never automatically refresh
+  cooldown: 86400
+  # you can create as many item/command rewards as you would like!
+  # these will be run/given when a player claims this reward
+  permission: reward.soul
+  claim-commands:
+    - "eco give %player% 15500"
+    - "crate giveKey Dinero %player% 2"
+    - "crate giveKey Deluxe %player% 6"
+  claimable:
+    material: "PURPLE CANDLE"
+    name: "&f[&#DD2D6D🔥&f] &fRecompensa &5&LSOUL"
+    lore:
+      - " "
+      - " &fAl reclamar esta"
+      - " &frecompensa recibes:"
+      - ""
+      - " &fDinero&7: &e$15,500"
+      - " &fSeis keys deluxe."
+      - " &fDos keys dinero."
+      - " "
+  unclaimable:
+    material: "PURPLE CANDLE"
+    name: "&f[&#DD2D6D🔥&f] &fRecompensa &5&LSOUL"
+    lore:
+      - " "
+      - " &fAl reclamar esta"
+      - " &frecompensa recibes:"
+      - ""
+      - " &fDinero&7: &e$15,500"
+      - " &fSeis keys deluxe."
+      - " &fDos keys dinero."
+      - " "
+      - " &fCooldown: &e%time%"
+      - " "
+  no-permission:
+    material: "PURPLE CANDLE"
+    name: "&f[&#DD2D6D🔥&f] &fRecompensa &5&LSOUL"
+    lore:
+      - " "
+      - " &fAl reclamar esta"
+      - " &frecompensa recibes:"
+      - ""
+      - " &fDinero&7: &e$15,500"
+      - " &fSeis keys deluxe."
+      - " &fDos keys dinero."
+      - " "
+      - "&8| &fPermiso requerido &a✔"

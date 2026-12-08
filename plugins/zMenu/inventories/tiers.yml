@@ -1,0 +1,1161 @@
+name: '    &8☠ &8Intercambio de &lTiers &r&8☠'
+size: 45
+items:
+  '0':
+    item:
+      material: BLACK_STAINED_GLASS_PANE
+      name: '&f'
+    slots:
+    - 0-8
+    - 9-10
+    - 16-19
+    - 19-20
+    - 25-26
+    - 27-35
+    - 36-39
+    - 22-22
+    - 24-24
+    - 40-45
+  'tier1casco':
+    slot: 11
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "600"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 600"
+    - "serveritem give tier1casco 1 %player%"
+    item:
+      material: DIAMOND_HELMET
+      name: "CASCO &e&lTIER 1"
+      lore: 
+      - "&8(Item Tier)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      - " &fen el inventario."
+      -  ""
+      -  " &e&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e600 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: DIAMOND_HELMET
+        name: "CASCO &e&lTIER 1"
+        lore: 
+        - "&8(Item Tier)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        - " &fen el inventario."
+        -  ""
+        -  " &e&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e600 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'tier1peto':
+    slot: 12
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "600"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 600"
+    - "serveritem give tier1peto 1 %player%"
+    item:
+      material: DIAMOND_CHESTPLATE
+      name: "PECHERA &e&lTIER 1"
+      lore: 
+      - "&8(Item Tier)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      - " &fen el inventario."
+      -  ""
+      -  " &e&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e600 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: DIAMOND_CHESTPLATE
+        name: "PECHERA &e&lTIER 1"
+        lore: 
+        - "&8(Item Tier)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        - " &fen el inventario."
+        -  ""
+        -  " &e&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e600 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'tier1pantalones':
+    slot: 13
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "600"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 600"
+    - "serveritem give tier1pantalones 1 %player%"
+    item:
+      material: DIAMOND_LEGGINGS
+      name: "PANTALONES &e&lTIER 1"
+      lore: 
+      - "&8(Item Tier)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      - " &fen el inventario."
+      -  ""
+      -  " &e&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e600 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: DIAMOND_LEGGINGS
+        name: "PANTALONES &e&lTIER 1"
+        lore: 
+        - "&8(Item Tier)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        - " &fen el inventario."
+        -  ""
+        -  " &e&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e600 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'tier1botas':
+    slot: 14
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "600"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 600"
+    - "serveritem give tier1botas 1 %player%"
+    item:
+      material: DIAMOND_BOOTS
+      name: "BOTAS &e&lTIER 1"
+      lore: 
+      - "&8(Item Tier)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      - " &fen el inventario."
+      -  ""
+      -  " &e&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e600 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: DIAMOND_BOOTS
+        name: "BOTAS &e&lTIER 1"
+        lore: 
+        - "&8(Item Tier)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        - " &fen el inventario."
+        -  ""
+        -  " &e&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e600 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'tier1espada':
+    slot: 15
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "600"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 600"
+    - "serveritem give tier1espada 1 %player%"
+    item:
+      material: DIAMOND_SWORD
+      name: "ESPADA &e&lTIER 1"
+      lore: 
+      - "&8(Item Tier)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      - " &fen el inventario."
+      -  ""
+      -  " &e&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e600 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: DIAMOND_SWORD
+        name: "ESPADA &e&lTIER 1"
+        lore: 
+        - "&8(Item Tier)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        - " &fen el inventario."
+        -  ""
+        -  " &e&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e600 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'tier1arco':
+    slot: 16
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "600"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 600"
+    - "serveritem give tier1arco 1 %player%"
+    item:
+      material: BOW
+      name: "ARCO &e&lTIER 1"
+      lore: 
+      - "&8(Item Tier)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      - " &fen el inventario."
+      -  ""
+      -  " &e&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e600 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: BOW
+        name: "ARCO &e&lTIER 1"
+        lore: 
+        - "&8(Item Tier)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        - " &fen el inventario."
+        -  ""
+        -  " &e&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e600 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'tier2casco':
+    slot: 20
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "1200"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 1200"
+    - "serveritem give tier2casco 1 %player%"
+    item:
+      material: DIAMOND_HELMET
+      name: "CASCO &b&lTIER 2"
+      lore: 
+      - "&8(Item Tier)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      - " &fen el inventario."
+      -  ""
+      -  " &b&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e1,200 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: DIAMOND_HELMET
+        name: "CASCO &b&lTIER 2"
+        lore: 
+        - "&8(Item Tier)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        - " &fen el inventario."
+        -  ""
+        -  " &b&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e1,200 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'tier2peto':
+    slot: 21
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "1200"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 1200"
+    - "serveritem give tier2peto 1 %player%"
+    item:
+      material: DIAMOND_CHESTPLATE
+      name: "PECHERA &b&lTIER 2"
+      lore: 
+      - "&8(Item Tier)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      - " &fen el inventario."
+      -  ""
+      -  " &b&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e1,200 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: DIAMOND_CHESTPLATE
+        name: "PECHERA &b&lTIER 2"
+        lore: 
+        - "&8(Item Tier)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        - " &fen el inventario."
+        -  ""
+        -  " &b&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e1,200 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'tier2pantalones':
+    slot: 22
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "1200"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 1200"
+    - "serveritem give tier2pantalon 1 %player%"
+    item:
+      material: DIAMOND_LEGGINGS
+      name: "PANTALONES &b&lTIER 2"
+      lore: 
+      - "&8(Item Tier)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      - " &fen el inventario."
+      -  ""
+      -  " &b&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e1,200 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: DIAMOND_LEGGINGS
+        name: "PANTALONES &b&lTIER 2"
+        lore: 
+        - "&8(Item Tier)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        - " &fen el inventario."
+        -  ""
+        -  " &b&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e1,200 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'tier2botas':
+    slot: 23
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "1200"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 1200"
+    - "serveritem give tier2botas 1 %player%"
+    item:
+      material: DIAMOND_BOOTS
+      name: "BOTAS &b&lTIER 2"
+      lore: 
+      - "&8(Item Tier)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      - " &fen el inventario."
+      -  ""
+      -  " &b&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e1,200 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: DIAMOND_BOOTS
+        name: "BOTAS &b&lTIER 2"
+        lore: 
+        - "&8(Item Tier)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        - " &fen el inventario."
+        -  ""
+        -  " &b&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e1,200 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'tier2espada':
+    slot: 24
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "1200"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 1200"
+    - "serveritem give tier2espada 1 %player%"
+    item:
+      material: DIAMOND_SWORD
+      name: "ESPADA &b&lTIER 2"
+      lore: 
+      - "&8(Item Tier)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      - " &fen el inventario."
+      -  ""
+      -  " &b&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e1,200 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: DIAMOND_SWORD
+        name: "ESPADA &b&lTIER 2"
+        lore: 
+        - "&8(Item Tier)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        - " &fen el inventario."
+        -  ""
+        -  " &b&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e1,200 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'tier2arco':
+    slot: 25
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "1200"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 1200"
+    - "serveritem give tier2arco 1 %player%"
+    item:
+      material: BOW
+      name: "ARCO &b&lTIER 2"
+      lore: 
+      - "&8(Item Tier)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      - " &fen el inventario."
+      -  ""
+      -  " &b&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e1,200 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: BOW
+        name: "ARCO &b&lTIER 2"
+        lore: 
+        - "&8(Item Tier)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        - " &fen el inventario."
+        -  ""
+        -  " &b&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e1,200 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'tier3casco':
+    slot: 29
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "2000"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 2000"
+    - "serveritem give tier3casco 1 %player%"
+    item:
+      material: NETHERITE_HELMET
+      name: "CASCO &5&lTIER 3"
+      lore: 
+      - "&8(Item Tier)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      - " &fen el inventario."
+      -  ""
+      -  " &5&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e2,000 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: NETHERITE_HELMET
+        name: "CASCO &5&lTIER 3"
+        lore: 
+        - "&8(Item Tier)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        - " &fen el inventario."
+        -  ""
+        -  " &5&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e2,000 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'tier3peto':
+    slot: 30
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "2000"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 2000"
+    - "serveritem give tier3peto 1 %player%"
+    item:
+      material: NETHERITE_CHESTPLATE
+      name: "PECHERA &5&lTIER 3"
+      lore: 
+      - "&8(Item Tier)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      - " &fen el inventario."
+      -  ""
+      -  " &5&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e2,000 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: NETHERITE_CHESTPLATE
+        name: "PECHERA &5&lTIER 3"
+        lore: 
+        - "&8(Item Tier)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        - " &fen el inventario."
+        -  ""
+        -  " &5&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e2,000 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'tier3pantalones':
+    slot: 31
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "2000"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 2000"
+    - "serveritem give tier3pantalones 1 %player%"
+    item:
+      material: NETHERITE_LEGGINGS
+      name: "PANTALON &5&lTIER 3"
+      lore: 
+      - "&8(Item Tier)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      - " &fen el inventario."
+      -  ""
+      -  " &5&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e2,000 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: NETHERITE_LEGGINGS
+        name: "PANTALON &5&lTIER 3"
+        lore: 
+        - "&8(Item Tier)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        - " &fen el inventario."
+        -  ""
+        -  " &5&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e2,000 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'tier3botas':
+    slot: 32
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "2000"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 2000"
+    - "serveritem give tier3botas 1 %player%"
+    item:
+      material: NETHERITE_BOOTS
+      name: "BOTAS &5&lTIER 3"
+      lore: 
+      - "&8(Item Tier)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      - " &fen el inventario."
+      -  ""
+      -  " &5&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e2,000 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: NETHERITE_BOOTS
+        name: "BOTAS &5&lTIER 3"
+        lore: 
+        - "&8(Item Tier)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        - " &fen el inventario."
+        -  ""
+        -  " &5&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e2,000 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'tier3espada':
+    slot: 33
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "2000"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 2000"
+    - "serveritem give tier3espada 1 %player%"
+    item:
+      material: NETHERITE_SWORD
+      name: "ESPADA &5&lTIER 3"
+      lore: 
+      - "&8(Item Tier)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      - " &fen el inventario."
+      -  ""
+      -  " &5&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e2,000 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: NETHERITE_SWORD
+        name: "ESPADA &5&lTIER 3"
+        lore: 
+        - "&8(Item Tier)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        - " &fen el inventario."
+        -  ""
+        -  " &5&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e2,000 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'tier3arco':
+    slot: 34
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "2000"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 2000"
+    - "serveritem give tier3arco 1 %player%"
+    item:
+      material: BOW
+      name: "ARCO &5&lTIER 3"
+      lore: 
+      - "&8(Item Tier)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      - " &fen el inventario."
+      -  ""
+      -  " &5&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e2,000 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: BOW
+        name: "ARCO &5&lTIER 3"
+        lore: 
+        - "&8(Item Tier)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        - " &fen el inventario."
+        -  ""
+        -  " &5&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e2,000 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'tier4casco':
+    slot: 38
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "3200"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 3200"
+    - "serveritem give tier4casco 1 %player%"
+    item:
+      material: NETHERITE_HELMET
+      name: "CASCO &5&lTIER 4"
+      lore: 
+      - "&8(Item Tier)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      - " &fen el inventario."
+      -  ""
+      -  " &d&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e3,200 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: NETHERITE_HELMET
+        name: "CASCO &5&lTIER 4"
+        lore: 
+        - "&8(Item Tier)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        - " &fen el inventario."
+        -  ""
+        -  " &5&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e3,200 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'tier4peto':
+    slot: 39
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "3200"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 3200"
+    - "serveritem give tier4peto 1 %player%"
+    item:
+      material: NETHERITE_CHESTPLATE
+      name: "PECHERA &5&lTIER 4"
+      lore: 
+      - "&8(Item Tier)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      - " &fen el inventario."
+      -  ""
+      -  " &d&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e3,200 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: NETHERITE_CHESTPLATE
+        name: "PECHERA &5&lTIER 4"
+        lore: 
+        - "&8(Item Tier)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        - " &fen el inventario."
+        -  ""
+        -  " &5&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e3,200 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'tier4pantalones':
+    slot: 40
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "3200"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 3200"
+    - "serveritem give tier4pantalones 1 %player%"
+    item:
+      material: NETHERITE_LEGGINGS
+      name: "PANTALONES &5&lTIER 4"
+      lore: 
+      - "&8(Item Tier)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      - " &fen el inventario."
+      -  ""
+      -  " &d&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e3,200 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: NETHERITE_LEGGINGS
+        name: "PANTALONES &5&lTIER 4"
+        lore: 
+        - "&8(Item Tier)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        - " &fen el inventario."
+        -  ""
+        -  " &5&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e3,200 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'tier4botas':
+    slot: 41
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "3200"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 3200"
+    - "serveritem give tier4botas 1 %player%"
+    item:
+      material: NETHERITE_BOOTS
+      name: "BOTAS &5&lTIER 4"
+      lore: 
+      - "&8(Item Tier)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      - " &fen el inventario."
+      -  ""
+      -  " &d&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e3,200 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: NETHERITE_BOOTS
+        name: "BOTAS &5&lTIER 4"
+        lore: 
+        - "&8(Item Tier)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        - " &fen el inventario."
+        -  ""
+        -  " &5&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e3,200 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'tier4espada':
+    slot: 42
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "3200"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 3200"
+    - "serveritem give tier4espada 1 %player%"
+    item:
+      material: NETHERITE_SWORD
+      name: "ESPADA &5&lTIER 4"
+      lore: 
+      - "&8(Item Tier)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      - " &fen el inventario."
+      -  ""
+      -  " &d&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e3,200 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: NETHERITE_SWORD
+        name: "ESPADA &5&lTIER 4"
+        lore: 
+        - "&8(Item Tier)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        - " &fen el inventario."
+        -  ""
+        -  " &5&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e3,200 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'tier4arco':
+    slot: 43
+    view_requirement:
+      requirements:
+        - type: placeholder
+          placeholder: "%playerpoints_points%"
+          value: "3200"
+          action: "SUPERIOR_OR_EQUAL"
+    update: true
+    updateMasterButton: true
+    refreshOnClick: true
+    consoleCommands:
+    - "p take %player% 3200"
+    - "serveritem give tier4arco 1 %player%"
+    item:
+      material: BOW
+      name: "ARCO &5&lTIER 4"
+      lore: 
+      - "&8(Item Tier)"
+      -  ""
+      -  " &fAl comprar este item"
+      -  " &fse te otorgará tu item directamente"
+      - " &fen el inventario."
+      -  ""
+      -  " &d&l☁ INFORMACIÓN"
+      -  ""
+      -  " &a&l💲 &r&fPrecio: &e3,200 Coins&f."
+      -  ""
+      -  "&8» &r&fClic derecho para comprar."
+    else:
+      messages:
+        - "#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT &8»&r &f¡No tienes las suficientes coins para adquirir el item!"
+      item:
+        material: BOW
+        name: "ARCO &5&lTIER 4"
+        lore: 
+        - "&8(Item Tier)"
+        -  ""
+        -  " &fAl comprar este item"
+        -  " &fse te otorgará tu item directamente"
+        - " &fen el inventario."
+        -  ""
+        -  " &5&l☁ INFORMACIÓN"
+        -  ""
+        -  " &a&l💲 &r&fPrecio: &e3,200 Coins&f."
+        -  ""
+        -  "&8» &r&fClic derecho para comprar."
+  'volver':
+      slot: 36
+      consoleCommands:
+      - "zmenu open zmenu:tiendacoins %player%"
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWMxNDYwMGFjZTUwNjk1YzdjOWJjZjA5ZTQyYWZkOWY1M2M5ZTIwZGFhMTUyNGM5NWRiNDE5N2RkMzExNjQxMiJ9fX0='
+        name: '&fRegresar &8» #EA3131&lV#AC2929&lO#AC2929&lL#AC2929&lV#EA3131&lE#EA3131&lR'
+        lore:
+          - '&8Acceso directo'
+          - ''
+          - ' &fAl interactuar con este icono'
+          - ' &fse abrirá el menú'
+          - ' &fde teletransportes.'
+          - ' '
+          - '#AC2929¡Clic para abrir!'

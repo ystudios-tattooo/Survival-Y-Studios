@@ -1,0 +1,705 @@
+pages:
+  page1:
+    items:
+      '1':
+        material: black_stained_glass_pane
+      '2':
+        material: black_stained_glass_pane
+      '3':
+        material: black_stained_glass_pane
+      '4':
+        material: black_stained_glass_pane
+      '5':
+        material: black_stained_glass_pane
+      '6':
+        material: black_stained_glass_pane
+      '7':
+        material: black_stained_glass_pane
+      '8':
+        material: black_stained_glass_pane
+      '9':
+        material: black_stained_glass_pane
+      '10':
+        material: black_stained_glass_pane
+      '11':
+        material: POTION
+        buy: 500
+        potiontypes:
+        - fire_resistance
+      '12':
+        material: POTION
+        buy: 1000
+        potiontypes:
+        - harming
+      '13':
+        material: POTION
+        buy: 800
+        potiontypes:
+        - healing
+      '14':
+        material: POTION
+        buy: 300
+        potiontypes:
+        - infested
+      '15':
+        material: POTION
+        buy: 1200
+        potiontypes:
+        - invisibility
+      '16':
+        material: POTION
+        buy: 1500
+        potiontypes:
+        - leaping
+      '17':
+        material: POTION
+        buy: 700
+        potiontypes:
+        - night_vision
+      '18':
+        material: black_stained_glass_pane
+      '19':
+        material: black_stained_glass_pane
+      '20':
+        material: POTION
+        buy: 2000
+        potiontypes:
+        - oozing
+      '21':
+        material: POTION
+        buy: 600
+        potiontypes:
+        - poison
+      '22':
+        material: POTION
+        buy: 1500
+        potiontypes:
+        - regeneration
+      '23':
+        material: POTION
+        buy: 2500
+        potiontypes:
+        - slow_falling
+      '24':
+        material: POTION
+        buy: 600
+        potiontypes:
+        - slowness
+      '25':
+        material: POTION
+        buy: 800
+        potiontypes:
+        - strength
+      '26':
+        material: POTION
+        buy: 500
+        potiontypes:
+        - swiftness
+      '27':
+        material: black_stained_glass_pane
+      '28':
+        material: black_stained_glass_pane
+      '29':
+        material: POTION
+        buy: 5000
+        potiontypes:
+        - turtle_master
+      '30':
+        material: POTION
+        buy: 600
+        potiontypes:
+        - water_breathing
+      '31':
+        material: POTION
+        buy: 500
+        potiontypes:
+        - weakness
+      '32':
+        material: POTION
+        buy: 1500
+        potiontypes:
+        - weaving
+      '33':
+        material: POTION
+        buy: 1000
+        potiontypes:
+        - wind_charged
+      '34':
+        material: POTION
+        buy: 750
+        potiontypes:
+        - long_fire_resistance
+      '35':
+        material: POTION
+        buy: 1800
+        potiontypes:
+        - long_invisibility
+      '36':
+        material: black_stained_glass_pane
+      '37':
+        material: black_stained_glass_pane
+      '38':
+        material: POTION
+        buy: 1050
+        potiontypes:
+        - long_night_vision
+      '39':
+        material: POTION
+        buy: 900
+        potiontypes:
+        - long_poison
+      '40':
+        material: POTION
+        buy: 2250
+        potiontypes:
+        - long_regeneration
+      '41':
+        material: POTION
+        buy: 3750
+        potiontypes:
+        - long_slow_falling
+      '42':
+        material: POTION
+        buy: 900
+        potiontypes:
+        - long_slowness
+      '43':
+        material: POTION
+        buy: 1200
+        potiontypes:
+        - long_strength
+      '44':
+        material: POTION
+        buy: 750
+        potiontypes:
+        - long_swiftness
+      '45':
+        material: black_stained_glass_pane
+  page2:
+    items:
+      '1':
+        material: black_stained_glass_pane
+      '2':
+        material: black_stained_glass_pane
+      '3':
+        material: black_stained_glass_pane
+      '4':
+        material: black_stained_glass_pane
+      '5':
+        material: black_stained_glass_pane
+      '6':
+        material: black_stained_glass_pane
+      '7':
+        material: black_stained_glass_pane
+      '8':
+        material: black_stained_glass_pane
+      '9':
+        material: black_stained_glass_pane
+      '10':
+        material: black_stained_glass_pane
+      '11':
+        material: SPLASH_POTION
+        buy: 1000
+        potiontypes:
+        - night_vision
+      '12':
+        material: SPLASH_POTION
+        buy: 2500
+        potiontypes:
+        - oozing
+      '13':
+        material: SPLASH_POTION
+        buy: 900
+        potiontypes:
+        - poison
+      '14':
+        material: SPLASH_POTION
+        buy: 2000
+        potiontypes:
+        - regeneration
+      '15':
+        material: SPLASH_POTION
+        buy: 3000
+        potiontypes:
+        - slow_falling
+      '16':
+        material: SPLASH_POTION
+        buy: 900
+        potiontypes:
+        - slowness
+      '17':
+        material: SPLASH_POTION
+        buy: 1200
+        potiontypes:
+        - strength
+      '18':
+        material: black_stained_glass_pane
+      '19':
+        material: black_stained_glass_pane
+      '20':
+        material: SPLASH_POTION
+        buy: 750
+        potiontypes:
+        - swiftness
+      '21':
+        material: SPLASH_POTION
+        buy: 6000
+        potiontypes:
+        - turtle_master
+      '22':
+        material: SPLASH_POTION
+        buy: 900
+        potiontypes:
+        - water_breathing
+      '23':
+        material: SPLASH_POTION
+        buy: 800
+        potiontypes:
+        - weakness
+      '24':
+        material: SPLASH_POTION
+        buy: 2000
+        potiontypes:
+        - weaving
+      '25':
+        material: SPLASH_POTION
+        buy: 1500
+        potiontypes:
+        - wind_charged
+      '26':
+        material: SPLASH_POTION
+        buy: 1125
+        potiontypes:
+        - long_fire_resistance
+      '27':
+        material: black_stained_glass_pane
+      '28':
+        material: black_stained_glass_pane
+      '29':
+        material: SPLASH_POTION
+        buy: 2700
+        potiontypes:
+        - long_invisibility
+      '30':
+        material: SPLASH_POTION
+        buy: 1575
+        potiontypes:
+        - long_night_vision
+      '31':
+        material: SPLASH_POTION
+        buy: 1350
+        potiontypes:
+        - long_poison
+      '32':
+        material: SPLASH_POTION
+        buy: 3000
+        potiontypes:
+        - long_regeneration
+      '33':
+        material: SPLASH_POTION
+        buy: 4500
+        potiontypes:
+        - long_slow_falling
+      '34':
+        material: SPLASH_POTION
+        buy: 1350
+        potiontypes:
+        - long_slowness
+      '35':
+        material: SPLASH_POTION
+        buy: 1800
+        potiontypes:
+        - long_strength
+      '36':
+        material: black_stained_glass_pane
+      '37':
+        material: black_stained_glass_pane
+      '38':
+        material: SPLASH_POTION
+        buy: 1125
+        potiontypes:
+        - long_swiftness
+      '39':
+        material: SPLASH_POTION
+        buy: 9000
+        potiontypes:
+        - long_turtle_master
+      '40':
+        material: SPLASH_POTION
+        buy: 1350
+        potiontypes:
+        - long_water_breathing
+      '41':
+        material: SPLASH_POTION
+        buy: 1200
+        potiontypes:
+        - long_weakness
+      '42':
+        material: SPLASH_POTION
+        buy: 1500
+        potiontypes:
+        - strong_harming
+      '43':
+        material: SPLASH_POTION
+        buy: 1200
+        potiontypes:
+        - strong_healing
+      '44':
+        material: SPLASH_POTION
+        buy: 750
+        potiontypes:
+        - fire_resistance
+      '45':
+        material: black_stained_glass_pane
+  page3:
+    items:
+      '1':
+        material: black_stained_glass_pane
+      '2':
+        material: black_stained_glass_pane
+      '3':
+        material: black_stained_glass_pane
+      '4':
+        material: black_stained_glass_pane
+      '5':
+        material: black_stained_glass_pane
+      '6':
+        material: black_stained_glass_pane
+      '7':
+        material: black_stained_glass_pane
+      '8':
+        material: black_stained_glass_pane
+      '9':
+        material: black_stained_glass_pane
+      '10':
+        material: black_stained_glass_pane
+      '11':
+        material: LINGERING_POTION
+        buy: 2000
+        potiontypes:
+        - strength
+      '12':
+        material: LINGERING_POTION
+        buy: 1500
+        potiontypes:
+        - swiftness
+      '13':
+        material: LINGERING_POTION
+        buy: 10000
+        potiontypes:
+        - turtle_master
+      '14':
+        material: LINGERING_POTION
+        buy: 1800
+        potiontypes:
+        - water_breathing
+      '15':
+        material: LINGERING_POTION
+        buy: 1500
+        potiontypes:
+        - weakness
+      '16':
+        material: LINGERING_POTION
+        buy: 2500
+        potiontypes:
+        - weaving
+      '17':
+        material: LINGERING_POTION
+        buy: 2000
+        potiontypes:
+        - wind_charged
+      '18':
+        material: black_stained_glass_pane
+      '19':
+        material: black_stained_glass_pane
+      '20':
+        material: LINGERING_POTION
+        buy: 3600
+        potiontypes:
+        - long_invisibility
+      '21':
+        material: LINGERING_POTION
+        buy: 2100
+        potiontypes:
+        - long_night_vision
+      '22':
+        material: LINGERING_POTION
+        buy: 1800
+        potiontypes:
+        - long_poison
+      '23':
+        material: LINGERING_POTION
+        buy: 3750
+        potiontypes:
+        - long_regeneration
+      '24':
+        material: LINGERING_POTION
+        buy: 6000
+        potiontypes:
+        - long_slow_falling
+      '25':
+        material: LINGERING_POTION
+        buy: 1800
+        potiontypes:
+        - long_slowness
+      '26':
+        material: LINGERING_POTION
+        buy: 2400
+        potiontypes:
+        - long_strength
+      '27':
+        material: black_stained_glass_pane
+      '28':
+        material: black_stained_glass_pane
+      '29':
+        material: LINGERING_POTION
+        buy: 2250
+        potiontypes:
+        - long_swiftness
+      '30':
+        material: LINGERING_POTION
+        buy: 15000
+        potiontypes:
+        - long_turtle_master
+      '31':
+        material: LINGERING_POTION
+        buy: 2700
+        potiontypes:
+        - long_water_breathing
+      '32':
+        material: LINGERING_POTION
+        buy: 2250
+        potiontypes:
+        - long_weakness
+      '33':
+        material: LINGERING_POTION
+        buy: 2000
+        potiontypes:
+        - strong_harming
+      '34':
+        material: LINGERING_POTION
+        buy: 1800
+        potiontypes:
+        - strong_healing
+      '35':
+        material: LINGERING_POTION
+        buy: 3000
+        potiontypes:
+        - strong_leaping
+      '36':
+        material: black_stained_glass_pane
+      '37':
+        material: black_stained_glass_pane
+      '38':
+        material: LINGERING_POTION
+        buy: 2500
+        potiontypes:
+        - strong_poison
+      '39':
+        material: LINGERING_POTION
+        buy: 4500
+        potiontypes:
+        - strong_regeneration
+      '40':
+        material: LINGERING_POTION
+        buy: 3000
+        potiontypes:
+        - strong_strength
+      '41':
+        material: LINGERING_POTION
+        buy: 3000
+        potiontypes:
+        - strong_swiftness
+      '42':
+        material: LINGERING_POTION
+        buy: 18000
+        potiontypes:
+        - strong_turtle_master
+      '43':
+        material: POTION
+        buy: 7500
+        potiontypes:
+        - long_turtle_master
+      '44':
+        material: POTION
+        buy: 900
+        potiontypes:
+        - long_water_breathing
+      '45':
+        material: black_stained_glass_pane
+  page4:
+    items:
+      '1':
+        material: black_stained_glass_pane
+      '2':
+        material: black_stained_glass_pane
+      '3':
+        material: black_stained_glass_pane
+      '4':
+        material: black_stained_glass_pane
+      '5':
+        material: black_stained_glass_pane
+      '6':
+        material: black_stained_glass_pane
+      '7':
+        material: black_stained_glass_pane
+      '8':
+        material: black_stained_glass_pane
+      '9':
+        material: black_stained_glass_pane
+      '10':
+        material: black_stained_glass_pane
+      '11':
+        material: POTION
+        buy: 1200
+        potiontypes:
+        - strong_swiftness
+      '12':
+        material: POTION
+        buy: 10000
+        potiontypes:
+        - strong_turtle_master
+      '13':
+        material: SPLASH_POTION
+        buy: 1500
+        potiontypes:
+        - harming
+      '14':
+        material: SPLASH_POTION
+        buy: 1200
+        potiontypes:
+        - healing
+      '15':
+        material: SPLASH_POTION
+        buy: 600
+        potiontypes:
+        - infested
+      '16':
+        material: SPLASH_POTION
+        buy: 1800
+        potiontypes:
+        - invisibility
+      '17':
+        material: SPLASH_POTION
+        buy: 2000
+        potiontypes:
+        - leaping
+      '18':
+        material: black_stained_glass_pane
+      '19':
+        material: black_stained_glass_pane
+      '20':
+        material: SPLASH_POTION
+        buy: 3000
+        potiontypes:
+        - strong_leaping
+      '21':
+        material: SPLASH_POTION
+        buy: 1800
+        potiontypes:
+        - strong_poison
+      '22':
+        material: SPLASH_POTION
+        buy: 3000
+        potiontypes:
+        - strong_regeneration
+      '23':
+        material: SPLASH_POTION
+        buy: 1800
+        potiontypes:
+        - strong_strength
+      '24':
+        material: SPLASH_POTION
+        buy: 1800
+        potiontypes:
+        - strong_swiftness
+      '25':
+        material: SPLASH_POTION
+        buy: 12000
+        potiontypes:
+        - strong_turtle_master
+      '26':
+        material: LINGERING_POTION
+        buy: 2000
+        potiontypes:
+        - fire_resistance
+      '27':
+        material: black_stained_glass_pane
+      '28':
+        material: black_stained_glass_pane
+      '29':
+        material: TIPPED_ARROW
+        buy: 1500
+        potiontypes:
+        - strong_turtle_master
+      '30':
+        material: TIPPED_ARROW
+        buy: 300
+        potiontypes:
+        - swiftness
+      '31':
+        material: LINGERING_POTION
+        buy: 2500
+        potiontypes:
+        - harming
+      '32':
+        material: LINGERING_POTION
+        buy: 2000
+        potiontypes:
+        - healing
+      '33':
+        material: LINGERING_POTION
+        buy: 1000
+        potiontypes:
+        - infested
+      '34':
+        material: LINGERING_POTION
+        buy: 3000
+        potiontypes:
+        - invisibility
+      '35':
+        material: LINGERING_POTION
+        buy: 2500
+        potiontypes:
+        - leaping
+      '36':
+        material: black_stained_glass_pane
+      '37':
+        material: black_stained_glass_pane
+      '38':
+        material: POTION
+        buy: 750
+        potiontypes:
+        - long_weakness
+      '39':
+        material: POTION
+        buy: 2000
+        potiontypes:
+        - strong_harming
+      '40':
+        material: POTION
+        buy: 1500
+        potiontypes:
+        - strong_healing
+      '41':
+        material: POTION
+        buy: 2500
+        potiontypes:
+        - strong_leaping
+      '42':
+        material: POTION
+        buy: 1500
+        potiontypes:
+        - strong_poison
+      '43':
+        material: POTION
+        buy: 2500
+        potiontypes:
+        - strong_regeneration
+      '44':
+        material: POTION
+        buy: 1500
+        potiontypes:
+        - strong_strength
+      '45':
+        material: black_stained_glass_pane

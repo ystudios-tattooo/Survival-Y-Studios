@@ -1,0 +1,20 @@
+location: hub:-18.500:104.000:25.500
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&f[#904EFC⌚&f] #7D1FFF&lT#822BFE&lI#8737FE&lE#8B42FD&lM#904EFC&lP#904EFC&lO #904EFC&lJ#904EFC&lU#8B42FD&lG#8737FE&lA#822BFE&lD#7D1FFF&lO'
+    height: 0.3
+  - content: '&f'
+    height: 0.3
+  - content: '&fEn este menú podrás reclamar'
+    height: 0.3
+  - content: '&frecompensas por el tiempo jugado'
+    height: 0.3
+  - content: '&fdentro del servidor.'
+    height: 0.3
+  actions: {}

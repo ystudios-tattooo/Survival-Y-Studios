@@ -1,0 +1,23 @@
+enable: true
+slot: 13
+title: ''
+hidden: false
+sub-section: false
+display-item: false
+fill-item:
+  material: AIR
+nav-bar:
+  mode: INHERIT
+item:
+  material: DIAMOND_ORE
+  displayname: '&8▸ &fTienda de #20baff&lMINERALES'
+  lore:
+  - '&8Tienda'
+  - ''
+  - ' &7Encuentra una gran variedad '
+  - ' &7de #20baff&nminerales&r &7extraidos de cuevas'  
+  - ''
+  - '&8► &fItems #20baff28'
+  - ''
+  - '&e🖱 Clickea para ver'  
+  name: '&0Tienda de #20baff&lMINERALES &6⚡ &0(%page%/1)'

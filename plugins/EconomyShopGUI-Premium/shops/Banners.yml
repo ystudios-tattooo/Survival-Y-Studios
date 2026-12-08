@@ -1,0 +1,109 @@
+pages:
+  page1:
+    items:
+      '1':
+        material: black_stained_glass_pane
+      '2':
+        material: black_stained_glass_pane
+      '3':
+        material: black_stained_glass_pane
+      '4':
+        material: black_stained_glass_pane
+      '5':
+        material: black_stained_glass_pane
+      '6':
+        material: black_stained_glass_pane
+      '7':
+        material: black_stained_glass_pane
+      '8':
+        material: black_stained_glass_pane
+      '9':
+        material: black_stained_glass_pane
+      '10':
+        material: black_stained_glass_pane
+      '11':
+        material: WHITE_BANNER
+        buy: 300
+      '12':
+        material: LIGHT_GRAY_BANNER
+        buy: 800
+      '13':
+        material: GRAY_BANNER
+        buy: 500
+      '14':
+        material: BLACK_BANNER
+        buy: 300
+      '15':
+        material: BROWN_BANNER
+        buy: 400
+      '16':
+        material: RED_BANNER
+        buy: 500
+      '17':
+        material: ORANGE_BANNER
+        buy: 800
+      '18':
+        material: black_stained_glass_pane
+      '19':
+        material: black_stained_glass_pane
+      '20':
+        material: YELLOW_BANNER
+        buy: 600
+      '21':
+        material: LIME_BANNER
+        buy: 1200
+      '22':
+        material: MAGENTA_BANNER
+        buy: 1000
+      '23':
+        material: GREEN_BANNER
+        buy: 700
+      '24':
+        material: CYAN_BANNER
+        buy: 600
+      '25':
+        material: LIGHT_BLUE_BANNER
+        buy: 1200
+      '26':
+        material: BLUE_BANNER
+        buy: 400
+      '27':
+        material: black_stained_glass_pane
+      '28':
+        material: black_stained_glass_pane
+      '29':
+        material: PURPLE_BANNER
+        buy: 1000
+      '30':
+        material: PINK_BANNER
+        buy: 800
+      '31':
+        material: black_stained_glass_pane
+      '32':
+        material: black_stained_glass_pane
+      '33':
+        material: black_stained_glass_pane
+      '34':
+        material: black_stained_glass_pane
+      '35':
+        material: black_stained_glass_pane
+      '36':
+        material: black_stained_glass_pane
+      '37':
+        material: black_stained_glass_pane
+      '38':
+        material: black_stained_glass_pane
+      '39':
+        material: black_stained_glass_pane
+      '40':
+        material: black_stained_glass_pane
+      '41':
+        material: black_stained_glass_pane
+      '42':
+        material: black_stained_glass_pane
+      '43':
+        material: black_stained_glass_pane
+      '44':
+        material: black_stained_glass_pane
+      '45':
+        material: black_stained_glass_pane

@@ -1,0 +1,26 @@
+location: hub:0.588:104.000:-2.700
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&#D90000&lSURVIVAL OP'
+    height: 0.3
+  - content: '&n&f[Temporada 2]'
+    height: 0.3
+  - content: '&f'
+    height: 0.3
+  - content: '&cPreparate para esta nueva aventura'
+    height: 0.3
+  - content: '&cCon nuevas experiencias'
+    height: 0.3
+  - content: '&f'
+    height: 0.3
+  - content: '&cTiempo aproximado: 1 mes'
+    height: 0.3
+  - content: '#ICON: DIAMOND !ENCHANTED'
+    height: 0.6
+  actions: {}

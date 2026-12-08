@@ -1,0 +1,20 @@
+location: hub:-1.488:102.612:97.467
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&f[#C69343🔥&f] #FFDC66&lV#F1CA5D&lI#E3B855&lS#D4A54C&lI#C69343&lT#C69343&lA #C69343&lO#C69343&lT#C69343&lR#E3B855&lO#FFDC66&lS #FFDC66&lW#FFDC66&lA#FFDC66&lR#FFDC66&lP#FFDC66&lS'
+    height: 0.3
+  - content: ''
+    height: 0.3
+  - content: Visita todos los lugares,
+    height: 0.3
+  - content: que te ofrece esta modalidad.
+    height: 0.3
+  - content: ''
+    height: 0.3
+  actions: {}

@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 127.0.0.1
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1796668728355
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1796654401002
+  login: 1796668635408
+money: '5504.769999999999565'
+last-account-name: yaareetgl6
+logoutlocation:
+  world: 26ac7838-5aee-4980-99d3-8f0a50df4914
+  world-name: hub
+  x: 0.6195220302457745
+  y: 99.0
+  z: 9.6056794857571
+  yaw: 1.557769775390625
+  pitch: 15.305386543273926
+lastlocation:
+  world: 26ac7838-5aee-4980-99d3-8f0a50df4914
+  world-name: hub
+  x: -2.7840398484273643
+  y: 99.0
+  z: 51.972229746640025
+  yaw: -60.09266662597656
+  pitch: 5.255417823791504

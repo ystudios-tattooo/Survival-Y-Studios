@@ -1,0 +1,306 @@
+lang:
+  prefix: '&5&lSOULCRAFT &8»&r'
+  unknown-command: '%prefix% &fComando desconocido.'
+  insufficient-permissions: '%prefix% Acción desconocida.'
+  bad-command-syntax: '%prefix% &cSintaxis correcta del comando: &4%syntax%'
+  help-message-lore:
+  - '&7-------------------< &f&lPLAYER&3&lWARPS&7 >--------------------'
+  - '&b/pwarp &8- &7abre el menú principal con todos los warps listados'
+  - '&b/pwarp <warp> &8- &7te teletransporta al warp especificado'
+  - '&b/pwarp create <warp> &8- &7crea un warp con el nombre indicado'
+  - '&b/pwarp remove <warp> &8- &7elimina el warp especificado'
+  - '&b/pwarp manage <warp> &8- &7abre el menú de ajustes'
+  - '&b/pwarp reload &8- &7recarga los archivos del plugin'
+  - '&7-----------------------------------------------------'
+  reload-message: '%prefix% &f¡El plugin se ha recargado &aexitosamente!'
+  limit-reached: '%prefix% &c¡Has alcanzado tu límite de warps creados &7(%limit%)!'
+  limit-reached-other: '%prefix% &c¡El jugador %player% no puede tener más warps!'
+  
+  warp-visit-notification: '%prefix% &f%player%&7 ha visitado el warp &f%warp%'
+  warp-creation-notification: '%prefix% &f%player%&7 ha creado un warp &f%warp%'
+  
+  insufficient-perms-for-category: '&cCategoría bloqueada'
+  insufficient-perms-for-category-lore:
+  - '&cNecesitas %permission% para'
+  - '&cpoder ver esta categoría'
+  
+  no-warp-found: '&cNo se encontró ningún warp'
+  warp-in-deleted-world: '&cEl warp está en un mundo eliminado/inactivo'
+  no-warp-at-position: '&cNo hay warp en esta posición'
+  
+  alphabetical: Alfabético
+  latest: Últimos
+  visits: Visitas
+  rating: Calificación
+  
+  opened-status: '&aABIERTO'
+  closed-status: '&cCERRADO'
+  password-protected-status: '&ePROTEGIDO CON CONTRASEÑA'
+  
+  invalid-input: '%prefix% &c¡Entrada inválida!'
+  wait-before-next-action: '%prefix% &cEstás ejecutando acciones muy rápido.!'
+  password-too-short: '%prefix% &c¡La contraseña debe tener al menos 3 caracteres!'
+  non-existing-warp: '%prefix% &c¡Este warp no existe!'
+  warp-already-created: '%prefix% &c¡Ya existe un warp con este nombre!'
+  warp-created: '%prefix% &fHas creado un warp &a%name%&r, &fhaz clic &a&l&nAQUÍ&7&r
+    &fpara configurarlo.'
+  warp-submitted-for-approval: '%prefix% &fTu &aWarp se ah enviado para aprobación'
+  warp-approved: '%prefix% &fWarp &a%warp%&r &fhas been approved!'
+  warp-denied: '%prefix% &fSe ah &cdenegado&r &fla aprobación, intentelo de nuevo.'
+  # Este mensaje se enviará con Vault instalado
+  warp-created-with-price: '%prefix% &fHas creado un warp &a%name%, &fhaz clic &a&l&nAQUÍ&r
+    &fpara configurarlo.'
+  tried-to-create-warp-in-disabled-world: '%prefix% &cNo se pueden crear warps en
+    este mundo.'
+  tried-to-create-warp-in-foreign-island: '%prefix% &cNo puede crear una urdimbre
+    en una isla extranjera'
+  tried-to-create-warp-in-foreign-residence: '%prefix% &cNo se puede crear una urdimbre
+    en una residencia extranjera'
+  tried-to-create-warp-in-foreign-claim: '%prefix% &cCannot create a warp in a unowned
+    claim'
+  tried-to-create-warp-in-foreign-region: '%prefix% &cNo se puede crear una urdimbre
+    en una región llamada %region%.'
+  tried-to-create-warp-in-foreign-land: '%prefix% &cCannot create a warp in unowned
+    land'
+  tried-to-relocate-warp-to-disabled-world: '%prefix% &cNo se puede mover el warp
+    a este mundo (%world%)'
+  insufficient-balance-for-action: '%prefix% &c¡No tienes suficiente saldo para hacer
+    esto! (%price% $)'
+  insufficient-balance-to-teleport: '%prefix% &cNo tienes suficiente saldo para teletransportarte
+    al warp %warp%'
+  warp-removed: '%prefix% &c¡Has eliminado este warp!'
+  # Este mensaje se enviará con Vault instalado
+  warp-removed-with-refund: '%prefix% &c¡Has eliminado este warp!'
+  try-to-remove-not-owning-warp: '%prefix% &c¡No puedes eliminar los warps de otros
+    jugadores!'
+  click-to-configure: '&f¡Haz clic para configurar el warp!'
+  click-to-cancel-input: '&f¡Haz clic para salir del modo de entrada!'
+  teleportation: '%prefix% &fTeletransportación en &a%time% segundos!'
+  teleportation-cancelled: '%prefix% &c¡Teletransportación cancelada!'
+  teleport-to-warp: '%prefix% &f¡Fuiste teletransportado al warp &a%warp%&r &fpor
+    &a%player%!'
+  teleport-to-warp-with-admission: '%prefix% &f¡Teletransportación al warp del jugador
+    %a%player%&r &fy se te descontó: &c(-%price% $)!'
+  accept-teleport-with-admission: ¿Teletransportarse? &c(-%price% $)
+  teleport-between-worlds-error: '%prefix% &cTeletransportación cancelada.&r &f¡Solo
+    puedes teletransportarte a warps en tu mismo mundo!'
+  warp-access-blocked: '%prefix% &cSe le ha bloqueado el acceso a esta urdimbre %warp%.'
+  name-cant-contain-space: '%prefix% &c¡El nombre no puede contener espacios!'
+  enter-password: Introduce la contraseña
+  enter-warps-name: Introduce el nombre del warp
+  password-setting-cancelled: '%prefix% &c¡La configuración de la contraseña fue cancelada.!'
+  password-changed: '%prefix% &a¡La contraseña ha sido cambiada!'
+  password-length: '%prefix% &c¡La contraseña debe contener al menos 3 caracteres!'
+  entered-wrong-password: '%prefix% &c¡Contraseña incorrecta!'
+  categories-are-disabled: '&c¡Las categorías están deshabilitadas!'
+  item-changed: '%prefix% &fElemento del menú cambiado a &a%item%'
+  title-write-msg: '%prefix% &fEscribe ahora tu texto debajo de tu warp %warp% en
+    la lista de warps:'
+  item-write-msg: '%prefix% &fEscribe ahora el nombre del objeto que representará
+    el warp %warp%:'
+  write-new-display-name: '%prefix% &7Escribe ahora el nuevo nombre visible de este
+    warp:'
+  cancel-input: '&c               [Haz clic para cancelar]'
+  input-cancelled: '%prefix% &7Has salido del modo de entrada.'
+  text-size-error: '%prefix% &7El texto debe tener entre 5 y 32 caracteres'
+  description-changed: '%prefix% &fHas cambiado la descripción de tu warp %warp%'
+  not-owning: '%prefix% &c¡Este no es tu warp!'
+  already-owning: '%prefix% &c¡Ya eres propietario de este warp!'
+  invalid-item: '%prefix% &7Este objeto no existe'
+  already-reviewed: '%prefix% &7¡Ya has calificado este warp!'
+  invalid-review: '%prefix% &7Debes elegir entre 1 - 5 estrellas'
+  self-review: '%prefix% &7¡No puedes calificar tu propio warp!'
+  review-warp-title: Califica el warp %warp%
+  warp-reviewed: '%prefix% &7Has calificado este warp (%warp%) con %stars% estrellas'
+  tried-to-set-banned-item: '%prefix% &7Este objeto no está permitido'
+  not-a-number: '%prefix% &7El precio ingresado no es un número'
+  price-write-msg: '%prefix% &7Por favor escribe ahora el precio del warp %warp%:'
+  price-changed: '%prefix% &7El precio de teletransportación a tu warp %warp% ha sido
+    cambiado a %price%'
+  invalid-entered-price: '%prefix% &7El precio no puede ser negativo'
+  entered-higher-price-than-allowed: '%prefix% &7El precio no puede ser superior a
+    %max% $'
+  ownership-transfer-successful: '%prefix% &7Has transferido exitosamente este warp
+    al jugador %player%'
+  ownership-transfer-info: '%prefix% &7El jugador %player% te ha transferido el warp
+    %warp%'
+  unavailable-player: '%prefix% &7¡Jugador no disponible!'
+  owner-change-msg: '%prefix% &7Escribe ahora el nombre del propietario del warp %warp%:'
+  password-change-msg: '%prefix% &7Escribe ahora la nueva contraseña del warp %warp%:'
+  warp-name-changed: '%prefix% &7Has renombrado exitosamente el warp %oldName% a %newName%'
+  warp-status-changed: '%prefix% &7El estado del warp ha sido cambiado a: &e%status%'
+  warp-relocated: '%prefix% &7¡El warp %warp% ha sido reubicado!'
+  rename-write-msg: '%prefix% &7Escribe ahora el nuevo nombre del warp %warp%:'
+  set-description-msg: '%prefix% &7Escribe ahora la nueva descripción del warp %warp%:'
+  dangerous-position-msg: '%prefix% &7La ubicación del warp no es segura, cancelando
+    la teletransportación'
+  warp-name-is-above-letters-limit: '%prefix% &7El nombre del warp debe tener menos
+    de %limit% letras'
+  warps-item-name: '&dVisión general de Warps'
+  my-warps-item-name: '&bGestionar mis Warps'
+  own-warp-item-name: '&fWarp: &a%warp%'
+  help-item-name: '&fCómo crear un &aWarp'
+  favorite-warps-item-name: '&aWarps guardados'
+  my-warp-title: Mis Warps | &7%page%. página
+  warps-title: Warps &7%page%. página
+  change-warp-category-title: 'Cambiar categoría de %warp%:'
+  edit-warp-menu-title: Editando warp %warp%
+  category-title: '  &8☠ &8Zonas de &lJugadores &r&8☠'
+  help-title: Ayuda
+  set-warp-status-title: 'Establecer el estado del warp:'
+  favorites-title: Warps guardados &7%page%. página
+  confirmation-menu-title: ¿Confirmar la acción? (%warp%)
+  accept: '&a&lAceptar'
+  accept-with-price: '&a&lAceptar &c(-%price% $)'
+  deny: '&c&lDenegar'
+  sort-warps: '&aOrdenar Warps'
+  click-to-sort-by: '&b► Haz clic para ordenar por %selector%'
+  next-page: '&aSiguiente página'
+  previous-page: '&cPágina anterior'
+  no-description: '&3&oEl propietario no estableció descripción'
+  back-name: '&c&lAtrás'
+  one-stars: '&e☆ estrella'
+  two-stars: '&e☆☆ estrellas'
+  three-stars: '&e☆☆☆ estrellas'
+  four-stars: '&e☆☆☆☆ estrellas'
+  five-stars: '&e☆☆☆☆☆ estrellas'
+  warp-enabled: '%prefix% &7Has &adescongelado &ftu warp %warp%'
+  warp-disabled: '%prefix% &7Has &ccongelado&f tu warp %warp%'
+  warp-is-disabled: '%prefix% &7El propietario ha deshabilitado temporalmente este
+    warp &7(%warp%)'
+  entered-invalid-type-of-warp: '%prefix% &7Has ingresado un tipo incorrecto. Tipos
+    disponibles: &9%types%'
+  warp-type-changed: '%prefix% &7Has cambiado el tipo del warp %warp% a &7%type%'
+  privacy-changed: '%prefix% &7Has cambiado la privacidad del warp %warp%'
+  display-name-changed: '%prefix% &7El nombre visible del warp %warp% ha sido cambiado
+    a %displayName%'
+  favorite-warp-added: '%prefix% &7El warp %warp% ha sido añadido a tu lista de favoritos'
+  remove-favorite-warp: '%prefix% &7Has eliminado el warp %warp% de tu lista de favoritos'
+  warp-not-contains-favlist: '%prefix% &7El warp %warp% no está en tu lista de favoritos'
+  warp-already-contains-favlist: '%prefix% &7El warp %warp% ya está en tu lista de
+    favoritos'
+  search-warp: '&aBuscar Warp'
+  search-warp-lore:
+  - '&7Haz clic para buscar warp'
+  - '&7por nombre'
+  # Lore dentro del GUI de /pwarp
+  # Posibles marcadores de posición:
+  #   %owner-name% - el nombre del jugador que posee este pwarp
+  #   %visits% - número total de visitas
+  #   %today% - asistencia en 1 día
+  #   %stars% - dibuja las estrellas dadas por la calificación (★☆☆☆☆ - ★★★★★)
+  #   %voters% - cuántos jugadores han votado
+  #   %ratings% - calificación en número (1 - 5)
+  #   %lore% - lore del pwarp del jugador
+  #   %status% - muestra el estado del pwarp
+  #   %creationDate% - cuando se creó el pwarp
+  #   %world% - dónde está ubicado el pwarp
+  warp-lore:
+  - ' '
+  - '&fPropietario: &a%owner-name%'
+  - '&fCreado: &a%creationDate%'
+  - '&fVisitas: &a%visits% &8(%today% hoy)'
+  - ' '
+  - '&fCalificaciones: &a%stars%'
+  - '&fEstado: &a%status%'
+  - '&fPrecio: &a%price%'
+  - ' '
+  - '&e» Clic izquierdo para teletransportarse'
+  - '&e» SHIFT + Clic izquierdo para guardar/eliminar'
+  - '&e» Clic derecho para calificar'
+  own-warp-lore:
+  - ' '
+  - '&fVisitas: &5%visits% &8(%today% hoy)'
+  - '&fCreado: &5%creationDate%'
+  - '&fCalificaciones: &5%stars%'
+  - ' '
+  - '&fDisponibilidad: &5%status%'
+  - '&fPrecio: &5%price%'
+  - ' '
+  - '&e» Clic izquierdo para teletransportarse'
+  - '&e» Clic derecho para editar'
+  # Esto se usará si el precio de teletransportación es 0
+  free-of-charge: '&fGratis'
+  warp-active: '&a✔ Activo'
+  warp-inactive: '&c❌ Inactivo'
+  help-display-name: '&b&lConsejo'
+  help-lore:
+  - ' '
+  - '&7 Para crear un warp usa'
+  - '&7 el comando:'
+  - ' '
+  - '&2  ● &a/pwarp create ◁nombre▷'
+  - ' '
+  - '&7  luego puedes configurar'
+  - '&7  tu warp con:'
+  - ' '
+  - '&6  ● &e/pwarp setup ◁nombre▷'
+  - ' '
+  #
+  # Menú de configuración
+  #
+  change-display-name: '&aCambiar nombre visible'
+  change-display-name-lore:
+  - '&8&lNOTA:&8 Puedes usar códigos de color (&)'
+  - ' '
+  - '&e► Haz clic para cambiar el nombre visible'
+  remove-warp: '&cEliminar warp'
+  remove-warp-lore:
+  - ' '
+  - '&e► Haz clic para eliminar'
+  change-type: '&aCambiar tipo de warp'
+  change-type-lore:
+  - ' '
+  - '&e► Haz clic para cambiar'
+  change-item: '&aCambiar objeto del warp'
+  change-item-lore:
+  - ' '
+  - '&e► Haz clic para cambiar'
+  change-label: '&aCambiar descripción del warp'
+  change-label-lore:
+  - ' '
+  - '&e► Haz clic para cambiar'
+  pwarp-accessibility: '&aAccesibilidad del warp'
+  pwarp-accessibility-lore:
+  - ' '
+  - '&7Estado actual: &2%status%'
+  - ' '
+  - '&e► Cambiar disponibilidad del warp'
+  blocked-player-input: '%prefix% &7Ahora escribe el nombre del jugador que deseas
+    restringir de este warp:'
+  blocked-players-title: Jugadores bloqueados
+  blocked-player-manage: '&c%player%'
+  blocked-player-manage-lore:
+  - ' '
+  - '&e► Haz clic para desbloquear'
+  blocked-player-add: '&eAñadir jugador'
+  blocked-players: '&aJugadores bloqueados &2(%amount%)'
+  blocked-players-lore:
+  - ' '
+  - '&7Jugadores que están bloqueados'
+  - '&7de este warp'
+  - ' '
+  - '&e► Haz clic para gestionar'
+  set-price: '&aPrecio de teletransportación'
+  set-price-lore:
+  - ' '
+  - '&7Puedes establecer el precio'
+  - '&7para visitar tu warp'
+  - ' '
+  - '&e► Haz clic para establecer el precio'
+  change-owner: '&eCambiar propietario'
+  change-owner-lore:
+  - ' '
+  - '&e► Haz clic para cambiar de propietario'
+  rename-warp: '&eRenombrar warp'
+  rename-warp-lore:
+  - ' '
+  - '&e► Haz clic para renombrar'
+  warp-relocation: '&eReubicar tu warp'
+  warp-relocation-lore:
+  - '&7Al hacer clic, cambiarás'
+  - '&7la ubicación del warp'
+  - ' '
+  - '&e► Haz clic para reubicar'
+  item-from-hand: '&5[Set Item from Hand]'
+  cant-block-yourself: '%prefix% &cYou can not block yourself!'

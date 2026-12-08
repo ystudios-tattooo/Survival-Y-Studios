@@ -1,0 +1,85 @@
+# Translation author: zFoxy#1717 (Discord)
+Messages:
+  Prefix: '#840AFF&lS#8319EE&lO#8228DC&lU#8137CB&lL#8137CB&lC#8137CB&lR#8228DC&lA#8319EE&lF#840AFF&lT
+    &8»&r '
+  Success: # # ¡Placeholders! ¡%x% %y% y %z% son las coordinadas x, y, y z al que el jugador está siendo teletransportado! #
+    Paid: '&f¡Has sido teletransportado a&e x=%x% y=%y% z=%z% &fpor &e$%price%&f!'
+    Bypass: '&fHas sido teletransportado a&e x=%x% y=%y% z=%z%'
+    Loading: '&f¡Lugar seguro localizado! &fCargando chunks...'
+    Teleport: '&f¡&aTeletransportandote... &fpor favor, espere mientras encontramos
+      un lugar seguro!'
+  Failed:
+    Price: '&f¡No pudimos teletransportarte aleatoriamente por falta de dinero! &f¡Debes
+      tener al menos &e$%price% &fpara teletransportarte!'
+    NotSafe: '&f¡No pudimos encontrar un lugar seguro en &e%attempts% &fintentos!
+      &f¡No fuiste teletransportado!'
+    Hunger: '&f¡No pudimos teletransportarte aleatoriamente porque tienes... &fdemasiada
+      hambre&f, come algo!'
+  Other:
+    Success: '&f¡&e%player%&f ha sido teletransportado a&e x=%x% y=%y% z=%z%!'
+    NotSafe: '&f¡No se pudo encontrar un lugar seguro en &e%attempts%&f intentos!
+      &f¡%player% no fue teletransportado aleatoriamente!'
+    Biome: '&f¡Parece que el bioma&e %biome%&f no existe! &f¡Intenta usar la lista
+      del tab!'
+  Reload: '&f¡Configuración recargada exitosamente!'
+  NoPermission:
+    Basic: '&f¡Lo siento! &f¡No tienes permiso para usar este comando!'
+    World: '&f¡Lo siento! &f¡No tienes permitido teletransportarte aleatoriamente
+      en este mundo!'
+  DisabledWorld: '&f¡No se puede usar RTP!'
+  Cooldown: '&f¡Lo siento! &f¡No puedes teletransportarte aleatoriamente por otros
+    &e%time%&f!'
+  Locked: '&f¡Lo siento! &f¡Has usado todos tus RTPs!'
+  Invalid: '&fArgumento inválido. Intenta ''/%command% help'''
+  NotOnline: '&fEl jugador &e%player% &fno está conectado!'
+  Delay: '&f¡Teletransportandote en &e%time% &fsegundos! ¡No te muevas!'
+  Moved: '&f¡Te has movido! &f¡El teletransporte aleatorio fue cancelado!'
+  NotExist: '&f¡Parece que el mundo &e%world% &fno existe!'
+  Already: '&f¡Oops! &f¡Parece que ya estás teletransportandote aleatoriamente, ten
+    un poco de paciencia!'
+  Sign: '&f¡Un cartel de comando ha sido creado! &fEl comando es... ''&f/rtp %command%&7'''
+  Edit:
+    Error: '&f¡Error! &f¡Entrada proporcionada inválida!'
+    Set: '&f¡Exito! &f%type% establecido a %value%'
+    Remove: '&f¡Eliminado! &fHas eliminado el Mundo Personalizado %world%'
+
+Help:
+  Prefix: '&e&m-----&6&l BetterRTP &8| Ayuda &e&m-----'
+  Main: ' &7- &e/%command% &7- ¡Te teletransporta aleatoriamente!'
+  Biome: ' &7- &e/%command% biome <bioma1, bioma2...> &7- Teletransporte aleatorio
+    dentro de estos biomas'
+  Edit: ' &7- &e/%command% edit <default/world> [args...] &7- Editar algunos ajustes
+    del plugin'
+  Help: ' &7- &e/%command% help &7- Muestra la lista de ayuda'
+  Info: ' &7- &e/%command% info [world/particles/shapes/potion_effects] &7- Ver información
+    específica sobre los parámetros del plugin'
+  Player: ' &7- &e/%command% player <jugador> [mundo] [bioma1, bioma2...] &7- Teletransportar
+    aleatoriamente a otro jugador'
+  Reload: ' &7- &e/%command% reload &7- Recarga el plugin'
+  Settings: ' &7- &e/%command% settings &7- Abre una GUI y edita algunos ajustes'
+  Test: ' &7- &e/%command% test &7- Probar los efectos del plugin después de un teletransporte
+    sin moverse'
+  Version: ' &7- &e/%command% version &7- Ver la versión actual'
+  World: ' &7- &e/%command% world <mundo> [bioma1, bioma2...] &7- Teletransportarse
+    aleatoriamente a otro mundo'
+  Location: ' &7- &e/%command% location <nombre_de_la_ubicación> &7- Teletransportarse
+    aleatoriamente utilizando una ubicación específica'
+
+Usage:
+  Player: '&fUsa &e/%command%&f player <jugador> [world] [bioma1, bioma2]'
+  World: '&fUsa &e/%command%&f world <mundo> [bioma1, bioma2...]'
+  Biome: '&fUsa &e/%command%&f biome <bioma1, bioma2...>'
+  Location: '&fUsa &e/%command%&f location <nombre_de_la_ubicación>'
+  Edit:
+    PermissionGroup: '&fUsa &e/%command%&f edit permission_group <group> <world> <max/min/useworldborder/center>
+      <value>'
+    Location: '&cUsage&7: /%command% edit location <location_name> <max/min/useworldborder/center>
+      <value>'
+    Base: '&cUso&7: /%command% edit <default/world> [args...]'
+    Default: '&cUso&7: /%command% edit default <max/min/useworldborder/center> <valor>'
+    World: '&cUso&7: /%command% edit world <mundo> <max/min/useworldborder/center>
+      <valor>'
+    #    PermissionGroup: '&cUsage&7: /%command% edit permission_group <group> <world> <max/min/useworldborder/center> <value>'
+    Worldtype: '&cUso&7: /%command% edit world_type <mundo> <NETHER/NORMAL>'
+    Override: '&cUso&7: /%command% edit override <mundo1> <mundo2>'
+    BlacklistedBlocks: '&cUso&7: /%command% edit blacklistedblocks <add/remove> <id_del_bloque>'

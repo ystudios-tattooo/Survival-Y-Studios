@@ -1,0 +1,3 @@
+Spawner_NoDamage:
+  Skills:
+  - cancelEvent @trigger

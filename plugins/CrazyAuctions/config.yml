@@ -1,0 +1,363 @@
+Settings:
+  Prefix: '' #Prefix of when you get Crazy Auctions Messages.
+  GUIName: '    &8☠ &8Menú de &lSubastas &r&8☠' #Name of the Main GUI.
+  Players-Current-Items: '&8      Tus items subastados' #The Name of the Player Current Items GUI.
+  Cancelled/Expired-Items: '&8     Tus items expirados' #Name of the Cancelled/Expired GUI.
+  Buying-Item: '&8 Estás seguro de comprar este item?' #Name of the Buying GUI.
+  Bidding-On-Item: '&8 Estás ofertando este item' #Name of the Bidding GUI.
+  Categories: '&8              Categorías ' #Name of the Category GUI.
+  Sell-Time: 2d #The time that each item will sell for.
+  Bid-Time: 2m 30s #Time for each item that is biddable.
+  Full-Expire-Time: 10d #The full time the item is in the crazy auctions.
+  Bid-Winner-Time: 20d #The time the winner of a bid has to claim their prize.
+  Minimum-Sell-Price: 10 #Minimum amount you can sell an item for.
+  Max-Beginning-Sell-Price: 1000000 #Max amount you can sell an item for.
+  Minimum-Bid-Price: 100 #Minimum starting bid.
+  Max-Beginning-Bid-Price: 1000000 #Maximum starting bid.
+  Allow-Damaged-Items: false #Allow items that have been damaged.
+  Category-Page-Opens-First: false #If set to true the categories' page will open when they do /CA.
+  Feature-Toggle: #Toggle if a feature is on or off.
+    Selling: true #Able to use the selling part of the auction house.
+    Bidding: true #Able to use the bidding part of the auction house.
+  Patches:
+    Macro-Dupe: true #Turn to false if you have an issue, but it should patch the bug.
+  Sounds:
+    Toggle: false #Disable the clicking sound.
+    Sound: 'CLICK' #Make sure if you use 1.8 or lower you use the 1.8 sound and 1.9 and up use 1.9 sounds. The default sound is 1.8.
+    #Sounds are found here: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html
+  GUISettings: #Settings for things in the gui.
+    SellingItemLore: #The lore on items that are being sold.
+      - '&7'
+      - '#B594FB ✉ &fVendedor: #FBF08A%seller% '
+      - '&2&l $ &fPrecio: #FBF08A$%price% '
+      - '#FB97A3 ⌚ &fExpira en: #FBF08A%time%'
+      - '&7'
+      - '#C3FB67 ► Click para comprar ◄ '
+      - '&7'
+    CurrentLore: #Lore on items that are in your current items GUI.
+      - '&7'
+      - '&2&l $ &fPrecio: #FBF08A$%price% '
+      - '#FB97A3 ⌚ &fExpira en: #FBF08A%time%'
+      - '&7'
+      - '#FB4E4E ► Click para cancelar ◄ '
+      - '&7'
+    Cancelled/ExpiredLore: #Lore on items that are in your canceled/expired GUI.
+      - '&7'
+      - '#FB97A3 ⌚ &fExpira en: #FBF08A%time%'
+      - '&7'
+      - '#FBE571 ► Click para recuperar item ◄ '
+      - '&7'
+    Bidding: #Lore on Bidding Items.
+      - '&7'
+      - '#B594FB ✉ &fVendedor: #FBF08A%seller% '
+      - '&c&l $ &fOferta actual: #FBF08A$%topbid%'
+      - '&2&l $ &fMejor oferta: #FBF08A%topbidder%'
+      - '#FB97A3 ⌚ &fExpira en: #FBF08A%time%'
+      - '&7'
+      - '#6CFBD0 ► Click para realizar oferta ◄ '
+      - '&7'
+    Category-Settings:
+      Armor:
+        Item: 'DIAMOND_CHESTPLATE'
+        Toggle: true
+        Slot: 21
+        Name: '&7 ► #75FCDCArmaduras '
+        Lore:
+          - '&7'
+          - '&7 Esta categoría contiene '
+          - '&7 todas las armaduras que '
+          - '&7 se encuentran a la venta '
+          - '&7'
+      Weapons:
+        Item: 'IRON_SWORD'
+        Toggle: true
+        Slot: 22
+        Name: '&7 ► &fArmas '
+        Lore:
+          - '&7'
+          - '&7 Esta categoría contiene '
+          - '&7 todas las armas que se '
+          - '&7 encuentran a la venta '
+          - '&7'
+      Tools:
+        Item: 'NETHERITE_AXE'
+        Toggle: true
+        Slot: 23
+        Name: '&7 ► #967DFCHerramientas '
+        Lore:
+          - '&7'
+          - '&7 Esta categoría contiene '
+          - '&7 todas las herramientas que '
+          - '&7 se encuentran a la venta '
+          - '&7'
+      Food:
+        Item: 'GOLDEN_APPLE'
+        Toggle: true
+        Slot: 24
+        Name: '&7 ► #FCF8A0Comida '
+        Lore:
+          - '&7'
+          - '&7 Esta categoría contiene '
+          - '&7 toda la comida que se '
+          - '&7 encuentra a la venta '
+          - '&7'
+      Potions:
+        Item: 'POTION'
+        Toggle: true
+        Slot: 25
+        Name: '&7 ► #FFD4F8Pociones '
+        Lore:
+          - '&7'
+          - '&7 Esta categoría contiene '
+          - '&7 todas las pociones que '
+          - '&7 se encuentran a la venta '
+          - '&7'
+      Blocks:
+        Item: 'GRASS_BLOCK'
+        Toggle: true
+        Slot: 20
+        Name: '&7 ► #99FF69Bloques '
+        Lore:
+          - '&7'
+          - '&7 Esta categoría contiene '
+          - '&7 todas los bloques que '
+          - '&7 se encuentran a la venta '
+          - '&7'
+      Other:
+        Item: 'ENDER_EYE'
+        Toggle: true
+        Slot: 26
+        Name: '&7 ► #fb5858O#857ed4t#7cc5b3r#b2fd77o#fcf8a0s '
+        Lore:
+          - '&7'
+          - '&7 Esta categoría contiene '
+          - '&7 todas los demás items que '
+          - '&7 se encuentran a la venta '
+          - '&7'
+      None:
+        Item: 'BARRIER'
+        Toggle: false
+        Slot: 23
+        Name: '&7General '
+        Lore:
+          - '&7'
+          - '&7 Esta categoría no contiene '
+          - '&7 ningún tipo de item en venta '
+          - '&7'
+    OtherSettings: #Other Settings for the GUIs.
+      SellingItems: #The button for your current items.
+        Item: 'ENDER_CHEST' #The item that this button is.
+        Toggle: true #If the item is in the gui or not.
+        Slot: 46 #The slot it is in. I recommend not changing these. If you do make sure they are still in the bottom row.
+        Name: '&7 ► #96FC73Items subastados ' #Name of the item.
+        Lore: #Lore of the item.
+          - '&f'
+          - '&7 ¡Has click aquí para '
+          - '&7  revisar tus items! '
+          - '&f'
+      Cancelled/ExpiredItems: #The button for Cancelled/Expired Items.
+        Item: 'CHEST'
+        Toggle: true
+        Slot: 47
+        Name: '&7 ► #FB5858Items expirados '
+        Lore:
+          - '&f'
+          - '&7 ¡Has click aquí para '
+          - '&7  revisar tus items! '
+          - '&f'
+      PreviousPage: #The button for Previous Page.
+        Item: 'ARROW'
+        Toggle: true
+        Slot: 49
+        Name: '#FB5353 Página anterior '
+        Lore: { }
+      Refesh: #The button for Refresh Page.
+        Item: 'NETHER_STAR'
+        Toggle: true
+        Slot: 50
+        Name: '#B7FBEB Información: '
+        Lore: 
+          - '&f'
+          - '&7 ► &fBienvenido a la casa de subastas, '
+          - '&7 ► &fes un espacio donde los jugadores '
+          - '&7 ► &fpueden vender o comprar items. '
+          - '&f'
+          - '&7 ► &7Para subastar un item utiliza: '
+          - '#9CFB94   /ah sell (precio) [cantidad] '
+          - '&7'
+        
+      NextPage: #The button for Next Page.
+        Item: 'ARROW'
+        Toggle: true
+        Slot: 51
+        Name: '#AEFB8A Siguiente página '
+        Lore: { }
+      Category1: #The button for Next Page.
+        Item: 'CHEST'
+        Toggle: true
+        Slot: 54
+        Name: '&7 ► #FCB54ACategorías '
+        Lore:
+          - '&f'
+          - '&f Categoría actual: %category% '
+          - '&f'
+          - '&7 Si necesitas revisar una categoría '
+          - '&7 en especifica de la casa de subastas '
+          - '&f'
+          - '#A0FC7F     ► Click aquí para abrir menú ◄ '
+          - '&f'
+      Category2: #The button for Next Page.
+        Item: 'CHEST'
+        Toggle: true
+        Slot: 54
+        Name: '&7 ► #FCB54ACategorías '
+        Lore:
+          - '&f'
+          - '&f Categoría actual: %category% '
+          - '&f'
+          - '&7 Si necesitas revisar una categoría '
+          - '&7 en especifica de la casa de subastas '
+          - '&f'
+          - '#A0FC7F     ► Click aquí para abrir menú ◄ '
+          - '&f'
+      Bidding/Selling: #Switch between Bidding and Selling.
+        Selling:
+          Item: 'SUNFLOWER'
+          Toggle: true
+          Slot: 53
+          Name: '&7 ► #A2FCE7Items en oferta '
+          Lore:
+            - '&f'
+            - '&7 ¡Has click aquí para '
+            - '&7  revisar tus items! '
+            - '&f'
+        Bidding:
+          Item: 'MAGMA_CREAM'
+          Toggle: false
+          Slot: 53
+          Name: '&6Currently looking at items that can be bid on.'
+          Lore:
+            - '&7&l(&6&l!&7&l) &7Click here to see items'
+            - '&7that you can buy at a price.'
+      WhatIsThis: #The info on all the Books buttons.
+        SellingShop: #The Book in the main shop.
+          Item: 'BOOK'
+          Toggle: false
+          Slot: 54
+          Name: '&6What Is This Page?'
+          Lore:
+            - '&aThis is the crazy auctions, here you can'
+            - '&aput items for sale, and buy items'
+            - '&athat others have put for sale.'
+            - ''
+            - '&aThe auction is also a great place to make'
+            - '&amoney by selling items that others'
+            - '&amay be interested in buying.'
+        BiddingShop: #The Book in the main shop.
+          Item: 'BOOK'
+          Toggle: false
+          Slot: 54
+          Name: '&6What Is This Page?'
+          Lore:
+            - '&aThis is the crazy auctions, here you can'
+            - '&aput items for sale, and bid on items'
+            - '&athat others have put for sale.'
+            - ''
+            - '&aThe bidding auction is also a great place to'
+            - '&amake money by bidding off items that others'
+            - '&amay be interested in bidding on.'
+        CurrentItems: #The Book in the Current items GUI.
+          Item: 'BOOK'
+          Toggle: false
+          Slot: 54
+          Name: '&6What Is This Page?'
+          Lore:
+            - '&aThese are your current listings, all of'
+            - '&athe items you currently have listed on'
+            - '&acrazy auctions are displayed here.'
+            - ''
+            - '&aYou can cancel and view your listings'
+            - '&aexpire time here.'
+        Cancelled/ExpiredItems: #The Book in the Canceled/Expired Items GUI.
+          Item: 'BOOK'
+          Toggle: false
+          Slot: 54
+          Name: '&6What Is This Page?'
+          Lore:
+            - '&aThis page houses all of your cancelled and'
+            - '&aexpired items, when a listings is cancelled'
+            - '&aor expires you will be able to return that'
+            - '&aitem back to you from this menu.'
+            - ''
+            - '&aJust click on the item and if you have enough'
+            - '&ainventory space you will receive that item.'
+        Viewing: #The Book in the Viewing Items GUI.
+          Item: 'BOOK'
+          Toggle: false
+          Slot: 50
+          Name: '&6What Is This Page?'
+          Lore:
+            - '&aThis page shows all the items that'
+            - '&aa player has currently on the bidding'
+            - '&aand selling market. You can quickly see'
+            - '&awhat a specific player is selling.'
+        Categories: #The Book in the Viewing Items GUI.
+          Item: 'BOOK'
+          Toggle: false
+          Slot: 54
+          Name: '&6What Is This Page?'
+          Lore:
+            - '&aThis page shows all the categories'
+            - '&athat you can choose from. When you click'
+            - '&aa category it will open the gui with only'
+            - '&aitems that belong to that category.'
+      Back: #The Back Buttons.
+        Item: 'ARROW'
+        Slot: 46
+        Name: '#FB5858 Regresar '
+      Return: #The Return Buttons.
+        Item: 'GLOWSTONE_DUST'
+        Slot: 50
+        Name: '&7 ► #FDD877Devolver todo '
+        Lore:
+          - '&f'
+          - '&7  ¡Has click para obtener '
+          - '&7 todos tus items expirados '
+          - '&7  o que hayas cancelado! '
+          - '&f'
+      Confirm: #The Confirm Buttons.
+        Item: 'LIME_STAINED_GLASS_PANE'
+        Name: '#96FC73 Confirmar '
+      Cancel: #The Cancel Buttons.
+        Item: 'RED_STAINED_GLASS_PANE'
+        Name: '#FB5858 Cancelar'
+      Your-Item: #The item that shows when you try to buy/bid on your item.
+        Item: 'BARRIER'
+        Name: '#FB5858 No puedes comprar tus propios items '
+      Cant-Afford: #The item that shows when you can't afford this item.
+        Item: 'BARRIER'
+        Name: '#FB5858 No puedes comprar este item '
+      Top-Bidder: #The item for when a player is already the top bidder.
+        Item: 'BARRIER'
+        Name: '#FB5858 Ya eres el mejor subastador '
+      Bidding: #The item in the middle when bidding on an item.
+        Item: 'BLACK_STAINED_GLASS_PANE'
+        Name: '#8CFDE2 Oferta '
+        Lore:
+          - '&f'
+          - '#A0FC7F Añadir &7- #FC4A4ARemover '
+          - '&f'
+          - '&c&l $ &fOferta actual: #FBF08A$%Bid%'
+          - '&2&l $ &fMejor oferta: #FBF08A%topbid%'
+          - '&f'
+      Bid: #The button for when you want to confirm your bid.
+        Item: 'LIGHT_BLUE_STAINED_GLASS_PANE'
+        Name: '#8CFDE2 Da tu oferta ahora '
+        Lore:
+          - '&7'
+          - '&7 Has click para dar '
+          - '&7  tu oferta ahora '
+          - '&7'
+  BlackList:
+    - 'BEDROCK'
+    - 'END_PORTAL_FRAME'

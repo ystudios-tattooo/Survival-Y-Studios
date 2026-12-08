@@ -1,0 +1,2943 @@
+Inicio:
+  prefix: "&e&l0"
+  display_name: "&e&l0"
+  icon: HEART_OF_THE_SEA
+  icon_amount: 1
+  icon_model_data: 0
+  lore:
+    - '&8Rankup'
+    - ''
+    - ''
+    - ' &8● &f¡Comienza tu aventura y'
+    - ' &fconviértete en una leyenda!'
+    - ''
+  commands:
+    #- 'eco give %player% 100'
+1:
+  prefix: "&e&l1"
+  display_name: "&e&l1"
+  icon: WOODEN_PICKAXE
+  icon_amount: 1
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 10000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_play_time%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 1
+      deny_message: '&#d60543&l➥ &cNecesitas jugar &b%seastatistic_play_time%&7/&b%formatter_number_format_en-US:#_{required}% &cHoras &3⌚'
+    '%seastatistic_block_broken_stone%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 500
+      deny_message: '&#d60543&l➥ &cDebes picar &b%seastatistic_block_broken_stone%&7/&b%formatter_number_format_en-US:#_{required}% &cPiedra &7⛏'
+    '%seastatistic_mob_kills_zombie%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 25
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_zombie%&7/&b%formatter_number_format_en-US:#_{required}% &cZombis &2☠'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E10k (⛁)'
+    - ' &8● &fJugar 1 hora (⌚)'
+    - ' &8● &fPicar 500 de Piedra (⛏)'
+    - ' &8● &fMatar 25 Zombies (☠)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave vote &8+1 (🔔)'
+    - ' &8● &fDinero &a+500 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% voto 1'
+    - 'eco give %player% 500'
+    #- 'eco take %player% 10000'
+
+2:
+  prefix: "&e&l2"
+  display_name: "&e&l2"
+  icon: STONE_AXE
+  icon_amount: 2
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 20000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_item_consumed_cooked_beef%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 64
+      deny_message: '&#d60543&l➥ &cDebes comer &b%seastatistic_item_consumed_cooked_beef%&7/&b%formatter_number_format_en-US:#_{required}% &cFiletes &6🍖'
+    '%seastatistic_block_placed_oak_log%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 200
+      deny_message: '&#d60543&l➥ &cDebes colocar &b%seastatistic_block_placed_oak_log%&7/&b%formatter_number_format_en-US:#_{required}% &cTroncos de roble &e✍'
+    '%seastatistic_mob_kills_skeleton%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 50
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_skeleton%&7/&b%formatter_number_format_en-US:#_{required}% &cEsqueletos &7🏹'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E20k (⛁)'
+    - ' &8● &fComer 64 Filetes (🍖)'
+    - ' &8● &fColocar 200 Troncos de Roble (✍)'
+    - ' &8● &fMatar 50 Esqueletos (🏹)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave rara &8+1 (🔔)'
+    - ' &8● &fDinero &a+1000 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% rara 1'
+    - 'eco give %player% 1000'
+    #- 'eco take %player% 20000'
+
+3:
+  prefix: "&e&l3"
+  display_name: "&e&l3"
+  icon: IRON_INGOT
+  icon_amount: 3
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 30000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_block_broken_coal_ore%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 250
+      deny_message: '&#d60543&l➥ &cDebes picar &b%seastatistic_block_broken_coal_ore%&7/&b%formatter_number_format_en-US:#_{required}% &cMenas de carbón &8⛏'
+    '%seastatistic_item_smelted_iron_ingot%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 100
+      deny_message: '&#d60543&l➥ &cDebes hornear &b%seastatistic_item_smelted_iron_ingot%&7/&b%formatter_number_format_en-US:#_{required}% &cLingotes de hierro &f🔥'
+    '%seastatistic_mobs_bred_cow%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 20
+      deny_message: '&#d60543&l➥ &cDebes criar &b%seastatistic_mobs_bred_cow%&7/&b%formatter_number_format_en-US:#_{required}% &cVacas &d❤'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E30k (⛁)'
+    - ' &8● &fPicar 250 Menas de Carbón (⛏)'
+    - ' &8● &fHornear 100 Lingotes de Hierro (🔥)'
+    - ' &8● &fCriar 20 Vacas (❤)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave vote &8+2 (🔔)'
+    - ' &8● &fDinero &a+1500 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% voto 2'
+    - 'eco give %player% 1500'
+    #- 'eco take %player% 30000'
+
+4:
+  prefix: "&e&l4"
+  display_name: "&e&l4"
+  icon: FISHING_ROD
+  icon_amount: 4
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 40000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_play_time%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 5
+      deny_message: '&#d60543&l➥ &cNecesitas jugar &b%seastatistic_play_time%&7/&b%formatter_number_format_en-US:#_{required}% &cHoras &3⌚'
+    '%seastatistic_fish_caught_cod%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 50
+      deny_message: '&#d60543&l➥ &cDebes pescar &b%seastatistic_fish_caught_cod%&7/&b%formatter_number_format_en-US:#_{required}% &cBacalaos &b🎣'
+    '%seastatistic_mob_kills_creeper%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 30
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_creeper%&7/&b%formatter_number_format_en-US:#_{required}% &cCreepers &a☠'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E40k (⛁)'
+    - ' &8● &fJugar 5 horas (⌚)'
+    - ' &8● &fPescar 50 Bacalaos (🎣)'
+    - ' &8● &fMatar 30 Creepers (☠)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave epica &8+1 (🔔)'
+    - ' &8● &fDinero &a+2000 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% epica 1'
+    - 'eco give %player% 2000'
+    #- 'eco take %player% 40000'
+
+5:
+  prefix: "&e&l5"
+  display_name: "&e&l5"
+  icon: DIAMOND
+  icon_amount: 5
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 50000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_blocks_traveled%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 5000
+      deny_message: '&#d60543&l➥ &cDebes recorrer &b%seastatistic_blocks_traveled%&7/&b%formatter_number_format_en-US:#_{required}% &cBloques &9➡'
+    '%seastatistic_block_broken_deepslate_diamond_ore%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 20
+      deny_message: '&#d60543&l➥ &cDebes picar &b%seastatistic_block_broken_deepslate_diamond_ore%&7/&b%formatter_number_format_en-US:#_{required}% &cMenas de diamante pizarra profunda &b⛏'
+    '%seastatistic_sheep_sheared%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 40
+      deny_message: '&#d60543&l➥ &cDebes esquilar &b%seastatistic_sheep_sheared%&7/&b%formatter_number_format_en-US:#_{required}% &cOvejas &f✂'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E50k (⛁)'
+    - ' &8● &fRecorrer 5.000 Bloques (➡)'
+    - ' &8● &fPicar 20 Menas de Diamante Pizarra Profunda (⛏)'
+    - ' &8● &fEsquilar 40 Ovejas (✂)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave rara &8+2 (🔔)'
+    - ' &8● &fDinero &a+2500 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% rara 2'
+    - 'eco give %player% 2500'
+    #- 'eco take %player% 50000'
+
+6:
+  prefix: "&e&l6"
+  display_name: "&e&l6"
+  icon: ENCHANTING_TABLE
+  icon_amount: 6
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 60000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_experience_gained%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 1000
+      deny_message: '&#d60543&l➥ &cDebes ganar &b%seastatistic_experience_gained%&7/&b%formatter_number_format_en-US:#_{required}% &cExperiencia &a⭐'
+    '%seastatistic_items_enchanted_table_iron_sword%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 10
+      deny_message: '&#d60543&l➥ &cDebes encantar &b%seastatistic_items_enchanted_table_iron_sword%&7/&b%formatter_number_format_en-US:#_{required}% &cEspadas de hierro &d⚛'
+    '%seastatistic_mob_kills_spider%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 75
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_spider%&7/&b%formatter_number_format_en-US:#_{required}% &cArañas &8☠'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E60k (⛁)'
+    - ' &8● &fGanar 1.000 de Experiencia (⭐)'
+    - ' &8● &fEncantar 10 Espadas de Hierro (⚛)'
+    - ' &8● &fMatar 75 Arañas (☠)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave vote &8+3 (🔔)'
+    - ' &8● &fDinero &a+3000 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% voto 3'
+    - 'eco give %player% 3000'
+    #- 'eco take %player% 60000'
+
+7:
+  prefix: "&e&l7"
+  display_name: "&e&l7"
+  icon: BREWING_STAND
+  icon_amount: 7
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 70000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_play_time%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 10
+      deny_message: '&#d60543&l➥ &cNecesitas jugar &b%seastatistic_play_time%&7/&b%formatter_number_format_en-US:#_{required}% &cHoras &3⌚'
+    '%seastatistic_potion_brewed_swiftness%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 15
+      deny_message: '&#d60543&l➥ &cDebes crear &b%seastatistic_potion_brewed_swiftness%&7/&b%formatter_number_format_en-US:#_{required}% &cPociones de velocidad &b🧪'
+    '%seastatistic_block_broken_netherrack%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 1000
+      deny_message: '&#d60543&l➥ &cDebes picar &b%seastatistic_block_broken_netherrack%&7/&b%formatter_number_format_en-US:#_{required}% &cNetherrack &c⛏'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E70k (⛁)'
+    - ' &8● &fJugar 10 horas (⌚)'
+    - ' &8● &fCrear 15 Pociones de Velocidad (🧪)'
+    - ' &8● &fPicar 1.000 de Netherrack (⛏)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave legendaria &8+1 (🔔)'
+    - ' &8● &fDinero &a+3500 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% legendaria 1'
+    - 'eco give %player% 3500'
+    #- 'eco take %player% 70000'
+
+8:
+  prefix: "&e&l8"
+  display_name: "&e&l8"
+  icon: ANVIL
+  icon_amount: 8
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 80000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_item_broken_iron_pickaxe%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 5
+      deny_message: '&#d60543&l➥ &cDebes romper &b%seastatistic_item_broken_iron_pickaxe%&7/&b%formatter_number_format_en-US:#_{required}% &cPicos de hierro &7⚒'
+    '%seastatistic_items_enchanted_anvil_diamond_pickaxe%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 10
+      deny_message: '&#d60543&l➥ &cDebes usar el yunque en &b%seastatistic_items_enchanted_anvil_diamond_pickaxe%&7/&b%formatter_number_format_en-US:#_{required}% &cPicos de diamante &b⚙'
+    '%seastatistic_mobs_tamed_wolf%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 5
+      deny_message: '&#d60543&l➥ &cDebes domesticar &b%seastatistic_mobs_tamed_wolf%&7/&b%formatter_number_format_en-US:#_{required}% &cLobos &8❤'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E80k (⛁)'
+    - ' &8● &fRomper 5 Picos de Hierro (⚒)'
+    - ' &8● &fUsar Yunque 10 veces en Picos de Diamante (⚙)'
+    - ' &8● &fDomesticar 5 Lobos (❤)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave rara &8+3 (🔔)'
+    - ' &8● &fDinero &a+4000 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% rara 3'
+    - 'eco give %player% 4000'
+    #- 'eco take %player% 80000'
+
+9:
+  prefix: "&e&l9"
+  display_name: "&e&l9"
+  icon: GOLDEN_APPLE
+  icon_amount: 9
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 90000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_item_consumed_golden_apple%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 10
+      deny_message: '&#d60543&l➥ &cDebes comer &b%seastatistic_item_consumed_golden_apple%&7/&b%formatter_number_format_en-US:#_{required}% &cManzanas doradas &e⭐'
+    '%seastatistic_swim_blocks_traveled%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 1000
+      deny_message: '&#d60543&l➥ &cDebes nadar &b%seastatistic_swim_blocks_traveled%&7/&b%formatter_number_format_en-US:#_{required}% &cBloques &9🌊'
+    '%seastatistic_mob_kills_enderman%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 25
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_enderman%&7/&b%formatter_number_format_en-US:#_{required}% &cEndermans &5☠'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E90k (⛁)'
+    - ' &8● &fComer 10 Manzanas Doradas (⭐)'
+    - ' &8● &fNadar 1.000 Bloques (🌊)'
+    - ' &8● &fMatar 25 Endermans (☠)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave epica &8+2 (🔔)'
+    - ' &8● &fDinero &a+4500 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% epica 2'
+    - 'eco give %player% 4500'
+    #- 'eco take %player% 90000'
+
+10:
+  prefix: "&e&l10"
+  display_name: "&e&l10"
+  icon: OBSIDIAN
+  icon_amount: 10
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 100000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_play_time%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 20
+      deny_message: '&#d60543&l➥ &cNecesitas jugar &b%seastatistic_play_time%&7/&b%formatter_number_format_en-US:#_{required}% &cHoras &3⌚'
+    '%seastatistic_block_broken_obsidian%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 50
+      deny_message: '&#d60543&l➥ &cDebes picar &b%seastatistic_block_broken_obsidian%&7/&b%formatter_number_format_en-US:#_{required}% &cObsidiana &5⛏'
+    '%seastatistic_honeycombs_collected%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 30
+      deny_message: '&#d60543&l➥ &cDebes recolectar &b%seastatistic_honeycombs_collected%&7/&b%formatter_number_format_en-US:#_{required}% &cPanales con tijeras &e✂'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E100k (⛁)'
+    - ' &8● &fJugar 20 horas (⌚)'
+    - ' &8● &fPicar 50 de Obsidiana (⛏)'
+    - ' &8● &fRecolectar 30 Panales (✂)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave rara &8+1 (🔔)'
+    - ' &8● &fDinero &a+5000 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% rara 1'
+    - 'eco give %player% 5000'
+    #- 'eco take %player% 100000'
+11:
+  prefix: "&e&l11"
+  display_name: "&e&l11"
+  icon: BLAZE_ROD
+  icon_amount: 11
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 110000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_mob_kills_blaze%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 50
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_blaze%&7/&b%formatter_number_format_en-US:#_{required}% &cBlazes &6🔥'
+    '%seastatistic_potion_brewed_fire_resistance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 10
+      deny_message: '&#d60543&l➥ &cDebes crear &b%seastatistic_potion_brewed_fire_resistance%&7/&b%formatter_number_format_en-US:#_{required}% &cPociones ignífugas &c🧪'
+    '%seastatistic_item_crafted_diamond_block%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 5
+      deny_message: '&#d60543&l➥ &cDebes craftear &b%seastatistic_item_crafted_diamond_block%&7/&b%formatter_number_format_en-US:#_{required}% &cBloques de diamante &b✍'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E110k (⛁)'
+    - ' &8● &fMatar 50 Blazes (🔥)'
+    - ' &8● &fCrear 10 Pociones Ignífugas (🧪)'
+    - ' &8● &fCraftear 5 Bloques de Diamante (✍)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave vote &8+4 (🔔)'
+    - ' &8● &fDinero &a+5500 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% voto 4'
+    - 'eco give %player% 5500'
+    #- 'eco take %player% 110000'
+
+12:
+  prefix: "&e&l12"
+  display_name: "&e&l12"
+  icon: MACE
+  icon_amount: 12
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 120000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_elytra_blocks_traveled%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 2000
+      deny_message: '&#d60543&l➥ &cDebes volar con elytras &b%seastatistic_elytra_blocks_traveled%&7/&b%formatter_number_format_en-US:#_{required}% &cLloques &f✈'
+    '%seastatistic_item_broken_mace%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 1
+      deny_message: '&#d60543&l➥ &cDebes romper unas &b%seastatistic_item_broken_mace%&7/&b%formatter_number_format_en-US:#_{required}% &cMazos &7⚒'
+    '%seastatistic_fish_caught_pufferfish%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 10
+      deny_message: '&#d60543&l➥ &cDebes pescar &b%seastatistic_fish_caught_pufferfish%&7/&b%formatter_number_format_en-US:#_{required}% &cPeces globo &e🎣'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E120k (⛁)'
+    - ' &8● &fVolar 2.000 Bloques con Elytras (✈)'
+    - ' &8● &fRomper 1 Mazos (⚒)'
+    - ' &8● &fPescar 10 Peces Globo (🎣)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave rara &8+4 (🔔)'
+    - ' &8● &fDinero &a+6000 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% rara 4'
+    - 'eco give %player% 6000'
+    #- 'eco take %player% 120000'
+
+13:
+  prefix: "&e&l13"
+  display_name: "&e&l13"
+  icon: SHULKER_SHELL
+  icon_amount: 13
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 130000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_play_time%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 30
+      deny_message: '&#d60543&l➥ &cNecesitas jugar &b%seastatistic_play_time%&7/&b%formatter_number_format_en-US:#_{required}% &cHoras &3⌚'
+    '%seastatistic_mob_kills_shulker%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 20
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_shulker%&7/&b%formatter_number_format_en-US:#_{required}% &cShulkers &d☠'
+    '%seastatistic_item_smelted_glass%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 256
+      deny_message: '&#d60543&l➥ &cDebes hornear &b%seastatistic_item_smelted_glass%&7/&b%formatter_number_format_en-US:#_{required}% &cCristal &f🔥'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E130k (⛁)'
+    - ' &8● &fJugar 30 horas (⌚)'
+    - ' &8● &fMatar 20 Shulkers (☠)'
+    - ' &8● &fHornear 256 de Cristal (🔥)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave epica &8+3 (🔔)'
+    - ' &8● &fDinero &a+6500 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% epica 3'
+    - 'eco give %player% 6500'
+    #- 'eco take %player% 130000'
+
+14:
+  prefix: "&e&l14"
+  display_name: "&e&l14"
+  icon: ENDER_PEARL
+  icon_amount: 14
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 140000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_block_broken_end_stone%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 500
+      deny_message: '&#d60543&l➥ &cDebes picar &b%seastatistic_block_broken_end_stone%&7/&b%formatter_number_format_en-US:#_{required}% &cPiedra del fin &e⛏'
+    '%seastatistic_honey_bottles_collected%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 50
+      deny_message: '&#d60543&l➥ &cDebes recolectar &b%seastatistic_honey_bottles_collected%&7/&b%formatter_number_format_en-US:#_{required}% &cBotellas de miel &6🪣'
+    '%seastatistic_item_broken_diamond_sword%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 2
+      deny_message: '&#d60543&l➥ &cDebes romper &b%seastatistic_item_broken_diamond_sword%&7/&b%formatter_number_format_en-US:#_{required}% &cEspadas de diamante &9⚒'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E140k (⛁)'
+    - ' &8● &fPicar 500 de End Stone (⛏)'
+    - ' &8● &fRecolectar 50 Botellas de Miel (🪣)'
+    - ' &8● &fRomper 2 Espadas de Diamante (⚒)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave rara &8+5 (🔔)'
+    - ' &8● &fDinero &a+7000 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% rara 5'
+    - 'eco give %player% 7000'
+    #- 'eco take %player% 140000'
+
+15:
+  prefix: "&e&l15"
+  display_name: "&e&l15"
+  icon: TRIDENT
+  icon_amount: 15
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 150000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_experience_gained%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 5000
+      deny_message: '&#d60543&l➥ &cDebes ganar &b%seastatistic_experience_gained%&7/&b%formatter_number_format_en-US:#_{required}% &cExperiencia &a⭐'
+    '%seastatistic_mob_kills_drowned%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 100
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_drowned%&7/&b%formatter_number_format_en-US:#_{required}% &cAhogados &3☠'
+    '%seastatistic_potion_brewed_water_breathing%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 20
+      deny_message: '&#d60543&l➥ &cDebes crear &b%seastatistic_potion_brewed_water_breathing%&7/&b%formatter_number_format_en-US:#_{required}% &cPociones de respiración acuática &b🧪'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E150k (⛁)'
+    - ' &8● &fGanar 5.000 de Experiencia (⭐)'
+    - ' &8● &fMatar 100 Ahogados (☠)'
+    - ' &8● &fCrear 20 Pociones de Respiración Acuática (🧪)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave legendaria &8+2 (🔔)'
+    - ' &8● &fDinero &a+7500 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% legendaria 2'
+    - 'eco give %player% 7500'
+    #- 'eco take %player% 150000'
+
+16:
+  prefix: "&e&l16"
+  display_name: "&e&l16"
+  icon: NETHERITE_INGOT
+  icon_amount: 16
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 160000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_play_time%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 40
+      deny_message: '&#d60543&l➥ &cNecesitas jugar &b%seastatistic_play_time%&7/&b%formatter_number_format_en-US:#_{required}% &cHoras &3⌚'
+    '%seastatistic_block_broken_ancient_debris%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 32
+      deny_message: '&#d60543&l➥ &cDebes picar &b%seastatistic_block_broken_ancient_debris%&7/&b%formatter_number_format_en-US:#_{required}% &cEscombros ancestrales &8⛏'
+    '%seastatistic_item_crafted_netherite_ingot%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 8
+      deny_message: '&#d60543&l➥ &cDebes craftear &b%seastatistic_item_crafted_netherite_ingot%&7/&b%formatter_number_format_en-US:#_{required}% &cLingotes de netherita &8✍'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E160k (⛁)'
+    - ' &8● &fJugar 40 horas (⌚)'
+    - ' &8● &fPicar 32 Escombros Ancestrales (⛏)'
+    - ' &8● &fCraftear 8 Lingotes de Netherita (✍)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave rara &8+2 (🔔)'
+    - ' &8● &fDinero &a+8000 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% rara 2'
+    - 'eco give %player% 8000'
+    #- 'eco take %player% 160000'
+
+17:
+  prefix: "&e&l17"
+  display_name: "&e&l17"
+  icon: NETHER_STAR
+  icon_amount: 17
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 170000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_mob_kills_wither_skeleton%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 150
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_wither_skeleton%&7/&b%formatter_number_format_en-US:#_{required}% &cEsqueletos Wither &8☠'
+    '%seastatistic_mob_kills_wither%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 1
+      deny_message: '&#d60543&l➥ &cDebes matar al &b%seastatistic_mob_kills_wither%&7/&b%formatter_number_format_en-US:#_{required}% &cWither &0☠'
+    '%seastatistic_item_crafted_beacon%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 1
+      deny_message: '&#d60543&l➥ &cDebes craftear un &b%seastatistic_item_crafted_beacon%&7/&b%formatter_number_format_en-US:#_{required}% &cFaro &b✍'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E170k (⛁)'
+    - ' &8● &fMatar 150 Esqueletos Wither (☠)'
+    - ' &8● &fMatar 1 Wither (☠)'
+    - ' &8● &fCraftear 1 Faro (✍)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave epica &8+4 (🔔)'
+    - ' &8● &fDinero &a+8500 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% epica 4'
+    - 'eco give %player% 8500'
+    #- 'eco take %player% 170000'
+
+18:
+  prefix: "&e&l18"
+  display_name: "&e&l18"
+  icon: DRAGON_EGG
+  icon_amount: 18
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 180000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_play_time%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 50
+      deny_message: '&#d60543&l➥ &cNecesitas jugar &b%seastatistic_play_time%&7/&b%formatter_number_format_en-US:#_{required}% &cHoras &3⌚'
+    '%seastatistic_mob_kills_ender_dragon%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 1
+      deny_message: '&#d60543&l➥ &cDebes matar al &b%seastatistic_mob_kills_ender_dragon%&7/&b%formatter_number_format_en-US:#_{required}% &cDragón del Fin &5☠'
+    '%seastatistic_potion_brewed_slow_falling%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 10
+      deny_message: '&#d60543&l➥ &cDebes crear &b%seastatistic_potion_brewed_slow_falling%&7/&b%formatter_number_format_en-US:#_{required}% &cPociones de caída lenta &f🧪'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E180k (⛁)'
+    - ' &8● &fJugar 50 horas (⌚)'
+    - ' &8● &fMatar 1 Dragón del Fin (☠)'
+    - ' &8● &fCrear 10 Pociones de Caída Lenta (🧪)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave legendaria &8+3 (🔔)'
+    - ' &8● &fDinero &a+9000 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% legendaria 3'
+    - 'eco give %player% 9000'
+    #- 'eco take %player% 180000'
+
+19:
+  prefix: "&e&l19"
+  display_name: "&e&l19"
+  icon: TOTEM_OF_UNDYING
+  icon_amount: 19
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 190000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_mob_kills_evoker%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 10
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_evoker%&7/&b%formatter_number_format_en-US:#_{required}% &cInvocadores &8☠'
+    '%seastatistic_mob_kills_ravager%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 5
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_ravager%&7/&b%formatter_number_format_en-US:#_{required}% &cDevastadores &c☠'
+    '%seastatistic_item_broken_netherite_axe%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 1
+      deny_message: '&#d60543&l➥ &cDebes romper un &b%seastatistic_item_broken_netherite_axe%&7/&b%formatter_number_format_en-US:#_{required}% &cHacha de netherita &8⚒'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E190k (⛁)'
+    - ' &8● &fMatar 10 Evokers (☠)'
+    - ' &8● &fMatar 5 Devastadores (☠)'
+    - ' &8● &fRomper 1 Hacha de Netherita (⚒)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave rara &8+6 (🔔)'
+    - ' &8● &fDinero &a+9500 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% rara 6'
+    - 'eco give %player% 9500'
+    #- 'eco take %player% 190000'
+
+20:
+  prefix: "&e&l20"
+  display_name: "&e&l20"
+  icon: CONDUIT
+  icon_amount: 20
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 200000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_play_time%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 75
+      deny_message: '&#d60543&l➥ &cNecesitas jugar &b%seastatistic_play_time%&7/&b%formatter_number_format_en-US:#_{required}% &cHoras &3⌚'
+    '%seastatistic_mob_kills_guardian%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 50
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_guardian%&7/&b%formatter_number_format_en-US:#_{required}% &cGuardianes &3☠'
+    '%seastatistic_block_broken_prismarine%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 200
+      deny_message: '&#d60543&l➥ &cDebes picar &b%seastatistic_block_broken_prismarine%&7/&b%formatter_number_format_en-US:#_{required}% &cPrismarina &b⛏'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E200k (⛁)'
+    - ' &8● &fJugar 75 horas (⌚)'
+    - ' &8● &fMatar 50 Guardianes (☠)'
+    - ' &8● &fPicar 200 de Prismarina (⛏)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave rara &8+3 (🔔)'
+    - ' &8● &fDinero &a+10000 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% rara 3'
+    - 'eco give %player% 10000'
+    #- 'eco take %player% 200000'
+
+21:
+  prefix: "&e&l21"
+  display_name: "&e&l21"
+  icon: EMERALD_BLOCK
+  icon_amount: 21
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 210000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_mob_kills_villager%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 50
+      deny_message: '&#d60543&l➥ &cDebes comerciar hasta la "muerte" con &b%seastatistic_mob_kills_villager%&7/&b%formatter_number_format_en-US:#_{required}% &cAldeanos &2☺'
+    '%seastatistic_item_crafted_emerald_block%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 10
+      deny_message: '&#d60543&l➥ &cDebes craftear &b%seastatistic_item_crafted_emerald_block%&7/&b%formatter_number_format_en-US:#_{required}% &cBloques de esmeralda &a✍'
+    '%seastatistic_blocks_traveled%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 20000
+      deny_message: '&#d60543&l➥ &cDebes recorrer &b%seastatistic_blocks_traveled%&7/&b%formatter_number_format_en-US:#_{required}% &cBloques &9➡'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E210k (⛁)'
+    - ' &8● &fComerciar con 50 Aldeanos (☺)'
+    - ' &8● &fCraftear 10 Bloques de Esmeralda (✍)'
+    - ' &8● &fRecorrer 20.000 Bloques (➡)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave epica &8+5 (🔔)'
+    - ' &8● &fDinero &a+10500 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% epica 5'
+    - 'eco give %player% 10500'
+    #- 'eco take %player% 210000'
+
+22:
+  prefix: "&e&l22"
+  display_name: "&e&l22"
+  icon: GOLD_BLOCK
+  icon_amount: 22
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 220000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_play_time%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 100
+      deny_message: '&#d60543&l➥ &cNecesitas jugar &b%seastatistic_play_time%&7/&b%formatter_number_format_en-US:#_{required}% &cHoras &3⌚'
+    '%seastatistic_mob_kills_piglin%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 200
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_piglin%&7/&b%formatter_number_format_en-US:#_{required}% &cPiglins &e☠'
+    '%seastatistic_item_smelted_gold_ingot%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 512
+      deny_message: '&#d60543&l➥ &cDebes hornear &b%seastatistic_item_smelted_gold_ingot%&7/&b%formatter_number_format_en-US:#_{required}% &cLingotes de oro &e🔥'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E220k (⛁)'
+    - ' &8● &fJugar 100 horas (⌚)'
+    - ' &8● &fMatar 200 Piglins (☠)'
+    - ' &8● &fHornear 512 Lingotes de Oro (🔥)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave legendaria &8+4 (🔔)'
+    - ' &8● &fDinero &a+11000 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% legendaria 4'
+    - 'eco give %player% 11000'
+    #- 'eco take %player% 220000'
+
+23:
+  prefix: "&e&l23"
+  display_name: "&e&l23"
+  icon: EXPERIENCE_BOTTLE
+  icon_amount: 23
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 230000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_experience_gained%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 10000
+      deny_message: '&#d60543&l➥ &cDebes ganar &b%seastatistic_experience_gained%&7/&b%formatter_number_format_en-US:#_{required}% &cExperiencia &a⭐'
+    '%seastatistic_items_enchanted_table_book%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 50
+      deny_message: '&#d60543&l➥ &cDebes encantar &b%seastatistic_items_enchanted_table_book%&7/&b%formatter_number_format_en-US:#_{required}% &cLibros &d⚛'
+    '%seastatistic_item_broken_netherite_pickaxe%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 1
+      deny_message: '&#d60543&l➥ &cDebes romper un &b%seastatistic_item_broken_netherite_pickaxe%&7/&b%formatter_number_format_en-US:#_{required}% &cPico de netherita &8⚒'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E230k (⛁)'
+    - ' &8● &fGanar 10.000 de Experiencia (⭐)'
+    - ' &8● &fEncantar 50 Libros (⚛)'
+    - ' &8● &fRomper 1 Pico de Netherita (⚒)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave rara &8+7 (🔔)'
+    - ' &8● &fKit inferno &8+1 (🔔)'
+    - ' &8● &fDinero &a+11500 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% rara 7'
+    - 'eco give %player% 11500'
+    - 'kit give %player% inferno'
+    #- 'eco take %player% 230000'
+
+24:
+  prefix: "&e&l24"
+  display_name: "&e&l24"
+  icon: DIAMOND_CHESTPLATE
+  icon_amount: 24
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 240000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_items_enchanted_anvil_netherite_chestplate%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 20
+      deny_message: '&#d60543&l➥ &cDebes usar el yunque en &b%seastatistic_items_enchanted_anvil_netherite_chestplate%&7/&b%formatter_number_format_en-US:#_{required}% &cPetos de netherita &8⚙'
+    '%seastatistic_potion_brewed_strength%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 30
+      deny_message: '&#d60543&l➥ &cDebes crear &b%seastatistic_potion_brewed_strength%&7/&b%formatter_number_format_en-US:#_{required}% &cPociones de fuerza &c🧪'
+    '%seastatistic_mob_kills_warden%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 1
+      deny_message: '&#d60543&l➥ &cDebes matar un &b%seastatistic_mob_kills_warden%&7/&b%formatter_number_format_en-US:#_{required}% &cWarden &8☠'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E240k (⛁)'
+    - ' &8● &fUsar Yunque 20 veces en Petos de Netherita (⚙)'
+    - ' &8● &fCrear 30 Pociones de Fuerza (🧪)'
+    - ' &8● &fMatar 1 Warden (☠)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave epica &8+6 (🔔)'
+    - ' &8● &fDinero &a+12000 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% epica 6'
+    - 'eco give %player% 12000'
+    #- 'eco take %player% 240000'
+
+25:
+  prefix: "&e&l25"
+  display_name: "&e&l25"
+  icon: DRAGON_HEAD
+  icon_amount: 25
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 250000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_play_time%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 150
+      deny_message: '&#d60543&l➥ &cNecesitas jugar &b%seastatistic_play_time%&7/&b%formatter_number_format_en-US:#_{required}% &cHoras &3⌚'
+    '%seastatistic_elytra_blocks_traveled%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 10000
+      deny_message: '&#d60543&l➥ &cDebes volar con elytras &b%seastatistic_elytra_blocks_traveled%&7/&b%formatter_number_format_en-US:#_{required}% &cBloques &f✈'
+    '%seastatistic_mob_kills_ender_dragon%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 5
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_ender_dragon%&7/&b%formatter_number_format_en-US:#_{required}% &cDragones del Fin &5☠'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E250k (⛁)'
+    - ' &8● &fJugar 150 horas (⌚)'
+    - ' &8● &fVolar 10.000 Bloques con Elytras (✈)'
+    - ' &8● &fMatar 5 Dragones del Fin (☠)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave rara &8+5 (🔔)'
+    - ' &8● &fDinero &a+12500 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% rara 5'
+    - 'eco give %player% 12500'
+    #- 'eco take %player% 250000'
+26:
+  prefix: "&e&l26"
+  display_name: "&e&l26"
+  icon: NETHERITE_CHESTPLATE
+  icon_amount: 26
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 260000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_play_time%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 175
+      deny_message: '&#d60543&l➥ &cNecesitas jugar &b%seastatistic_play_time%&7/&b%formatter_number_format_en-US:#_{required}% &cHoras &3⌚'
+    '%seastatistic_mob_kills_wither%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 2
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_wither%&7/&b%formatter_number_format_en-US:#_{required}% &cWithers &0☠'
+    '%seastatistic_item_crafted_beacon%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 2
+      deny_message: '&#d60543&l➥ &cDebes craftear &b%seastatistic_item_crafted_beacon%&7/&b%formatter_number_format_en-US:#_{required}% &cFaros &b✍'
+    '%seastatistic_swim_blocks_traveled%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 5000
+      deny_message: '&#d60543&l➥ &cDebes nadar &b%seastatistic_swim_blocks_traveled%&7/&b%formatter_number_format_en-US:#_{required}% &cBloques &9🌊'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E260k (⛁)'
+    - ' &8● &fJugar 175 horas (⌚)'
+    - ' &8● &fMatar 2 Withers (☠)'
+    - ' &8● &fCraftear 2 Faros (✍)'
+    - ' &8● &fNadar 5.000 Bloques (🌊)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave legendaria &8+5 (🔔)'
+    - ' &8● &fDinero &a+13000 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% legendaria 5'
+    - 'eco give %player% 13000'
+    #- 'eco take %player% 260000'
+
+27:
+  prefix: "&e&l27"
+  display_name: "&e&l27"
+  icon: NETHERITE_PICKAXE
+  icon_amount: 27
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 270000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_item_broken_netherite_pickaxe%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 2
+      deny_message: '&#d60543&l➥ &cDebes romper &b%seastatistic_item_broken_netherite_pickaxe%&7/&b%formatter_number_format_en-US:#_{required}% &cPicos de netherita &8⚒'
+    '%seastatistic_block_broken_ancient_debris%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 100
+      deny_message: '&#d60543&l➥ &cDebes picar &b%seastatistic_block_broken_ancient_debris%&7/&b%formatter_number_format_en-US:#_{required}% &cEscombros ancestrales &8⛏'
+    '%seastatistic_items_enchanted_anvil_netherite_boots%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 50
+      deny_message: '&#d60543&l➥ &cDebes usar el yunque en &b%seastatistic_items_enchanted_anvil_netherite_boots%&7/&b%formatter_number_format_en-US:#_{required}% &cBotas de netherita &8⚙'
+    '%seastatistic_mob_kills_ravager%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 20
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_ravager%&7/&b%formatter_number_format_en-US:#_{required}% &cDevastadores &c☠'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E270k (⛁)'
+    - ' &8● &fRomper 2 Picos de Netherita (⚒)'
+    - ' &8● &fPicar 100 Escombros Ancestrales (⛏)'
+    - ' &8● &fUsar Yunque 50 veces en Botas de Netherita (⚙)'
+    - ' &8● &fMatar 20 Devastadores (☠)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave rara &8+10 (🔔)'
+    - ' &8● &fKit inferno &8+1 (🔔)'
+    - ' &8● &fDinero &a+13500 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% rara 10'
+    - 'eco give %player% 13500'
+    - 'kit give %player% inferno'
+    #- 'eco take %player% 270000'
+
+28:
+  prefix: "&e&l28"
+  display_name: "&e&l28"
+  icon: END_CRYSTAL
+  icon_amount: 28
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 280000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_mob_kills_ender_dragon%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 10
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_ender_dragon%&7/&b%formatter_number_format_en-US:#_{required}% &cDragones del Fin &5☠'
+    '%seastatistic_elytra_blocks_traveled%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 25000
+      deny_message: '&#d60543&l➥ &cDebes volar con elytras &b%seastatistic_elytra_blocks_traveled%&7/&b%formatter_number_format_en-US:#_{required}% &cBloques &f✈'
+    '%seastatistic_potion_brewed_slow_falling%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 100
+      deny_message: '&#d60543&l➥ &cDebes crear &b%seastatistic_potion_brewed_slow_falling%&7/&b%formatter_number_format_en-US:#_{required}% &cPociones de caída lenta &f🧪'
+    '%seastatistic_block_broken_end_stone%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 5000
+      deny_message: '&#d60543&l➥ &cDebes picar &b%seastatistic_block_broken_end_stone%&7/&b%formatter_number_format_en-US:#_{required}% &cPiedra del fin &e⛏'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E280k (⛁)'
+    - ' &8● &fMatar 10 Dragones del Fin (☠)'
+    - ' &8● &fVolar 25.000 Bloques con Elytras (✈)'
+    - ' &8● &fCrear 100 Pociones de Caída Lenta (🧪)'
+    - ' &8● &fPicar 5.000 de End Stone (⛏)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave epica &8+7 (🔔)'
+    - ' &8● &fDinero &a+14000 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% epica 7'
+    - 'eco give %player% 14000'
+    #- 'eco take %player% 280000'
+
+29:
+  prefix: "&e&l29"
+  display_name: "&e&l29"
+  icon: HEART_OF_THE_SEA
+  icon_amount: 29
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 290000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_experience_gained%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 25000
+      deny_message: '&#d60543&l➥ &cDebes ganar &b%seastatistic_experience_gained%&7/&b%formatter_number_format_en-US:#_{required}% &cExperiencia &a⭐'
+    '%seastatistic_sheep_sheared%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 500
+      deny_message: '&#d60543&l➥ &cDebes esquilar &b%seastatistic_sheep_sheared%&7/&b%formatter_number_format_en-US:#_{required}% &cOvejas &f✂'
+    '%seastatistic_mob_kills_guardian%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 150
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_guardian%&7/&b%formatter_number_format_en-US:#_{required}% &cGuardianes &3☠'
+    '%seastatistic_item_crafted_prismarine%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 256
+      deny_message: '&#d60543&l➥ &cDebes craftear &b%seastatistic_item_crafted_prismarine%&7/&b%formatter_number_format_en-US:#_{required}% &cPrismarina &b✍'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E290k (⛁)'
+    - ' &8● &fGanar 25.000 de Experiencia (⭐)'
+    - ' &8● &fEsquilar 500 Ovejas (✂)'
+    - ' &8● &fMatar 150 Guardianes (☠)'
+    - ' &8● &fCraftear 256 de Prismarina (✍)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave rara &8+6 (🔔)'
+    - ' &8● &fDinero &a+14500 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% rara 6'
+    - 'eco give %player% 14500'
+    #- 'eco take %player% 290000'
+
+30:
+  prefix: "&e&l30"
+  display_name: "&e&l30"
+  icon: BEDROCK
+  icon_amount: 30
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 300000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_play_time%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 200
+      deny_message: '&#d60543&l➥ &cNecesitas jugar &b%seastatistic_play_time%&7/&b%formatter_number_format_en-US:#_{required}% &cHoras &3⌚'
+    '%seastatistic_item_smelted_iron_ingot%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 10000
+      deny_message: '&#d60543&l➥ &cDebes hornear &b%seastatistic_item_smelted_iron_ingot%&7/&b%formatter_number_format_en-US:#_{required}% &cLingotes de hierro &f🔥'
+    '%seastatistic_mobs_tamed_cat%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 20
+      deny_message: '&#d60543&l➥ &cDebes domesticar &b%seastatistic_mobs_tamed_cat%&7/&b%formatter_number_format_en-US:#_{required}% &cGatos &d❤'
+    '%seastatistic_mob_kills_warden%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 3
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_warden%&7/&b%formatter_number_format_en-US:#_{required}% &cWardens &8☠'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E300k (⛁)'
+    - ' &8● &fJugar 200 horas (⌚)'
+    - ' &8● &fHornear 10.000 Lingotes de Hierro (🔥)'
+    - ' &8● &fDomesticar 20 Gatos (❤)'
+    - ' &8● &fMatar 3 Wardens (☠)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave legendaria &8+6 (🔔)'
+    - ' &8● &fLlave epica &8+8 (🔔)'
+    - ' &8● &fDinero &a+15000 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% legendaria 6'
+    - 'crates key give %player% epica 8'
+    - 'eco give %player% 15000'
+    #- 'eco take %player% 300000'
+
+31:
+  prefix: "&e&l31"
+  display_name: "&e&l31"
+  icon: ENCHANTED_GOLDEN_APPLE
+  icon_amount: 31
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 310000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_item_consumed_enchanted_golden_apple%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 5
+      deny_message: '&#d60543&l➥ &cDebes comer &b%seastatistic_item_consumed_enchanted_golden_apple%&7/&b%formatter_number_format_en-US:#_{required}% &cManzanas doradas encantadas &e⭐'
+    '%seastatistic_potion_brewed_instant_heal%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 50
+      deny_message: '&#d60543&l➥ &cDebes crear &b%seastatistic_potion_brewed_instant_heal%&7/&b%formatter_number_format_en-US:#_{required}% &cPociones de curación &d🧪'
+    '%seastatistic_mob_kills_witch%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 100
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_witch%&7/&b%formatter_number_format_en-US:#_{required}% &cBrujas &5☠'
+    '%seastatistic_block_broken_nether_wart_block%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 1000
+      deny_message: '&#d60543&l➥ &cDebes picar &b%seastatistic_block_broken_nether_wart_block%&7/&b%formatter_number_format_en-US:#_{required}% &cVerrugas del nether &c⛏'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E310k (⛁)'
+    - ' &8● &fComer 5 Manzanas de Notch (⭐)'
+    - ' &8● &fCrear 50 Pociones de Curación (🧪)'
+    - ' &8● &fMatar 100 Brujas (☠)'
+    - ' &8● &fPicar 1.000 Verrugas del Nether (⛏)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave voto &8+15 (🔔)'
+    - ' &8● &fDinero &a+15500 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% voto 15'
+    - 'eco give %player% 15500'
+    #- 'eco take %player% 310000'
+
+32:
+  prefix: "&e&l32"
+  display_name: "&e&l32"
+  icon: MUSIC_DISC_5
+  icon_amount: 32
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 320000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_play_time%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 225
+      deny_message: '&#d60543&l➥ &cNecesitas jugar &b%seastatistic_play_time%&7/&b%formatter_number_format_en-US:#_{required}% &cHoras &3⌚'
+    '%seastatistic_mob_kills_creeper%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 500
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_creeper%&7/&b%formatter_number_format_en-US:#_{required}% &cCreepers &a☠'
+    '%seastatistic_item_crafted_tnt%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 256
+      deny_message: '&#d60543&l➥ &cDebes craftear &b%seastatistic_item_crafted_tnt%&7/&b%formatter_number_format_en-US:#_{required}% &cTNT &c✍'
+    '%seastatistic_block_placed_tnt%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 128
+      deny_message: '&#d60543&l➥ &cDebes colocar &b%seastatistic_block_placed_tnt%&7/&b%formatter_number_format_en-US:#_{required}% &cTNT &c✍'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E320k (⛁)'
+    - ' &8● &fJugar 225 horas (⌚)'
+    - ' &8● &fMatar 500 Creepers (☠)'
+    - ' &8● &fCraftear 256 de TNT (✍)'
+    - ' &8● &fColocar 128 de TNT (✍)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave rara &8+12 (🔔)'
+    - ' &8● &fDinero &a+16000 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% rara 12'
+    - 'eco give %player% 16000'
+    #- 'eco take %player% 320000'
+
+33:
+  prefix: "&e&l33"
+  display_name: "&e&l33"
+  icon: BOOKSHELF
+  icon_amount: 33
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 330000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_experience_gained%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 30000
+      deny_message: '&#d60543&l➥ &cDebes ganar &b%seastatistic_experience_gained%&7/&b%formatter_number_format_en-US:#_{required}% &cExperiencia &a⭐'
+    '%seastatistic_items_enchanted_table_diamond_pickaxe%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 100
+      deny_message: '&#d60543&l➥ &cDebes encantar &b%seastatistic_items_enchanted_table_diamond_pickaxe%&7/&b%formatter_number_format_en-US:#_{required}% &cPicos de diamante &d⚛'
+    '%seastatistic_block_broken_diamond_ore%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 256
+      deny_message: '&#d60543&l➥ &cDebes picar &b%seastatistic_block_broken_diamond_ore%&7/&b%formatter_number_format_en-US:#_{required}% &cMenas de diamante &b⛏'
+    '%seastatistic_mobs_bred_sheep%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 200
+      deny_message: '&#d60543&l➥ &cDebes criar &b%seastatistic_mobs_bred_sheep%&7/&b%formatter_number_format_en-US:#_{required}% &cOvejas &d❤'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E330k (⛁)'
+    - ' &8● &fGanar 30.000 de Experiencia (⭐)'
+    - ' &8● &fEncantar 100 Picos de Diamante (⚛)'
+    - ' &8● &fPicar 256 Menas de Diamante (⛏)'
+    - ' &8● &fCriar 200 Ovejas (❤)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave epica &8+9 (🔔)'
+    - ' &8● &fDinero &a+16500 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% epica 9'
+    - 'eco give %player% 16500'
+    #- 'eco take %player% 330000'
+
+34:
+  prefix: "&e&l34"
+  display_name: "&e&l34"
+  icon: SPAWNER
+  icon_amount: 34
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 340000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_play_time%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 250
+      deny_message: '&#d60543&l➥ &cNecesitas jugar &b%seastatistic_play_time%&7/&b%formatter_number_format_en-US:#_{required}% &cHoras &3⌚'
+    '%seastatistic_mob_kills_zombie%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 2500
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_zombie%&7/&b%formatter_number_format_en-US:#_{required}% &cZombis &2☠'
+    '%seastatistic_mob_kills_skeleton%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 2500
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_skeleton%&7/&b%formatter_number_format_en-US:#_{required}% &cEsqueletos &7🏹'
+    '%seastatistic_block_placed_stone_bricks%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 5000
+      deny_message: '&#d60543&l➥ &cDebes colocar &b%seastatistic_block_placed_stone_bricks%&7/&b%formatter_number_format_en-US:#_{required}% &cLadrillos de piedra &e✍'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E340k (⛁)'
+    - ' &8● &fJugar 250 horas (⌚)'
+    - ' &8● &fMatar 2.500 Zombies (☠)'
+    - ' &8● &fMatar 2.500 Esqueletos (🏹)'
+    - ' &8● &fColocar 5.000 Ladrillos de Piedra (✍)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave rara &8+7 (🔔)'
+    - ' &8● &fDinero &a+17000 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% rara 7'
+    - 'eco give %player% 17000'
+    #- 'eco take %player% 340000'
+
+35:
+  prefix: "&e&l35"
+  display_name: "&e&l35"
+  icon: WITHER_SKELETON_SKULL
+  icon_amount: 35
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 350000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_mob_kills_wither_skeleton%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 500
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_wither_skeleton%&7/&b%formatter_number_format_en-US:#_{required}% &cEsqueletos Wither &8☠'
+    '%seastatistic_mob_kills_wither%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 5
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_wither%&7/&b%formatter_number_format_en-US:#_{required}% &cWithers &0☠'
+    '%seastatistic_item_broken_netherite_sword%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 2
+      deny_message: '&#d60543&l➥ &cDebes romper &b%seastatistic_item_broken_netherite_sword%&7/&b%formatter_number_format_en-US:#_{required}% &cEspadas de netherita &8⚒'
+    '%seastatistic_potion_brewed_strength%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 100
+      deny_message: '&#d60543&l➥ &cDebes crear &b%seastatistic_potion_brewed_strength%&7/&b%formatter_number_format_en-US:#_{required}% &cPociones de fuerza &c🧪'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E350k (⛁)'
+    - ' &8● &fMatar 500 Esqueletos Wither (☠)'
+    - ' &8● &fMatar 5 Withers (☠)'
+    - ' &8● &fRomper 2 Espadas de Netherita (⚒)'
+    - ' &8● &fCrear 100 Pociones de Fuerza (🧪)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave legendaria &8+7 (🔔)'
+    - ' &8● &fDinero &a+17500 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% legendaria 7'
+    - 'eco give %player% 17500'
+    #- 'eco take %player% 350000'
+
+36:
+  prefix: "&e&l36"
+  display_name: "&e&l36"
+  icon: SCULK_SHRIEKER
+  icon_amount: 36
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 360000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_play_time%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 300
+      deny_message: '&#d60543&l➥ &cNecesitas jugar &b%seastatistic_play_time%&7/&b%formatter_number_format_en-US:#_{required}% &cHoras &3⌚'
+    '%seastatistic_mob_kills_warden%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 5
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_warden%&7/&b%formatter_number_format_en-US:#_{required}% &cWardens &8☠'
+    '%seastatistic_block_broken_sculk%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 2000
+      deny_message: '&#d60543&l➥ &cDebes picar &b%seastatistic_block_broken_sculk%&7/&b%formatter_number_format_en-US:#_{required}% &cSculk &1⛏'
+    '%seastatistic_item_consumed_golden_apple%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 128
+      deny_message: '&#d60543&l➥ &cDebes comer &b%seastatistic_item_consumed_golden_apple%&7/&b%formatter_number_format_en-US:#_{required}% &cManzanas doradas &e⭐'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E360k (⛁)'
+    - ' &8● &fJugar 300 horas (⌚)'
+    - ' &8● &fMatar 5 Wardens (☠)'
+    - ' &8● &fPicar 2.000 de Sculk (⛏)'
+    - ' &8● &fComer 128 Manzanas Doradas (⭐)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave rara &8+15 (🔔)'
+    - ' &8● &fDinero &a+18000 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% rara 15'
+    - 'eco give %player% 18000'
+    #- 'eco take %player% 360000'
+
+37:
+  prefix: "&e&l37"
+  display_name: "&e&l37"
+  icon: BEACON
+  icon_amount: 37
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 370000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_item_crafted_beacon%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 5
+      deny_message: '&#d60543&l➥ &cDebes craftear &b%seastatistic_item_crafted_beacon%&7/&b%formatter_number_format_en-US:#_{required}% &cFaros &b✍'
+    '%seastatistic_block_placed_diamond_block%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 164
+      deny_message: '&#d60543&l➥ &cDebes colocar &b%seastatistic_block_placed_diamond_block%&7/&b%formatter_number_format_en-US:#_{required}% &cBloques de diamante &b✍'
+    '%seastatistic_mob_kills_wither%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 7
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_wither%&7/&b%formatter_number_format_en-US:#_{required}% &cWithers &0☠'
+    '%seastatistic_experience_gained%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 40000
+      deny_message: '&#d60543&l➥ &cDebes ganar &b%seastatistic_experience_gained%&7/&b%formatter_number_format_en-US:#_{required}% &cExperiencia &a⭐'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E370k (⛁)'
+    - ' &8● &fCraftear 5 Faros (✍)'
+    - ' &8● &fColocar 164 Bloques de Diamante (✍)'
+    - ' &8● &fMatar 7 Withers (☠)'
+    - ' &8● &fGanar 40.000 de Experiencia (⭐)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave epica &8+10 (🔔)'
+    - ' &8● &fDinero &a+18500 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% epica 10'
+    - 'eco give %player% 18500'
+    #- 'eco take %player% 370000'
+
+38:
+  prefix: "&e&l38"
+  display_name: "&e&l38"
+  icon: TRIDENT
+  icon_amount: 38
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 380000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_play_time%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 350
+      deny_message: '&#d60543&l➥ &cNecesitas jugar &b%seastatistic_play_time%&7/&b%formatter_number_format_en-US:#_{required}% &cHoras &3⌚'
+    '%seastatistic_mob_kills_elder_guardian%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 10
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_elder_guardian%&7/&b%formatter_number_format_en-US:#_{required}% &cGuardianes Ancianos &3☠'
+    '%seastatistic_swim_blocks_traveled%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 10000
+      deny_message: '&#d60543&l➥ &cDebes nadar &b%seastatistic_swim_blocks_traveled%&7/&b%formatter_number_format_en-US:#_{required}% &cBloques &9🌊'
+    '%seastatistic_item_broken_trident%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 3
+      deny_message: '&#d60543&l➥ &cDebes romper &b%seastatistic_item_broken_trident%&7/&b%formatter_number_format_en-US:#_{required}% &cTridentes &b⚒'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E380k (⛁)'
+    - ' &8● &fJugar 350 horas (⌚)'
+    - ' &8● &fMatar 10 Guardianes Ancianos (☠)'
+    - ' &8● &fNadar 10.000 Bloques (🌊)'
+    - ' &8● &fRomper 3 Tridentes (⚒)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave rara &8+8 (🔔)'
+    - ' &8● &fDinero &a+19000 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% rara 8'
+    - 'eco give %player% 19000'
+    #- 'eco take %player% 380000'
+
+39:
+  prefix: "&e&l39"
+  display_name: "&e&l39"
+  icon: NETHERITE_UPGRADE_SMITHING_TEMPLATE
+  icon_amount: 39
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 390000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_block_broken_ancient_debris%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 200
+      deny_message: '&#d60543&l➥ &cDebes picar &b%seastatistic_block_broken_ancient_debris%&7/&b%formatter_number_format_en-US:#_{required}% &cEscombros ancestrales &8⛏'
+    '%seastatistic_items_enchanted_anvil_netherite_sword%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 100
+      deny_message: '&#d60543&l➥ &cDebes usar el yunque en &b%seastatistic_items_enchanted_anvil_netherite_sword%&7/&b%formatter_number_format_en-US:#_{required}% &cEspadas de netherita &8⚙'
+    '%seastatistic_mobs_bred_horse%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 30
+      deny_message: '&#d60543&l➥ &cDebes criar &b%seastatistic_mobs_bred_horse%&7/&b%formatter_number_format_en-US:#_{required}% &cCaballos &d❤'
+    '%seastatistic_potion_brewed_regeneration%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 50
+      deny_message: '&#d60543&l➥ &cDebes crear &b%seastatistic_potion_brewed_regeneration%&7/&b%formatter_number_format_en-US:#_{required}% &cPociones de regeneración &d🧪'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E390k (⛁)'
+    - ' &8● &fPicar 200 Escombros Ancestrales (⛏)'
+    - ' &8● &fUsar Yunque 100 veces en Espadas de Netherita (⚙)'
+    - ' &8● &fCriar 30 Caballos (❤)'
+    - ' &8● &fCrear 50 Pociones de Regeneración (🧪)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave legendaria &8+8 (🔔)'
+    - ' &8● &fDinero &a+19500 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% legendaria 8'
+    - 'eco give %player% 19500'
+    #- 'eco take %player% 390000'
+
+40:
+  prefix: "&e&l40"
+  display_name: "&e&l40"
+  icon: COMMAND_BLOCK
+  icon_amount: 40
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 400000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_play_time%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 400
+      deny_message: '&#d60543&l➥ &cNecesitas jugar &b%seastatistic_play_time%&7/&b%formatter_number_format_en-US:#_{required}% &cHoras &3⌚'
+    '%seastatistic_blocks_traveled%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 50000
+      deny_message: '&#d60543&l➥ &cDebes recorrer &b%seastatistic_blocks_traveled%&7/&b%formatter_number_format_en-US:#_{required}% &cBloques &9➡'
+    '%seastatistic_mob_kills_zombie%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 5000
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_zombie%&7/&b%formatter_number_format_en-US:#_{required}% &cZombis &2☠'
+    '%seastatistic_mob_kills_skeleton%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 5000
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_skeleton%&7/&b%formatter_number_format_en-US:#_{required}% &cEsqueletos &7🏹'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E400k (⛁)'
+    - ' &8● &fJugar 400 horas (⌚)'
+    - ' &8● &fRecorrer 50.000 Bloques (➡)'
+    - ' &8● &fMatar 5.000 Zombies (☠)'
+    - ' &8● &fMatar 5.000 Esqueletos (🏹)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave epica &8+12 (🔔)'
+    - ' &8● &fLlave rara &8+20 (🔔)'
+    - ' &8● &fDinero &a+20000 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% epica 12'
+    - 'crates key give %player% rara 20'
+    - 'eco give %player% 20000'
+    #- 'eco take %player% 400000'
+
+41:
+  prefix: "&e&l41"
+  display_name: "&e&l41"
+  icon: PLAYER_HEAD
+  icon_amount: 41
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 410000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_item_broken_netherite_helmet%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 2
+      deny_message: '&#d60543&l➥ &cDebes romper &b%seastatistic_item_broken_netherite_helmet%&7/&b%formatter_number_format_en-US:#_{required}% &cCascos de netherita &8⚒'
+    '%seastatistic_item_broken_netherite_chestplate%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 2
+      deny_message: '&#d60543&l➥ &cDebes romper &b%seastatistic_item_broken_netherite_chestplate%&7/&b%formatter_number_format_en-US:#_{required}% &cPetos de netherita &8⚒'
+    '%seastatistic_item_broken_netherite_leggings%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 2
+      deny_message: '&#d60543&l➥ &cDebes romper &b%seastatistic_item_broken_netherite_leggings%&7/&b%formatter_number_format_en-US:#_{required}% &cPantalones de netherita &8⚒'
+    '%seastatistic_item_broken_netherite_boots%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 2
+      deny_message: '&#d60543&l➥ &cDebes romper &b%seastatistic_item_broken_netherite_boots%&7/&b%formatter_number_format_en-US:#_{required}% &cBotas de netherita &8⚒'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E410k (⛁)'
+    - ' &8● &fRomper 2 Cascos de Netherita (⚒)'
+    - ' &8● &fRomper 2 Petos de Netherita (⚒)'
+    - ' &8● &fRomper 2 Pantalones de Netherita (⚒)'
+    - ' &8● &fRomper 2 Botas de Netherita (⚒)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave rara &8+9 (🔔)'
+    - ' &8● &fDinero &a+20500 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% rara 9'
+    - 'eco give %player% 20500'
+    #- 'eco take %player% 410000'
+
+42:
+  prefix: "&e&l42"
+  display_name: "&e&l42"
+  icon: CAKE
+  icon_amount: 42
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 420000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_play_time%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 425
+      deny_message: '&#d60543&l➥ &cNecesitas jugar &b%seastatistic_play_time%&7/&b%formatter_number_format_en-US:#_{required}% &cHoras &3⌚'
+    '%seastatistic_item_crafted_cake%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 50
+      deny_message: '&#d60543&l➥ &cDebes craftear &b%seastatistic_item_crafted_cake%&7/&b%formatter_number_format_en-US:#_{required}% &cPasteles &d✍'
+    '%seastatistic_mobs_bred_chicken%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 500
+      deny_message: '&#d60543&l➥ &cDebes criar &b%seastatistic_mobs_bred_chicken%&7/&b%formatter_number_format_en-US:#_{required}% &cPollos &d❤'
+    '%seastatistic_item_smelted_cooked_chicken%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 1000
+      deny_message: '&#d60543&l➥ &cDebes cocinar &b%seastatistic_item_smelted_cooked_chicken%&7/&b%formatter_number_format_en-US:#_{required}% &cPollos &f🔥'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E420k (⛁)'
+    - ' &8● &fJugar 425 horas (⌚)'
+    - ' &8● &fCraftear 50 Pasteles (✍)'
+    - ' &8● &fCriar 500 Pollos (❤)'
+    - ' &8● &fCocinar 1.000 Pollos (🔥)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave legendaria &8+9 (🔔)'
+    - ' &8● &fDinero &a+21000 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% legendaria 9'
+    - 'eco give %player% 21000'
+    #- 'eco take %player% 420000'
+
+43:
+  prefix: "&e&l43"
+  display_name: "&e&l43"
+  icon: WRITABLE_BOOK
+  icon_amount: 43
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 430000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_experience_gained%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 50000
+      deny_message: '&#d60543&l➥ &cDebes ganar &b%seastatistic_experience_gained%&7/&b%formatter_number_format_en-US:#_{required}% &cExperiencia &a⭐'
+    '%seastatistic_items_enchanted_table_book%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 200
+      deny_message: '&#d60543&l➥ &cDebes encantar &b%seastatistic_items_enchanted_table_book%&7/&b%formatter_number_format_en-US:#_{required}% &cLibros &d⚛'
+    '%seastatistic_block_placed_bookshelf%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 150
+      deny_message: '&#d60543&l➥ &cDebes colocar &b%seastatistic_block_placed_bookshelf%&7/&b%formatter_number_format_en-US:#_{required}% &cLibrerías &e✍'
+    '%seastatistic_item_broken_diamond_axe%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 10
+      deny_message: '&#d60543&l➥ &cDebes romper &b%seastatistic_item_broken_diamond_axe%&7/&b%formatter_number_format_en-US:#_{required}% &cHachas de diamante &b⚒'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E430k (⛁)'
+    - ' &8● &fGanar 50.000 de Experiencia (⭐)'
+    - ' &8● &fEncantar 200 Libros (⚛)'
+    - ' &8● &fColocar 150 Librerías (✍)'
+    - ' &8● &fRomper 10 Hachas de Diamante (⚒)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave epica &8+14 (🔔)'
+    - ' &8● &fDinero &a+21500 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% epica 14'
+    - 'eco give %player% 21500'
+    #- 'eco take %player% 430000'
+
+44:
+  prefix: "&e&l44"
+  display_name: "&e&l44"
+  icon: GOLDEN_CARROT
+  icon_amount: 44
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 440000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_play_time%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 450
+      deny_message: '&#d60543&l➥ &cNecesitas jugar &b%seastatistic_play_time%&7/&b%formatter_number_format_en-US:#_{required}% &cHoras &3⌚'
+    '%seastatistic_item_consumed_golden_carrot%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 512
+      deny_message: '&#d60543&l➥ &cDebes comer &b%seastatistic_item_consumed_golden_carrot%&7/&b%formatter_number_format_en-US:#_{required}% &cZanahorias doradas &6🍖'
+    '%seastatistic_mobs_bred_pig%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 250
+      deny_message: '&#d60543&l➥ &cDebes criar &b%seastatistic_mobs_bred_pig%&7/&b%formatter_number_format_en-US:#_{required}% &cCerdos &d❤'
+    '%seastatistic_block_broken_farmland%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 1000
+      deny_message: '&#d60543&l➥ &cDebes arar &b%seastatistic_block_broken_farmland%&7/&b%formatter_number_format_en-US:#_{required}% &cTierras &6⛏'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E440k (⛁)'
+    - ' &8● &fJugar 450 horas (⌚)'
+    - ' &8● &fComer 512 Zanahorias Doradas (🍖)'
+    - ' &8● &fCriar 250 Cerdos (❤)'
+    - ' &8● &fArar 1.000 Tierras (⛏)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave rara &8+10 (🔔)'
+    - ' &8● &fDinero &a+22000 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% rara 10'
+    - 'eco give %player% 22000'
+    #- 'eco take %player% 440000'
+
+45:
+  prefix: "&e&l45"
+  display_name: "&e&l45"
+  icon: DIAMOND_BLOCK
+  icon_amount: 45
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 450000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_block_broken_diamond_ore%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 512
+      deny_message: '&#d60543&l➥ &cDebes picar &b%seastatistic_block_broken_diamond_ore%&7/&b%formatter_number_format_en-US:#_{required}% &cMenas de diamante &b⛏'
+    '%seastatistic_item_crafted_diamond_block%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 64
+      deny_message: '&#d60543&l➥ &cDebes craftear &b%seastatistic_item_crafted_diamond_block%&7/&b%formatter_number_format_en-US:#_{required}% &cBloques de diamante &b✍'
+    '%seastatistic_item_broken_diamond_pickaxe%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 10
+      deny_message: '&#d60543&l➥ &cDebes romper &b%seastatistic_item_broken_diamond_pickaxe%&7/&b%formatter_number_format_en-US:#_{required}% &cPicos de diamante &b⚒'
+    '%seastatistic_mob_kills_vex%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 100
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_vex%&7/&b%formatter_number_format_en-US:#_{required}% &cVexes &7☠'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E450k (⛁)'
+    - ' &8● &fPicar 512 Menas de Diamante (⛏)'
+    - ' &8● &fCraftear 64 Bloques de Diamante (✍)'
+    - ' &8● &fRomper 10 Picos de Diamante (⚒)'
+    - ' &8● &fMatar 100 Vexes (☠)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave legendaria &8+10 (🔔)'
+    - ' &8● &fDinero &a+22500 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% legendaria 10'
+    - 'eco give %player% 22500'
+    #- 'eco take %player% 450000'
+
+46:
+  prefix: "&e&l46"
+  display_name: "&e&l46"
+  icon: EMERALD
+  icon_amount: 46
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 460000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_play_time%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 475
+      deny_message: '&#d60543&l➥ &cNecesitas jugar &b%seastatistic_play_time%&7/&b%formatter_number_format_en-US:#_{required}% &cHoras &3⌚'
+    '%seastatistic_mob_kills_pillager%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 500
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_pillager%&7/&b%formatter_number_format_en-US:#_{required}% &cSaqueadores &7🏹'
+    '%seastatistic_mob_kills_vindicator%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 250
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_vindicator%&7/&b%formatter_number_format_en-US:#_{required}% &cVindicadores &7🪓'
+    '%seastatistic_fish_caught_tropical_fish%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 100
+      deny_message: '&#d60543&l➥ &cDebes pescar &b%seastatistic_fish_caught_tropical_fish%&7/&b%formatter_number_format_en-US:#_{required}% &cPeces tropicales &d🎣'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E460k (⛁)'
+    - ' &8● &fJugar 475 horas (⌚)'
+    - ' &8● &fMatar 500 Saqueadores (🏹)'
+    - ' &8● &fMatar 250 Vindicadores (🪓)'
+    - ' &8● &fPescar 100 Peces Tropicales (🎣)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave epica &8+15 (🔔)'
+    - ' &8● &fDinero &a+23000 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% epica 15'
+    - 'eco give %player% 23000'
+    #- 'eco take %player% 460000'
+
+47:
+  prefix: "&e&l47"
+  display_name: "&e&l47"
+  icon: SHIELD
+  icon_amount: 47
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 470000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_damage_taken_player%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 1000
+      deny_message: '&#d60543&l➥ &cDebes recibir &b%seastatistic_damage_taken_player%&7/&b%formatter_number_format_en-US:#_{required}% &cDaño de otros jugadores &4♥'
+    '%seastatistic_item_broken_shield%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 10
+      deny_message: '&#d60543&l➥ &cDebes romper &b%seastatistic_item_broken_shield%&7/&b%formatter_number_format_en-US:#_{required}% &cEscudos &7🛡'
+    '%seastatistic_item_consumed_chorus_fruit%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 256
+      deny_message: '&#d60543&l➥ &cDebes comer &b%seastatistic_item_consumed_chorus_fruit%&7/&b%formatter_number_format_en-US:#_{required}% &cFrutas de chorus &5🍖'
+    '%seastatistic_mob_kills_phantom%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 100
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_phantom%&7/&b%formatter_number_format_en-US:#_{required}% &cFantasmas &7☠'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E470k (⛁)'
+    - ' &8● &fRecibir 1.000 de Daño de Jugadores (♥)'
+    - ' &8● &fRomper 10 Escudos (🛡)'
+    - ' &8● &fComer 256 Frutas de Chorus (🍖)'
+    - ' &8● &fMatar 100 Fantasmas (☠)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave rara &8+25 (🔔)'
+    - ' &8● &fDinero &a+23500 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% rara 25'
+    - 'eco give %player% 23500'
+    #- 'eco take %player% 470000'
+
+48:
+  prefix: "&e&l48"
+  display_name: "&e&l48"
+  icon: RABBIT_FOOT
+  icon_amount: 48
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 480000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_play_time%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 490
+      deny_message: '&#d60543&l➥ &cNecesitas jugar &b%seastatistic_play_time%&7/&b%formatter_number_format_en-US:#_{required}% &cHoras &3⌚'
+    '%seastatistic_potion_brewed_leaping%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 100
+      deny_message: '&#d60543&l➥ &cDebes crear &b%seastatistic_potion_brewed_leaping%&7/&b%formatter_number_format_en-US:#_{required}% &cPociones de salto &a🧪'
+    '%seastatistic_mob_kills_rabbit%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 200
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_rabbit%&7/&b%formatter_number_format_en-US:#_{required}% &cConejos &f☠'
+    '%seastatistic_block_placed_hay_block%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 500
+      deny_message: '&#d60543&l➥ &cDebes colocar &b%seastatistic_block_placed_hay_block%&7/&b%formatter_number_format_en-US:#_{required}% &cBloques de heno &e✍'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E480k (⛁)'
+    - ' &8● &fJugar 490 horas (⌚)'
+    - ' &8● &fCrear 100 Pociones de Salto (🧪)'
+    - ' &8● &fMatar 200 Conejos (☠)'
+    - ' &8● &fColocar 500 Bloques de Heno (✍)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave legendaria &8+12 (🔔)'
+    - ' &8● &fDinero &a+24000 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% legendaria 12'
+    - 'eco give %player% 24000'
+    #- 'eco take %player% 480000'
+
+49:
+  prefix: "&e&l49"
+  display_name: "&e&l49"
+  icon: NETHERITE_BLOCK
+  icon_amount: 49
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 490000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_item_crafted_netherite_block%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 10
+      deny_message: '&#d60543&l➥ &cDebes craftear &b%seastatistic_item_crafted_netherite_block%&7/&b%formatter_number_format_en-US:#_{required}% &cBloques de netherita &8✍'
+    '%seastatistic_block_broken_ancient_debris%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 512
+      deny_message: '&#d60543&l➥ &cDebes picar &b%seastatistic_block_broken_ancient_debris%&7/&b%formatter_number_format_en-US:#_{required}% &cEscombros ancestrales &8⛏'
+    '%seastatistic_elytra_blocks_traveled%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 50000
+      deny_message: '&#d60543&l➥ &cDebes volar con elytras &b%seastatistic_elytra_blocks_traveled%&7/&b%formatter_number_format_en-US:#_{required}% &cBloques &f✈'
+    '%seastatistic_mob_kills_ender_dragon%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 20
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_ender_dragon%&7/&b%formatter_number_format_en-US:#_{required}% &cDragones del Fin &5☠'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E490k (⛁)'
+    - ' &8● &fCraftear 10 Bloques de Netherita (✍)'
+    - ' &8● &fPicar 512 Escombros Ancestrales (⛏)'
+    - ' &8● &fVolar 50.000 Bloques con Elytras (✈)'
+    - ' &8● &fMatar 20 Dragones del Fin (☠)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave epica &8+20 (🔔)'
+    - ' &8● &fDinero &a+24500 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% epica 20'
+    - 'eco give %player% 24500'
+    #- 'eco take %player% 490000'
+
+50:
+  prefix: "&e&l50"
+  display_name: "&e&l50"
+  icon: NETHER_STAR
+  icon_amount: 50
+  icon_model_data: 0
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 500000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_play_time%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 500
+      deny_message: '&#d60543&l➥ &cNecesitas jugar &b%seastatistic_play_time%&7/&b%formatter_number_format_en-US:#_{required}% &cHoras &3⌚'
+    '%seastatistic_block_broken_ancient_debris%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 256
+      deny_message: '&#d60543&l➥ &cDebes picar &b%seastatistic_block_broken_ancient_debris%&7/&b%formatter_number_format_en-US:#_{required}% &cEscombros ancestrales &8⛏'
+    '%seastatistic_mob_kills_wither%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 10
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_wither%&7/&b%formatter_number_format_en-US:#_{required}% &cWithers &0☠'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E500k (⛁)'
+    - ' &8● &fJugar 500 horas (⌚)'
+    - ' &8● &fPicar 256 Escombros Ancestrales (⛏)'
+    - ' &8● &fMatar 10 Withers (☠)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave legendaria &8+10 (🔔)'
+    - ' &8● &fLlave rara &8+10 (🔔)'
+    - ' &8● &fDinero &a+50000 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% legendaria 10'
+    - 'crates key give %player% rara 10'
+    - 'eco give %player% 50000'
+    #- 'eco take %player% 500000'
+
+51:
+  prefix: "&e&l51"
+  display_name: "&e&l51"
+  icon: WITHER_SKELETON_SKULL
+  icon_amount: 51
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 510000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_play_time%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 550
+      deny_message: '&#d60543&l➥ &cNecesitas jugar &b%seastatistic_play_time%&7/&b%formatter_number_format_en-US:#_{required}% &cGoras &3⌚'
+    '%seastatistic_mob_kills_wither_skeleton%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 1000
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_wither_skeleton%&7/&b%formatter_number_format_en-US:#_{required}% &cEsqueletos Wither &8☠'
+    '%seastatistic_mob_kills_wither%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 15
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_wither%&7/&b%formatter_number_format_en-US:#_{required}% &cWithers &0☠'
+    '%seastatistic_item_crafted_beacon%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 10
+      deny_message: '&#d60543&l➥ &cDebes craftear &b%seastatistic_item_crafted_beacon%&7/&b%formatter_number_format_en-US:#_{required}% &cFaros &b✍'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E510k (⛁)'
+    - ' &8● &fJugar 550 horas (⌚)'
+    - ' &8● &fMatar 1.000 Esqueletos Wither (☠)'
+    - ' &8● &fMatar 15 Withers (☠)'
+    - ' &8● &fCraftear 10 Faros (✍)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave legendaria &8+15 (🔔)'
+    - ' &8● &fLlave rara &8+12 (🔔)'
+    - ' &8● &fDinero &a+25500 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% legendaria 15'
+    - 'crates key give %player% rara 12'
+    - 'eco give %player% 25500'
+    #- 'eco take %player% 510000'
+
+52:
+  prefix: "&e&l52"
+  display_name: "&e&l52"
+  icon: CONDUIT
+  icon_amount: 52
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 520000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_swim_blocks_traveled%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 25000
+      deny_message: '&#d60543&l➥ &cDebes nadar &b%seastatistic_swim_blocks_traveled%&7/&b%formatter_number_format_en-US:#_{required}% &cBloques &9🌊'
+    '%seastatistic_mob_kills_elder_guardian%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 20
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_elder_guardian%&7/&b%formatter_number_format_en-US:#_{required}% &cGuardianes Ancianos &3☠'
+    '%seastatistic_item_crafted_conduit%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 5
+      deny_message: '&#d60543&l➥ &cDebes craftear &b%seastatistic_item_crafted_conduit%&7/&b%formatter_number_format_en-US:#_{required}% &cConductores &b✍'
+    '%seastatistic_block_broken_sponge%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 256
+      deny_message: '&#d60543&l➥ &cDebes picar &b%seastatistic_block_broken_sponge%&7/&b%formatter_number_format_en-US:#_{required}% &cEsponjas &e⛏'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E520k (⛁)'
+    - ' &8● &fNadar 25.000 Bloques (🌊)'
+    - ' &8● &fMatar 20 Guardianes Ancianos (☠)'
+    - ' &8● &fCraftear 5 Conductores (✍)'
+    - ' &8● &fPicar 256 Esponjas (⛏)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave epica &8+25 (🔔)'
+    - ' &8● &fLlave rara &8+30 (🔔)'
+    - ' &8● &fDinero &a+26000 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% epica 25'
+    - 'crates key give %player% rara 30'
+    - 'eco give %player% 26000'
+    #- 'eco take %player% 520000'
+
+53:
+  prefix: "&e&l53"
+  display_name: "&e&l53"
+  icon: ENCHANTED_BOOK
+  icon_amount: 53
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 530000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_experience_gained%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 100000
+      deny_message: '&#d60543&l➥ &cDebes ganar &b%seastatistic_experience_gained%&7/&b%formatter_number_format_en-US:#_{required}% &cExperiencia &a⭐'
+    '%seastatistic_items_enchanted_table_book%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 500
+      deny_message: '&#d60543&l➥ &cDebes encantar &b%seastatistic_items_enchanted_table_book%&7/&b%formatter_number_format_en-US:#_{required}% &cLibros &d⚛'
+    '%seastatistic_item_broken_netherite_pickaxe%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 5
+      deny_message: '&#d60543&l➥ &cDebes romper &b%seastatistic_item_broken_netherite_pickaxe%&7/&b%formatter_number_format_en-US:#_{required}% &cPicos de netherita &8⚒'
+    '%seastatistic_play_time%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 575
+      deny_message: '&#d60543&l➥ &cNecesitas jugar &b%seastatistic_play_time%&7/&b%formatter_number_format_en-US:#_{required}% &choras &3⌚'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E530k (⛁)'
+    - ' &8● &fGanar 100.000 de Experiencia (⭐)'
+    - ' &8● &fEncantar 500 Libros (⚛)'
+    - ' &8● &fRomper 5 Picos de Netherita (⚒)'
+    - ' &8● &fJugar 575 horas (⌚)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave legendaria &8+16 (🔔)'
+    - ' &8● &fDinero &a+26500 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% legendaria 16'
+    - 'eco give %player% 26500'
+    #- 'eco take %player% 530000'
+
+54:
+  prefix: "&e&l54"
+  display_name: "&e&l54"
+  icon: ELYTRA
+  icon_amount: 54
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 540000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_elytra_blocks_traveled%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 100000
+      deny_message: '&#d60543&l➥ &cDebes volar con elytras &b%seastatistic_elytra_blocks_traveled%&7/&b%formatter_number_format_en-US:#_{required}% &cBloques &f✈'
+    '%seastatistic_mob_kills_shulker%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 500
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_shulker%&7/&b%formatter_number_format_en-US:#_{required}% &cShulkers &d☠'
+    '%seastatistic_item_broken_mace%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 5
+      deny_message: '&#d60543&l➥ &cDebes romper &b%seastatistic_item_broken_mace%&7/&b%formatter_number_format_en-US:#_{required}% &cMazos &7⚒'
+    '%seastatistic_item_crafted_firework_rocket%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 5000
+      deny_message: '&#d60543&l➥ &cDebes craftear &b%seastatistic_item_crafted_firework_rocket%&7/&b%formatter_number_format_en-US:#_{required}% &cCohetes &f✍'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E540k (⛁)'
+    - ' &8● &fVolar 100.000 Bloques con Elytras (✈)'
+    - ' &8● &fMatar 500 Shulkers (☠)'
+    - ' &8● &fRomper 5 Mazos (⚒)'
+    - ' &8● &fCraftear 5.000 Cohetes (✍)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave rara &8+14 (🔔)'
+    - ' &8● &fLlave epica &8+16 (🔔)'
+    - ' &8● &fDinero &a+27000 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% rara 14'
+    - 'crates key give %player% epica 16'
+    - 'eco give %player% 27000'
+    #- 'eco take %player% 540000'
+
+55:
+  prefix: "&e&l55"
+  display_name: "&e&l55"
+  icon: NETHERITE_BLOCK
+  icon_amount: 55
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 550000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_block_broken_ancient_debris%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 1024
+      deny_message: '&#d60543&l➥ &cDebes picar &b%seastatistic_block_broken_ancient_debris%&7/&b%formatter_number_format_en-US:#_{required}% &cEscombros ancestrales &8⛏'
+    '%seastatistic_item_crafted_netherite_block%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 20
+      deny_message: '&#d60543&l➥ &cDebes craftear &b%seastatistic_item_crafted_netherite_block%&7/&b%formatter_number_format_en-US:#_{required}% &cBloques de netherita &8✍'
+    '%seastatistic_item_broken_netherite_chestplate%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 5
+      deny_message: '&#d60543&l➥ &cDebes romper &b%seastatistic_item_broken_netherite_chestplate%&7/&b%formatter_number_format_en-US:#_{required}% &cPetos de netherita &8⚒'
+    '%seastatistic_play_time%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 600
+      deny_message: '&#d60543&l➥ &cNecesitas jugar &b%seastatistic_play_time%&7/&b%formatter_number_format_en-US:#_{required}% &choras &3⌚'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E550k (⛁)'
+    - ' &8● &fPicar 1.024 Escombros Ancestrales (⛏)'
+    - ' &8● &fCraftear 20 Bloques de Netherita (✍)'
+    - ' &8● &fRomper 5 Petos de Netherita (⚒)'
+    - ' &8● &fJugar 600 horas (⌚)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave legendaria &8+18 (🔔)'
+    - ' &8● &fDinero &a+27500 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% legendaria 18'
+    - 'eco give %player% 27500'
+    #- 'eco take %player% 550000'
+
+56:
+  prefix: "&e&l56"
+  display_name: "&e&l56"
+  icon: SCULK_SHRIEKER
+  icon_amount: 56
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 560000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_mob_kills_warden%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 10
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_warden%&7/&b%formatter_number_format_en-US:#_{required}% &cWardens &8☠'
+    '%seastatistic_block_broken_sculk_sensor%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 500
+      deny_message: '&#d60543&l➥ &cDebes picar &b%seastatistic_block_broken_sculk_sensor%&7/&b%formatter_number_format_en-US:#_{required}% &cSensores de sculk &1⛏'
+    '%seastatistic_item_consumed_enchanted_golden_apple%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 20
+      deny_message: '&#d60543&l➥ &cDebes comer &b%seastatistic_item_consumed_enchanted_golden_apple%&7/&b%formatter_number_format_en-US:#_{required}% &cManzanas doradas encantadas &e⭐'
+    '%seastatistic_item_crafted_recovery_compass%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 5
+      deny_message: '&#d60543&l➥ &cDebes craftear &b%seastatistic_item_crafted_recovery_compass%&7/&b%formatter_number_format_en-US:#_{required}% &cBrújulas de recuperación &1✍'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E560k (⛁)'
+    - ' &8● &fMatar 10 Wardens (☠)'
+    - ' &8● &fPicar 500 Sensores de Sculk (⛏)'
+    - ' &8● &fComer 20 Manzanas de Notch (⭐)'
+    - ' &8● &fCraftear 5 Brújulas de Recuperación (✍)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave rara &8+15 (🔔)'
+    - ' &8● &fLlave legendaria &8+20 (🔔)'
+    - ' &8● &fDinero &a+28000 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% rara 15'
+    - 'crates key give %player% legendaria 20'
+    - 'eco give %player% 28000'
+    #- 'eco take %player% 560000'
+
+57:
+  prefix: "&e&l57"
+  display_name: "&e&l57"
+  icon: DRAGON_BREATH
+  icon_amount: 57
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 570000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_play_time%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 650
+      deny_message: '&#d60543&l➥ &cNecesitas jugar &b%seastatistic_play_time%&7/&b%formatter_number_format_en-US:#_{required}% &cHoras &3⌚'
+    '%seastatistic_potion_brewed_strength%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 250
+      deny_message: '&#d60543&l➥ &cDebes crear &b%seastatistic_potion_brewed_strength%&7/&b%formatter_number_format_en-US:#_{required}% &cPociones de fuerza &c🧪'
+    '%seastatistic_potion_brewed_regeneration%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 250
+      deny_message: '&#d60543&l➥ &cDebes crear &b%seastatistic_potion_brewed_regeneration%&7/&b%formatter_number_format_en-US:#_{required}% &cPociones de regeneración &d🧪'
+    '%seastatistic_item_consumed_potion%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 1000
+      deny_message: '&#d60543&l➥ &cDebes beber &b%seastatistic_item_consumed_potion%&7/&b%formatter_number_format_en-US:#_{required}% &cPociones &5☕'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E570k (⛁)'
+    - ' &8● &fJugar 650 horas (⌚)'
+    - ' &8● &fCrear 250 Pociones de Fuerza (🧪)'
+    - ' &8● &fCrear 250 Pociones de Regeneración (🧪)'
+    - ' &8● &fBeber 1.000 Pociones (☕)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave epica &8+18 (🔔)'
+    - ' &8● &fDinero &a+28500 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% epica 18'
+    - 'eco give %player% 28500'
+    #- 'eco take %player% 570000'
+
+58:
+  prefix: "&e&l58"
+  display_name: "&e&l58"
+  icon: DRAGON_EGG
+  icon_amount: 58
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 580000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_mob_kills_ender_dragon%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 30
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_ender_dragon%&7/&b%formatter_number_format_en-US:#_{required}% &cDragones del Fin &5☠'
+    '%seastatistic_item_crafted_end_crystal%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 100
+      deny_message: '&#d60543&l➥ &cDebes craftear &b%seastatistic_item_crafted_end_crystal%&7/&b%formatter_number_format_en-US:#_{required}% &cCristales del End &d✍'
+    '%seastatistic_elytra_blocks_traveled%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 200000
+      deny_message: '&#d60543&l➥ &cDebes volar con elytras &b%seastatistic_elytra_blocks_traveled%&7/&b%formatter_number_format_en-US:#_{required}% &cBloques &f✈'
+    '%seastatistic_blocks_traveled%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 100000
+      deny_message: '&#d60543&l➥ &cDebes recorrer &b%seastatistic_blocks_traveled%&7/&b%formatter_number_format_en-US:#_{required}% &cBloques &9➡'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E580k (⛁)'
+    - ' &8● &fMatar 30 Dragones del Fin (☠)'
+    - ' &8● &fCraftear 100 Cristales del End (✍)'
+    - ' &8● &fVolar 200.000 Bloques con Elytras (✈)'
+    - ' &8● &fRecorrer 100.000 Bloques (➡)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave legendaria &8+22 (🔔)'
+    - ' &8● &fLlave rara &8+16 (🔔)'
+    - ' &8● &fDinero &a+29000 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% legendaria 22'
+    - 'crates key give %player% rara 16'
+    - 'eco give %player% 29000'
+    #- 'eco take %player% 580000'
+
+59:
+  prefix: "&e&l59"
+  display_name: "&e&l60"
+  icon: DIAMOND_PICKAXE
+  icon_amount: 59
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 590000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_play_time%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 700
+      deny_message: '&#d60543&l➥ &cNecesitas jugar &b%seastatistic_play_time%&7/&b%formatter_number_format_en-US:#_{required}% &cHoras &3⌚'
+    '%seastatistic_block_broken_stone%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 250000
+      deny_message: '&#d60543&l➥ &cDebes picar &b%seastatistic_block_broken_stone%&7/&b%formatter_number_format_en-US:#_{required}% &cPiedra &7⛏'
+    '%seastatistic_mob_kills_zombie%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 10000
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_zombie%&7/&b%formatter_number_format_en-US:#_{required}% &cZombis &2☠'
+    '%seastatistic_item_smelted_iron_ingot%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 25000
+      deny_message: '&#d60543&l➥ &cDebes hornear &b%seastatistic_item_smelted_iron_ingot%&7/&b%formatter_number_format_en-US:#_{required}% &cLingotes de hierro &f🔥'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E590k (⛁)'
+    - ' &8● &fJugar 700 horas (⌚)'
+    - ' &8● &fPicar 250.000 de Piedra (⛏)'
+    - ' &8● &fMatar 10.000 Zombies (☠)'
+    - ' &8● &fHornear 25.000 Lingotes de Hierro (🔥)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave epica &8+20 (🔔)'
+    - ' &8● &fLlave rara &8+40 (🔔)'
+    - ' &8● &fDinero &a+29500 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% epica 20'
+    - 'crates key give %player% rara 40'
+    - 'eco give %player% 29500'
+    #- 'eco take %player% 590000'
+
+60:
+  prefix: "&e&l60"
+  display_name: "&e&l60"
+  icon: NETHER_STAR
+  icon_amount: 60
+  requirements:
+    '%vault_eco_balance%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 600000
+      deny_message: '&#d60543&l➥ &cNecesitas &e%vault_eco_balance_formatted%/%formatter_number_format_en-US:#_{required}% &cDinero &e⛁'
+    '%seastatistic_play_time%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 750
+      deny_message: '&#d60543&l➥ &cNecesitas jugar &b%seastatistic_play_time%&7/&b%formatter_number_format_en-US:#_{required}% &cHoras &3⌚'
+    '%seastatistic_mob_kills_wither%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 25
+      deny_message: '&#d60543&l➥ &cDebes matar &b%seastatistic_mob_kills_wither%&7/&b%formatter_number_format_en-US:#_{required}% &cWithers &0☠'
+    '%seastatistic_item_crafted_netherite_block%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 30
+      deny_message: '&#d60543&l➥ &cDebes craftear &b%seastatistic_item_crafted_netherite_block%&7/&b%formatter_number_format_en-US:#_{required}% &cBloques de netherita &8✍'
+    '%seastatistic_experience_gained%':
+      type: NUMBER
+      eval: GREATER_EQUAL
+      value: 150000
+      deny_message: '&#d60543&l➥ &cDebes ganar &b%seastatistic_experience_gained%&7/&b%formatter_number_format_en-US:#_{required}% &cExperiencia &a⭐'
+  lore:
+    - '&8Rankup'
+    - ''
+    - ' &f¡Completa lo requisitos para desbloquear el siguiente rankup!'
+    - ''
+    - ' &8● &fDinero &#D6D40E600k (⛁)'
+    - ' &8● &fJugar 750 horas (⌚)'
+    - ' &8● &fMatar 25 Withers (☠)'
+    - ' &8● &fCraftear 30 Bloques de Netherita (✍)'
+    - ' &8● &fGanar 150.000 de Experiencia (⭐)'
+    - ''
+    - ' &fRecompensas'
+    - ' &8● &fLlave legendaria &8+25 (🔔)'
+    - ' &8● &fLlave rara &8+20 (🔔)'
+    - ' &8● &fKit inferno &8+1 (🔔)'
+    - ' &8● &fDinero &a+60000 (⛁)'
+    - ''
+  commands:
+    - 'crates key give %player% legendaria 25'
+    - 'crates key give %player% rara 20'
+    - 'eco give %player% 60000'
+    #- 'eco take %player% 600000'    
+    - 'kit give %player% inferno'

@@ -1,0 +1,5 @@
+18:21:14 | zNoobKidd -> DEPOSIT - 3524.50 [bank] Bank before-after: [500.00 -> 4024.50] Vault before-after: [7.05K -> 3.52K]
+18:21:33 | zNoobKidd -> WITHDRAW - 2012.25 [bank] Bank before-after: [4024.50 -> 2012.25] Vault before-after: [3.52K -> 5.54K]
+18:24:33 | zNoobKidd -> INTEREST - 100.61 [bank] Bank before-after: [2012.25 -> 2112.86] Vault before-after: [5.54K -> 5.54K]
+18:29:33 | zNoobKidd -> INTEREST - 105.64 [bank] Bank before-after: [2112.86 -> 2218.50] Vault before-after: [5.54K -> 5.54K]
+18:30:05 | zNoobKidd -> WITHDRAW - 2218.50 [bank] Bank before-after: [2218.50 -> 0.00] Vault before-after: [5.54K -> 7.76K]

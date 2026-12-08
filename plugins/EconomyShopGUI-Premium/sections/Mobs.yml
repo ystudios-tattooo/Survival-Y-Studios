@@ -1,0 +1,24 @@
+enable: true
+slot: 33
+title: ''
+hidden: false
+sub-section: false
+display-item: false
+fill-item:
+  material: AIR
+nav-bar:
+  mode: INHERIT
+item:
+  material: BONE
+  displayname: '&8▸ &fTienda de &x&0&e&f&f&7&1&lD&x&0&e&f&f&7&1&lR&x&0&e&f&f&7&1&lO&x&0&e&f&f&7&1&lP&x&0&e&f&f&7&1&lS &x&0&e&f&f&7&1&lD&x&0&e&f&f&7&1&lE &x&0&e&f&f&7&1&lM&x&0&e&f&f&7&1&lO&x&0&e&f&f&7&1&lB&x&0&e&f&f&7&1&lS'
+  lore:
+  - '&8Tienda'
+  - ''
+  - ' &7Encuentra una gran variedad '
+  - ' &7de &x&0&e&f&f&7&1&nd&x&0&e&f&f&7&1&nr&x&0&e&f&f&7&1&no&x&0&e&f&f&7&1&np&x&0&e&f&f&7&1&ns &x&0&e&f&f&7&1&nd&x&0&e&f&f&7&1&ne &x&0&e&f&f&7&1&nm&x&0&e&f&f&7&1&no&x&0&e&f&f&7&1&nb&x&0&e&f&f&7&1&ns&r &7para'  
+  - ' &7ganar mas dinero'
+  - ''
+  - '&8► &fItems &x&0&e&f&f&7&12&x&0&e&f&f&7&17'
+  - ''
+  - '&e🖱 Clickea para ver'  
+  name: '&0Tienda de &x&0&9&a&9&4&b&lD&x&0&9&a&9&4&b&lR&x&0&9&a&9&4&b&lO&x&0&9&a&9&4&b&lP &x&0&9&a&9&4&b&lD&x&0&9&a&9&4&b&lE &x&0&9&a&9&4&b&lM&x&0&9&a&9&4&b&lO&x&0&9&a&9&4&b&lB&x&0&9&a&9&4&b&lS &0(%page%/1)'

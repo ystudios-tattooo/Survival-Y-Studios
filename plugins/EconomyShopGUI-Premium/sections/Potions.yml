@@ -1,0 +1,24 @@
+enable: true
+slot: 32
+title: ''
+hidden: false
+sub-section: false
+display-item: false
+fill-item:
+  material: AIR
+nav-bar:
+  mode: INHERIT
+item:
+  potion-glow: true
+  material: POTION
+  displayname: '&8▸ &fTienda de &x&f&f&e&2&5&9&lP&x&f&f&d&a&5&8&lO&x&f&f&d&1&5&7&lC&x&f&f&c&9&5&6&lI&x&f&f&c&0&5&4&lO&x&f&f&b&8&5&3&lN&x&f&f&a&f&5&2&lE&x&f&f&a&7&5&1&lS'
+  lore:
+  - '&8Tienda'
+  - ''
+  - ' &7Encuentra una gran variedad '
+  - ' &7de &x&f&f&e&2&5&9&np&x&f&f&d&a&5&8&no&x&f&f&d&1&5&7&nc&x&f&f&c&9&5&6&ni&x&f&f&c&0&5&4&no&x&f&f&b&8&5&3&nn&x&f&f&a&f&5&2&ne&x&f&f&a&7&5&1&ns&r &7ya fabricadas'  
+  - ''
+  - '&8► &fItems &x&f&f&e&2&5&92&x&f&f&a&7&5&108'
+  - ''
+  - '&e🖱 Clickea para ver'  
+  name: '&0Tienda de &x&f&f&e&2&5&9&lP&x&f&f&d&a&5&8&lO&x&f&f&d&1&5&7&lC&x&f&f&c&9&5&6&lI&x&f&f&c&0&5&4&lO&x&f&f&b&8&5&3&lN&x&f&f&a&f&5&2&lE&x&f&f&a&7&5&1&lS &6&l⚡ &0(%page%/4)'

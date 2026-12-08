@@ -1,0 +1,6 @@
+name: Taoinos
+kits:
+  Usuario:
+    cooldown: 1769142300418
+    one_time: false
+    bought: false

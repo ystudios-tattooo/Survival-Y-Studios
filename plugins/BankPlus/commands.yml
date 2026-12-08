@@ -1,0 +1,299 @@
+# Put "" to not send the message.
+# The cooldown must be more than 0 to work.
+addall:
+  usage: '&c| &fᴜꜱᴀɢᴇ: &e/bank addall &6[amount] <bank>'
+  need-confirm: true
+  confirm-cooldown: 5
+  confirm-message: |-
+    &c&lᴡᴀʀɴɪɴɢ!&7
+    &c| &7ɢɪᴠᴇꜱ ᴇᴠᴇʀʏᴏɴᴇ ᴏɴ ᴛʜɪꜱ ꜱᴇʀᴠᴇʀ ᴛʜᴇ ꜱᴘᴇᴄɪꜰɪᴇᴅ ᴀᴍᴏᴜɴᴛ
+    &c| &7ᴏꜰ ᴍᴏɴᴇʏ ɪɴᴛᴏ ᴛʜᴇɪʀ ʙᴀɴᴋ ᴀᴄᴄᴏᴜɴᴛ.
+    &4| &7ᴛʜɪs ᴀᴄᴛɪᴏɴ ɪs ɪʀʀᴇᴠɪsɪʙʟᴇ ᴅᴏ ɪᴛ ᴀᴛ ʏᴏᴜʀ ᴏᴡɴ ʀɪsᴋs.
+    &r &r
+    &7&o( ᴇxᴇᴄᴜᴛᴇ ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅꜱ ᴛᴏ ᴄᴏɴꜰɪʀᴍ ᴡɪᴛʜɪɴ 5 ꜱᴇᴄᴏɴᴅꜱ )
+  has-cooldown: false
+  cooldown: 0
+  cooldown-message: ''
+add:
+  usage: '&c| &fᴜꜱᴀɢᴇ: &e/bank add &6[player] [amount] <bank>'
+  need-confirm: false
+  confirm-cooldown: 0
+  confirm-message: ''
+  has-cooldown: false
+  cooldown: 0
+  cooldown-message: ''
+balance:
+  need-confirm: false
+  confirm-cooldown: 0
+  confirm-message: ''
+  has-cooldown: false
+  cooldown: 0
+  cooldown-message: ''
+  usage: []
+customdeposit:
+  usage: ''
+  need-confirm: false
+  confirm-cooldown: 0
+  confirm-message: ''
+  has-cooldown: false
+  cooldown: 0
+  cooldown-message: ''
+customwithdraw:
+  usage: ''
+  need-confirm: false
+  confirm-cooldown: 0
+  confirm-message: ''
+  has-cooldown: false
+  cooldown: 0
+  cooldown-message: ''
+deposit:
+  usage: '&c| &fᴜꜱᴀɢᴇ: &e/bank deposit &6[amount] <bank>'
+  need-confirm: false
+  confirm-cooldown: 0
+  confirm-message: ''
+  has-cooldown: false
+  cooldown: 60
+  cooldown-message: ''
+forceopen:
+  usage: '&c| &fᴜꜱᴀɢᴇ: &e/bank forceopen &6[player] <bank>'
+  need-confirm: false
+  confirm-cooldown: 0
+  confirm-message: ''
+  has-cooldown: false
+  cooldown: 0
+  cooldown-message: ''
+forceupgrade:
+  usage: '&c| &fᴜꜱᴀɢᴇ: &e/bank forceupgrade &6[player] <bank>'
+  need-confirm: false
+  confirm-cooldown: 0
+  confirm-message: ''
+  has-cooldown: false
+  cooldown: 0
+  cooldown-message: ''
+giveinterest:
+  need-confirm: false
+  confirm-cooldown: 0
+  confirm-message: ''
+  has-cooldown: false
+  cooldown: 0
+  cooldown-message: ''
+  usage: []
+help:
+  need-confirm: false
+  confirm-cooldown: 0
+  confirm-message: ''
+  has-cooldown: false
+  cooldown: 0
+  cooldown-message: ''
+  usage: []
+interest:
+  need-confirm: false
+  confirm-cooldown: 0
+  confirm-message: ''
+  has-cooldown: false
+  cooldown: 0
+  cooldown-message: ''
+  usage: []
+interestmillis:
+  need-confirm: false
+  confirm-cooldown: 0
+  confirm-message: ''
+  has-cooldown: false
+  cooldown: 0
+  cooldown-message: ''
+  usage: []
+loan:
+  usage:
+  - '&c| &fᴜꜱᴀɢᴇ: &e/bank loan &6[action] [playerName] [amount] <fromBankName> <toBankName>'
+  - ''
+  - '&e[&lᴘᴏꜱꜱɪʙʟᴇ ᴀᴄᴛɪᴏɴꜱ&e]'
+  - ' &8● &fɢɪᴠᴇ'
+  - ' &8● &fʀᴇǫᴜᴇsᴛ'
+  - ' &8● &fᴀᴄᴄᴇᴘᴛ'
+  - ' &8● &fᴅᴇɴʏ'
+  - ' &8● &fᴄᴀɴᴄᴇʟ'
+  - ''
+  need-confirm: true
+  confirm-cooldown: 5
+  confirm-message: |-
+    &a&lᴄᴏɴғɪʀᴍ ʏᴏᴜʀ ᴀᴄᴛɪᴏɴ
+    &a| &fᴄᴏɴғɪʀᴍ ʏᴏᴜʀ ᴀᴄᴛɪᴏɴ ᴛᴏ ᴘᴀʏ ᴀ ʟᴏᴀɴ
+    &a| &fʏᴏᴜʀ ᴀᴄᴄᴏᴜɴᴛ ʙᴀʟᴀɴᴄᴇ ᴡɪʟʟ ʙᴇ ʀᴇᴅᴜᴄᴇᴅ ᴀғᴛᴇʀ ᴛʜɪs.
+    &r &r
+    &7&o( ᴇxᴇᴄᴜᴛᴇ ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅꜱ ᴛᴏ ᴄᴏɴꜰɪʀᴍ ᴡɪᴛʜɪɴ 5 ꜱᴇᴄᴏɴᴅꜱ )
+  has-cooldown: true
+  cooldown: 3
+  cooldown-message: '&e&lʙᴀɴᴋ | &7Please wait for another &f⌚%time% &7to pay a loan
+    from your bank.'
+open:
+  usage: '&c| &fᴜꜱᴀɢᴇ: &e/bank open [bankName]'
+  need-confirm: false
+  confirm-cooldown: 0
+  confirm-message: ''
+  has-cooldown: false
+  cooldown: 0
+  cooldown-message: ''
+pay:
+  usage: '&c| &fᴜꜱᴀɢᴇ: &e/bank pay [player] [amount] <fromBankName> <toBankName>'
+  need-confirm: true
+  confirm-cooldown: 5
+  confirm-message: |-
+    &c&lᴄᴏɴғɪʀᴍ ʏᴏᴜʀ ᴀᴄᴛɪᴏɴ
+    &c| &fᴄᴏɴғɪʀᴍ ʏᴏᴜʀ ᴀᴄᴛɪᴏɴ ᴛᴏ ᴘᴀʏ ғᴏʀ ᴛʜɪs ᴘʟᴀʏᴇʀ
+    &c| &fʏᴏᴜʀ ᴀᴄᴄᴏᴜɴᴛ ʙᴀʟᴀɴᴄᴇ ᴡɪʟʟ ʙᴇ ʀᴇᴅᴜᴄᴇᴅ ᴀғᴛᴇʀ ᴛʜɪs.
+    &7 &r
+    &7&o( ᴇxᴇᴄᴜᴛᴇ ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅꜱ ᴛᴏ ᴄᴏɴꜰɪʀᴍ ᴡɪᴛʜɪɴ 5 ꜱᴇᴄᴏɴᴅꜱ )
+  has-cooldown: false
+  cooldown: 0
+  cooldown-message: ''
+reload:
+  need-confirm: false
+  confirm-cooldown: 0
+  confirm-message: ''
+  has-cooldown: false
+  cooldown: 0
+  cooldown-message: ''
+  usage: []
+remove:
+  usage: '&c| &fᴜꜱᴀɢᴇ: &e/bank remove [player] [amount] <bank>'
+  need-confirm: false
+  confirm-cooldown: 0
+  confirm-message: ''
+  has-cooldown: false
+  cooldown: 0
+  cooldown-message: ''
+resetall:
+  usage:
+  - '&c| &fᴜꜱᴀɢᴇ: &e/bank resetall [mode]'
+  - ' &r'
+  - '&e[&lsᴘᴇᴄɪғʏ ᴀ ᴍᴏᴅᴇ ʙᴇᴛᴡᴇᴇɴ&e]'
+  - ' &8● &eᴅᴇʟᴇᴛᴇ'
+  - ' &8| &7ʀᴇᴍᴏᴠᴇ ᴀʟʟ ᴘʟᴀʏᴇʀs ᴍᴏɴᴇʏ ғʀᴏᴍ ᴛʜᴇɪʀ ʙᴀɴᴋ'
+  - ' &8● &eᴍᴀɪɴᴛᴀɪɴ'
+  - ' &8| &7ᴡɪʟʟ ᴍᴏᴠᴇ ᴀʟʟ ᴘʟᴀʏᴇʀs ᴍᴏɴᴇʏ ᴛᴏ ᴛʜᴇɪʀ ᴀᴄᴄᴏᴜɴᴛ'
+  - ''
+  need-confirm: true
+  confirm-cooldown: 5
+  confirm-message: |-
+    &c&lᴄᴏɴғɪʀᴍ ʏᴏᴜʀ ᴀᴄᴛɪᴏɴ
+    &c| &fᴄᴏɴғɪʀᴍ ʏᴏᴜʀ ᴀᴄᴛɪᴏɴ ᴛᴏ ʀᴇsᴇᴛ ᴀʟʟ ᴛʜᴇ ᴘʟᴀʏᴇʀ''s
+    &c| &fᴀᴄᴄᴏᴜɴᴛ ʙᴀɴᴋ ʙᴀʟᴀɴᴄᴇ.
+    &4| &7ᴛʜɪs ᴀᴄᴛɪᴏɴ ɪs ɪʀʀᴇᴠɪsɪʙʟᴇ ᴅᴏ ɪᴛ ᴀᴛ ʏᴏᴜʀ ᴏᴡɴ ʀɪsᴋs.
+    &r &r
+    &7&o( ᴇxᴇᴄᴜᴛᴇ ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅꜱ ᴛᴏ ᴄᴏɴꜰɪʀᴍ ᴡɪᴛʜɪɴ 5 ꜱᴇᴄᴏɴᴅꜱ )
+  has-cooldown: false
+  cooldown: 0
+  cooldown-message: ''
+restartinterest:
+  need-confirm: false
+  confirm-cooldown: 0
+  confirm-message: ''
+  has-cooldown: false
+  cooldown: 0
+  cooldown-message: ''
+  usage: []
+savealldata:
+  need-confirm: false
+  confirm-cooldown: 0
+  confirm-message: ''
+  has-cooldown: false
+  cooldown: 0
+  cooldown-message: ''
+  usage: []
+set:
+  usage: '&c| &fᴜꜱᴀɢᴇ: &e/bank set [player] [amount] <bank>'
+  need-confirm: false
+  confirm-cooldown: 0
+  confirm-message: ''
+  has-cooldown: false
+  cooldown: 0
+  cooldown-message: ''
+setlevel:
+  usage: '&c| &fᴜꜱᴀɢᴇ: &e/bank setlevel [level] <bank>'
+  need-confirm: false
+  confirm-cooldown: 0
+  confirm-message: ''
+  has-cooldown: false
+  cooldown: 0
+  cooldown-message: ''
+transfer:
+  usage:
+  - '&c| &fᴜꜱᴀɢᴇ: &e/bank transfer [mode]'
+  - ' &r'
+  - '&e[&lsᴘᴇᴄɪғʏ ᴀ ᴍᴏᴅᴇ ʙᴇᴛᴡᴇᴇɴ&e]'
+  - ' &8● &eғɪʟᴇsᴛᴏᴅᴀᴛᴀʙᴀsᴇ'
+  - ' &8● &eᴅᴀᴛᴀʙᴀsᴇᴛᴏғɪʟᴇs'
+  - ''
+  - '&e| &fᴜsᴇ ᴛʜɪs ᴄᴏᴍᴍᴀɴᴅ ᴛᴏ ᴛʀᴀɴsғᴇʀ ᴘʟᴀʏᴇʀ''s ᴅᴀᴛᴀʙᴀsᴇ ᴛᴏ'
+  - '&e| &fғʀᴏᴍ ᴀ ᴛᴏ ʙ.'
+  need-confirm: true
+  confirm-cooldown: 5
+  confirm-message: |-
+    &a&lᴄᴏɴғɪʀᴍ ʏᴏᴜʀ ᴀᴄᴛɪᴏɴ
+    &a| &fᴛᴏ ᴛʀᴀɴsғᴇʀ ᴛʜᴇ ᴘʟᴀʏᴇʀ''s ᴅᴀᴛᴀʙᴀsᴇ
+    &a| &fғʀᴏᴍ ᴀ ᴛᴏ ʙ.
+    &r &r
+    &7&o( ᴇxᴇᴄᴜᴛᴇ ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅꜱ ᴛᴏ ᴄᴏɴꜰɪʀᴍ ᴡɪᴛʜɪɴ 5 ꜱᴇᴄᴏɴᴅꜱ )
+  has-cooldown: false
+  cooldown: 0
+  cooldown-message: ''
+updatebanktop:
+  need-confirm: false
+  confirm-cooldown: 0
+  confirm-message: ''
+  has-cooldown: false
+  cooldown: 0
+  cooldown-message: ''
+  usage: []
+upgrade:
+  usage: '&c| &fᴜꜱᴀɢᴇ: &e/bank upgrade <bank>'
+  need-confirm: false
+  confirm-cooldown: 0
+  confirm-message: ''
+  has-cooldown: false
+  cooldown: 0
+  cooldown-message: ''
+view:
+  usage: '&c| &fᴜꜱᴀɢᴇ: &e/bank view [player] <bank>'
+  need-confirm: false
+  confirm-cooldown: 0
+  confirm-message: ''
+  has-cooldown: false
+  cooldown: 0
+  cooldown-message: ''
+withdraw:
+  usage: '&c| &fᴜꜱᴀɢᴇ: &e/bank withdraw [amount] <bank>'
+  need-confirm: false
+  confirm-cooldown: 0
+  confirm-message: ''
+  has-cooldown: true
+  cooldown: 60
+  cooldown-message: '&e&lʙᴀɴᴋ | &7Please wait for another &f⌚%time% &7to withdraw
+    from your bank.'
+forcedeposit:
+  usage:
+  - '%prefix% &cUsage: &7/bank forceDeposit [player] [amount/half/all/custom] <bankName>'
+  confirm-cooldown: 0
+  confirm-message: []
+  cooldown: 0
+  cooldown-message: []
+forcewithdraw:
+  usage:
+  - '%prefix% &cUsage: &7/bank forceWithdraw [player] [amount/half/all/custom] <bankName>'
+  confirm-cooldown: 0
+  confirm-message: []
+  cooldown: 0
+  cooldown-message: []
+giverequireditems:
+  usage:
+  - '%prefix% &cUsage: &7/bank giveRequiredItems <player> <bankName> <bankLevel> [1,2../all]'
+  confirm-cooldown: 0
+  confirm-message: []
+  cooldown: 0
+  cooldown-message: []
+placeholders:
+  usage: []
+  confirm-cooldown: 0
+  confirm-message: []
+  cooldown: 0
+  cooldown-message: []

@@ -1,0 +1,81 @@
+name: '       &8☠ &8Tienda de &lCoins &r&8☠'
+size: 45
+items:
+  '0':
+    item:
+      material: BLACK_STAINED_GLASS_PANE
+      name: '&f'
+    slots:
+    - 0-8
+    - 9-10
+    - 16-19
+    - 19-20
+    - 25-26
+    - 27-35
+    - 36-39
+    - 22-22
+    - 24-24
+    - 40-45
+    - 21-23
+    - 11-11
+    - 15-15
+  'tiers':
+      slot: 12
+      consoleCommands:
+      - "zmenu open zmenu:tiers %player%"
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTcyZTk5YWY3OTYxZDViMzZjMjhmOGIxNmY1MjYzMGM2MzVmYmJlZTkzN2Y2MjdmNzBhZDgwMGUyM2VkZjQwMiJ9fX0='
+        name: '&fIntercambio &8» #7322F8&lT#773ED6&lI#773ED6&lE#7322F8&lR#7322F8&lS'
+        lore:
+          - '&8Acceso directo'
+          - ''
+          - ' &fAl interactuar con este icono'
+          - ' &ftendrás acceso a'
+          - ' &fintercambiar tiers.'
+          - ' '
+          - '#7322F8¡Clic para acceder!'
+  'picos':
+      slot: 22
+      consoleCommands:
+      - "zmenu open zmenu:herramientas %player%"
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGQ4NjIwMjQxMDhjNzg1YmMwZWY3MTk5ZWM3N2M0MDJkYmJmY2M2MjRlOWY0MWY4M2Q4YWVkOGIzOWZkMTMifX19'
+        name: '&fIntercambio &8» #F8EA22&lP#BFB742&lI#BFB742&lC#F8EA22&lO#F8EA22&lS Y HACHAS'
+        lore:
+          - '&8Acceso directo'
+          - ''
+          - ' &fAl interactuar con este icono'
+          - ' &ftendrás acceso a'
+          - ' &fintercambiar picos.'
+          - ' '
+          - '#BFB742¡Clic para acceder!'
+  'comida':
+      slot: 14
+      consoleCommands:
+      - "zmenu open zmenu:comida %player%"
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjRkYTgzMDYwOTJjYzU0YWNlZDYyY2UyNjNmZjFmNTc0YTFmODkwZWE1OGRjNDMwMzBiYTUwNzk3MjZiYWIzOSJ9fX0='
+        name: '&fIntercambio &8» #84F822&lC#6CA939&lO#6CA939&lM#6CA939&lI#84F822&lD#84F822&lA'
+        lore:
+          - '&8Acceso directo'
+          - ''
+          - ' &fAl interactuar con este icono'
+          - ' &ftendrás acceso a'
+          - ' &fintercambiar comida.'
+          - ' '
+          - '#6CA939¡Clic para acceder!'
+  'objetospvp':
+      slot: 13
+      consoleCommands:
+      - "zmenu open zmenu:objetos %player%"
+      item:
+        url: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzE1YmJkYTEyZTFiODMyYTZhNmFmODVkODQzOTE1MmQ5MTU3Y2UxMDRlNmE3ZjdiMzZhZWFjY2M4NjM1NDQifX19'
+        name: '&fIntercambio &8» #F85F22&lO#D76031&lB#B56140&lJ#B56140&lE#F85F22&lT#F85F22&lO#F85F22&lS'
+        lore:
+          - '&8Acceso directo'
+          - ''
+          - ' &fAl interactuar con este icono'
+          - ' &ftendrás acceso a'
+          - ' &fintercambiar objetos.'
+          - ' '
+          - '#F85F22¡Clic para acceder!'

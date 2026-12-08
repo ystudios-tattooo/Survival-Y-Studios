@@ -1,0 +1,99 @@
+# ======================================================
+# Infikoth Configuration
+# Premium King of the Hill Experience
+# ======================================================
+
+messages:
+  prefix: '&#840AFF&lS&#8319EE&lO&#8228DC&lU&#8137CB&lL&#8137CB&lC&#8137CB&lR&#8228DC&lA&#8319EE&lF&#840AFF&lT
+    &8»&r'
+  
+  hill-start: '&El koth ha iniciado.'
+  hill-captured: El koth fue capturado por &e%player%&f.
+  hill-stopped: El koth sido finalizado.
+  
+  hill-contested: '&8[&#FF0000&l⚔&8] &cHill is being CONTESTED!'
+  
+  start-capturing: El koth &e%hill% está siendo capturado por &e%player%&f.
+  capture-progress: El koth &e%hill%&f será capturado en &e%time%s&f.
+  capture-interrupted: El jugador &e%player%&f ha dejado de capturar el koth.
+  
+  reward-message: Has recibido la recompensa al dominar el koth &#FA1818%hill%&f.
+  reward-broadcast: El jugador &e%player% &frecibió la recompensa por dominar el koth
+    &#FA1818%hill%&f.
+  
+  win-message:
+  - '&8&m--------------------------------------------------'
+  - '                         &#E72929&lSISTEMA DE KOTH'
+  - ''
+  - '                           &fKoth: &#FA1818%hill%'
+  - '                       &fGanador: &#FA1818%player%'
+  - '&8&m--------------------------------------------------'
+  
+  actionbar-capturing: '&#FA1818&lCAPTURANDO &r&8»&r &#FFD700%time%s'
+  actionbar-waiting: '&7Stand inside &#FFD700%hill% &7to claim control'
+  
+  bossbar-capturing: '&#FA1818&lKOTH &r&8»&r El koth &#FA1818%hill% está siendo dominado
+    por &e%player% &f(&e%time%s&f).'
+  bossbar-waiting: '&#FA1818&lKOTH &r&8»&r El koth &#FA1818%hill% &rno está siendo
+    dominado.'
+  bossbar-inactive: '&8&lkoth &8| &7Idle'
+
+# ======================================================
+# Titles
+# ======================================================
+
+titles:
+  enabled: false
+  
+  start-title: '&#FF4500&l✨ &#FF6305&lKOTH &#FF820A&lSTARTED &#FFA00F&l✨'
+  start-subtitle: '&7Capture: &e&l%hill%'
+  
+  capture-start-title: '&#00FFFF&l🔷 &#00CED1&lHILL &#40E0D0&lCAPTURED &#00FFFF&l🔷'
+  capture-start-subtitle: '&7Defend at all costs'
+  
+  win-title: '&#FFD700&l🏆 &#FFC125&lDOMINATION &#FFB90F&lCOMPLETE &#FFD700&l🏆'
+  win-subtitle: '&8◈ &6%player% &7dominated &e%hill% &8◈'
+  
+  contest-title: '&#FF0000&l⚡ &#DC143C&lCONTROL &#8B0000&lDISPUTED &#FF0000&l⚡'
+  contest-subtitle: '&cMultiple players in &e%hill%'
+
+# ======================================================
+# Bossbar Settings
+# ======================================================
+
+bossbar:
+  enabled: true
+  update-interval: 1
+
+# ======================================================
+# Rewards
+# ======================================================
+
+rewards:
+  enabled: true
+  broadcast-rewards: true
+  commands: []
+
+# ======================================================
+# Hills Configuration
+# ======================================================
+
+hills:
+  End:
+    minPoint:
+      ==: org.bukkit.Location
+      world: koth
+      x: -6.0
+      y: 95.0
+      z: -10.0
+      pitch: 0.0
+      yaw: 0.0
+    maxPoint:
+      ==: org.bukkit.Location
+      world: koth
+      x: -2.0
+      y: 91.0
+      z: -6.0
+      pitch: 0.0
+      yaw: 0.0
+    captureTime: 300

@@ -1,0 +1,593 @@
+pages:
+  page1:
+    items:
+      '1':
+        material: black_stained_glass_pane
+      '2':
+        material: black_stained_glass_pane
+      '3':
+        material: black_stained_glass_pane
+      '4':
+        material: black_stained_glass_pane
+      '5':
+        material: black_stained_glass_pane
+      '6':
+        material: black_stained_glass_pane
+      '7':
+        material: black_stained_glass_pane
+      '8':
+        material: black_stained_glass_pane
+      '9':
+        material: black_stained_glass_pane
+      '10':
+        material: black_stained_glass_pane
+      '11':
+        material: STRIPPED_OAK_WOOD
+        buy: 5.0
+        sell: 3
+      '12':
+        material: STRIPPED_SPRUCE_WOOD
+        buy: 5.0
+        sell: 3
+      '13':
+        material: STRIPPED_BIRCH_WOOD
+        buy: 5.0
+        sell: 3
+      '14':
+        material: STRIPPED_JUNGLE_WOOD
+        buy: 5.0
+        sell: 3
+      '15':
+        material: OAK_WOOD
+        buy: 5.0
+        sell: 2
+      '16':
+        material: SPRUCE_WOOD
+        buy: 5.0
+        sell: 2
+      '17':
+        material: DARK_OAK_WOOD
+        buy: 5.0
+        sell: 3
+      '18':
+        material: black_stained_glass_pane
+      '19':
+        material: black_stained_glass_pane
+      '20':
+        material: BIRCH_WOOD
+        buy: 5.0
+        sell: 2
+      '21':
+        material: JUNGLE_WOOD
+        buy: 5.0
+        sell: 2
+      '22':
+        material: ACACIA_WOOD
+        buy: 5.0
+        sell: 2
+      '23':
+        material: MANGROVE_WOOD
+        buy: 5.0
+        sell: 3
+      '24':
+        material: STRIPPED_CHERRY_WOOD
+        buy: 5.0
+        sell: 3
+      '25':
+        material: STRIPPED_MANGROVE_WOOD
+        buy: 5.0
+        sell: 3
+      '26':
+        material: CHERRY_WOOD
+        buy: 5.0
+        sell: 3
+      '27':
+        material: black_stained_glass_pane
+      '28':
+        material: black_stained_glass_pane
+      '29':
+        material: STRIPPED_ACACIA_WOOD
+        buy: 5.0
+        sell: 3
+      '30':
+        material: STRIPPED_PALE_OAK_WOOD
+        buy: 100
+        sell: 3
+      '31':
+        material: PALE_OAK_WOOD
+        buy: 100
+        sell: 3
+      '32':
+        material: ACACIA_LOG
+        buy: 80
+        sell: 2
+      '33':
+        material: DARK_OAK_LOG
+        buy: 90
+        sell: 3
+      '34':
+        material: MANGROVE_LOG
+        buy: 90
+        sell: 3
+      '35':
+        material: CHERRY_LOG
+        buy: 90
+        sell: 3
+      '36':
+        material: black_stained_glass_pane
+      '37':
+        material: black_stained_glass_pane
+      '38':
+        material: PALE OAK TRUNK
+        buy: 90
+        sell: 3
+      '39':
+        material: OAK_STAIRS
+        buy: 120
+        sell: 4
+      '40':
+        material: OAK_SLAB
+        buy: 60
+        sell: 2
+      '41':
+        material: SPRUCE_SLAB
+        buy: 60
+        sell: 2
+      '42':
+        material: BIRCH_SLAB
+        buy: 60
+        sell: 2
+      '43':
+        material: JUNGLE_SLAB
+        buy: 60
+        sell: 2
+      '44':
+        material: ACACIA_SLAB
+        buy: 60
+        sell: 2
+      '45':
+        material: black_stained_glass_pane
+  page2:
+    items:
+      '1':
+        material: black_stained_glass_pane
+      '2':
+        material: black_stained_glass_pane
+      '3':
+        material: black_stained_glass_pane
+      '4':
+        material: black_stained_glass_pane
+      '5':
+        material: black_stained_glass_pane
+      '6':
+        material: black_stained_glass_pane
+      '7':
+        material: black_stained_glass_pane
+      '8':
+        material: black_stained_glass_pane
+      '9':
+        material: black_stained_glass_pane
+      '10':
+        material: black_stained_glass_pane
+      '11':
+        material: DARK_OAK_SLAB
+        buy: 75
+        sell: 2
+      '12':
+        material: MANGROVE_SLAB
+        buy: 75
+        sell: 2
+      '13':
+        material: CHERRY_SLAB
+        buy: 75
+        sell: 2
+      '14':
+        material: PALE_OAK_SLAB
+        buy: 75
+        sell: 2
+      '15':
+        material: BAMBOO_MOSAIC_SLAB
+        buy: 80
+        sell: 2
+      '16':
+        material: BAMBOO_SLAB
+        buy: 75
+        sell: 2
+      '17':
+        material: CRIMSON_SLAB
+        buy: 100
+        sell: 3
+      '18':
+        material: black_stained_glass_pane
+      '19':
+        material: black_stained_glass_pane
+      '20':
+        material: OAK_STAIRS
+        buy: 120
+        sell: 4
+      '21':
+        material: SPRUCE_STAIRS
+        buy: 120
+        sell: 4
+      '22':
+        material: BIRCH_STAIRS
+        buy: 120
+        sell: 4
+      '23':
+        material: JUNGLE_STAIRS
+        buy: 120
+        sell: 4
+      '24':
+        material: ACACIA_STAIRS
+        buy: 120
+        sell: 4
+      '25':
+        material: DARK_OAK_STAIRS
+        buy: 150
+        sell: 5
+      '26':
+        material: MANGROVE_STAIRS
+        buy: 150
+        sell: 5
+      '27':
+        material: black_stained_glass_pane
+      '28':
+        material: black_stained_glass_pane
+      '29':
+        material: CHERRY_STAIRS
+        buy: 150
+        sell: 5
+      '30':
+        material: PALE_OAK_STAIRS
+        buy: 150
+        sell: 5
+      '31':
+        material: BAMBOO_STAIRS
+        buy: 150
+        sell: 5
+      '32':
+        material: BAMBOO_MOSAIC_STAIRS
+        buy: 160
+        sell: 5
+      '33':
+        material: CRIMSON_STAIRS
+        buy: 200
+        sell: 6
+      '34':
+        material: WARPED_STAIRS
+        buy: 200
+        sell: 6
+      '35':
+        material: OAK_TRAPDOOR
+        buy: 100
+        sell: 3
+      '36':
+        material: black_stained_glass_pane
+      '37':
+        material: black_stained_glass_pane
+      '38':
+        material: SPRUCE_TRAPDOOR
+        buy: 100
+        sell: 3
+      '39':
+        material: BIRCH_TRAPDOOR
+        buy: 100
+        sell: 3
+      '40':
+        material: JUNGLE_TRAPDOOR
+        buy: 100
+        sell: 3
+      '41':
+        material: ACACIA_TRAPDOOR
+        buy: 100
+        sell: 3
+      '42':
+        material: DARK_OAK_TRAPDOOR
+        buy: 125
+        sell: 4
+      '43':
+        material: MANGROVE_TRAPDOOR
+        buy: 125
+        sell: 4
+      '44':
+        material: CHERRY_TRAPDOOR
+        buy: 125
+        sell: 4
+      '45':
+        material: black_stained_glass_pane
+  page3:
+    items:
+      '1':
+        material: black_stained_glass_pane
+      '2':
+        material: black_stained_glass_pane
+      '3':
+        material: black_stained_glass_pane
+      '4':
+        material: black_stained_glass_pane
+      '5':
+        material: black_stained_glass_pane
+      '6':
+        material: black_stained_glass_pane
+      '7':
+        material: black_stained_glass_pane
+      '8':
+        material: black_stained_glass_pane
+      '9':
+        material: black_stained_glass_pane
+      '10':
+        material: black_stained_glass_pane
+      '11':
+        material: PALE_OAK_TRAPDOOR
+        buy: 125
+        sell: 4
+      '12':
+        material: BAMBOO_TRAPDOOR
+        buy: 125
+        sell: 4
+      '13':
+        material: CRIMSON_TRAPDOOR
+        buy: 150
+        sell: 5
+      '14':
+        material: WARPED_TRAPDOOR
+        buy: 150
+        sell: 5
+      '15':
+        material: OAK_DOOR
+        buy: 150
+        sell: 5
+      '16':
+        material: SPRUCE_DOOR
+        buy: 150
+        sell: 5
+      '17':
+        material: BIRCH_DOOR
+        buy: 150
+        sell: 5
+      '18':
+        material: black_stained_glass_pane
+      '19':
+        material: black_stained_glass_pane
+      '20':
+        material: JUNGLE_DOOR
+        buy: 150
+        sell: 5
+      '21':
+        material: ACACIA_DOOR
+        buy: 150
+        sell: 5
+      '22':
+        material: DARK_OAK_DOOR
+        buy: 200
+        sell: 6
+      '23':
+        material: MANGROVE_DOOR
+        buy: 200
+        sell: 6
+      '24':
+        material: CHERRY_DOOR
+        buy: 200
+        sell: 6
+      '25':
+        material: PALE_OAK_DOOR
+        buy: 200
+        sell: 6
+      '26':
+        material: BAMBOO_DOOR
+        buy: 200
+        sell: 6
+      '27':
+        material: black_stained_glass_pane
+      '28':
+        material: black_stained_glass_pane
+      '29':
+        material: CRIMSON_DOOR
+        buy: 250
+        sell: 8
+      '30':
+        material: WARPED_DOOR
+        buy: 250
+        sell: 8
+      '31':
+        material: OAK_FENCE_GATE
+        buy: 100
+        sell: 3
+      '32':
+        material: SPRUCE_FENCE_GATE
+        buy: 100
+        sell: 3
+      '33':
+        material: BIRCH_FENCE_GATE
+        buy: 100
+        sell: 3
+      '34':
+        material: JUNGLE_FENCE_GATE
+        buy: 100
+        sell: 3
+      '35':
+        material: ACACIA_FENCE_GATE
+        buy: 100
+        sell: 3
+      '36':
+        material: black_stained_glass_pane
+      '37':
+        material: black_stained_glass_pane
+      '38':
+        material: DARK_OAK_FENCE_GATE
+        buy: 125
+        sell: 4
+      '39':
+        material: MANGROVE_FENCE_GATE
+        buy: 125
+        sell: 4
+      '40':
+        material: CHERRY_FENCE_GATE
+        buy: 125
+        sell: 4
+      '41':
+        material: PALE_OAK_FENCE_GATE
+        buy: 125
+        sell: 4
+      '42':
+        material: BAMBOO_FENCE_GATE
+        buy: 125
+        sell: 4
+      '43':
+        material: CRIMSON_FENCE_GATE
+        buy: 150
+        sell: 5
+      '44':
+        material: WARPED_FENCE_GATE
+        buy: 150
+        sell: 5
+      '45':
+        material: black_stained_glass_pane
+  page4:
+    items:
+      '1':
+        material: black_stained_glass_pane
+      '2':
+        material: black_stained_glass_pane
+      '3':
+        material: black_stained_glass_pane
+      '4':
+        material: black_stained_glass_pane
+      '5':
+        material: black_stained_glass_pane
+      '6':
+        material: black_stained_glass_pane
+      '7':
+        material: black_stained_glass_pane
+      '8':
+        material: black_stained_glass_pane
+      '9':
+        material: black_stained_glass_pane
+      '10':
+        material: black_stained_glass_pane
+      '11':
+        material: OAK_FENCE
+        buy: 80
+        sell: 2
+      '12':
+        material: SPRUCE_FENCE
+        buy: 80
+        sell: 2
+      '13':
+        material: BIRCH_FENCE
+        buy: 80
+        sell: 2
+      '14':
+        material: JUNGLE_FENCE
+        buy: 80
+        sell: 2
+      '15':
+        material: ACACIA_FENCE
+        buy: 80
+        sell: 2
+      '16':
+        material: DARK_OAK_FENCE
+        buy: 100
+        sell: 3
+      '17':
+        material: MANGROVE_FENCE
+        buy: 100
+        sell: 3
+      '18':
+        material: black_stained_glass_pane
+      '19':
+        material: black_stained_glass_pane
+      '20':
+        material: CHERRY_FENCE
+        buy: 100
+        sell: 3
+      '21':
+        material: PALE_OAK_FENCE
+        buy: 100
+        sell: 3
+      '22':
+        material: BAMBOO_FENCE
+        buy: 100
+        sell: 3
+      '23':
+        material: CRIMSON_FENCE
+        buy: 125
+        sell: 4
+      '24':
+        material: OAK_PLANKS
+        buy: 40
+        sell: 1
+      '25':
+        material: SPRUCE_PLANKS
+        buy: 40
+        sell: 1
+      '26':
+        material: BIRCH_PLANKS
+        buy: 40
+        sell: 1
+      '27':
+        material: black_stained_glass_pane
+      '28':
+        material: black_stained_glass_pane
+      '29':
+        material: JUNGLE_PLANKS
+        buy: 40
+        sell: 1
+      '30':
+        material: ACACIA_PLANKS
+        buy: 40
+        sell: 1
+      '31':
+        material: DARK_OAK_PLANKS
+        buy: 50
+        sell: 2
+      '32':
+        material: MANGROVE_PLANKS
+        buy: 50
+        sell: 2
+      '33':
+        material: CHERRY_PLANKS
+        buy: 50
+        sell: 2
+      '34':
+        material: PALE_OAK_PLANKS
+        buy: 50
+        sell: 2
+      '35':
+        material: BAMBOO_PLANKS
+        buy: 50
+        sell: 2
+      '36':
+        material: black_stained_glass_pane
+      '37':
+        material: black_stained_glass_pane
+      '38':
+        material: CRIMSON_PLANKS
+        buy: 75
+        sell: 2
+      '39':
+        material: WARPED_PLANKS
+        buy: 75
+        sell: 2
+      '40':
+        material: OAK_SIGN
+        buy: 60
+        sell: 2
+      '41':
+        material: MANGROVE_SIGN
+        buy: 75
+        sell: 2
+      '42':
+        material: CHERRY_SIGN
+        buy: 75
+        sell: 2
+      '43':
+        material: PALE_OAK_SIGN
+        buy: 75
+        sell: 2
+      '44':
+        material: ACACIA_SIGN
+        buy: 60
+        sell: 2
+      '45':
+        material: black_stained_glass_pane

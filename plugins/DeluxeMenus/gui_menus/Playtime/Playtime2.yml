@@ -1,0 +1,2770 @@
+#  _______ _                     _           _____ _             _ _      
+# |__   __| |                   | |         / ____| |           | (_)            ===========================================================
+#    | |  | |__  _   _ _ __   __| | ___ _ _| (___ | |_ _   _  __| |_  ___        | Si deseas una configuración personalizada para otros    |
+#    | |  | '_ \| | | | '_ \ / _` |/ _ \ '__\___ \| __| | | |/ _` | |/ _ \       | plugins, puedes ponerte en contacto con nosotros a      |
+#    | |  | | | | |_| | | | | (_| |  __/ |  ____) | |_| |_| | (_| | | (_) |      | través de nuestro Discord. Simplemente abre un ticket   |
+#    |_|  |_| |_|\__,_|_| |_|\__,_|\___|_| |_____/ \__|\__,_|\__,_|_|\___/       | de servicios y solicita la configuración que necesitas. |
+#                                                                                ===========================================================
+# ● Donaciones: https://www.paypal.com/donate/?hosted_button_id=4PBSRZT9UMUQ6
+# ● Discord Soporte: https://discord.gg/ES4NUdRQtE
+# ● Discord Personal: MayanZinn#6490
+#       
+# ===============================================================================================================
+# |  Por favor, ten en cuenta que la reventa de mis configuraciones no solo es antiética, sino también injusta. |
+# |  He invertido una gran cantidad de tiempo y esfuerzo en diseñar y perfeccionar estas configuraciones para   |
+# |  proporcionarte la mejor experiencia de juego posible. Te pido que respetes mi trabajo y no te involucres   |
+# |  en la reventa de estas configuraciones. Apreciaría enormemente tu comprensión y apoyo en esta cuestión.    |                      
+# ===============================================================================================================
+      
+menu_title: 'Menú de Niveles [2/2]'
+size: 54
+update_interval: 1
+items:
+
+# ////////////////////////////// #
+#        Decoración del Menú     #
+# ////////////////////////////// #
+
+  Paneles:
+    material: GRAY_STAINED_GLASS_PANE
+    display_name: '&r'
+    slots: [0-53]
+    
+  Cerrar:
+    material: BARRIER
+    slot: 49
+    display_name: '&#fc0404❌'
+    click_commands:
+    - '[sound] BLOCK_CHEST_CLOSE'
+    - '[close]'
+   
+  Regresar:
+    material: ARROW
+    slot: 48
+    display_name: "&8[&#00b5fd←&8] &#00b5fdVolver atrás"
+    click_commands:
+    - "[sound] ITEM_BOOK_PAGE_TURN"
+    - "[openguimenu] playtime"
+
+  Siguiente:
+    material: ARROW
+    slot: 50
+    display_name: "&8[&#00b5fd→&8] &#00b5fdPágina siguiente"
+    click_commands:
+    #- "[sound] ITEM_BOOK_PAGE_TURN"
+    #- "[openguimenu] "
+
+  Cebeza:
+    material: head-%player_name%
+    update: true
+    slot: 4
+    display_name: '&eTus Estadísticas'
+    lore:
+    - ''
+    - '&8| &7Aquí podrás apreciar en tiempo real el'
+    - '&8| &7registro de los días, horas y segundos'
+    - '&8| &7que has estado conectado al servidor.'
+    - ''
+    - ' &8▪ &7Tiempo: &e%statistic_time_played:days%d %statistic_time_played:hours%h %statistic_time_played:seconds%s ⌛'
+
+# ////////////////////////////// #
+#             Nivel 29           #
+# ////////////////////////////// #
+
+  NIVEL_29_NO:
+    material: RED_STAINED_GLASS_PANE
+    slot: 10
+    amount: 29
+    priority: 3
+    display_name: '&c&lNIVEL &8| &f29 &7¡Adquiérelo!'
+    lore:
+    - ''
+    - '&cDescripción:'
+    - '&8| &7Mientras acumules un mayor número'
+    - '&8| &7de horas, tendrás la oportunidad de'
+    - '&8| &7conseguir recompensas adicionales.'
+    - ''
+    - '&cRequerimiento:'
+    - ' &8▪ &f576 Horas jugadas ⌛'
+    - ''
+    - '&cRecompensas:'
+    - ' &8▪ &7Nivel: &8[&c29&8]'
+    - ' &8▪ &7Dinero: &e+525,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+87 🧪'
+    click_commands:
+    - '[sound] ENTITY_VILLAGER_NO'
+    - '[close]'
+    - '[openguimenu] playtime2<delay=20>'
+    - '[message] &6&lSERVIDOR &8▪ &fAcumula más horas para desbloquear este nivel.'
+  NIVEL_29_RECLAMADO:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 10
+    amount: 29
+    priority: 2
+    view_requirement:
+      requirements:
+        already_claimed:
+          type: "has permission"
+          permission: 'playtime.alcanzado.576h'
+    display_name: '&a&lNIVEL &8| &f29 &7¡Desbloqueado!'
+    lore:
+    - ''
+    - '&aDescripción:'
+    - '&7Actualmente has logrado desbloquear'
+    - '&7este nivel. Permanece conectado para'
+    - '&7continuar desbloqueando más niveles.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c29&8]'
+    - ' &8▪ &7Dinero: &e+525,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+87 🧪'
+    click_commands:
+    - '[refresh]'
+  NIVEL_29_RECLAMAR:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 10
+    amount: 29
+    priority: 1
+    view_requirement:
+      requirements:
+        level:
+          type: javascript
+          expression: "%statistic_hours_played% >= 576"
+        not_yet_claimed:
+          type: "!has permission"
+          permission: 'playtime.alcanzado.576h'
+    display_name: '&e&lNIVEL &8| &f29 &7¡Reclámalo!'
+    lore:
+    - ''
+    - '&eDescripción:'
+    - '&8| &7¡Felicidades! Has logrado alcanzar un'
+    - '&8| &7nuevo nivel en tu progreso. Continúa'
+    - '&8| &7conectado para acumular más horas.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c29&8]'
+    - ' &8▪ &7Dinero: &e+525,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+87 🧪'
+    - ''
+    - '&e◀ Clic-Izquierdo &8| &7Reclamar Recompensa'
+    click_commands:
+    - '[sound] UI_TOAST_CHALLENGE_COMPLETE'
+    - '[console] eco give %player_name% 525000'
+    - '[console] exp give %player_name% 87l'
+    - '[console] lp user %player_name% meta setsuffix "&8[&c29&8] "'
+    - '[console] lp user %player_name% permission set playtime.alcanzado.576h'
+    - '[console] attribute %player_name% minecraft:generic.max_health base set 44'
+    - '[broadcast] &6&lSERVIDOR &8▪ &e%player_name% &fConsiguió el nivel &d#29'
+    - '[console] title %player_name% title {"text":"Felicidades","bold":true,"italic":true,"color":"green"}'
+    - '[console] title %player_name% subtitle ["",{"text":"Nivel "},{"text":"#29","color":"light_purple"},{"text":" Desbloqueado "},{"text":"\u2714","color":"green"}]'
+    - '[message] '
+    - '[message] &r &8▪ &7Nivel: &8[&c29&8]'
+    - '[message] &r &8▪ &7Dinero: &e+525,000 &6⛁'
+    - '[message] &r &8▪ &7Corazón: &c+1 ❤'
+    - '[message] &r &8▪ &7Experiencia: &d+87 🧪'
+    - '[message] '
+    - '[close]'
+
+# ////////////////////////////// #
+#             Nivel 30           #
+# ////////////////////////////// #
+
+  NIVEL_30_NO:
+    material: RED_STAINED_GLASS_PANE
+    slot: 11
+    amount: 30
+    priority: 3
+    display_name: '&c&lNIVEL &8| &f30 &7¡Adquiérelo!'
+    lore:
+    - ''
+    - '&cDescripción:'
+    - '&8| &7Mientras acumules un mayor número'
+    - '&8| &7de horas, tendrás la oportunidad de'
+    - '&8| &7conseguir recompensas adicionales.'
+    - ''
+    - '&cRequerimiento:'
+    - ' &8▪ &f624 Horas jugadas ⌛'
+    - ''
+    - '&cRecompensas:'
+    - ' &8▪ &7Nivel: &8[&c30&8]'
+    - ' &8▪ &7Dinero: &e+550,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+90 🧪'
+    click_commands:
+    - '[sound] ENTITY_VILLAGER_NO'
+    - '[close]'
+    - '[openguimenu] playtime2<delay=20>'
+    - '[message] &6&lSERVIDOR &8▪ &fAcumula más horas para desbloquear este nivel.'
+  NIVEL_30_RECLAMADO:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 11
+    amount: 30
+    priority: 2
+    view_requirement:
+      requirements:
+        already_claimed:
+          type: "has permission"
+          permission: 'playtime.alcanzado.624h'
+    display_name: '&a&lNIVEL &8| &f30 &7¡Desbloqueado!'
+    lore:
+    - ''
+    - '&aDescripción:'
+    - '&7Actualmente has logrado desbloquear'
+    - '&7este nivel. Permanece conectado para'
+    - '&7continuar desbloqueando más niveles.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c30&8]'
+    - ' &8▪ &7Dinero: &e+550,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+90 🧪'
+    click_commands:
+    - '[refresh]'
+  NIVEL_30_RECLAMAR:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 11
+    amount: 30
+    priority: 1
+    view_requirement:
+      requirements:
+        level:
+          type: javascript
+          expression: "%statistic_hours_played% >= 624"
+        not_yet_claimed:
+          type: "!has permission"
+          permission: 'playtime.alcanzado.624h'
+    display_name: '&e&lNIVEL &8| &f30 &7¡Reclámalo!'
+    lore:
+    - ''
+    - '&eDescripción:'
+    - '&8| &7¡Felicidades! Has logrado alcanzar un'
+    - '&8| &7nuevo nivel en tu progreso. Continúa'
+    - '&8| &7conectado para acumular más horas.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c30&8]'
+    - ' &8▪ &7Dinero: &e+550,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+90 🧪'
+    - ''
+    - '&e◀ Clic-Izquierdo &8| &7Reclamar Recompensa'
+    click_commands:
+    - '[sound] UI_TOAST_CHALLENGE_COMPLETE'
+    - '[console] eco give %player_name% 550000'
+    - '[console] exp give %player_name% 90l'
+    - '[console] lp user %player_name% meta setsuffix "&8[&c30&8] "'
+    - '[console] lp user %player_name% permission set playtime.alcanzado.624h'
+    - '[broadcast] &6&lSERVIDOR &8▪ &e%player_name% &fConsiguió el nivel &d#30'
+    - '[console] title %player_name% title {"text":"Felicidades","bold":true,"italic":true,"color":"green"}'
+    - '[console] title %player_name% subtitle ["",{"text":"Nivel "},{"text":"#30","color":"light_purple"},{"text":" Desbloqueado "},{"text":"\u2714","color":"green"}]'
+    - '[message] '
+    - '[message] &r &8▪ &7Nivel: &8[&c30&8]'
+    - '[message] &r &8▪ &7Dinero: &e+550,000 &6⛁'
+    - '[message] &r &8▪ &7Experiencia: &d+90 🧪'
+    - '[message] '
+    - '[close]'
+
+# ////////////////////////////// #
+#             Nivel 31           #
+# ////////////////////////////// #
+
+  NIVEL_31_NO:
+    material: RED_STAINED_GLASS_PANE
+    slot: 12
+    amount: 31
+    priority: 3
+    display_name: '&c&lNIVEL &8| &f31 &7¡Adquiérelo!'
+    lore:
+    - ''
+    - '&cDescripción:'
+    - '&8| &7Mientras acumules un mayor número'
+    - '&8| &7de horas, tendrás la oportunidad de'
+    - '&8| &7conseguir recompensas adicionales.'
+    - ''
+    - '&cRequerimiento:'
+    - ' &8▪ &f672 Horas jugadas ⌛'
+    - ''
+    - '&cRecompensas:'
+    - ' &8▪ &7Nivel: &8[&c31&8]'
+    - ' &8▪ &7Dinero: &e+575,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+93 🧪'
+    click_commands:
+    - '[sound] ENTITY_VILLAGER_NO'
+    - '[close]'
+    - '[openguimenu] playtime2<delay=20>'
+    - '[message] &6&lSERVIDOR &8▪ &fAcumula más horas para desbloquear este nivel.'
+  NIVEL_31_RECLAMADO:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 12
+    amount: 31
+    priority: 2
+    view_requirement:
+      requirements:
+        already_claimed:
+          type: "has permission"
+          permission: 'playtime.alcanzado.672h'
+    display_name: '&a&lNIVEL &8| &f31 &7¡Desbloqueado!'
+    lore:
+    - ''
+    - '&aDescripción:'
+    - '&7Actualmente has logrado desbloquear'
+    - '&7este nivel. Permanece conectado para'
+    - '&7continuar desbloqueando más niveles.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c31&8]'
+    - ' &8▪ &7Dinero: &e+575,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+93 🧪'
+    click_commands:
+    - '[refresh]'
+  NIVEL_31_RECLAMAR:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 12
+    amount: 31
+    priority: 1
+    view_requirement:
+      requirements:
+        level:
+          type: javascript
+          expression: "%statistic_hours_played% >= 672"
+        not_yet_claimed:
+          type: "!has permission"
+          permission: 'playtime.alcanzado.672h'
+    display_name: '&e&lNIVEL &8| &f31 &7¡Reclámalo!'
+    lore:
+    - ''
+    - '&eDescripción:'
+    - '&8| &7¡Felicidades! Has logrado alcanzar un'
+    - '&8| &7nuevo nivel en tu progreso. Continúa'
+    - '&8| &7conectado para acumular más horas.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c31&8]'
+    - ' &8▪ &7Dinero: &e+575,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+93 🧪'
+    - ''
+    - '&e◀ Clic-Izquierdo &8| &7Reclamar Recompensa'
+    click_commands:
+    - '[sound] UI_TOAST_CHALLENGE_COMPLETE'
+    - '[console] eco give %player_name% 575000'
+    - '[console] exp give %player_name% 93l'
+    - '[console] lp user %player_name% meta setsuffix "&8[&c31&8] "'
+    - '[console] lp user %player_name% permission set playtime.alcanzado.672h'
+    - '[console] attribute %player_name% minecraft:generic.max_health base set 46'
+    - '[broadcast] &6&lSERVIDOR &8▪ &e%player_name% &fConsiguió el nivel &d#31'
+    - '[console] title %player_name% title {"text":"Felicidades","bold":true,"italic":true,"color":"green"}'
+    - '[console] title %player_name% subtitle ["",{"text":"Nivel "},{"text":"#31","color":"light_purple"},{"text":" Desbloqueado "},{"text":"\u2714","color":"green"}]'
+    - '[message] '
+    - '[message] &r &8▪ &7Nivel: &8[&c31&8]'
+    - '[message] &r &8▪ &7Dinero: &e+575,000 &6⛁'
+    - '[message] &r &8▪ &7Corazón: &c+1 ❤'
+    - '[message] &r &8▪ &7Experiencia: &d+93 🧪'
+    - '[message] '
+    - '[close]'
+
+# ////////////////////////////// #
+#             Nivel 32           #
+# ////////////////////////////// #
+
+  NIVEL_32_NO:
+    material: RED_STAINED_GLASS_PANE
+    slot: 13
+    amount: 32
+    priority: 3
+    display_name: '&c&lNIVEL &8| &f32 &7¡Adquiérelo!'
+    lore:
+    - ''
+    - '&cDescripción:'
+    - '&8| &7Mientras acumules un mayor número'
+    - '&8| &7de horas, tendrás la oportunidad de'
+    - '&8| &7conseguir recompensas adicionales.'
+    - ''
+    - '&cRequerimiento:'
+    - ' &8▪ &f720 Horas jugadas ⌛'
+    - ''
+    - '&cRecompensas:'
+    - ' &8▪ &7Nivel: &8[&c32&8]'
+    - ' &8▪ &7Dinero: &e+600,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+96 🧪'
+    click_commands:
+    - '[sound] ENTITY_VILLAGER_NO'
+    - '[close]'
+    - '[openguimenu] playtime2<delay=20>'
+    - '[message] &6&lSERVIDOR &8▪ &fAcumula más horas para desbloquear este nivel.'
+  NIVEL_32_RECLAMADO:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 13
+    amount: 32
+    priority: 2
+    view_requirement:
+      requirements:
+        already_claimed:
+          type: "has permission"
+          permission: 'playtime.alcanzado.720h'
+    display_name: '&a&lNIVEL &8| &f32 &7¡Desbloqueado!'
+    lore:
+    - ''
+    - '&aDescripción:'
+    - '&7Actualmente has logrado desbloquear'
+    - '&7este nivel. Permanece conectado para'
+    - '&7continuar desbloqueando más niveles.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c32&8]'
+    - ' &8▪ &7Dinero: &e+600,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+96 🧪'
+    click_commands:
+    - '[refresh]'
+  NIVEL_32_RECLAMAR:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 13
+    amount: 32
+    priority: 1
+    view_requirement:
+      requirements:
+        level:
+          type: javascript
+          expression: "%statistic_hours_played% >= 720"
+        not_yet_claimed:
+          type: "!has permission"
+          permission: 'playtime.alcanzado.720h'
+    display_name: '&e&lNIVEL &8| &f32 &7¡Reclámalo!'
+    lore:
+    - ''
+    - '&eDescripción:'
+    - '&8| &7¡Felicidades! Has logrado alcanzar un'
+    - '&8| &7nuevo nivel en tu progreso. Continúa'
+    - '&8| &7conectado para acumular más horas.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c32&8]'
+    - ' &8▪ &7Dinero: &e+600,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+96 🧪'
+    - ''
+    - '&e◀ Clic-Izquierdo &8| &7Reclamar Recompensa'
+    click_commands:
+    - '[sound] UI_TOAST_CHALLENGE_COMPLETE'
+    - '[console] eco give %player_name% 600000'
+    - '[console] exp give %player_name% 96l'
+    - '[console] lp user %player_name% meta setsuffix "&8[&c32&8] "'
+    - '[console] lp user %player_name% permission set playtime.alcanzado.720h'
+    - '[broadcast] &6&lSERVIDOR &8▪ &e%player_name% &fConsiguió el nivel &d#32'
+    - '[console] title %player_name% title {"text":"Felicidades","bold":true,"italic":true,"color":"green"}'
+    - '[console] title %player_name% subtitle ["",{"text":"Nivel "},{"text":"#32","color":"light_purple"},{"text":" Desbloqueado "},{"text":"\u2714","color":"green"}]'
+    - '[message] '
+    - '[message] &r &8▪ &7Nivel: &8[&c32&8]'
+    - '[message] &r &8▪ &7Dinero: &e+600,000 &6⛁'
+    - '[message] &r &8▪ &7Experiencia: &d+96 🧪'
+    - '[message] '
+    - '[close]'
+
+# ////////////////////////////// #
+#             Nivel 33           #
+# ////////////////////////////// #
+
+  NIVEL_33_NO:
+    material: RED_STAINED_GLASS_PANE
+    slot: 14
+    amount: 33
+    priority: 3
+    display_name: '&c&lNIVEL &8| &f33 &7¡Adquiérelo!'
+    lore:
+    - ''
+    - '&cDescripción:'
+    - '&8| &7Mientras acumules un mayor número'
+    - '&8| &7de horas, tendrás la oportunidad de'
+    - '&8| &7conseguir recompensas adicionales.'
+    - ''
+    - '&cRequerimiento:'
+    - ' &8▪ &f768 Horas jugadas ⌛'
+    - ''
+    - '&cRecompensas:'
+    - ' &8▪ &7Nivel: &8[&c33&8]'
+    - ' &8▪ &7Dinero: &e+625,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+99 🧪'
+    click_commands:
+    - '[sound] ENTITY_VILLAGER_NO'
+    - '[close]'
+    - '[openguimenu] playtime2<delay=20>'
+    - '[message] &6&lSERVIDOR &8▪ &fAcumula más horas para desbloquear este nivel.'
+  NIVEL_33_RECLAMADO:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 14
+    amount: 33
+    priority: 2
+    view_requirement:
+      requirements:
+        already_claimed:
+          type: "has permission"
+          permission: 'playtime.alcanzado.768h'
+    display_name: '&a&lNIVEL &8| &f33 &7¡Desbloqueado!'
+    lore:
+    - ''
+    - '&aDescripción:'
+    - '&7Actualmente has logrado desbloquear'
+    - '&7este nivel. Permanece conectado para'
+    - '&7continuar desbloqueando más niveles.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c33&8]'
+    - ' &8▪ &7Dinero: &e+625,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+99 🧪'
+    click_commands:
+    - '[refresh]'
+  NIVEL_33_RECLAMAR:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 14
+    amount: 33
+    priority: 1
+    view_requirement:
+      requirements:
+        level:
+          type: javascript
+          expression: "%statistic_hours_played% >= 768"
+        not_yet_claimed:
+          type: "!has permission"
+          permission: 'playtime.alcanzado.768h'
+    display_name: '&e&lNIVEL &8| &f33 &7¡Reclámalo!'
+    lore:
+    - ''
+    - '&eDescripción:'
+    - '&8| &7¡Felicidades! Has logrado alcanzar un'
+    - '&8| &7nuevo nivel en tu progreso. Continúa'
+    - '&8| &7conectado para acumular más horas.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c33&8]'
+    - ' &8▪ &7Dinero: &e+625,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+99 🧪'
+    - ''
+    - '&e◀ Clic-Izquierdo &8| &7Reclamar Recompensa'
+    click_commands:
+    - '[sound] UI_TOAST_CHALLENGE_COMPLETE'
+    - '[console] eco give %player_name% 625000'
+    - '[console] exp give %player_name% 99l'
+    - '[console] lp user %player_name% meta setsuffix "&8[&c33&8] "'
+    - '[console] lp user %player_name% permission set playtime.alcanzado.768h'
+    - '[console] attribute %player_name% minecraft:generic.max_health base set 48'
+    - '[broadcast] &6&lSERVIDOR &8▪ &e%player_name% &fConsiguió el nivel &d#33'
+    - '[console] title %player_name% title {"text":"Felicidades","bold":true,"italic":true,"color":"green"}'
+    - '[console] title %player_name% subtitle ["",{"text":"Nivel "},{"text":"#33","color":"light_purple"},{"text":" Desbloqueado "},{"text":"\u2714","color":"green"}]'
+    - '[message] '
+    - '[message] &r &8▪ &7Nivel: &8[&c33&8]'
+    - '[message] &r &8▪ &7Dinero: &e+625,000 &6⛁'
+    - '[message] &r &8▪ &7Corazón: &c+1 ❤'
+    - '[message] &r &8▪ &7Experiencia: &d+99 🧪'
+    - '[message] '
+    - '[close]'
+
+# ////////////////////////////// #
+#             Nivel 34           #
+# ////////////////////////////// #
+
+  NIVEL_34_NO:
+    material: RED_STAINED_GLASS_PANE
+    slot: 15
+    amount: 34
+    priority: 3
+    display_name: '&c&lNIVEL &8| &f34 &7¡Adquiérelo!'
+    lore:
+    - ''
+    - '&cDescripción:'
+    - '&8| &7Mientras acumules un mayor número'
+    - '&8| &7de horas, tendrás la oportunidad de'
+    - '&8| &7conseguir recompensas adicionales.'
+    - ''
+    - '&cRequerimiento:'
+    - ' &8▪ &f816 Horas jugadas ⌛'
+    - ''
+    - '&cRecompensas:'
+    - ' &8▪ &7Nivel: &8[&c34&8]'
+    - ' &8▪ &7Dinero: &e+650,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+102 🧪'
+    click_commands:
+    - '[sound] ENTITY_VILLAGER_NO'
+    - '[close]'
+    - '[openguimenu] playtime2<delay=20>'
+    - '[message] &6&lSERVIDOR &8▪ &fAcumula más horas para desbloquear este nivel.'
+  NIVEL_34_RECLAMADO:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 15
+    amount: 34
+    priority: 2
+    view_requirement:
+      requirements:
+        already_claimed:
+          type: "has permission"
+          permission: 'playtime.alcanzado.816h'
+    display_name: '&a&lNIVEL &8| &f34 &7¡Desbloqueado!'
+    lore:
+    - ''
+    - '&aDescripción:'
+    - '&7Actualmente has logrado desbloquear'
+    - '&7este nivel. Permanece conectado para'
+    - '&7continuar desbloqueando más niveles.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c34&8]'
+    - ' &8▪ &7Dinero: &e+650,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+102 🧪'
+    click_commands:
+    - '[refresh]'
+  NIVEL_34_RECLAMAR:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 15
+    amount: 34
+    priority: 1
+    view_requirement:
+      requirements:
+        level:
+          type: javascript
+          expression: "%statistic_hours_played% >= 816"
+        not_yet_claimed:
+          type: "!has permission"
+          permission: 'playtime.alcanzado.816h'
+    display_name: '&e&lNIVEL &8| &f34 &7¡Reclámalo!'
+    lore:
+    - ''
+    - '&eDescripción:'
+    - '&8| &7¡Felicidades! Has logrado alcanzar un'
+    - '&8| &7nuevo nivel en tu progreso. Continúa'
+    - '&8| &7conectado para acumular más horas.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c34&8]'
+    - ' &8▪ &7Dinero: &e+650,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+102 🧪'
+    - ''
+    - '&e◀ Clic-Izquierdo &8| &7Reclamar Recompensa'
+    click_commands:
+    - '[sound] UI_TOAST_CHALLENGE_COMPLETE'
+    - '[console] eco give %player_name% 650000'
+    - '[console] exp give %player_name% 102l'
+    - '[console] lp user %player_name% meta setsuffix "&8[&c34&8] "'
+    - '[console] lp user %player_name% permission set playtime.alcanzado.816h'
+    - '[broadcast] &6&lSERVIDOR &8▪ &e%player_name% &fConsiguió el nivel &d#34'
+    - '[console] title %player_name% title {"text":"Felicidades","bold":true,"italic":true,"color":"green"}'
+    - '[console] title %player_name% subtitle ["",{"text":"Nivel "},{"text":"#34","color":"light_purple"},{"text":" Desbloqueado "},{"text":"\u2714","color":"green"}]'
+    - '[message] '
+    - '[message] &r &8▪ &7Nivel: &8[&c34&8]'
+    - '[message] &r &8▪ &7Dinero: &e+650,000 &6⛁'
+    - '[message] &r &8▪ &7Experiencia: &d+102 🧪'
+    - '[message] '
+    - '[close]'
+
+# ////////////////////////////// #
+#             Nivel 35           #
+# ////////////////////////////// #
+
+  NIVEL_35_NO:
+    material: RED_STAINED_GLASS_PANE
+    slot: 16
+    amount: 35
+    priority: 3
+    display_name: '&c&lNIVEL &8| &f35 &7¡Adquiérelo!'
+    lore:
+    - ''
+    - '&cDescripción:'
+    - '&8| &7Mientras acumules un mayor número'
+    - '&8| &7de horas, tendrás la oportunidad de'
+    - '&8| &7conseguir recompensas adicionales.'
+    - ''
+    - '&cRequerimiento:'
+    - ' &8▪ &f864 Horas jugadas ⌛'
+    - ''
+    - '&cRecompensas:'
+    - ' &8▪ &7Nivel: &8[&c35&8]'
+    - ' &8▪ &7Dinero: &e+675,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+105 🧪'
+    click_commands:
+    - '[sound] ENTITY_VILLAGER_NO'
+    - '[close]'
+    - '[openguimenu] playtime2<delay=20>'
+    - '[message] &6&lSERVIDOR &8▪ &fAcumula más horas para desbloquear este nivel.'
+  NIVEL_35_RECLAMADO:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 16
+    amount: 35
+    priority: 2
+    view_requirement:
+      requirements:
+        already_claimed:
+          type: "has permission"
+          permission: 'playtime.alcanzado.864h'
+    display_name: '&a&lNIVEL &8| &f35 &7¡Desbloqueado!'
+    lore:
+    - ''
+    - '&aDescripción:'
+    - '&7Actualmente has logrado desbloquear'
+    - '&7este nivel. Permanece conectado para'
+    - '&7continuar desbloqueando más niveles.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c35&8]'
+    - ' &8▪ &7Dinero: &e+675,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+105 🧪'
+    click_commands:
+    - '[refresh]'
+  NIVEL_35_RECLAMAR:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 16
+    amount: 35
+    priority: 1
+    view_requirement:
+      requirements:
+        level:
+          type: javascript
+          expression: "%statistic_hours_played% >= 864"
+        not_yet_claimed:
+          type: "!has permission"
+          permission: 'playtime.alcanzado.864h'
+    display_name: '&e&lNIVEL &8| &f35 &7¡Reclámalo!'
+    lore:
+    - ''
+    - '&eDescripción:'
+    - '&8| &7¡Felicidades! Has logrado alcanzar un'
+    - '&8| &7nuevo nivel en tu progreso. Continúa'
+    - '&8| &7conectado para acumular más horas.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c35&8]'
+    - ' &8▪ &7Dinero: &e+675,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+105 🧪'
+    - ''
+    - '&e◀ Clic-Izquierdo &8| &7Reclamar Recompensa'
+    click_commands:
+    - '[sound] UI_TOAST_CHALLENGE_COMPLETE'
+    - '[console] eco give %player_name% 675000'
+    - '[console] exp give %player_name% 105l'
+    - '[console] lp user %player_name% meta setsuffix "&8[&c35&8] "'
+    - '[console] lp user %player_name% permission set playtime.alcanzado.864h'
+    - '[console] attribute %player_name% minecraft:generic.max_health base set 50'
+    - '[broadcast] &6&lSERVIDOR &8▪ &e%player_name% &fConsiguió el nivel &d#35'
+    - '[console] title %player_name% title {"text":"Felicidades","bold":true,"italic":true,"color":"green"}'
+    - '[console] title %player_name% subtitle ["",{"text":"Nivel "},{"text":"#35","color":"light_purple"},{"text":" Desbloqueado "},{"text":"\u2714","color":"green"}]'
+    - '[message] '
+    - '[message] &r &8▪ &7Nivel: &8[&c35&8]'
+    - '[message] &r &8▪ &7Dinero: &e+675,000 &6⛁'
+    - '[message] &r &8▪ &7Corazón: &c+1 ❤'
+    - '[message] &r &8▪ &7Experiencia: &d+105 🧪'
+    - '[message] '
+    - '[close]'
+
+# ////////////////////////////// #
+#             Nivel 36           #
+# ////////////////////////////// #
+
+  NIVEL_36_NO:
+    material: RED_STAINED_GLASS_PANE
+    slot: 19
+    amount: 36
+    priority: 3
+    display_name: '&c&lNIVEL &8| &f36 &7¡Adquiérelo!'
+    lore:
+    - ''
+    - '&cDescripción:'
+    - '&8| &7Mientras acumules un mayor número'
+    - '&8| &7de horas, tendrás la oportunidad de'
+    - '&8| &7conseguir recompensas adicionales.'
+    - ''
+    - '&cRequerimiento:'
+    - ' &8▪ &f912 Horas jugadas ⌛'
+    - ''
+    - '&cRecompensas:'
+    - ' &8▪ &7Nivel: &8[&c36&8]'
+    - ' &8▪ &7Dinero: &e+700,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+108 🧪'
+    click_commands:
+    - '[sound] ENTITY_VILLAGER_NO'
+    - '[close]'
+    - '[openguimenu] playtime2<delay=20>'
+    - '[message] &6&lSERVIDOR &8▪ &fAcumula más horas para desbloquear este nivel.'
+  NIVEL_36_RECLAMADO:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 19
+    amount: 36
+    priority: 2
+    view_requirement:
+      requirements:
+        already_claimed:
+          type: "has permission"
+          permission: 'playtime.alcanzado.912h'
+    display_name: '&a&lNIVEL &8| &f36 &7¡Desbloqueado!'
+    lore:
+    - ''
+    - '&aDescripción:'
+    - '&7Actualmente has logrado desbloquear'
+    - '&7este nivel. Permanece conectado para'
+    - '&7continuar desbloqueando más niveles.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c36&8]'
+    - ' &8▪ &7Dinero: &e+700,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+108 🧪'
+    click_commands:
+    - '[refresh]'
+  NIVEL_36_RECLAMAR:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 19
+    amount: 36
+    priority: 1
+    view_requirement:
+      requirements:
+        level:
+          type: javascript
+          expression: "%statistic_hours_played% >= 912"
+        not_yet_claimed:
+          type: "!has permission"
+          permission: 'playtime.alcanzado.912h'
+    display_name: '&e&lNIVEL &8| &f36 &7¡Reclámalo!'
+    lore:
+    - ''
+    - '&eDescripción:'
+    - '&8| &7¡Felicidades! Has logrado alcanzar un'
+    - '&8| &7nuevo nivel en tu progreso. Continúa'
+    - '&8| &7conectado para acumular más horas.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c36&8]'
+    - ' &8▪ &7Dinero: &e+700,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+108 🧪'
+    - ''
+    - '&e◀ Clic-Izquierdo &8| &7Reclamar Recompensa'
+    click_commands:
+    - '[sound] UI_TOAST_CHALLENGE_COMPLETE'
+    - '[console] eco give %player_name% 700000'
+    - '[console] exp give %player_name% 108l'
+    - '[console] lp user %player_name% meta setsuffix "&8[&c36&8] "'
+    - '[console] lp user %player_name% permission set playtime.alcanzado.912h'
+    - '[broadcast] &6&lSERVIDOR &8▪ &e%player_name% &fConsiguió el nivel &d#36'
+    - '[console] title %player_name% title {"text":"Felicidades","bold":true,"italic":true,"color":"green"}'
+    - '[console] title %player_name% subtitle ["",{"text":"Nivel "},{"text":"#36","color":"light_purple"},{"text":" Desbloqueado "},{"text":"\u2714","color":"green"}]'
+    - '[message] '
+    - '[message] &r &8▪ &7Nivel: &8[&c36&8]'
+    - '[message] &r &8▪ &7Dinero: &e+700,000 &6⛁'
+    - '[message] &r &8▪ &7Experiencia: &d+108 🧪'
+    - '[message] '
+    - '[close]'
+
+# ////////////////////////////// #
+#             Nivel 37           #
+# ////////////////////////////// #
+
+  NIVEL_37_NO:
+    material: RED_STAINED_GLASS_PANE
+    slot: 20
+    amount: 37
+    priority: 3
+    display_name: '&c&lNIVEL &8| &f37 &7¡Adquiérelo!'
+    lore:
+    - ''
+    - '&cDescripción:'
+    - '&8| &7Mientras acumules un mayor número'
+    - '&8| &7de horas, tendrás la oportunidad de'
+    - '&8| &7conseguir recompensas adicionales.'
+    - ''
+    - '&cRequerimiento:'
+    - ' &8▪ &f960 Horas jugadas ⌛'
+    - ''
+    - '&cRecompensas:'
+    - ' &8▪ &7Nivel: &8[&c37&8]'
+    - ' &8▪ &7Dinero: &e+725,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+111 🧪'
+    click_commands:
+    - '[sound] ENTITY_VILLAGER_NO'
+    - '[close]'
+    - '[openguimenu] playtime2<delay=20>'
+    - '[message] &6&lSERVIDOR &8▪ &fAcumula más horas para desbloquear este nivel.'
+  NIVEL_37_RECLAMADO:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 20
+    amount: 37
+    priority: 2
+    view_requirement:
+      requirements:
+        already_claimed:
+          type: "has permission"
+          permission: 'playtime.alcanzado.960h'
+    display_name: '&a&lNIVEL &8| &f37 &7¡Desbloqueado!'
+    lore:
+    - ''
+    - '&aDescripción:'
+    - '&7Actualmente has logrado desbloquear'
+    - '&7este nivel. Permanece conectado para'
+    - '&7continuar desbloqueando más niveles.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c37&8]'
+    - ' &8▪ &7Dinero: &e+725,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+111 🧪'
+    click_commands:
+    - '[refresh]'
+  NIVEL_37_RECLAMAR:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 20
+    amount: 37
+    priority: 1
+    view_requirement:
+      requirements:
+        level:
+          type: javascript
+          expression: "%statistic_hours_played% >= 960"
+        not_yet_claimed:
+          type: "!has permission"
+          permission: 'playtime.alcanzado.960h'
+    display_name: '&e&lNIVEL &8| &f37 &7¡Reclámalo!'
+    lore:
+    - ''
+    - '&eDescripción:'
+    - '&8| &7¡Felicidades! Has logrado alcanzar un'
+    - '&8| &7nuevo nivel en tu progreso. Continúa'
+    - '&8| &7conectado para acumular más horas.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c37&8]'
+    - ' &8▪ &7Dinero: &e+725,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+111 🧪'
+    - ''
+    - '&e◀ Clic-Izquierdo &8| &7Reclamar Recompensa'
+    click_commands:
+    - '[sound] UI_TOAST_CHALLENGE_COMPLETE'
+    - '[console] eco give %player_name% 725000'
+    - '[console] exp give %player_name% 111l'
+    - '[console] lp user %player_name% meta setsuffix "&8[&c37&8] "'
+    - '[console] lp user %player_name% permission set playtime.alcanzado.960h'
+    - '[console] attribute %player_name% minecraft:generic.max_health base set 52'
+    - '[broadcast] &6&lSERVIDOR &8▪ &e%player_name% &fConsiguió el nivel &d#37'
+    - '[console] title %player_name% title {"text":"Felicidades","bold":true,"italic":true,"color":"green"}'
+    - '[console] title %player_name% subtitle ["",{"text":"Nivel "},{"text":"#37","color":"light_purple"},{"text":" Desbloqueado "},{"text":"\u2714","color":"green"}]'
+    - '[message] '
+    - '[message] &r &8▪ &7Nivel: &8[&c37&8]'
+    - '[message] &r &8▪ &7Dinero: &e+725,000 &6⛁'
+    - '[message] &r &8▪ &7Corazón: &c+1 ❤'
+    - '[message] &r &8▪ &7Experiencia: &d+111 🧪'
+    - '[message] '
+    - '[close]'
+
+# ////////////////////////////// #
+#             Nivel 38           #
+# ////////////////////////////// #
+
+  NIVEL_38_NO:
+    material: RED_STAINED_GLASS_PANE
+    slot: 21
+    amount: 38
+    priority: 3
+    display_name: '&c&lNIVEL &8| &f38 &7¡Adquiérelo!'
+    lore:
+    - ''
+    - '&cDescripción:'
+    - '&8| &7Mientras acumules un mayor número'
+    - '&8| &7de horas, tendrás la oportunidad de'
+    - '&8| &7conseguir recompensas adicionales.'
+    - ''
+    - '&cRequerimiento:'
+    - ' &8▪ &f1008 Horas jugadas ⌛'
+    - ''
+    - '&cRecompensas:'
+    - ' &8▪ &7Nivel: &8[&c38&8]'
+    - ' &8▪ &7Dinero: &e+750,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+114 🧪'
+    click_commands:
+    - '[sound] ENTITY_VILLAGER_NO'
+    - '[close]'
+    - '[openguimenu] playtime2<delay=20>'
+    - '[message] &6&lSERVIDOR &8▪ &fAcumula más horas para desbloquear este nivel.'
+  NIVEL_38_RECLAMADO:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 21
+    amount: 38
+    priority: 2
+    view_requirement:
+      requirements:
+        already_claimed:
+          type: "has permission"
+          permission: 'playtime.alcanzado.1008h'
+    display_name: '&a&lNIVEL &8| &f38 &7¡Desbloqueado!'
+    lore:
+    - ''
+    - '&aDescripción:'
+    - '&7Actualmente has logrado desbloquear'
+    - '&7este nivel. Permanece conectado para'
+    - '&7continuar desbloqueando más niveles.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c38&8]'
+    - ' &8▪ &7Dinero: &e+750,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+114 🧪'
+    click_commands:
+    - '[refresh]'
+  NIVEL_38_RECLAMAR:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 21
+    amount: 38
+    priority: 1
+    view_requirement:
+      requirements:
+        level:
+          type: javascript
+          expression: "%statistic_hours_played% >= 1008"
+        not_yet_claimed:
+          type: "!has permission"
+          permission: 'playtime.alcanzado.1008h'
+    display_name: '&e&lNIVEL &8| &f38 &7¡Reclámalo!'
+    lore:
+    - ''
+    - '&eDescripción:'
+    - '&8| &7¡Felicidades! Has logrado alcanzar un'
+    - '&8| &7nuevo nivel en tu progreso. Continúa'
+    - '&8| &7conectado para acumular más horas.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c38&8]'
+    - ' &8▪ &7Dinero: &e+750,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+114 🧪'
+    - ''
+    - '&e◀ Clic-Izquierdo &8| &7Reclamar Recompensa'
+    click_commands:
+    - '[sound] UI_TOAST_CHALLENGE_COMPLETE'
+    - '[console] eco give %player_name% 750000'
+    - '[console] exp give %player_name% 114l'
+    - '[console] lp user %player_name% meta setsuffix "&8[&c38&8] "'
+    - '[console] lp user %player_name% permission set playtime.alcanzado.1008h'
+    - '[broadcast] &6&lSERVIDOR &8▪ &e%player_name% &fConsiguió el nivel &d#38'
+    - '[console] title %player_name% title {"text":"Felicidades","bold":true,"italic":true,"color":"green"}'
+    - '[console] title %player_name% subtitle ["",{"text":"Nivel "},{"text":"#38","color":"light_purple"},{"text":" Desbloqueado "},{"text":"\u2714","color":"green"}]'
+    - '[message] '
+    - '[message] &r &8▪ &7Nivel: &8[&c38&8]'
+    - '[message] &r &8▪ &7Dinero: &e+750,000 &6⛁'
+    - '[message] &r &8▪ &7Experiencia: &d+114 🧪'
+    - '[message] '
+    - '[close]'
+
+# ////////////////////////////// #
+#             Nivel 39           #
+# ////////////////////////////// #
+
+  NIVEL_39_NO:
+    material: RED_STAINED_GLASS_PANE
+    slot: 22
+    amount: 39
+    priority: 3
+    display_name: '&c&lNIVEL &8| &f39 &7¡Adquiérelo!'
+    lore:
+    - ''
+    - '&cDescripción:'
+    - '&8| &7Mientras acumules un mayor número'
+    - '&8| &7de horas, tendrás la oportunidad de'
+    - '&8| &7conseguir recompensas adicionales.'
+    - ''
+    - '&cRequerimiento:'
+    - ' &8▪ &f1056 Horas jugadas ⌛'
+    - ''
+    - '&cRecompensas:'
+    - ' &8▪ &7Nivel: &8[&c39&8]'
+    - ' &8▪ &7Dinero: &e+775,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+117 🧪'
+    click_commands:
+    - '[sound] ENTITY_VILLAGER_NO'
+    - '[close]'
+    - '[openguimenu] playtime2<delay=20>'
+    - '[message] &6&lSERVIDOR &8▪ &fAcumula más horas para desbloquear este nivel.'
+  NIVEL_39_RECLAMADO:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 22
+    amount: 39
+    priority: 2
+    view_requirement:
+      requirements:
+        already_claimed:
+          type: "has permission"
+          permission: 'playtime.alcanzado.1056h'
+    display_name: '&a&lNIVEL &8| &f39 &7¡Desbloqueado!'
+    lore:
+    - ''
+    - '&aDescripción:'
+    - '&7Actualmente has logrado desbloquear'
+    - '&7este nivel. Permanece conectado para'
+    - '&7continuar desbloqueando más niveles.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c39&8]'
+    - ' &8▪ &7Dinero: &e+775,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+117 🧪'
+    click_commands:
+    - '[refresh]'
+  NIVEL_39_RECLAMAR:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 22
+    amount: 39
+    priority: 1
+    view_requirement:
+      requirements:
+        level:
+          type: javascript
+          expression: "%statistic_hours_played% >= 1056"
+        not_yet_claimed:
+          type: "!has permission"
+          permission: 'playtime.alcanzado.1056h'
+    display_name: '&e&lNIVEL &8| &f39 &7¡Reclámalo!'
+    lore:
+    - ''
+    - '&eDescripción:'
+    - '&8| &7¡Felicidades! Has logrado alcanzar un'
+    - '&8| &7nuevo nivel en tu progreso. Continúa'
+    - '&8| &7conectado para acumular más horas.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c39&8]'
+    - ' &8▪ &7Dinero: &e+775,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+117 🧪'
+    - ''
+    - '&e◀ Clic-Izquierdo &8| &7Reclamar Recompensa'
+    click_commands:
+    - '[sound] UI_TOAST_CHALLENGE_COMPLETE'
+    - '[console] eco give %player_name% 775000'
+    - '[console] exp give %player_name% 117l'
+    - '[console] lp user %player_name% meta setsuffix "&8[&c39&8] "'
+    - '[console] lp user %player_name% permission set playtime.alcanzado.1056h'
+    - '[console] attribute %player_name% minecraft:generic.max_health base set 54'
+    - '[broadcast] &6&lSERVIDOR &8▪ &e%player_name% &fConsiguió el nivel &d#39'
+    - '[console] title %player_name% title {"text":"Felicidades","bold":true,"italic":true,"color":"green"}'
+    - '[console] title %player_name% subtitle ["",{"text":"Nivel "},{"text":"#39","color":"light_purple"},{"text":" Desbloqueado "},{"text":"\u2714","color":"green"}]'
+    - '[message] '
+    - '[message] &r &8▪ &7Nivel: &8[&c39&8]'
+    - '[message] &r &8▪ &7Dinero: &e+775,000 &6⛁'
+    - '[message] &r &8▪ &7Corazón: &c+1 ❤'
+    - '[message] &r &8▪ &7Experiencia: &d+117 🧪'
+    - '[message] '
+    - '[close]'
+
+# ////////////////////////////// #
+#             Nivel 40           #
+# ////////////////////////////// #
+
+  NIVEL_40_NO:
+    material: RED_STAINED_GLASS_PANE
+    slot: 23
+    amount: 40
+    priority: 3
+    display_name: '&c&lNIVEL &8| &f40 &7¡Adquiérelo!'
+    lore:
+    - ''
+    - '&cDescripción:'
+    - '&8| &7Mientras acumules un mayor número'
+    - '&8| &7de horas, tendrás la oportunidad de'
+    - '&8| &7conseguir recompensas adicionales.'
+    - ''
+    - '&cRequerimiento:'
+    - ' &8▪ &f1104 Horas jugadas ⌛'
+    - ''
+    - '&cRecompensas:'
+    - ' &8▪ &7Nivel: &8[&c40&8]'
+    - ' &8▪ &7Dinero: &e+800,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+120 🧪'
+    click_commands:
+    - '[sound] ENTITY_VILLAGER_NO'
+    - '[close]'
+    - '[openguimenu] playtime2<delay=20>'
+    - '[message] &6&lSERVIDOR &8▪ &fAcumula más horas para desbloquear este nivel.'
+  NIVEL_40_RECLAMADO:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 23
+    amount: 40
+    priority: 2
+    view_requirement:
+      requirements:
+        already_claimed:
+          type: "has permission"
+          permission: 'playtime.alcanzado.1104h'
+    display_name: '&a&lNIVEL &8| &f40 &7¡Desbloqueado!'
+    lore:
+    - ''
+    - '&aDescripción:'
+    - '&7Actualmente has logrado desbloquear'
+    - '&7este nivel. Permanece conectado para'
+    - '&7continuar desbloqueando más niveles.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c40&8]'
+    - ' &8▪ &7Dinero: &e+800,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+120 🧪'
+    click_commands:
+    - '[refresh]'
+  NIVEL_40_RECLAMAR:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 23
+    amount: 40
+    priority: 1
+    view_requirement:
+      requirements:
+        level:
+          type: javascript
+          expression: "%statistic_hours_played% >= 1104"
+        not_yet_claimed:
+          type: "!has permission"
+          permission: 'playtime.alcanzado.1104h'
+    display_name: '&e&lNIVEL &8| &f40 &7¡Reclámalo!'
+    lore:
+    - ''
+    - '&eDescripción:'
+    - '&8| &7¡Felicidades! Has logrado alcanzar un'
+    - '&8| &7nuevo nivel en tu progreso. Continúa'
+    - '&8| &7conectado para acumular más horas.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c40&8]'
+    - ' &8▪ &7Dinero: &e+800,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+120 🧪'
+    - ''
+    - '&e◀ Clic-Izquierdo &8| &7Reclamar Recompensa'
+    click_commands:
+    - '[sound] UI_TOAST_CHALLENGE_COMPLETE'
+    - '[console] eco give %player_name% 800000'
+    - '[console] exp give %player_name% 120l'
+    - '[console] lp user %player_name% meta setsuffix "&8[&c40&8] "'
+    - '[console] lp user %player_name% permission set playtime.alcanzado.1104h'
+    - '[broadcast] &6&lSERVIDOR &8▪ &e%player_name% &fConsiguió el nivel &d#40'
+    - '[console] title %player_name% title {"text":"Felicidades","bold":true,"italic":true,"color":"green"}'
+    - '[console] title %player_name% subtitle ["",{"text":"Nivel "},{"text":"#40","color":"light_purple"},{"text":" Desbloqueado "},{"text":"\u2714","color":"green"}]'
+    - '[message] '
+    - '[message] &r &8▪ &7Nivel: &8[&c40&8]'
+    - '[message] &r &8▪ &7Dinero: &e+800,000 &6⛁'
+    - '[message] &r &8▪ &7Experiencia: &d+120 🧪'
+    - '[message] '
+    - '[close]'
+
+# ////////////////////////////// #
+#             Nivel 41           #
+# ////////////////////////////// #
+
+  NIVEL_41_NO:
+    material: RED_STAINED_GLASS_PANE
+    slot: 24
+    amount: 41
+    priority: 3
+    display_name: '&c&lNIVEL &8| &f41 &7¡Adquiérelo!'
+    lore:
+    - ''
+    - '&cDescripción:'
+    - '&8| &7Mientras acumules un mayor número'
+    - '&8| &7de horas, tendrás la oportunidad de'
+    - '&8| &7conseguir recompensas adicionales.'
+    - ''
+    - '&cRequerimiento:'
+    - ' &8▪ &f1152 Horas jugadas ⌛'
+    - ''
+    - '&cRecompensas:'
+    - ' &8▪ &7Nivel: &8[&c41&8]'
+    - ' &8▪ &7Dinero: &e+825,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+123 🧪'
+    click_commands:
+    - '[sound] ENTITY_VILLAGER_NO'
+    - '[close]'
+    - '[openguimenu] playtime2<delay=20>'
+    - '[message] &6&lSERVIDOR &8▪ &fAcumula más horas para desbloquear este nivel.'
+  NIVEL_41_RECLAMADO:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 24
+    amount: 41
+    priority: 2
+    view_requirement:
+      requirements:
+        already_claimed:
+          type: "has permission"
+          permission: 'playtime.alcanzado.1152h'
+    display_name: '&a&lNIVEL &8| &f41 &7¡Desbloqueado!'
+    lore:
+    - ''
+    - '&aDescripción:'
+    - '&7Actualmente has logrado desbloquear'
+    - '&7este nivel. Permanece conectado para'
+    - '&7continuar desbloqueando más niveles.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c41&8]'
+    - ' &8▪ &7Dinero: &e+825,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+123 🧪'
+    click_commands:
+    - '[refresh]'
+  NIVEL_41_RECLAMAR:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 24
+    amount: 41
+    priority: 1
+    view_requirement:
+      requirements:
+        level:
+          type: javascript
+          expression: "%statistic_hours_played% >= 1152"
+        not_yet_claimed:
+          type: "!has permission"
+          permission: 'playtime.alcanzado.1152h'
+    display_name: '&e&lNIVEL &8| &f41 &7¡Reclámalo!'
+    lore:
+    - ''
+    - '&eDescripción:'
+    - '&8| &7¡Felicidades! Has logrado alcanzar un'
+    - '&8| &7nuevo nivel en tu progreso. Continúa'
+    - '&8| &7conectado para acumular más horas.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c41&8]'
+    - ' &8▪ &7Dinero: &e+825,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+123 🧪'
+    - ''
+    - '&e◀ Clic-Izquierdo &8| &7Reclamar Recompensa'
+    click_commands:
+    - '[sound] UI_TOAST_CHALLENGE_COMPLETE'
+    - '[console] eco give %player_name% 825000'
+    - '[console] exp give %player_name% 123l'
+    - '[console] lp user %player_name% meta setsuffix "&8[&c41&8] "'
+    - '[console] lp user %player_name% permission set playtime.alcanzado.1152h'
+    - '[console] attribute %player_name% minecraft:generic.max_health base set 56'
+    - '[broadcast] &6&lSERVIDOR &8▪ &e%player_name% &fConsiguió el nivel &d#41'
+    - '[console] title %player_name% title {"text":"Felicidades","bold":true,"italic":true,"color":"green"}'
+    - '[console] title %player_name% subtitle ["",{"text":"Nivel "},{"text":"#41","color":"light_purple"},{"text":" Desbloqueado "},{"text":"\u2714","color":"green"}]'
+    - '[message] '
+    - '[message] &r &8▪ &7Nivel: &8[&c41&8]'
+    - '[message] &r &8▪ &7Dinero: &e+825,000 &6⛁'
+    - '[message] &r &8▪ &7Corazón: &c+1 ❤'
+    - '[message] &r &8▪ &7Experiencia: &d+123 🧪'
+    - '[message] '
+    - '[close]'
+
+# ////////////////////////////// #
+#             Nivel 42           #
+# ////////////////////////////// #
+
+  NIVEL_42_NO:
+    material: RED_STAINED_GLASS_PANE
+    slot: 25
+    amount: 42
+    priority: 3
+    display_name: '&c&lNIVEL &8| &f42 &7¡Adquiérelo!'
+    lore:
+    - ''
+    - '&cDescripción:'
+    - '&8| &7Mientras acumules un mayor número'
+    - '&8| &7de horas, tendrás la oportunidad de'
+    - '&8| &7conseguir recompensas adicionales.'
+    - ''
+    - '&cRequerimiento:'
+    - ' &8▪ &f1200 Horas jugadas ⌛'
+    - ''
+    - '&cRecompensas:'
+    - ' &8▪ &7Nivel: &8[&c42&8]'
+    - ' &8▪ &7Dinero: &e+850,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+126 🧪'
+    click_commands:
+    - '[sound] ENTITY_VILLAGER_NO'
+    - '[close]'
+    - '[openguimenu] playtime2<delay=20>'
+    - '[message] &6&lSERVIDOR &8▪ &fAcumula más horas para desbloquear este nivel.'
+  NIVEL_42_RECLAMADO:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 25
+    amount: 42
+    priority: 2
+    view_requirement:
+      requirements:
+        already_claimed:
+          type: "has permission"
+          permission: 'playtime.alcanzado.1200h'
+    display_name: '&a&lNIVEL &8| &f42 &7¡Desbloqueado!'
+    lore:
+    - ''
+    - '&aDescripción:'
+    - '&7Actualmente has logrado desbloquear'
+    - '&7este nivel. Permanece conectado para'
+    - '&7continuar desbloqueando más niveles.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c42&8]'
+    - ' &8▪ &7Dinero: &e+850,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+126 🧪'
+    click_commands:
+    - '[refresh]'
+  NIVEL_42_RECLAMAR:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 25
+    amount: 42
+    priority: 1
+    view_requirement:
+      requirements:
+        level:
+          type: javascript
+          expression: "%statistic_hours_played% >= 1200"
+        not_yet_claimed:
+          type: "!has permission"
+          permission: 'playtime.alcanzado.1200h'
+    display_name: '&e&lNIVEL &8| &f42 &7¡Reclámalo!'
+    lore:
+    - ''
+    - '&eDescripción:'
+    - '&8| &7¡Felicidades! Has logrado alcanzar un'
+    - '&8| &7nuevo nivel en tu progreso. Continúa'
+    - '&8| &7conectado para acumular más horas.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c42&8]'
+    - ' &8▪ &7Dinero: &e+850,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+126 🧪'
+    - ''
+    - '&e◀ Clic-Izquierdo &8| &7Reclamar Recompensa'
+    click_commands:
+    - '[sound] UI_TOAST_CHALLENGE_COMPLETE'
+    - '[console] eco give %player_name% 850000'
+    - '[console] exp give %player_name% 126l'
+    - '[console] lp user %player_name% meta setsuffix "&8[&c42&8] "'
+    - '[console] lp user %player_name% permission set playtime.alcanzado.1200h'
+    - '[broadcast] &6&lSERVIDOR &8▪ &e%player_name% &fConsiguió el nivel &d#42'
+    - '[console] title %player_name% title {"text":"Felicidades","bold":true,"italic":true,"color":"green"}'
+    - '[console] title %player_name% subtitle ["",{"text":"Nivel "},{"text":"#42","color":"light_purple"},{"text":" Desbloqueado "},{"text":"\u2714","color":"green"}]'
+    - '[message] '
+    - '[message] &r &8▪ &7Nivel: &8[&c42&8]'
+    - '[message] &r &8▪ &7Dinero: &e+850,000 &6⛁'
+    - '[message] &r &8▪ &7Experiencia: &d+126 🧪'
+    - '[message] '
+    - '[close]'
+
+# ////////////////////////////// #
+#             Nivel 43           #
+# ////////////////////////////// #
+
+  NIVEL_43_NO:
+    material: RED_STAINED_GLASS_PANE
+    slot: 28
+    amount: 43
+    priority: 3
+    display_name: '&c&lNIVEL &8| &f43 &7¡Adquiérelo!'
+    lore:
+    - ''
+    - '&cDescripción:'
+    - '&8| &7Mientras acumules un mayor número'
+    - '&8| &7de horas, tendrás la oportunidad de'
+    - '&8| &7conseguir recompensas adicionales.'
+    - ''
+    - '&cRequerimiento:'
+    - ' &8▪ &f1248 Horas jugadas ⌛'
+    - ''
+    - '&cRecompensas:'
+    - ' &8▪ &7Nivel: &8[&c43&8]'
+    - ' &8▪ &7Dinero: &e+875,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+129 🧪'
+    click_commands:
+    - '[sound] ENTITY_VILLAGER_NO'
+    - '[close]'
+    - '[openguimenu] playtime2<delay=20>'
+    - '[message] &6&lSERVIDOR &8▪ &fAcumula más horas para desbloquear este nivel.'
+  NIVEL_43_RECLAMADO:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 28
+    amount: 43
+    priority: 2
+    view_requirement:
+      requirements:
+        already_claimed:
+          type: "has permission"
+          permission: 'playtime.alcanzado.1248h'
+    display_name: '&a&lNIVEL &8| &f43 &7¡Desbloqueado!'
+    lore:
+    - ''
+    - '&aDescripción:'
+    - '&7Actualmente has logrado desbloquear'
+    - '&7este nivel. Permanece conectado para'
+    - '&7continuar desbloqueando más niveles.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c43&8]'
+    - ' &8▪ &7Dinero: &e+875,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+129 🧪'
+    click_commands:
+    - '[refresh]'
+  NIVEL_43_RECLAMAR:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 28
+    amount: 43
+    priority: 1
+    view_requirement:
+      requirements:
+        level:
+          type: javascript
+          expression: "%statistic_hours_played% >= 1248"
+        not_yet_claimed:
+          type: "!has permission"
+          permission: 'playtime.alcanzado.1248h'
+    display_name: '&e&lNIVEL &8| &f43 &7¡Reclámalo!'
+    lore:
+    - ''
+    - '&eDescripción:'
+    - '&8| &7¡Felicidades! Has logrado alcanzar un'
+    - '&8| &7nuevo nivel en tu progreso. Continúa'
+    - '&8| &7conectado para acumular más horas.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c43&8]'
+    - ' &8▪ &7Dinero: &e+875,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+129 🧪'
+    - ''
+    - '&e◀ Clic-Izquierdo &8| &7Reclamar Recompensa'
+    click_commands:
+    - '[sound] UI_TOAST_CHALLENGE_COMPLETE'
+    - '[console] eco give %player_name% 875000'
+    - '[console] exp give %player_name% 129l'
+    - '[console] lp user %player_name% meta setsuffix "&8[&c43&8] "'
+    - '[console] lp user %player_name% permission set playtime.alcanzado.1248h'
+    - '[console] attribute %player_name% minecraft:generic.max_health base set 58'
+    - '[broadcast] &6&lSERVIDOR &8▪ &e%player_name% &fConsiguió el nivel &d#43'
+    - '[console] title %player_name% title {"text":"Felicidades","bold":true,"italic":true,"color":"green"}'
+    - '[console] title %player_name% subtitle ["",{"text":"Nivel "},{"text":"#43","color":"light_purple"},{"text":" Desbloqueado "},{"text":"\u2714","color":"green"}]'
+    - '[message] '
+    - '[message] &r &8▪ &7Nivel: &8[&c43&8]'
+    - '[message] &r &8▪ &7Dinero: &e+875,000 &6⛁'
+    - '[message] &r &8▪ &7Corazón: &c+1 ❤'
+    - '[message] &r &8▪ &7Experiencia: &d+129 🧪'
+    - '[message] '
+    - '[close]'
+
+# ////////////////////////////// #
+#             Nivel 44           #
+# ////////////////////////////// #
+
+  NIVEL_44_NO:
+    material: RED_STAINED_GLASS_PANE
+    slot: 29
+    amount: 44
+    priority: 3
+    display_name: '&c&lNIVEL &8| &f44 &7¡Adquiérelo!'
+    lore:
+    - ''
+    - '&cDescripción:'
+    - '&8| &7Mientras acumules un mayor número'
+    - '&8| &7de horas, tendrás la oportunidad de'
+    - '&8| &7conseguir recompensas adicionales.'
+    - ''
+    - '&cRequerimiento:'
+    - ' &8▪ &f1296 Horas jugadas ⌛'
+    - ''
+    - '&cRecompensas:'
+    - ' &8▪ &7Nivel: &8[&c44&8]'
+    - ' &8▪ &7Dinero: &e+900,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+132 🧪'
+    click_commands:
+    - '[sound] ENTITY_VILLAGER_NO'
+    - '[close]'
+    - '[openguimenu] playtime2<delay=20>'
+    - '[message] &6&lSERVIDOR &8▪ &fAcumula más horas para desbloquear este nivel.'
+  NIVEL_44_RECLAMADO:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 29
+    amount: 44
+    priority: 2
+    view_requirement:
+      requirements:
+        already_claimed:
+          type: "has permission"
+          permission: 'playtime.alcanzado.1296h'
+    display_name: '&a&lNIVEL &8| &f44 &7¡Desbloqueado!'
+    lore:
+    - ''
+    - '&aDescripción:'
+    - '&7Actualmente has logrado desbloquear'
+    - '&7este nivel. Permanece conectado para'
+    - '&7continuar desbloqueando más niveles.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c44&8]'
+    - ' &8▪ &7Dinero: &e+900,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+132 🧪'
+    click_commands:
+    - '[refresh]'
+  NIVEL_44_RECLAMAR:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 29
+    amount: 44
+    priority: 1
+    view_requirement:
+      requirements:
+        level:
+          type: javascript
+          expression: "%statistic_hours_played% >= 1296"
+        not_yet_claimed:
+          type: "!has permission"
+          permission: 'playtime.alcanzado.1296h'
+    display_name: '&e&lNIVEL &8| &f44 &7¡Reclámalo!'
+    lore:
+    - ''
+    - '&eDescripción:'
+    - '&8| &7¡Felicidades! Has logrado alcanzar un'
+    - '&8| &7nuevo nivel en tu progreso. Continúa'
+    - '&8| &7conectado para acumular más horas.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c44&8]'
+    - ' &8▪ &7Dinero: &e+900,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+132 🧪'
+    - ''
+    - '&e◀ Clic-Izquierdo &8| &7Reclamar Recompensa'
+    click_commands:
+    - '[sound] UI_TOAST_CHALLENGE_COMPLETE'
+    - '[console] eco give %player_name% 900000'
+    - '[console] exp give %player_name% 132l'
+    - '[console] lp user %player_name% meta setsuffix "&8[&c44&8] "'
+    - '[console] lp user %player_name% permission set playtime.alcanzado.1296h'
+    - '[broadcast] &6&lSERVIDOR &8▪ &e%player_name% &fConsiguió el nivel &d#44'
+    - '[console] title %player_name% title {"text":"Felicidades","bold":true,"italic":true,"color":"green"}'
+    - '[console] title %player_name% subtitle ["",{"text":"Nivel "},{"text":"#44","color":"light_purple"},{"text":" Desbloqueado "},{"text":"\u2714","color":"green"}]'
+    - '[message] '
+    - '[message] &r &8▪ &7Nivel: &8[&c44&8]'
+    - '[message] &r &8▪ &7Dinero: &e+900,000 &6⛁'
+    - '[message] &r &8▪ &7Experiencia: &d+132 🧪'
+    - '[message] '
+    - '[close]'
+
+# ////////////////////////////// #
+#             Nivel 45           #
+# ////////////////////////////// #
+
+  NIVEL_45_NO:
+    material: RED_STAINED_GLASS_PANE
+    slot: 30
+    amount: 45
+    priority: 3
+    display_name: '&c&lNIVEL &8| &f45 &7¡Adquiérelo!'
+    lore:
+    - ''
+    - '&cDescripción:'
+    - '&8| &7Mientras acumules un mayor número'
+    - '&8| &7de horas, tendrás la oportunidad de'
+    - '&8| &7conseguir recompensas adicionales.'
+    - ''
+    - '&cRequerimiento:'
+    - ' &8▪ &f1344 Horas jugadas ⌛'
+    - ''
+    - '&cRecompensas:'
+    - ' &8▪ &7Nivel: &8[&c45&8]'
+    - ' &8▪ &7Dinero: &e+925,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+135 🧪'
+    click_commands:
+    - '[sound] ENTITY_VILLAGER_NO'
+    - '[close]'
+    - '[openguimenu] playtime2<delay=20>'
+    - '[message] &6&lSERVIDOR &8▪ &fAcumula más horas para desbloquear este nivel.'
+  NIVEL_45_RECLAMADO:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 30
+    amount: 45
+    priority: 2
+    view_requirement:
+      requirements:
+        already_claimed:
+          type: "has permission"
+          permission: 'playtime.alcanzado.1344h'
+    display_name: '&a&lNIVEL &8| &f45 &7¡Desbloqueado!'
+    lore:
+    - ''
+    - '&aDescripción:'
+    - '&7Actualmente has logrado desbloquear'
+    - '&7este nivel. Permanece conectado para'
+    - '&7continuar desbloqueando más niveles.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c45&8]'
+    - ' &8▪ &7Dinero: &e+925,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+135 🧪'
+    click_commands:
+    - '[refresh]'
+  NIVEL_45_RECLAMAR:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 30
+    amount: 45
+    priority: 1
+    view_requirement:
+      requirements:
+        level:
+          type: javascript
+          expression: "%statistic_hours_played% >= 1344"
+        not_yet_claimed:
+          type: "!has permission"
+          permission: 'playtime.alcanzado.1344h'
+    display_name: '&e&lNIVEL &8| &f45 &7¡Reclámalo!'
+    lore:
+    - ''
+    - '&eDescripción:'
+    - '&8| &7¡Felicidades! Has logrado alcanzar un'
+    - '&8| &7nuevo nivel en tu progreso. Continúa'
+    - '&8| &7conectado para acumular más horas.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c45&8]'
+    - ' &8▪ &7Dinero: &e+925,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+135 🧪'
+    - ''
+    - '&e◀ Clic-Izquierdo &8| &7Reclamar Recompensa'
+    click_commands:
+    - '[sound] UI_TOAST_CHALLENGE_COMPLETE'
+    - '[console] eco give %player_name% 925000'
+    - '[console] exp give %player_name% 135l'
+    - '[console] lp user %player_name% meta setsuffix "&8[&c45&8] "'
+    - '[console] lp user %player_name% permission set playtime.alcanzado.1344h'
+    - '[console] attribute %player_name% minecraft:generic.max_health base set 60'
+    - '[broadcast] &6&lSERVIDOR &8▪ &e%player_name% &fConsiguió el nivel &d#45'
+    - '[console] title %player_name% title {"text":"Felicidades","bold":true,"italic":true,"color":"green"}'
+    - '[console] title %player_name% subtitle ["",{"text":"Nivel "},{"text":"#45","color":"light_purple"},{"text":" Desbloqueado "},{"text":"\u2714","color":"green"}]'
+    - '[message] '
+    - '[message] &r &8▪ &7Nivel: &8[&c45&8]'
+    - '[message] &r &8▪ &7Dinero: &e+925,000 &6⛁'
+    - '[message] &r &8▪ &7Corazón: &c+1 ❤'
+    - '[message] &r &8▪ &7Experiencia: &d+135 🧪'
+    - '[message] '
+    - '[close]'
+
+# ////////////////////////////// #
+#             Nivel 46           #
+# ////////////////////////////// #
+
+  NIVEL_46_NO:
+    material: RED_STAINED_GLASS_PANE
+    slot: 31
+    amount: 46
+    priority: 3
+    display_name: '&c&lNIVEL &8| &f46 &7¡Adquiérelo!'
+    lore:
+    - ''
+    - '&cDescripción:'
+    - '&8| &7Mientras acumules un mayor número'
+    - '&8| &7de horas, tendrás la oportunidad de'
+    - '&8| &7conseguir recompensas adicionales.'
+    - ''
+    - '&cRequerimiento:'
+    - ' &8▪ &f1392 Horas jugadas ⌛'
+    - ''
+    - '&cRecompensas:'
+    - ' &8▪ &7Nivel: &8[&c46&8]'
+    - ' &8▪ &7Dinero: &e+950,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+138 🧪'
+    click_commands:
+    - '[sound] ENTITY_VILLAGER_NO'
+    - '[close]'
+    - '[openguimenu] playtime2<delay=20>'
+    - '[message] &6&lSERVIDOR &8▪ &fAcumula más horas para desbloquear este nivel.'
+  NIVEL_46_RECLAMADO:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 31
+    amount: 46
+    priority: 2
+    view_requirement:
+      requirements:
+        already_claimed:
+          type: "has permission"
+          permission: 'playtime.alcanzado.1392h'
+    display_name: '&a&lNIVEL &8| &f46 &7¡Desbloqueado!'
+    lore:
+    - ''
+    - '&aDescripción:'
+    - '&7Actualmente has logrado desbloquear'
+    - '&7este nivel. Permanece conectado para'
+    - '&7continuar desbloqueando más niveles.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c46&8]'
+    - ' &8▪ &7Dinero: &e+950,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+138 🧪'
+    click_commands:
+    - '[refresh]'
+  NIVEL_46_RECLAMAR:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 31
+    amount: 46
+    priority: 1
+    view_requirement:
+      requirements:
+        level:
+          type: javascript
+          expression: "%statistic_hours_played% >= 1392"
+        not_yet_claimed:
+          type: "!has permission"
+          permission: 'playtime.alcanzado.1392h'
+    display_name: '&e&lNIVEL &8| &f46 &7¡Reclámalo!'
+    lore:
+    - ''
+    - '&eDescripción:'
+    - '&8| &7¡Felicidades! Has logrado alcanzar un'
+    - '&8| &7nuevo nivel en tu progreso. Continúa'
+    - '&8| &7conectado para acumular más horas.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c46&8]'
+    - ' &8▪ &7Dinero: &e+950,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+138 🧪'
+    - ''
+    - '&e◀ Clic-Izquierdo &8| &7Reclamar Recompensa'
+    click_commands:
+    - '[sound] UI_TOAST_CHALLENGE_COMPLETE'
+    - '[console] eco give %player_name% 950000'
+    - '[console] exp give %player_name% 138l'
+    - '[console] lp user %player_name% meta setsuffix "&8[&c46&8] "'
+    - '[console] lp user %player_name% permission set playtime.alcanzado.1392h'
+    - '[broadcast] &6&lSERVIDOR &8▪ &e%player_name% &fConsiguió el nivel &d#46'
+    - '[console] title %player_name% title {"text":"Felicidades","bold":true,"italic":true,"color":"green"}'
+    - '[console] title %player_name% subtitle ["",{"text":"Nivel "},{"text":"#46","color":"light_purple"},{"text":" Desbloqueado "},{"text":"\u2714","color":"green"}]'
+    - '[message] '
+    - '[message] &r &8▪ &7Nivel: &8[&c46&8]'
+    - '[message] &r &8▪ &7Dinero: &e+950,000 &6⛁'
+    - '[message] &r &8▪ &7Experiencia: &d+138 🧪'
+    - '[message] '
+    - '[close]'
+
+# ////////////////////////////// #
+#             Nivel 47           #
+# ////////////////////////////// #
+
+  NIVEL_47_NO:
+    material: RED_STAINED_GLASS_PANE
+    slot: 32
+    amount: 47
+    priority: 3
+    display_name: '&c&lNIVEL &8| &f47 &7¡Adquiérelo!'
+    lore:
+    - ''
+    - '&cDescripción:'
+    - '&8| &7Mientras acumules un mayor número'
+    - '&8| &7de horas, tendrás la oportunidad de'
+    - '&8| &7conseguir recompensas adicionales.'
+    - ''
+    - '&cRequerimiento:'
+    - ' &8▪ &f1440 Horas jugadas ⌛'
+    - ''
+    - '&cRecompensas:'
+    - ' &8▪ &7Nivel: &8[&c47&8]'
+    - ' &8▪ &7Dinero: &e+975,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+141 🧪'
+    click_commands:
+    - '[sound] ENTITY_VILLAGER_NO'
+    - '[close]'
+    - '[openguimenu] playtime2<delay=20>'
+    - '[message] &6&lSERVIDOR &8▪ &fAcumula más horas para desbloquear este nivel.'
+  NIVEL_47_RECLAMADO:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 32
+    amount: 47
+    priority: 2
+    view_requirement:
+      requirements:
+        already_claimed:
+          type: "has permission"
+          permission: 'playtime.alcanzado.1440h'
+    display_name: '&a&lNIVEL &8| &f47 &7¡Desbloqueado!'
+    lore:
+    - ''
+    - '&aDescripción:'
+    - '&7Actualmente has logrado desbloquear'
+    - '&7este nivel. Permanece conectado para'
+    - '&7continuar desbloqueando más niveles.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c47&8]'
+    - ' &8▪ &7Dinero: &e+975,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+141 🧪'
+    click_commands:
+    - '[refresh]'
+  NIVEL_47_RECLAMAR:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 32
+    amount: 47
+    priority: 1
+    view_requirement:
+      requirements:
+        level:
+          type: javascript
+          expression: "%statistic_hours_played% >= 1440"
+        not_yet_claimed:
+          type: "!has permission"
+          permission: 'playtime.alcanzado.1440h'
+    display_name: '&e&lNIVEL &8| &f47 &7¡Reclámalo!'
+    lore:
+    - ''
+    - '&eDescripción:'
+    - '&8| &7¡Felicidades! Has logrado alcanzar un'
+    - '&8| &7nuevo nivel en tu progreso. Continúa'
+    - '&8| &7conectado para acumular más horas.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c47&8]'
+    - ' &8▪ &7Dinero: &e+975,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+141 🧪'
+    - ''
+    - '&e◀ Clic-Izquierdo &8| &7Reclamar Recompensa'
+    click_commands:
+    - '[sound] UI_TOAST_CHALLENGE_COMPLETE'
+    - '[console] eco give %player_name% 975000'
+    - '[console] exp give %player_name% 141l'
+    - '[console] lp user %player_name% meta setsuffix "&8[&c47&8] "'
+    - '[console] lp user %player_name% permission set playtime.alcanzado.1440h'
+    - '[console] attribute %player_name% minecraft:generic.max_health base set 62'
+    - '[broadcast] &6&lSERVIDOR &8▪ &e%player_name% &fConsiguió el nivel &d#47'
+    - '[console] title %player_name% title {"text":"Felicidades","bold":true,"italic":true,"color":"green"}'
+    - '[console] title %player_name% subtitle ["",{"text":"Nivel "},{"text":"#47","color":"light_purple"},{"text":" Desbloqueado "},{"text":"\u2714","color":"green"}]'
+    - '[message] '
+    - '[message] &r &8▪ &7Nivel: &8[&c47&8]'
+    - '[message] &r &8▪ &7Dinero: &e+975,000 &6⛁'
+    - '[message] &r &8▪ &7Corazón: &c+1 ❤'
+    - '[message] &r &8▪ &7Experiencia: &d+141 🧪'
+    - '[message] '
+    - '[close]'
+
+# ////////////////////////////// #
+#             Nivel 48           #
+# ////////////////////////////// #
+
+  NIVEL_48_NO:
+    material: RED_STAINED_GLASS_PANE
+    slot: 33
+    amount: 48
+    priority: 3
+    display_name: '&c&lNIVEL &8| &f48 &7¡Adquiérelo!'
+    lore:
+    - ''
+    - '&cDescripción:'
+    - '&8| &7Mientras acumules un mayor número'
+    - '&8| &7de horas, tendrás la oportunidad de'
+    - '&8| &7conseguir recompensas adicionales.'
+    - ''
+    - '&cRequerimiento:'
+    - ' &8▪ &f1488 Horas jugadas ⌛'
+    - ''
+    - '&cRecompensas:'
+    - ' &8▪ &7Nivel: &8[&c48&8]'
+    - ' &8▪ &7Dinero: &e+1,000,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+144 🧪'
+    click_commands:
+    - '[sound] ENTITY_VILLAGER_NO'
+    - '[close]'
+    - '[openguimenu] playtime2<delay=20>'
+    - '[message] &6&lSERVIDOR &8▪ &fAcumula más horas para desbloquear este nivel.'
+  NIVEL_48_RECLAMADO:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 33
+    amount: 48
+    priority: 2
+    view_requirement:
+      requirements:
+        already_claimed:
+          type: "has permission"
+          permission: 'playtime.alcanzado.1488h'
+    display_name: '&a&lNIVEL &8| &f48 &7¡Desbloqueado!'
+    lore:
+    - ''
+    - '&aDescripción:'
+    - '&7Actualmente has logrado desbloquear'
+    - '&7este nivel. Permanece conectado para'
+    - '&7continuar desbloqueando más niveles.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c48&8]'
+    - ' &8▪ &7Dinero: &e+1,000,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+144 🧪'
+    click_commands:
+    - '[refresh]'
+  NIVEL_48_RECLAMAR:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 33
+    amount: 48
+    priority: 1
+    view_requirement:
+      requirements:
+        level:
+          type: javascript
+          expression: "%statistic_hours_played% >= 1488"
+        not_yet_claimed:
+          type: "!has permission"
+          permission: 'playtime.alcanzado.1488h'
+    display_name: '&e&lNIVEL &8| &f48 &7¡Reclámalo!'
+    lore:
+    - ''
+    - '&eDescripción:'
+    - '&8| &7¡Felicidades! Has logrado alcanzar un'
+    - '&8| &7nuevo nivel en tu progreso. Continúa'
+    - '&8| &7conectado para acumular más horas.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c48&8]'
+    - ' &8▪ &7Dinero: &e+1,000,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+144 🧪'
+    - ''
+    - '&e◀ Clic-Izquierdo &8| &7Reclamar Recompensa'
+    click_commands:
+    - '[sound] UI_TOAST_CHALLENGE_COMPLETE'
+    - '[console] eco give %player_name% 1000000'
+    - '[console] exp give %player_name% 144l'
+    - '[console] lp user %player_name% meta setsuffix "&8[&c48&8] "'
+    - '[console] lp user %player_name% permission set playtime.alcanzado.1488h'
+    - '[broadcast] &6&lSERVIDOR &8▪ &e%player_name% &fConsiguió el nivel &d#48'
+    - '[console] title %player_name% title {"text":"Felicidades","bold":true,"italic":true,"color":"green"}'
+    - '[console] title %player_name% subtitle ["",{"text":"Nivel "},{"text":"#48","color":"light_purple"},{"text":" Desbloqueado "},{"text":"\u2714","color":"green"}]'
+    - '[message] '
+    - '[message] &r &8▪ &7Nivel: &8[&c48&8]'
+    - '[message] &r &8▪ &7Dinero: &e+1,000,000 &6⛁'
+    - '[message] &r &8▪ &7Experiencia: &d+144 🧪'
+    - '[message] '
+    - '[close]'
+
+# ////////////////////////////// #
+#             Nivel 49           #
+# ////////////////////////////// #
+
+  NIVEL_49_NO:
+    material: RED_STAINED_GLASS_PANE
+    slot: 34
+    amount: 49
+    priority: 3
+    display_name: '&c&lNIVEL &8| &f49 &7¡Adquiérelo!'
+    lore:
+    - ''
+    - '&cDescripción:'
+    - '&8| &7Mientras acumules un mayor número'
+    - '&8| &7de horas, tendrás la oportunidad de'
+    - '&8| &7conseguir recompensas adicionales.'
+    - ''
+    - '&cRequerimiento:'
+    - ' &8▪ &f1536 Horas jugadas ⌛'
+    - ''
+    - '&cRecompensas:'
+    - ' &8▪ &7Nivel: &8[&c49&8]'
+    - ' &8▪ &7Dinero: &e+1,200,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+147 🧪'
+    click_commands:
+    - '[sound] ENTITY_VILLAGER_NO'
+    - '[close]'
+    - '[openguimenu] playtime2<delay=20>'
+    - '[message] &6&lSERVIDOR &8▪ &fAcumula más horas para desbloquear este nivel.'
+  NIVEL_49_RECLAMADO:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 34
+    amount: 49
+    priority: 2
+    view_requirement:
+      requirements:
+        already_claimed:
+          type: "has permission"
+          permission: 'playtime.alcanzado.1536h'
+    display_name: '&a&lNIVEL &8| &f49 &7¡Desbloqueado!'
+    lore:
+    - ''
+    - '&aDescripción:'
+    - '&7Actualmente has logrado desbloquear'
+    - '&7este nivel. Permanece conectado para'
+    - '&7continuar desbloqueando más niveles.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c49&8]'
+    - ' &8▪ &7Dinero: &e+1,200,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+147 🧪'
+    click_commands:
+    - '[refresh]'
+  NIVEL_49_RECLAMAR:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 34
+    amount: 49
+    priority: 1
+    view_requirement:
+      requirements:
+        level:
+          type: javascript
+          expression: "%statistic_hours_played% >= 1536"
+        not_yet_claimed:
+          type: "!has permission"
+          permission: 'playtime.alcanzado.1536h'
+    display_name: '&e&lNIVEL &8| &f49 &7¡Reclámalo!'
+    lore:
+    - ''
+    - '&eDescripción:'
+    - '&8| &7¡Felicidades! Has logrado alcanzar un'
+    - '&8| &7nuevo nivel en tu progreso. Continúa'
+    - '&8| &7conectado para acumular más horas.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&c49&8]'
+    - ' &8▪ &7Dinero: &e+1,200,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+147 🧪'
+    - ''
+    - '&e◀ Clic-Izquierdo &8| &7Reclamar Recompensa'
+    click_commands:
+    - '[sound] UI_TOAST_CHALLENGE_COMPLETE'
+    - '[console] eco give %player_name% 1200000'
+    - '[console] exp give %player_name% 147l'
+    - '[console] lp user %player_name% meta setsuffix "&8[&c49&8] "'
+    - '[console] lp user %player_name% permission set playtime.alcanzado.1536h'
+    - '[console] attribute %player_name% minecraft:generic.max_health base set 64'
+    - '[broadcast] &6&lSERVIDOR &8▪ &e%player_name% &fConsiguió el nivel &d#49'
+    - '[console] title %player_name% title {"text":"Felicidades","bold":true,"italic":true,"color":"green"}'
+    - '[console] title %player_name% subtitle ["",{"text":"Nivel "},{"text":"#49","color":"light_purple"},{"text":" Desbloqueado "},{"text":"\u2714","color":"green"}]'
+    - '[message] '
+    - '[message] &r &8▪ &7Nivel: &8[&c49&8]'
+    - '[message] &r &8▪ &7Dinero: &e+1,200,000 &6⛁'
+    - '[message] &r &8▪ &7Corazón: &c+1 ❤'
+    - '[message] &r &8▪ &7Experiencia: &d+147 🧪'
+    - '[message] '
+    - '[close]'
+
+# ////////////////////////////// #
+#             Nivel 50           #
+# ////////////////////////////// #
+
+  NIVEL_50_NO:
+    material: RED_STAINED_GLASS_PANE
+    slot: 37
+    amount: 50
+    priority: 3
+    display_name: '&c&lNIVEL &8| &f50 &7¡Adquiérelo!'
+    lore:
+    - ''
+    - '&cDescripción:'
+    - '&8| &7Mientras acumules un mayor número'
+    - '&8| &7de horas, tendrás la oportunidad de'
+    - '&8| &7conseguir recompensas adicionales.'
+    - ''
+    - '&cRequerimiento:'
+    - ' &8▪ &f1584 Horas jugadas ⌛'
+    - ''
+    - '&cRecompensas:'
+    - ' &8▪ &7Nivel: &8[&450&8]'
+    - ' &8▪ &7Dinero: &e+1,400,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+150 🧪'
+    click_commands:
+    - '[sound] ENTITY_VILLAGER_NO'
+    - '[close]'
+    - '[openguimenu] playtime2<delay=20>'
+    - '[message] &6&lSERVIDOR &8▪ &fAcumula más horas para desbloquear este nivel.'
+  NIVEL_50_RECLAMADO:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 37
+    amount: 50
+    priority: 2
+    view_requirement:
+      requirements:
+        already_claimed:
+          type: "has permission"
+          permission: 'playtime.alcanzado.1584h'
+    display_name: '&a&lNIVEL &8| &f50 &7¡Desbloqueado!'
+    lore:
+    - ''
+    - '&aDescripción:'
+    - '&7Actualmente has logrado desbloquear'
+    - '&7este nivel. Permanece conectado para'
+    - '&7continuar desbloqueando más niveles.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&450&8]'
+    - ' &8▪ &7Dinero: &e+1,400,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+150 🧪'
+    click_commands:
+    - '[refresh]'
+  NIVEL_50_RECLAMAR:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 37
+    amount: 50
+    priority: 1
+    view_requirement:
+      requirements:
+        level:
+          type: javascript
+          expression: "%statistic_hours_played% >= 1584"
+        not_yet_claimed:
+          type: "!has permission"
+          permission: 'playtime.alcanzado.1584h'
+    display_name: '&e&lNIVEL &8| &f50 &7¡Reclámalo!'
+    lore:
+    - ''
+    - '&eDescripción:'
+    - '&8| &7¡Felicidades! Has logrado alcanzar un'
+    - '&8| &7nuevo nivel en tu progreso. Continúa'
+    - '&8| &7conectado para acumular más horas.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&450&8]'
+    - ' &8▪ &7Dinero: &e+1,400,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+150 🧪'
+    - ''
+    - '&e◀ Clic-Izquierdo &8| &7Reclamar Recompensa'
+    click_commands:
+    - '[sound] UI_TOAST_CHALLENGE_COMPLETE'
+    - '[console] eco give %player_name% 1400000'
+    - '[console] exp give %player_name% 150l'
+    - '[console] lp user %player_name% meta setsuffix "&8[&450&8] "'
+    - '[console] lp user %player_name% permission set playtime.alcanzado.1584h'
+    - '[broadcast] &6&lSERVIDOR &8▪ &e%player_name% &fConsiguió el nivel &d#50'
+    - '[console] title %player_name% title {"text":"Felicidades","bold":true,"italic":true,"color":"green"}'
+    - '[console] title %player_name% subtitle ["",{"text":"Nivel "},{"text":"#50","color":"light_purple"},{"text":" Desbloqueado "},{"text":"\u2714","color":"green"}]'
+    - '[message] '
+    - '[message] &r &8▪ &7Nivel: &8[&450&8]'
+    - '[message] &r &8▪ &7Dinero: &e+1,400,000 &6⛁'
+    - '[message] &r &8▪ &7Experiencia: &d+150 🧪'
+    - '[message] '
+    - '[close]'
+
+# ////////////////////////////// #
+#             Nivel 51           #
+# ////////////////////////////// #
+
+  NIVEL_51_NO:
+    material: RED_STAINED_GLASS_PANE
+    slot: 38
+    amount: 51
+    priority: 3
+    display_name: '&c&lNIVEL &8| &f51 &7¡Adquiérelo!'
+    lore:
+    - ''
+    - '&cDescripción:'
+    - '&8| &7Mientras acumules un mayor número'
+    - '&8| &7de horas, tendrás la oportunidad de'
+    - '&8| &7conseguir recompensas adicionales.'
+    - ''
+    - '&cRequerimiento:'
+    - ' &8▪ &f1680 Horas jugadas ⌛'
+    - ''
+    - '&cRecompensas:'
+    - ' &8▪ &7Nivel: &8[&451&8]'
+    - ' &8▪ &7Dinero: &e+1,600,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+155 🧪'
+    click_commands:
+    - '[sound] ENTITY_VILLAGER_NO'
+    - '[close]'
+    - '[openguimenu] playtime2<delay=20>'
+    - '[message] &6&lSERVIDOR &8▪ &fAcumula más horas para desbloquear este nivel.'
+  NIVEL_51_RECLAMADO:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 38
+    amount: 51
+    priority: 2
+    view_requirement:
+      requirements:
+        already_claimed:
+          type: "has permission"
+          permission: 'playtime.alcanzado.1680h'
+    display_name: '&a&lNIVEL &8| &f51 &7¡Desbloqueado!'
+    lore:
+    - ''
+    - '&aDescripción:'
+    - '&7Actualmente has logrado desbloquear'
+    - '&7este nivel. Permanece conectado para'
+    - '&7continuar desbloqueando más niveles.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&451&8]'
+    - ' &8▪ &7Dinero: &e+1,600,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+155 🧪'
+    click_commands:
+    - '[refresh]'
+  NIVEL_51_RECLAMAR:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 38
+    amount: 51
+    priority: 1
+    view_requirement:
+      requirements:
+        level:
+          type: javascript
+          expression: "%statistic_hours_played% >= 1680"
+        not_yet_claimed:
+          type: "!has permission"
+          permission: 'playtime.alcanzado.1680h'
+    display_name: '&e&lNIVEL &8| &f51 &7¡Reclámalo!'
+    lore:
+    - ''
+    - '&eDescripción:'
+    - '&8| &7¡Felicidades! Has logrado alcanzar un'
+    - '&8| &7nuevo nivel en tu progreso. Continúa'
+    - '&8| &7conectado para acumular más horas.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&451&8]'
+    - ' &8▪ &7Dinero: &e+1,600,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+155 🧪'
+    - ''
+    - '&e◀ Clic-Izquierdo &8| &7Reclamar Recompensa'
+    click_commands:
+    - '[sound] UI_TOAST_CHALLENGE_COMPLETE'
+    - '[console] eco give %player_name% 1600000'
+    - '[console] exp give %player_name% 155l'
+    - '[console] lp user %player_name% meta setsuffix "&8[&451&8] "'
+    - '[console] lp user %player_name% permission set playtime.alcanzado.1680h'
+    - '[console] attribute %player_name% minecraft:generic.max_health base set 66'
+    - '[broadcast] &6&lSERVIDOR &8▪ &e%player_name% &fConsiguió el nivel &d#51'
+    - '[console] title %player_name% title {"text":"Felicidades","bold":true,"italic":true,"color":"green"}'
+    - '[console] title %player_name% subtitle ["",{"text":"Nivel "},{"text":"#51","color":"light_purple"},{"text":" Desbloqueado "},{"text":"\u2714","color":"green"}]'
+    - '[message] '
+    - '[message] &r &8▪ &7Nivel: &8[&451&8]'
+    - '[message] &r &8▪ &7Dinero: &e+1,600,000 &6⛁'
+    - '[message] &r &8▪ &7Corazón: &c+1 ❤'
+    - '[message] &r &8▪ &7Experiencia: &d+155 🧪'
+    - '[message] '
+    - '[close]'
+
+# ////////////////////////////// #
+#             Nivel 52           #
+# ////////////////////////////// #
+
+  NIVEL_52_NO:
+    material: RED_STAINED_GLASS_PANE
+    slot: 39
+    amount: 52
+    priority: 3
+    display_name: '&c&lNIVEL &8| &f52 &7¡Adquiérelo!'
+    lore:
+    - ''
+    - '&cDescripción:'
+    - '&8| &7Mientras acumules un mayor número'
+    - '&8| &7de horas, tendrás la oportunidad de'
+    - '&8| &7conseguir recompensas adicionales.'
+    - ''
+    - '&cRequerimiento:'
+    - ' &8▪ &f1800 Horas jugadas ⌛'
+    - ''
+    - '&cRecompensas:'
+    - ' &8▪ &7Nivel: &8[&452&8]'
+    - ' &8▪ &7Dinero: &e+1,800,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+160 🧪'
+    click_commands:
+    - '[sound] ENTITY_VILLAGER_NO'
+    - '[close]'
+    - '[openguimenu] playtime2<delay=20>'
+    - '[message] &6&lSERVIDOR &8▪ &fAcumula más horas para desbloquear este nivel.'
+  NIVEL_52_RECLAMADO:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 39
+    amount: 52
+    priority: 2
+    view_requirement:
+      requirements:
+        already_claimed:
+          type: "has permission"
+          permission: 'playtime.alcanzado.1800h'
+    display_name: '&a&lNIVEL &8| &f52 &7¡Desbloqueado!'
+    lore:
+    - ''
+    - '&aDescripción:'
+    - '&7Actualmente has logrado desbloquear'
+    - '&7este nivel. Permanece conectado para'
+    - '&7continuar desbloqueando más niveles.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&452&8]'
+    - ' &8▪ &7Dinero: &e+1,800,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+160 🧪'
+    click_commands:
+    - '[refresh]'
+  NIVEL_52_RECLAMAR:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 39
+    amount: 52
+    priority: 1
+    view_requirement:
+      requirements:
+        level:
+          type: javascript
+          expression: "%statistic_hours_played% >= 1800"
+        not_yet_claimed:
+          type: "!has permission"
+          permission: 'playtime.alcanzado.1800h'
+    display_name: '&e&lNIVEL &8| &f52 &7¡Reclámalo!'
+    lore:
+    - ''
+    - '&eDescripción:'
+    - '&8| &7¡Felicidades! Has logrado alcanzar un'
+    - '&8| &7nuevo nivel en tu progreso. Continúa'
+    - '&8| &7conectado para acumular más horas.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&452&8]'
+    - ' &8▪ &7Dinero: &e+1,800,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+160 🧪'
+    - ''
+    - '&e◀ Clic-Izquierdo &8| &7Reclamar Recompensa'
+    click_commands:
+    - '[sound] UI_TOAST_CHALLENGE_COMPLETE'
+    - '[console] eco give %player_name% 1800000'
+    - '[console] exp give %player_name% 160l'
+    - '[console] lp user %player_name% meta setsuffix "&8[&452&8] "'
+    - '[console] lp user %player_name% permission set playtime.alcanzado.1800h'
+    - '[broadcast] &6&lSERVIDOR &8▪ &e%player_name% &fConsiguió el nivel &d#52'
+    - '[console] title %player_name% title {"text":"Felicidades","bold":true,"italic":true,"color":"green"}'
+    - '[console] title %player_name% subtitle ["",{"text":"Nivel "},{"text":"#52","color":"light_purple"},{"text":" Desbloqueado "},{"text":"\u2714","color":"green"}]'
+    - '[message] '
+    - '[message] &r &8▪ &7Nivel: &8[&452&8]'
+    - '[message] &r &8▪ &7Dinero: &e+1,800,000 &6⛁'
+    - '[message] &r &8▪ &7Experiencia: &d+160 🧪'
+    - '[message] '
+    - '[close]'
+
+# ////////////////////////////// #
+#             Nivel 53           #
+# ////////////////////////////// #
+
+  NIVEL_53_NO:
+    material: RED_STAINED_GLASS_PANE
+    slot: 40
+    amount: 53
+    priority: 3
+    display_name: '&c&lNIVEL &8| &f53 &7¡Adquiérelo!'
+    lore:
+    - ''
+    - '&cDescripción:'
+    - '&8| &7Mientras acumules un mayor número'
+    - '&8| &7de horas, tendrás la oportunidad de'
+    - '&8| &7conseguir recompensas adicionales.'
+    - ''
+    - '&cRequerimiento:'
+    - ' &8▪ &f1920 Horas jugadas ⌛'
+    - ''
+    - '&cRecompensas:'
+    - ' &8▪ &7Nivel: &8[&453&8]'
+    - ' &8▪ &7Dinero: &e+2,000,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+165 🧪'
+    click_commands:
+    - '[sound] ENTITY_VILLAGER_NO'
+    - '[close]'
+    - '[openguimenu] playtime2<delay=20>'
+    - '[message] &6&lSERVIDOR &8▪ &fAcumula más horas para desbloquear este nivel.'
+  NIVEL_53_RECLAMADO:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 40
+    amount: 53
+    priority: 2
+    view_requirement:
+      requirements:
+        already_claimed:
+          type: "has permission"
+          permission: 'playtime.alcanzado.1920h'
+    display_name: '&a&lNIVEL &8| &f53 &7¡Desbloqueado!'
+    lore:
+    - ''
+    - '&aDescripción:'
+    - '&7Actualmente has logrado desbloquear'
+    - '&7este nivel. Permanece conectado para'
+    - '&7continuar desbloqueando más niveles.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&453&8]'
+    - ' &8▪ &7Dinero: &e+2,000,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+165 🧪'
+    click_commands:
+    - '[refresh]'
+  NIVEL_53_RECLAMAR:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 40
+    amount: 53
+    priority: 1
+    view_requirement:
+      requirements:
+        level:
+          type: javascript
+          expression: "%statistic_hours_played% >= 1920"
+        not_yet_claimed:
+          type: "!has permission"
+          permission: 'playtime.alcanzado.1920h'
+    display_name: '&e&lNIVEL &8| &f53 &7¡Reclámalo!'
+    lore:
+    - ''
+    - '&eDescripción:'
+    - '&8| &7¡Felicidades! Has logrado alcanzar un'
+    - '&8| &7nuevo nivel en tu progreso. Continúa'
+    - '&8| &7conectado para acumular más horas.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&453&8]'
+    - ' &8▪ &7Dinero: &e+2,000,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+165 🧪'
+    - ''
+    - '&e◀ Clic-Izquierdo &8| &7Reclamar Recompensa'
+    click_commands:
+    - '[sound] UI_TOAST_CHALLENGE_COMPLETE'
+    - '[console] eco give %player_name% 2000000'
+    - '[console] exp give %player_name% 165l'
+    - '[console] lp user %player_name% meta setsuffix "&8[&453&8] "'
+    - '[console] lp user %player_name% permission set playtime.alcanzado.1920h'
+    - '[console] attribute %player_name% minecraft:generic.max_health base set 68'
+    - '[broadcast] &6&lSERVIDOR &8▪ &e%player_name% &fConsiguió el nivel &d#53'
+    - '[console] title %player_name% title {"text":"Felicidades","bold":true,"italic":true,"color":"green"}'
+    - '[console] title %player_name% subtitle ["",{"text":"Nivel "},{"text":"#53","color":"light_purple"},{"text":" Desbloqueado "},{"text":"\u2714","color":"green"}]'
+    - '[message] '
+    - '[message] &r &8▪ &7Nivel: &8[&453&8]'
+    - '[message] &r &8▪ &7Dinero: &e+2,000,000 &6⛁'
+    - '[message] &r &8▪ &7Corazón: &c+1 ❤'
+    - '[message] &r &8▪ &7Experiencia: &d+165 🧪'
+    - '[message] '
+    - '[close]'
+
+# ////////////////////////////// #
+#             Nivel 54           #
+# ////////////////////////////// #
+
+  NIVEL_54_NO:
+    material: RED_STAINED_GLASS_PANE
+    slot: 41
+    amount: 54
+    priority: 3
+    display_name: '&c&lNIVEL &8| &f54 &7¡Adquiérelo!'
+    lore:
+    - ''
+    - '&cDescripción:'
+    - '&8| &7Mientras acumules un mayor número'
+    - '&8| &7de horas, tendrás la oportunidad de'
+    - '&8| &7conseguir recompensas adicionales.'
+    - ''
+    - '&cRequerimiento:'
+    - ' &8▪ &f2040 Horas jugadas ⌛'
+    - ''
+    - '&cRecompensas:'
+    - ' &8▪ &7Nivel: &8[&454&8]'
+    - ' &8▪ &7Dinero: &e+2,200,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+170 🧪'
+    click_commands:
+    - '[sound] ENTITY_VILLAGER_NO'
+    - '[close]'
+    - '[openguimenu] playtime2<delay=20>'
+    - '[message] &6&lSERVIDOR &8▪ &fAcumula más horas para desbloquear este nivel.'
+  NIVEL_54_RECLAMADO:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 41
+    amount: 54
+    priority: 2
+    view_requirement:
+      requirements:
+        already_claimed:
+          type: "has permission"
+          permission: 'playtime.alcanzado.2040h'
+    display_name: '&a&lNIVEL &8| &f54 &7¡Desbloqueado!'
+    lore:
+    - ''
+    - '&aDescripción:'
+    - '&7Actualmente has logrado desbloquear'
+    - '&7este nivel. Permanece conectado para'
+    - '&7continuar desbloqueando más niveles.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&454&8]'
+    - ' &8▪ &7Dinero: &e+2,200,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+170 🧪'
+    click_commands:
+    - '[refresh]'
+  NIVEL_54_RECLAMAR:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 41
+    amount: 54
+    priority: 1
+    view_requirement:
+      requirements:
+        level:
+          type: javascript
+          expression: "%statistic_hours_played% >= 2040"
+        not_yet_claimed:
+          type: "!has permission"
+          permission: 'playtime.alcanzado.2040h'
+    display_name: '&e&lNIVEL &8| &f54 &7¡Reclámalo!'
+    lore:
+    - ''
+    - '&eDescripción:'
+    - '&8| &7¡Felicidades! Has logrado alcanzar un'
+    - '&8| &7nuevo nivel en tu progreso. Continúa'
+    - '&8| &7conectado para acumular más horas.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&454&8]'
+    - ' &8▪ &7Dinero: &e+2,200,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+170 🧪'
+    - ''
+    - '&e◀ Clic-Izquierdo &8| &7Reclamar Recompensa'
+    click_commands:
+    - '[sound] UI_TOAST_CHALLENGE_COMPLETE'
+    - '[console] eco give %player_name% 2200000'
+    - '[console] exp give %player_name% 170l'
+    - '[console] lp user %player_name% meta setsuffix "&8[&454&8] "'
+    - '[console] lp user %player_name% permission set playtime.alcanzado.2040h'
+    - '[broadcast] &6&lSERVIDOR &8▪ &e%player_name% &fConsiguió el nivel &d#54'
+    - '[console] title %player_name% title {"text":"Felicidades","bold":true,"italic":true,"color":"green"}'
+    - '[console] title %player_name% subtitle ["",{"text":"Nivel "},{"text":"#54","color":"light_purple"},{"text":" Desbloqueado "},{"text":"\u2714","color":"green"}]'
+    - '[message] '
+    - '[message] &r &8▪ &7Nivel: &8[&454&8]'
+    - '[message] &r &8▪ &7Dinero: &e+2,200,000 &6⛁'
+    - '[message] &r &8▪ &7Experiencia: &d+170 🧪'
+    - '[message] '
+    - '[close]'
+
+# ////////////////////////////// #
+#             Nivel 55           #
+# ////////////////////////////// #
+
+  NIVEL_55_NO:
+    material: RED_STAINED_GLASS_PANE
+    slot: 42
+    amount: 55
+    priority: 3
+    display_name: '&c&lNIVEL &8| &f55 &7¡Adquiérelo!'
+    lore:
+    - ''
+    - '&cDescripción:'
+    - '&8| &7Mientras acumules un mayor número'
+    - '&8| &7de horas, tendrás la oportunidad de'
+    - '&8| &7conseguir recompensas adicionales.'
+    - ''
+    - '&cRequerimiento:'
+    - ' &8▪ &f2160 Horas jugadas ⌛'
+    - ''
+    - '&cRecompensas:'
+    - ' &8▪ &7Nivel: &8[&455&8]'
+    - ' &8▪ &7Dinero: &e+2,400,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+175 🧪'
+    click_commands:
+    - '[sound] ENTITY_VILLAGER_NO'
+    - '[close]'
+    - '[openguimenu] playtime2<delay=20>'
+    - '[message] &6&lSERVIDOR &8▪ &fAcumula más horas para desbloquear este nivel.'
+  NIVEL_55_RECLAMADO:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 42
+    amount: 55
+    priority: 2
+    view_requirement:
+      requirements:
+        already_claimed:
+          type: "has permission"
+          permission: 'playtime.alcanzado.2160h'
+    display_name: '&a&lNIVEL &8| &f55 &7¡Desbloqueado!'
+    lore:
+    - ''
+    - '&aDescripción:'
+    - '&7Actualmente has logrado desbloquear'
+    - '&7este nivel. Permanece conectado para'
+    - '&7continuar desbloqueando más niveles.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&455&8]'
+    - ' &8▪ &7Dinero: &e+2,400,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+175 🧪'
+    click_commands:
+    - '[refresh]'
+  NIVEL_55_RECLAMAR:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 42
+    amount: 55
+    priority: 1
+    view_requirement:
+      requirements:
+        level:
+          type: javascript
+          expression: "%statistic_hours_played% >= 2160"
+        not_yet_claimed:
+          type: "!has permission"
+          permission: 'playtime.alcanzado.2160h'
+    display_name: '&e&lNIVEL &8| &f55 &7¡Reclámalo!'
+    lore:
+    - ''
+    - '&eDescripción:'
+    - '&8| &7¡Felicidades! Has logrado alcanzar un'
+    - '&8| &7nuevo nivel en tu progreso. Continúa'
+    - '&8| &7conectado para acumular más horas.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&455&8]'
+    - ' &8▪ &7Dinero: &e+2,400,000 &6⛁'
+    - ' &8▪ &7Corazón: &c+1 ❤'
+    - ' &8▪ &7Experiencia: &d+175 🧪'
+    - ''
+    - '&e◀ Clic-Izquierdo &8| &7Reclamar Recompensa'
+    click_commands:
+    - '[sound] UI_TOAST_CHALLENGE_COMPLETE'
+    - '[console] eco give %player_name% 2400000'
+    - '[console] exp give %player_name% 175l'
+    - '[console] lp user %player_name% meta setsuffix "&8[&455&8] "'
+    - '[console] lp user %player_name% permission set playtime.alcanzado.2160h'
+    - '[console] attribute %player_name% minecraft:generic.max_health base set 70'
+    - '[broadcast] &6&lSERVIDOR &8▪ &e%player_name% &fConsiguió el nivel &d#55'
+    - '[console] title %player_name% title {"text":"Felicidades","bold":true,"italic":true,"color":"green"}'
+    - '[console] title %player_name% subtitle ["",{"text":"Nivel "},{"text":"#55","color":"light_purple"},{"text":" Desbloqueado "},{"text":"\u2714","color":"green"}]'
+    - '[message] '
+    - '[message] &r &8▪ &7Nivel: &8[&455&8]'
+    - '[message] &r &8▪ &7Dinero: &e+2,400,000 &6⛁'
+    - '[message] &r &8▪ &7Corazón: &c+1 ❤'
+    - '[message] &r &8▪ &7Experiencia: &d+175 🧪'
+    - '[message] '
+    - '[close]'
+
+# ////////////////////////////// #
+#             Nivel 56           #
+# ////////////////////////////// #
+
+  NIVEL_56_NO:
+    material: RED_STAINED_GLASS_PANE
+    slot: 43
+    amount: 56
+    priority: 3
+    display_name: '&c&lNIVEL &8| &f56 &7¡Adquiérelo!'
+    lore:
+    - ''
+    - '&cDescripción:'
+    - '&8| &7Mientras acumules un mayor número'
+    - '&8| &7de horas, tendrás la oportunidad de'
+    - '&8| &7conseguir recompensas adicionales.'
+    - ''
+    - '&cRequerimiento:'
+    - ' &8▪ &f2280 Horas jugadas ⌛'
+    - ''
+    - '&cRecompensas:'
+    - ' &8▪ &7Nivel: &8[&456&8]'
+    - ' &8▪ &7Dinero: &e+2,600,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+180 🧪'
+    click_commands:
+    - '[sound] ENTITY_VILLAGER_NO'
+    - '[close]'
+    - '[openguimenu] playtime2<delay=20>'
+    - '[message] &6&lSERVIDOR &8▪ &fAcumula más horas para desbloquear este nivel.'
+  NIVEL_56_RECLAMADO:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 43
+    amount: 56
+    priority: 2
+    view_requirement:
+      requirements:
+        already_claimed:
+          type: "has permission"
+          permission: 'playtime.alcanzado.2280h'
+    display_name: '&a&lNIVEL &8| &f56 &7¡Desbloqueado!'
+    lore:
+    - ''
+    - '&aDescripción:'
+    - '&7Actualmente has logrado desbloquear'
+    - '&7este nivel. Permanece conectado para'
+    - '&7continuar desbloqueando más niveles.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&456&8]'
+    - ' &8▪ &7Dinero: &e+2,600,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+180 🧪'
+    click_commands:
+    - '[refresh]'
+  NIVEL_56_RECLAMAR:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 43
+    amount: 56
+    priority: 1
+    view_requirement:
+      requirements:
+        level:
+          type: javascript
+          expression: "%statistic_hours_played% >= 2280"
+        not_yet_claimed:
+          type: "!has permission"
+          permission: 'playtime.alcanzado.2280h'
+    display_name: '&e&lNIVEL &8| &f56 &7¡Reclámalo!'
+    lore:
+    - ''
+    - '&eDescripción:'
+    - '&8| &7¡Felicidades! Has logrado alcanzar un'
+    - '&8| &7nuevo nivel en tu progreso. Continúa'
+    - '&8| &7conectado para acumular más horas.'
+    - ''
+    - ' &8▪ &7Nivel: &8[&456&8]'
+    - ' &8▪ &7Dinero: &e+2,600,000 &6⛁'
+    - ' &8▪ &7Experiencia: &d+180 🧪'
+    - ''
+    - '&e◀ Clic-Izquierdo &8| &7Reclamar Recompensa'
+    click_commands:
+    - '[sound] UI_TOAST_CHALLENGE_COMPLETE'
+    - '[console] eco give %player_name% 2600000'
+    - '[console] exp give %player_name% 180l'
+    - '[console] lp user %player_name% meta setsuffix "&8[&456&8] "'
+    - '[console] lp user %player_name% permission set playtime.alcanzado.2280h'
+    - '[broadcast] &6&lSERVIDOR &8▪ &e%player_name% &fConsiguió el nivel &d#56'
+    - '[console] title %player_name% title {"text":"Felicidades","bold":true,"italic":true,"color":"green"}'
+    - '[console] title %player_name% subtitle ["",{"text":"Nivel "},{"text":"#56","color":"light_purple"},{"text":" Desbloqueado "},{"text":"\u2714","color":"green"}]'
+    - '[message] '
+    - '[message] &r &8▪ &7Nivel: &8[&456&8]'
+    - '[message] &r &8▪ &7Dinero: &e+2,600,000 &6⛁'
+    - '[message] &r &8▪ &7Experiencia: &d+180 🧪'
+    - '[message] '
+    - '[close]'

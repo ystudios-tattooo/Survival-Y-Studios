@@ -1,0 +1,6 @@
+name: suspiciu
+kits:
+  Usuario:
+    cooldown: 1769435347913
+    one_time: false
+    bought: false

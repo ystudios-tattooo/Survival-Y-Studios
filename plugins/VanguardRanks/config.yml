@@ -1,0 +1,84 @@
+rank_checker: -1 # in seconds -1 to disable
+rank_on_join: true
+
+storage:
+  adapter: yaml #yaml mysql
+
+  prefix: vanguard_ranks
+  address: localhost:3306
+  database: minecraft
+  username: root
+  password: ''
+
+discord:
+  enabled: false
+  avatar_url: 'https://minotar.net/helm/%player%/64.png'
+  username: '%player%'
+  webhook: 'https://discord.com/api/webhooks/1234567890/abcdefghijklmnopqrstuvwxyz'
+
+menu:
+  open_on_current_rank: true
+  gui:
+    flow: SNAKE
+    structure:
+      - ". # . . . # . . ."
+      - ". # . # . # . # ."
+      - ". # . # . # . # ."
+      - ". . . # . . . # ."
+      - "< # #  # X # # # >"
+    recipe:
+      "*":
+        icon: PLAYER_HEAD
+        icon_amount: 1
+        function: PLAYER
+      ".":
+        icon: AIR
+        function: RANK
+      "#":
+        icon: LIGHT_GRAY_STAINED_GLASS_PANE
+        display_name: "&f&l&nSOULCRAFT"
+        function: DECORATIVE
+      "X":
+        icon: RED_DYE
+        function: CLOSE
+      "<":
+        icon: ARROW
+        icon_model_data: 10
+        function: BACK
+      ">":
+        icon: ARROW
+        icon_model_data: 0
+        function: FORWARD
+  status:
+    completed:
+      display_name: '%rank%'
+      icon: LIGHT_BLUE_STAINED_GLASS_PANE
+      icon_amount: 1
+      display_lore: true
+      prepend_lore: []
+      append_lore:
+        - " &a¡Completado!"
+    current:
+      display_name: '%rank%'
+      icon: YELLOW_STAINED_GLASS_PANE
+      icon_amount: 1
+      display_lore: true
+      prepend_lore: []
+      append_lore:
+        - " &e¡Te encuentras en este rankup!"
+    in_progress:
+      display_name: '%rank%'
+      icon: LIME_STAINED_GLASS_PANE
+      icon_amount: 1
+      display_lore: true
+      prepend_lore: []
+      append_lore:
+        - " &a¡Completando los requisitos!"
+    locked:
+      display_name: '%rank%'
+      icon: RED_STAINED_GLASS_PANE
+      icon_amount: 1
+      display_lore: true
+      prepend_lore: []
+      append_lore:
+        - " &c¡Completa el anterior rankup!"

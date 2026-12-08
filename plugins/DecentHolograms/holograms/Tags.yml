@@ -1,0 +1,16 @@
+location: hub:-13.843:102.800:10.312
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&f[#FF0000☄&f] #FF0000&lS#FF2200&lE#FF4500&lL#FF6700&lE#FE9A1B&lC#FECC35&lC#FDFF50&lI#8CFE29&lO#1AFD02&lN#12CE56&lA#0A9EA9&lR #3C39FD&lT#7502FD&lA#7502FD&lG'
+  - content: ''
+  - content: 'Aquí podrás portar moda'
+  - content: 'colócate un tag y sé identificado.'
+  - content: '&r'
+    height: 0.3
+  actions: {}

@@ -1,0 +1,8 @@
+Events:
+  almas_al_matar:
+    type: player_kill
+    conditions:
+    - '%victim% == PLAYER'
+    actions:
+      default:
+      - "console_command: points give %player% 10"

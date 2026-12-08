@@ -1,0 +1,6 @@
+name: cademu
+kits:
+  Usuario:
+    cooldown: 1769015953397
+    one_time: false
+    bought: false

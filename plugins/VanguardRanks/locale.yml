@@ -1,0 +1,112 @@
+# # General
+prefix: ''
+separator: ''
+player_not_found: '§x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &8» &cAhora no se ha encontrado a este jugadorn&f  '
+rank_not_found: '§x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &8» &cAhora no se ha encontrado este rankupn&f   '
+# # Requirements
+status_true: '&a&l✔'
+status_false: '&c&l❌'
+
+# # General command
+invalid_command: '§x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &8» &cUsa: /rankn&f '
+player_command: §x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &8» &cAhora este comando solo puede ser usado por jugadores
+console_command: §x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &8» &cAhora este comando solo puede ser usadoo por la consola
+reload_perm: §x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &8» &c¡Permisos insuficientes!
+reload_success: §x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &8» &aAhora se han recargado las configuracionesn
+version_perm: §x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &8» &c¡Permisos insuficientes!
+help_perm: §x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &8» &c¡Permisos insuficientes!
+help_messages:
+- ' '
+- ' &e/rank &8➥ &7Ver menú'
+- ' &e/rank gui <jugador> &8➥ &7Ver menú de un jugador'
+- ' &e/rank reload &8➥ &7Recargar complemento'
+- ' &e/rank version &8➥ &7Ver version'
+- ' &e/rank help &8➥ &7Menú de ayuda'
+- ' &e/rank save &8➥ &7Guardar datos de jugadores'
+- ' &e/rank list <página> &8➥ &7Ver todos los rankups'
+- ' &e/rank check <jugador> &8➥ &7Ver rankup de un jugador'
+- ' &e/rank up <jugador> &7➥ &7Rankear a un jugador'
+- ' &e/rank set <jugador> <rankup> &8➥ &7Establecer un rankup'
+- ' &e/rank players <página> &7➥ &7Enlista a los jugadores con sus rankups'
+- ' '
+
+# # Save command
+save_perm: §x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &8» &c¡Permisos insuficientes!
+save_success: §x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &8» &aAhora los datos se han guardado correctamenten
+# # List command
+list_perm: §x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &8» &c¡Permisos insuficientes!
+list_header: §x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &8» &aAhora en total &e%total% &arankups
+list_format: '&7➥ &e%rank%'
+
+# # Players command
+players_perm: §x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &8» &c¡Permisos insuficientes!
+players_header: '&fJugadores | Rankups &e%total%'
+players_format: '&e%player% &7| &e%rank%'
+
+# # Check command
+check_perm: §x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &8» &c¡Permisos insuficientes!
+check_success: '§x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &8» &eEl jugador &e%player% &cestá en el rankup &e%rank%n&f  '
+check_no_rank: '§x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &8» &cAhora el jugador &e%player% &cno tiene este rankupn&f   '
+# Check all command
+check_all_perm: §x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &8» &c¡Permisos insuficientes!
+check_all_start: '§x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &8» &aAhora se está comprobando los rangos de todos los jugadores...n&f  '
+check_all_promoted: '§x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &8» &aAhora han subido de rankup &e%promoted% &ajugadoresn&f   '
+check_all_checked: '§x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &8» &aAhora es estan revisando los rankups de &e%checked% &ajugadoresn&f   '
+# # Up command
+up_perm: §x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &8» &c¡Permisos insuficientes!
+up_other_perm: §x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &8» &c¡Permisos insuficientes!
+up_success: '§x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &8» &fAhora el jugador &e%player% &fha subido de rango a &e%rank%n&f '
+up_stagnated: '§x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &8» &cAhora el jugador &e%player% &cya está en el rango más alton&f  '
+set_perm: §x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &8» &c¡Permisos insuficientes!
+set_other_perm: §x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &8» &c¡Permisos insuficientes!
+set_success: '§x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &8» &aAhora las llegado al rankup a &e%rank%n&f  '
+set_success_other: '§x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &8» &aAhora has subido al rankup &e%rank%n&f  '
+# # GUI
+gui_perm: §x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &8» &c¡Permisos insuficientes!
+gui_set_perm: §x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &8» &c¡Permisos insuficientes!
+gui_perm_other: §x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &8» &c¡Permisos insuficientes!
+gui_title: '      &8☠ &8Menú de &lRankup &r&8☠'
+gui_next: '&#0CD620&l&nSiguiente página'
+gui_prev: '&#D63B3B&l&nPágina anterior'
+gui_close: '&#D63B3B&l&nCerrar'
+
+# # Rank
+rank_locked: §x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &cAhora el jugador &e%player% &caun no ha desbloqueado este rankup
+rank_completed: §x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &cAhora el jugador &e%player% &cya ha completado este rankup
+rank_current: §x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT
+  &cAhora el jugador &e%player% &cya se encuentra en este rankup
+rank_requirements: §x§7§e§0§e§d§6§lS§x§8§2§1§5§d§b§lO§x§8§7§1§b§e§0§lU§x§8§b§2§2§e§5§lL§x§8§f§2§9§e§a§lC§x§9§3§2§f§e§e§lR§x§9§8§3§6§f§3§lA§x§9§c§3§c§f§8§lF§x§a§0§4§3§f§d§lT

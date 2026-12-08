@@ -1,0 +1,16 @@
+product-license: ESP3X-SNHXD-539OA-U29LR
+language: UNDEFINED
+notify-if-new-version: true
+debug: false
+database:
+  type: sqlite
+  address: localhost
+  name: phoenixcrates_db
+  port: 3306
+  username: phoenixuser
+  password: phoenixpassword
+  table-prefix: pc
+crates:
+  knockback: 0.6
+  quick-open: true
+  render-radius: 15

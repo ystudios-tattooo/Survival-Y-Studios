@@ -1,0 +1,131 @@
+pages:
+  page1:
+    items:
+      '1':
+        material: black_stained_glass_pane
+      '2':
+        material: black_stained_glass_pane
+      '3':
+        material: black_stained_glass_pane
+      '4':
+        material: black_stained_glass_pane
+      '5':
+        material: black_stained_glass_pane
+      '6':
+        material: black_stained_glass_pane
+      '7':
+        material: black_stained_glass_pane
+      '8':
+        material: black_stained_glass_pane
+      '9':
+        material: black_stained_glass_pane
+      '10':
+        material: black_stained_glass_pane
+      '11':
+        material: BREWING_STAND
+        buy: 25
+        sell: 1
+      '12':
+        material: CAULDRON
+        buy: 60
+        sell: 2
+      '13':
+        material: GLASS_BOTTLE
+        buy: 80
+        sell: 3
+      '14':
+        material: FERMENTED_SPIDER_EYE
+        buy: 125
+        sell: 4
+      '15':
+        material: BLAZE_POWDER
+        buy: 100
+        sell: 3
+      '16':
+        material: MAGMA_CREAM
+        buy: 150
+        sell: 5
+      '17':
+        material: GOLDEN_CARROT
+        buy: 175
+        sell: 5
+      '18':
+        material: black_stained_glass_pane
+      '19':
+        material: black_stained_glass_pane
+      '20':
+        material: NETHER_WART
+        buy: 200
+        sell: 6
+      '21':
+        material: PUFFERFISH
+        buy: 250
+        sell: 8
+      '22':
+        material: SUGAR
+        buy: 300
+        sell: 9
+      '23':
+        material: GHAST_TEAR
+        buy: 250
+        sell: 8
+      '24':
+        material: GLOWSTONE_DUST
+        buy: 75
+        sell: 2
+      '25':
+        material: GUNPOWDER
+        buy: 100
+        sell: 3
+      '26':
+        material: GLISTERING_MELON_SLICE
+        buy: 125
+        sell: 4
+      '27':
+        material: black_stained_glass_pane
+      '28':
+        material: black_stained_glass_pane
+      '29':
+        material: TURTLE_HELMET
+        buy: 125
+        sell: 4
+      '30':
+        material: PHANTOM_MEMBRANE
+        buy: 200
+        sell: 6
+      '31':
+        material: RABBIT_FOOT
+        buy: 250
+        sell: 8
+      '32':
+        material: SPIDER_EYE
+        buy: 300
+        sell: 9
+      '33':
+        material: DRAGON_BREATH
+        buy: 300
+        sell: 9
+      '34':
+        material: black_stained_glass_pane
+      '35':
+        material: black_stained_glass_pane
+      '36':
+        material: black_stained_glass_pane
+      '37':
+        material: black_stained_glass_pane
+      '38':
+        material: black_stained_glass_pane
+      '39':
+        material: black_stained_glass_pane
+      '40':
+        material: black_stained_glass_pane
+      '41':
+        material: black_stained_glass_pane
+      '42':
+        material: black_stained_glass_pane
+      '43':
+        material: black_stained_glass_pane
+      '44':
+        material: black_stained_glass_pane
+      '45':
+        material: black_stained_glass_pane

@@ -1,0 +1,149 @@
+pages:
+  page1:
+    items:
+      '1':
+        material: black_stained_glass_pane
+      '2':
+        material: black_stained_glass_pane
+      '3':
+        material: black_stained_glass_pane
+      '4':
+        material: black_stained_glass_pane
+      '5':
+        material: black_stained_glass_pane
+      '6':
+        material: black_stained_glass_pane
+      '7':
+        material: black_stained_glass_pane
+      '8':
+        material: black_stained_glass_pane
+      '9':
+        material: black_stained_glass_pane
+      '10':
+        material: black_stained_glass_pane
+      '11':
+        material: COAL
+        buy: 9.30
+        sell: 2.50
+      '12':
+        material: LAPIS_LAZULI
+        buy: 12.50
+        sell: 3
+      '13':
+        material: REDSTONE
+        buy: 16
+        sell: 3
+      '14':
+        material: IRON_INGOT
+        buy: 100
+        sell: 5
+      '15':
+        material: GOLD_INGOT
+        buy: 150
+        sell: 7
+      '16':
+        material: DIAMOND
+        buy: 300
+        sell: 25
+      '17':
+        material: EMERALD
+        buy: 500
+        sell: 26.11
+      '18':
+        material: black_stained_glass_pane
+      '19':
+        material: black_stained_glass_pane
+      '20':
+        material: COAL_BLOCK
+        buy: 83.70
+        sell: 22.50
+      '21':
+        material: LAPIS_BLOCK
+        buy: 112.50
+        sell: 27
+      '22':
+        material: REDSTONE_BLOCK
+        buy: 144
+        sell: 27
+      '23':
+        material: IRON_BLOCK
+        buy: 900
+        sell: 45
+      '24':
+        material: GOLD_BLOCK
+        buy: 1350
+        sell: 63
+      '25':
+        material: DIAMOND_BLOCK
+        buy: 2700
+        sell: 225
+      '26':
+        material: EMERALD_BLOCK
+        buy: 4500
+        sell: 235
+      '27':
+        material: black_stained_glass_pane
+      '28':
+        material: black_stained_glass_pane
+      '29':
+        material: PRISMARINE_SHARD
+        buy: 7
+        sell: 0.75
+      '30':
+        material: QUARTZ
+        buy: 3
+        sell: 1
+      '31':
+        material: NETHERITE_INGOT
+        buy: 450
+        sell: 32.50
+      '32':
+        material: COPPER_INGOT
+        buy: 2.50
+        sell: 0.20
+      '33':
+        material: AMETHYST_SHARD
+        buy: 40
+        sell: 2.80
+      '34':
+        material: SMALL_AMETHYST_BUD
+        buy: 10
+        sell: 1
+      '35':
+        material: MEDIUM_AMETHYST_BUD
+        buy: 20
+        sell: 2
+      '36':
+        material: black_stained_glass_pane
+      '37':
+        material: black_stained_glass_pane
+      '38':
+        material: PRISMARINE
+        buy: 60
+        sell: 3
+      '39':
+        material: QUARTZ_BLOCK
+        buy: 12.50
+        sell: 2
+      '40':
+        material: NETHERITE_BLOCK
+        buy: 4050
+        sell: 292.50
+      '41':
+        material: COPPER_BLOCK
+        buy: 22.50
+        sell: 2.50
+      '42':
+        material: AMETHYST_BLOCK
+        buy: 360
+        sell: 11.20
+      '43':
+        material: LARGE_AMETHYST_BUD
+        buy: 30
+        sell: 3
+      '44':
+        material: AMETHYST_CLUSTER
+        buy: 50
+        sell: 5.50
+      '45':
+        material: black_stained_glass_pane

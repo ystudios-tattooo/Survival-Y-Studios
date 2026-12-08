@@ -1,0 +1,40 @@
+# Toggles whether chat messages should be sent.
+Enabled: true
+
+Public:
+  # Whether public chat messages should be sent to the server's console.
+  Send-To-Console: false
+  First-Join:
+    1:
+      Permission: cjm.default
+      Radius: -1
+      Max-Players: -1
+      Messages:
+        1:
+          - "&#840AFF&lS&#8319EE&lO&#8228DC&lU&#8137CB&lL&#8137CB&lC&#8137CB&lR&#8228DC&lA&#8319EE&lF&#840AFF&lT &8»&r El jugador &e%name%&r ha entrado por primera vez al Survival. (&e#%uniquejoins%&f)"
+  Join:
+    1:
+      Permission: cjm.default
+      Messages:
+        1:
+          - "&#A78BFA&lYSTUDIOS &8➤ &#C4B5FD%name% &fSe ha unido al servidor."
+  Quit:
+    1:
+      Permission: cjm.default
+      Messages:
+        1:
+          - "&#A78BFA&lYSTUDIOS &8➤ &#C4B5FD%name% &fSe ha salido del servidor."
+
+Private:
+  First-Join:
+    1:
+      Permission: cjm.default
+      Messages:
+        1:
+          - "&7Welcome to our server!"
+  Join:
+    1:
+      Permission: cjm.default
+      Messages:
+        1:
+          - "&#840AFF&lS&#8319EE&lO&#8228DC&lU&#8137CB&lL&#8137CB&lC&#8137CB&lR&#8228DC&lA&#8319EE&lF&#840AFF&lT &8»&r &fBienvenido de vuelta, &5%name%."

@@ -1,0 +1,10 @@
+name: BD_ImAndersonR
+kits:
+  Usuario:
+    cooldown: 1769098532283
+    one_time: false
+    bought: false
+  Centinela:
+    cooldown: 1769703327113
+    one_time: false
+    bought: false

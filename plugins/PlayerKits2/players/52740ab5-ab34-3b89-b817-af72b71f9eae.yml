@@ -1,0 +1,6 @@
+name: novaxx
+kits:
+  Usuario:
+    cooldown: 1767531277041
+    one_time: false
+    bought: false
